@@ -310,7 +310,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261126l';
+const ASSET_V = '20261127b';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -361,11 +361,10 @@ function createLayer(item, container = $('layers')) {
   layersById.set(item.id, layer);
   return layer;
 }
-function setLayerGlow(layer, glowing, focused) {
+function setLayerGlow(layer, glowing) {
   const wrap = layer?._wrap;
   if (!wrap) return;
-  wrap.classList.toggle('is-glow', glowing || focused);
-  wrap.classList.toggle('is-focus', !!focused);
+  wrap.classList.toggle('is-glow', glowing);
 }
 function segmentHitsRect(x0, y0, x1, y1, rect, pad) {
   const left = rect.left - pad, right = rect.right + pad, top = rect.top - pad, bottom = rect.bottom + pad;
@@ -454,7 +453,7 @@ function setupMotion(entries, surface) {
   const syncGlow = (entry) => {
     const focused = entry.hotspot.matches(':focus-visible');
     const hovered = entry.hotspot.matches(':hover');
-    setLayerGlow(entry.layer, hovered || focused, focused);
+    setLayerGlow(entry.layer, hovered || focused);
   };
   for (const entry of entries) {
     if (!entry.layer) continue;
