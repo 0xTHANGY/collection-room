@@ -46,8 +46,8 @@ CONFIGS = {
 def stage_cache(stage):
     changed = []
     for name, pattern, count in (
-        ("app.js", r"(const ASSET_V = ')2026112[56][a-z](';)", 1),
-        ("index.html", r'((?:styles\.css|app\.js)\?v=)2026112[56][a-z](")', 2),
+        ("app.js", r"(const ASSET_V = ')2026\d{4}[a-z](';)", 1),
+        ("index.html", r'((?:styles\.css|app\.js)\?v=)2026\d{4}[a-z](")', 2),
     ):
         previous = (ft.ROOT / name).read_text(encoding="utf-8")
         contents, n = re.subn(pattern, rf"\g<1>{CACHE}\2", previous)

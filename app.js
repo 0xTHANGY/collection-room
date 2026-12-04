@@ -310,7 +310,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261127b';
+const ASSET_V = '20261202a';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -700,7 +700,7 @@ async function initCatalog() {
       } else {
         a.classList.add('room-tile-text');
       }
-      const label = document.createElement('span'); label.textContent = `${c.label} / ${c.label_en}`; const count = document.createElement('small'); count.textContent = `${c.count} 件`; a.append(label,count); $('room-tiles').append(a);
+      const label = document.createElement('span'); label.textContent = `${c.label} / ${c.label_en} `; const count = document.createElement('small'); count.textContent = `${c.count} 件`; a.append(label,count); $('room-tiles').append(a);
     }
     route();
   } catch (error) { $('data-status').textContent = '分室清单加载失败，请刷新重试。'; console.error(error); }

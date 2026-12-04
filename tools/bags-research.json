@@ -79,13 +79,13 @@
   {
     "item_id": "today-389",
     "brand": "Balenciaga",
-    "model": "Le City / Classic Mini City",
-    "width_cm": 24,
-    "height_cm": 16,
-    "depth_cm": 9,
-    "source_url": "https://www.balenciaga.com/en-en/le-city-bag-mini-black-8657632ACFH1000.html",
+    "model": "Neo Cagole XS (pink, heart mirror charm; card shows Neo Cagole, not Le City)",
+    "width_cm": 26,
+    "height_cm": 17,
+    "depth_cm": 11,
+    "source_url": "https://www.italist.com/us/women/bags/totes/neo-cagole-xs-bag/13891333/14059024/balenciaga/",
     "confidence": "model",
-    "note": "Official Mini: Length 24 cm, Height 16 cm, Width 9 cm."
+    "note": "t90 recheck: Neo Cagole XS 26x17x11 cm."
   },
   {
     "item_id": "today-391",
@@ -255,13 +255,13 @@
   {
     "item_id": "today-406",
     "brand": "Chanel",
-    "model": "Grey bowling bag (not the official Maxi Bowling)",
-    "width_cm": 24,
-    "height_cm": 15.5,
-    "depth_cm": 11.5,
-    "source_url": "https://www.pursebop.com/chanel-fall-winter-2025-25k-mini-maxi-bags-have-arrived/",
+    "model": "Chanel grey bowling bag with charms (exact SKU unknown)",
+    "width_cm": 33,
+    "height_cm": 21,
+    "depth_cm": 14,
+    "source_url": "https://www.bettyroad.co.jp/shop/g/gch661/",
     "confidence": "type-estimate",
-    "note": "Grey bowling/duffle-style bag (charms added). Official Maxi Bowling is much larger (39.6 cm tall). Used a cited Small bowling 15.5 x 24 x 11.5 cm as a typical Chanel small bowling body (W/H orientation: 24 W x 15.5 H x 11.5 D)."
+    "note": "t90 估算: the Small Bowling is 22x14x9, but the photo is larger (the charms are about 1/3 of the width), so estimated at medium, 33x21."
   },
   {
     "item_id": "today-407",
@@ -277,13 +277,13 @@
   {
     "item_id": "today-408",
     "brand": "Chanel",
-    "model": "CHANEL 22 Handbag (regular / medium)",
-    "width_cm": 39,
-    "height_cm": 42,
-    "depth_cm": 8,
-    "source_url": "https://www.chanel.com/si/fashion/p/AS3261B0803794305/chanel-22-handbag-shiny-calfskin-gold-tone-metal/",
-    "confidence": "model",
-    "note": "Slouchy large 22 hobo, not the mini. Official CHANEL 22 Handbag (non-mini, non-small) 39 x 42 x 8 cm."
+    "model": "CHANEL 22 Mini (chain strap; photo matches the mini)",
+    "width_cm": 20,
+    "height_cm": 19,
+    "depth_cm": 6,
+    "source_url": "https://luxuryevermore.com/blogs/article/chanel-22-bag-sizes-and-dimensions",
+    "confidence": "type-estimate",
+    "note": "t90 估算: card shows the chain-strap mini. Official sizes: mini 20x19x6, small 35x37x7, medium 39x42x8."
   },
   {
     "item_id": "today-409",
@@ -332,13 +332,13 @@
   {
     "item_id": "today-413",
     "brand": "Louis Vuitton",
-    "model": "Shearling Monogram LV Ski Bumbag",
-    "width_cm": 13.97,
-    "height_cm": 13.97,
-    "depth_cm": 13.97,
-    "source_url": "https://www.fashionphile.com/products/louis-vuitton-shearling-monogram-lv-ski-bumbag-cream-brown-1320580",
+    "model": "Shearling Monogram Bumbag M11799",
+    "width_cm": 37,
+    "height_cm": 14,
+    "depth_cm": 13,
+    "source_url": "https://crozusshop.com/product/louis-vuitton-m11799-bumbag",
     "confidence": "model",
-    "note": "FASHIONPHILE listing for the LV Ski shearling bumbag: Height 5.5 in, Width 5.5 in (13.97 cm). Their 'Longest length 41 in' is the waist strap, not the body, and was not used as a bag dimension."
+    "note": "t90 recheck: old 13.97x13.97 was wrong; 37x14x13 cm."
   },
   {
     "item_id": "today-414",
@@ -366,23 +366,23 @@
     "item_id": "today-416",
     "brand": "Lemaire",
     "model": "Crochet Small Bag (exact SKU dimensions not found)",
-    "width_cm": 35,
-    "height_cm": 19,
+    "width_cm": 26,
+    "height_cm": 30,
     "depth_cm": 5,
     "source_url": "https://www.lemaire.fr/fr/products/small-croissant-bag",
     "confidence": "type-estimate",
-    "note": "Small yellow crochet shoulder; no official dimension sheet found for the crochet SKU. Used official Small Croissant 35 x 19 x 5 cm as a typical Lemaire small crescent/shoulder."
+    "note": "t90 估算: fringed crochet bag, taller than wide, about 26x30 (old 35x19 was copied from the Croissant)."
   },
   {
     "item_id": "today-417",
     "brand": "Loewe",
-    "model": "Navy top-handle bag (exact line not confirmed)",
-    "width_cm": 21.5,
-    "height_cm": 31,
-    "depth_cm": 16,
-    "source_url": "https://www.libertylondon.com/us/balloon-leather-and-canvas-bucket-bag-000716934.html",
+    "model": "Loewe Small Hammock (navy, scarf charm)",
+    "width_cm": 29.5,
+    "height_cm": 25,
+    "depth_cm": 13.5,
+    "source_url": "https://www.luxecharts.com/en/guides/loewe-hammock-size-guide/",
     "confidence": "type-estimate",
-    "note": "Navy structured top-handle with floral embroidery; exact Loewe line not uniquely confirmed. Used Loewe Balloon Medium 21.5 x 31 x 16 cm as a typical medium Loewe top-handle/bucket."
+    "note": "t90 估算: card looks like a Small Hammock, about 29.5 W x 25 H cm."
   },
   {
     "item_id": "today-418",
@@ -476,23 +476,23 @@
     "item_id": "today-426",
     "brand": "Miu Miu",
     "model": "Grey cable-knit bag (exact knit SKU not confirmed)",
-    "width_cm": 20,
-    "height_cm": 17,
+    "width_cm": 28,
+    "height_cm": 22,
     "depth_cm": 6,
     "source_url": "https://www.miumiu.com/us/en/p/wander-shetland-wool-bag/5BC125_2ZSO_F0572_V_OON",
     "confidence": "type-estimate",
-    "note": "Grey cable-knit shoulder; may be related to the Wander wool/knit family (official Wander Shetland 17 x 20 x 6 cm) but the exact cable-knit SKU was not confirmed, so type-estimate using that official Wander wool size."
+    "note": "t90 估算: cable-knit top-handle hobo, about 28x22 from card proportions."
   },
   {
     "item_id": "today-427",
     "brand": "Miu Miu",
     "model": "Navy and white shoulder bag (exact SKU not confirmed)",
-    "width_cm": 20,
-    "height_cm": 17,
+    "width_cm": 26,
+    "height_cm": 12,
     "depth_cm": 6,
     "source_url": "https://www.miumiu.com/us/en/p/wander-shetland-wool-bag/5BC125_2ZSO_F0572_V_OON",
     "confidence": "type-estimate",
-    "note": "Compact navy/white shoulder. Exact SKU not confirmed; used official Wander 17 x 20 x 6 cm as a typical Miu Miu small shoulder/hobo."
+    "note": "t90 估算: east-west shoulder bag, card ratio about 2.2:1, so 26x12."
   },
   {
     "item_id": "today-455",
