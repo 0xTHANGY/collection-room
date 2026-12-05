@@ -184,8 +184,10 @@ function openItem(item, trigger) {
   photo.hidden = true;
   photo.alt = item.display_name || item.id;
   status.hidden = false;
+  const details = item.detail_images;
   const cards = item.card_images;
-  const source = cards?.[1]?.src || cards?.[0]?.src || item.image;
+  const sources = details?.length ? details : cards;
+  const source = details?.[0]?.src || details?.[1]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
   const unavailable = `照片暂时无法显示 · ${item.display_name || item.id}`;
   status.textContent = unavailable;
   if (source) {
@@ -206,7 +208,7 @@ function openItem(item, trigger) {
       syncGhostPhoto();
     };
     loader.sizes = '(max-width: 650px) 90vw, 430px';
-    loader.srcset = cards?.length ? srcset(cards) : `${withV(source)} 800w`;
+    loader.srcset = sources?.length ? srcset(sources) : `${withV(source)} 800w`;
     loader.src = withV(source);
   } else {
     syncGhostPhoto();
@@ -310,7 +312,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261204a';
+const ASSET_V = '20261204b';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
