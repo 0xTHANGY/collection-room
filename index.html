@@ -7,15 +7,27 @@
 <link rel="icon" href="favicon.svg?v=20261123h" type="image/svg+xml">
 <link rel="icon" href="favicon.ico?v=20261123h" sizes="any">
 <title>收藏房间 · Collection Room</title>
-<link rel="stylesheet" href="styles.css?v=20261207c"><script src="app.js?v=20261207c" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261207e"><script src="app.js?v=20261207e" defer></script>
 </head>
 <body>
 <header class="masthead"><a lang="en" class="wordmark" href="#/" aria-label="收藏房间首页"><span class="mark" aria-hidden="true">⌑</span> COLLECTION ROOM <span class="edition">/ 001</span></a><span lang="en" class="header-note">A personal collection</span></header>
 <main>
 <div id="hub-view"><section class="intro" aria-labelledby="page-title"><div><p lang="en" class="eyebrow">OBJECTS, KEPT CLOSE</p><h1 id="page-title">收藏房间<span lang="en">Collection Room</span></h1></div><p class="invitation">每件收藏，都有一个位置。<br><span>点点房间里的物件，慢慢看。</span></p></section>
-<section class="rooms-index" aria-labelledby="rooms-title"><p class="eyebrow">COLLECTION / ROOMS</p><h2 id="rooms-title">收藏分室</h2><div id="room-tiles"></div></section></div><section id="zone-view" hidden></section><p id="data-status" role="status"></p>
+<nav class="browse-nav" aria-label="收藏房间"><a href="#/featured" lang="en">[Featured — title TBD]</a><a href="#/overview" lang="en">[Room overview — title TBD]</a></nav>
+<section class="rooms-index" aria-labelledby="rooms-title"><p class="eyebrow">COLLECTION / ROOMS</p><h2 id="rooms-title">收藏分室</h2><div id="room-tiles"></div></section></div><section id="zone-view" hidden></section>
+<section id="featured-view" class="browse-view" aria-labelledby="featured-title" hidden>
+<a class="zone-back" href="#/">← 收藏房间</a>
+<h1 id="featured-title" lang="en" tabindex="-1">[Featured — title TBD]</h1>
+<ul id="featured-grid" class="browse-grid"></ul>
+</section>
+<section id="overview-view" class="browse-view" aria-labelledby="overview-title" hidden>
+<a class="zone-back" href="#/">← 收藏房间</a>
+<h1 id="overview-title" lang="en" tabindex="-1">[Room overview — title TBD]</h1>
+<ul id="overview-grid" class="browse-grid"></ul>
+</section>
+<p id="data-status" role="status"></p>
 <noscript><p>请启用 JavaScript 以浏览互动收藏及清单。</p></noscript>
 </main>
 <footer><span>收藏，是日常留下的痕迹。</span><span lang="en" id="site-version">COLLECTION ROOM · V3.0.0</span></footer>
-<dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" aria-label="关闭收藏卡片" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name"></h2><p lang="en" class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en">STORY</span> / 故事</span><p id="detail-story"></p></div><span lang="en" class="detail-foot">COLLECTION ROOM</span></div></dialog>
+<dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" aria-label="关闭收藏卡片" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name"></h2><p lang="en" class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en">STORY</span> / 故事</span><p id="detail-story" class="story-text"></p></div><span lang="en" class="detail-foot">COLLECTION ROOM</span></div></dialog>
 </body></html>

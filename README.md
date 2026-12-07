@@ -95,3 +95,18 @@ The "new shoes" delivery (Bruce, 2026-11-16, 59 pairs) is merged into the existi
 The catalog adds 226 rows marked 新 from the 2026-11-18 CSV. Ten new zones use the existing list-only fallback and have no new zone art. Totes have a text-only hub tile. Item names use the CSV’s 角标文字, with Toni’s names used for T109, T111 and T117. All stories are 故事待补充.
 
 Run `/workspace/ocrenv/bin/python tools/today_prep.py` from the site directory to prepare the card images and write the cutout log. The script uses an edge-based cutout and falls back to the original full frame with the catalogue label filled from the nearby background. The three 豆包 items are catalogued without site photos. Their derivatives go in `../pending-doubao/` when prep runs. The footer remains V2.4.0.
+
+## Magazine refresh
+
+Open `#/featured` for the owner-photo album and `#/overview` for room previews.
+Featured cards open at `#/item/<id>`. Browser Back returns to the album and
+Forward reopens the card. The room overview uses the existing category covers
+or room backgrounds, with a text link for any room without imagery.
+
+Run `python3 tools/build_featured.py` to regenerate `data/featured.json`.
+The builder uses the committed `data/source/featured-provenance.csv`, an extract
+of the owner batch and the explicit exclusion from the detail audit. Eligibility
+requires audit status `REAL`, a source starting with `owner photo 2026-12-07`,
+and existing 400px and 800px detail WebPs. The builder explicitly excludes
+`cr-010`. Catalog order reversed is the newest-first proxy within the batch.
+The album shows the first 24 eligible items and uses only their detail photos.
