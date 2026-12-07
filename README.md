@@ -22,3 +22,18 @@ requires audit status `REAL`, a source starting with `owner photo 2026-12-07`,
 and existing 400px and 800px detail WebPs. The builder explicitly excludes
 `cr-010`. Catalog order reversed is the newest-first proxy within the batch.
 The album shows the first 24 eligible items and uses only their detail photos.
+
+## Records room
+
+Open `#/records` or `#/records/a`. Add, remove or reorder rows in
+`data/records.csv` to set the slots and their order. Keep each record's
+`records-001` style ID stable for shared item links. Fill in title, artist,
+year, label, format and story as available. An empty title uses the numbered
+placeholder, and an empty story displays 故事待补充.
+
+Drop photos into `assets/records/src/` using the
+[naming guide](assets/records/README.md), then run
+`python3 tools/records_import.py` from the repository root. Pillow is needed
+when importing photos. Run the importer again after rebuilding the main
+catalog with `tools/build_v2.py`. Bump the site cache stamp in `app.js` and
+`index.html` when publishing updates.
