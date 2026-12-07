@@ -117039,6 +117039,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-083-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-083-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 39.2578125,
         "top": 3.7109375,
@@ -205155,6 +205167,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-056-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-056-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 51.953125,
         "top": 29.296875,
@@ -205473,6 +205497,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-316-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-316-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 60.3515625,
         "top": 60.33784526613001,
@@ -205567,6 +205603,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-317-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-317-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 45.703125,
         "top": 60.34190740799951,
@@ -205658,6 +205706,18 @@
         {
           "src": "assets/items/v2/batch2-318-400.webp",
           "width": 310,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-318-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-318-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -205756,6 +205816,18 @@
         {
           "src": "assets/items/v2/batch2-319-400.webp",
           "width": 254,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-319-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-319-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -205858,6 +205930,18 @@
         {
           "src": "assets/items/v2/batch2-320-400.webp",
           "width": 262,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-320-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-320-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -205967,6 +206051,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-321-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-321-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 16.015625,
         "top": 60.34396105146331,
@@ -206058,6 +206154,18 @@
         {
           "src": "assets/items/v2/batch2-322-400.webp",
           "width": 232,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-322-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-322-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -206279,6 +206387,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-323-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-323-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 30.924479166666668,
         "top": 60.345525966766125,
@@ -206381,6 +206501,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-324-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-324-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 75.06510416666667,
         "top": 60.33951149497746,
@@ -206480,6 +206612,18 @@
         {
           "src": "assets/items/v2/batch2-325-400.webp",
           "width": 247,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-325-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-325-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -206763,6 +206907,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-358-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-358-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 72.73529557367337,
         "top": 3.9515485016751963,
@@ -206889,6 +207045,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-359-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-359-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 75.0,
         "top": 32.117666730721815,
@@ -206983,6 +207151,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-360-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-360-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 60.611979166666664,
         "top": 32.118401657436394,
@@ -207074,6 +207254,18 @@
         {
           "src": "assets/items/v2/batch2-362-400.webp",
           "width": 302,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-362-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-362-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -207447,6 +207639,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-364-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-364-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 14.713541666666666,
         "top": 60.448569187006854,
@@ -207550,6 +207754,18 @@
         {
           "src": "assets/items/v2/batch2-365-400.webp",
           "width": 222,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-365-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-365-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -207740,6 +207956,18 @@
         {
           "src": "assets/items/v2/batch2-366-400.webp",
           "width": 237,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-366-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-366-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -208209,6 +208437,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-367-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-367-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 72.20052083333333,
         "top": 4.2078612896821,
@@ -208315,6 +208555,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-368-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-368-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 50.911458333333336,
         "top": 60.450636510807875,
@@ -208406,6 +208658,18 @@
         {
           "src": "assets/items/v2/batch2-369-400.webp",
           "width": 224,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-369-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-369-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -208539,6 +208803,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-370-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-370-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 54.4921875,
         "top": 4.2133721106655235,
@@ -208645,6 +208921,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-371-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-371-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 62.890625,
         "top": 60.445069025560215,
@@ -208736,6 +209024,18 @@
         {
           "src": "assets/items/v2/batch2-372-400.webp",
           "width": 223,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-372-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-372-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -208838,6 +209138,18 @@
         {
           "src": "assets/items/v2/batch2-373-400.webp",
           "width": 235,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-373-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-373-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -208959,6 +209271,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-374-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-374-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 36.71875,
         "top": 4.206212841084724,
@@ -209058,6 +209382,18 @@
         {
           "src": "assets/items/v2/batch2-375-400.webp",
           "width": 286,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-375-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-375-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -209179,6 +209515,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-376-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-376-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 72.14333826690304,
         "top": 32.37621525959362,
@@ -209266,6 +209614,18 @@
         {
           "src": "assets/items/v2/batch2-377-400.webp",
           "width": 242,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-377-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-377-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -209372,6 +209732,18 @@
         {
           "src": "assets/items/v2/batch2-378-400.webp",
           "width": 262,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-378-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-378-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -209485,6 +209857,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-379-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-379-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 32.356770833333336,
         "top": 58.99103534558423,
@@ -209588,6 +209972,18 @@
         {
           "src": "assets/items/v2/batch2-380-400.webp",
           "width": 310,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-380-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-380-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -209761,6 +210157,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-381-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-381-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 60.7421875,
         "top": 32.83452695243617,
@@ -209868,6 +210276,18 @@
         {
           "src": "assets/items/v2/batch2-382-400.webp",
           "width": 242,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-382-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-382-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -209993,6 +210413,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-383-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-383-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 77.08333333333333,
         "top": 58.98729602195423,
@@ -210084,6 +210516,18 @@
         {
           "src": "assets/items/v2/batch2-384-400.webp",
           "width": 363,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-384-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-384-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -210250,6 +210694,18 @@
         {
           "src": "assets/items/v2/batch2-385-400.webp",
           "width": 131,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-385-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-385-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -210624,6 +211080,18 @@
         {
           "src": "assets/items/v2/batch2-386-400.webp",
           "width": 176,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-386-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-386-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -211285,6 +211753,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-387-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-387-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 29.427083333333332,
         "top": 59.47265625,
@@ -211843,6 +212323,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-112-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-112-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 15.559895833333334,
         "top": 5.40640943877551,
@@ -211970,6 +212462,18 @@
         {
           "src": "assets/items/v2/batch2-113-400.webp",
           "width": 109,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-113-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-113-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -212440,6 +212944,18 @@
         {
           "src": "assets/items/v2/batch2-230-400.webp",
           "width": 83,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-230-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-230-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -213001,6 +213517,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-300-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-300-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 33.984375,
         "top": 5.416440217391304,
@@ -213128,6 +213656,18 @@
         {
           "src": "assets/items/v2/batch2-114-400.webp",
           "width": 295,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-114-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-114-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -213482,6 +214022,18 @@
         {
           "src": "assets/items/v2/batch2-115-400.webp",
           "width": 357,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-115-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-115-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -214063,6 +214615,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-116-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-116-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 16.666666666666668,
         "top": 23.4375,
@@ -214270,6 +214834,18 @@
         {
           "src": "assets/items/v2/batch2-117-400.webp",
           "width": 66,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-117-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-117-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -214532,6 +215108,18 @@
         {
           "src": "assets/items/v2/batch2-118-400.webp",
           "width": 259,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-118-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-118-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -215001,6 +215589,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-119-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-119-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 41.9921875,
         "top": 0.87890625,
@@ -215308,6 +215908,18 @@
         {
           "src": "assets/items/v2/batch2-121-400.webp",
           "width": 260,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-121-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-121-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -215677,6 +216289,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-122-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-122-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 46.223958333333336,
         "top": 59.9609375,
@@ -216007,6 +216631,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-123-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-123-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 54.557291666666664,
         "top": 30.728834794207316,
@@ -216133,6 +216769,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-124-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-124-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 38.997395833333336,
         "top": 30.73124258306962,
@@ -216224,6 +216872,18 @@
         {
           "src": "assets/items/v2/batch2-126-400.webp",
           "width": 177,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-126-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-126-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -216365,6 +217025,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-127-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-127-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 24.479166666666668,
         "top": 30.72857714074803,
@@ -216452,6 +217124,18 @@
         {
           "src": "assets/items/v2/batch2-128-400.webp",
           "width": 159,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-128-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-128-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -216721,6 +217405,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-129-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-129-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 9.700520833333334,
         "top": 60.97389722472924,
@@ -216864,6 +217560,18 @@
         {
           "src": "assets/items/v2/batch2-240-400.webp",
           "width": 398,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-240-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-240-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -217049,6 +217757,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-241-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-241-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 73.76302083333333,
         "top": 1.9905153801638173,
@@ -217152,6 +217872,18 @@
         {
           "src": "assets/items/v2/batch2-242-400.webp",
           "width": 163,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-242-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-242-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -217451,6 +218183,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-361-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-361-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 21.419270833333332,
         "top": 59.44425960242587,
@@ -217546,6 +218290,18 @@
         {
           "src": "assets/items/v2/batch2-363-400.webp",
           "width": 153,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-363-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-363-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -218233,6 +218989,18 @@
           "height": 400
         }
       ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-055-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-055-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
       "hotspot": {
         "left": 76.88802083333334,
         "top": 80.17578125,
@@ -218282,6 +219050,18 @@
         {
           "src": "assets/items/v2/batch2-057-400.webp",
           "width": 314,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-057-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-057-400.webp",
+          "width": 400,
           "height": 400
         }
       ],
@@ -404726,6 +405506,18 @@
         {
           "src": "assets/items/v2/today-371-400.webp",
           "width": 249,
+          "height": 400
+        }
+      ],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/today-371-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/today-371-400.webp",
+          "width": 400,
           "height": 400
         }
       ]
