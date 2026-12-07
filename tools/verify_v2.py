@@ -41,17 +41,19 @@ def main():
                 page.screenshot(path=str(out/f'v2.1-zone-{zone["id"]}.png'))
             for iid in zone['items']:
                 item=next(i for i in catalog['items'] if i['id']==iid)
-                record_wall=zone.get('layout')=='record-wall'
+                record_shelf=zone.get('layout')=='record-wall'
                 selector=f'#zone-view .hotspot[data-item-id="{iid}"]' if item['hotspot'] else f'#zone-view .list-item[data-item-id="{iid}"]'
-                if record_wall:
-                    selector=f'#zone-view .record-slot[data-item-id="{iid}"]'
+                if record_shelf:
+                    selector=f'#zone-view .record-sleeve[data-item-id="{iid}"]'
                 trigger=page.locator(selector)
                 try:
+                    if record_shelf:
+                        page.locator(f'#zone-view .record-spine[data-item-id="{iid}"]').click()
                     trigger.click()
                     page.wait_for_function('(id)=>document.querySelector("dialog").open && document.querySelector("dialog").dataset.itemId===id',arg=iid)
                     assert page.locator('#detail-name').inner_text()==item['name']
                     assert page.locator('#detail-story').inner_text()==item['story']
-                    metadata=' · '.join(item[k] for k in ('artist','year','label','format') if item[k]) if record_wall else item['brand']
+                    metadata=' · '.join(item[k] for k in ('artist','year','label','format') if item[k]) if record_shelf else item['brand']
                     assert page.locator('#detail-brand').text_content()==metadata
                     page.evaluate('document.getAnimations().forEach(a=>a.finish())')
                     page.wait_for_function('() => flipState === "open"')
@@ -60,7 +62,7 @@ def main():
                     else:
                         assert page.locator('#detail-image').is_hidden()
                         assert page.locator('#photo-status').is_visible()
-                        assert ('照片待补充' if record_wall else '照片暂时无法显示') in page.locator('#photo-status').inner_text()
+                        assert ('照片待补充' if record_shelf else '照片暂时无法显示') in page.locator('#photo-status').inner_text()
                     if iid==catalog['zones'][0]['items'][0]:(ROOT/'work/verify').mkdir(parents=True,exist_ok=True);page.screenshot(path=str(ROOT/'work/verify/v2.1-card-open.png'))  # card capture varies with idle motion timing; keep it out of git
                     page.locator('#close-dialog').click();page.evaluate('document.getAnimations().forEach(a=>a.finish())');page.wait_for_function('() => !document.querySelector("dialog").open')
                     page.wait_for_function('() => !location.hash.startsWith("#/item/")')

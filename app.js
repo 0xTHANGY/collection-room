@@ -335,7 +335,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261207e';
+const ASSET_V = '20261207f';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -605,45 +605,139 @@ function pickHotspotAt(clientX, clientY, hotspotEls, minSize = 44) {
   }
   return best;
 }
-function renderRecordWall(view, zone) {
-  const wall = document.createElement('ul');
-  wall.className = 'record-wall';
+let openShelfItem;
+function renderRecordShelf(view, zone) {
   const itemsById = new Map(catalog.items.map(item => [item.id, item]));
-  for (const id of zone.items) {
-    const item = itemsById.get(id);
+  const items = zone.items.map(id => itemsById.get(id));
+  const room = document.createElement('div');
+  room.className = 'record-room';
+  room.innerHTML = `
+    <div class="record-display"></div>
+    <div class="record-shelf"><ul class="record-spines" aria-label="唱片架 / Record shelf"></ul></div>
+    <div class="record-turntable" aria-hidden="true">
+      <div class="record-platter"></div>
+      <div class="record-tonearm"><span></span></div>
+    </div>
+    <section class="record-info" aria-labelledby="record-now-playing">
+      <h2 id="record-now-playing">正在播放 <span lang="en">Now playing</span></h2>
+      <p class="record-id" role="status"></p>
+      <dl></dl>
+    </section>`;
+
+  const row = room.querySelector('.record-spines');
+  const info = room.querySelector('.record-info');
+  const recordId = info.querySelector('.record-id');
+  const metadata = info.querySelector('dl');
+  const fields = [
+    ['title', '标题'], ['artist', '艺人'], ['year', '年份'], ['label', '厂牌'], ['format', '格式'],
+  ].map(([key, label]) => {
+    const name = document.createElement('dt');
+    name.textContent = label;
+    const value = document.createElement('dd');
+    metadata.append(name, value);
+    return [key, label, value];
+  });
+  let featured;
+  let selectedSpine;
+  let tabbableSpine;
+  const sleeve = makeButton('', () => openItem(featured, sleeve), 'record-sleeve');
+  const details = makeButton('查看详情 / Details', () => openItem(featured, details), 'record-details');
+  for (const button of [sleeve, details]) button.setAttribute('aria-haspopup', 'dialog');
+  room.querySelector('.record-display').append(sleeve);
+  info.append(details);
+
+  const spines = items.map((item, index) => {
     const slot = document.createElement('li');
-    const trigger = makeButton('', () => openItem(item, trigger), 'record-slot');
-    trigger.dataset.itemId = id;
-    trigger.setAttribute('aria-haspopup', 'dialog');
-    const display = document.createElement('span');
-    display.className = 'record-display';
+    const button = makeButton(item.number, () => select(index), 'record-spine');
+    button.dataset.itemId = item.id;
+    button.setAttribute('aria-label', item.title ? `${item.number} · ${item.title}` : `唱片 ${item.number}`);
+    button.setAttribute('aria-pressed', 'false');
+    button.tabIndex = -1;
+    button.style.setProperty('--record-number', Number(item.number));
+    slot.append(button);
+    row.append(slot);
+    return button;
+  });
+
+  function moveTabStop(button) {
+    if (tabbableSpine) tabbableSpine.tabIndex = -1;
+    tabbableSpine = button;
+    button.tabIndex = 0;
+    const shelf = row.getBoundingClientRect();
+    const spine = button.getBoundingClientRect();
+    const inset = 8;
+    const left = Math.min(0, spine.left - shelf.left - inset);
+    const right = Math.max(0, spine.right - shelf.right + inset);
+    if (left || right) row.scrollBy({ left: left || right, behavior: 'instant' });
+  }
+
+  function addPhoto(surface, photos) {
+    if (!photos?.length) return;
+    const image = document.createElement('img');
+    image.alt = '';
+    image.sizes = '(max-width: 650px) 57vw, 328px';
+    image.srcset = srcset(photos);
+    image.src = withV(photos[0].src);
+    surface.append(image);
+  }
+
+  function select(index) {
+    const item = items[index];
+    const button = spines[index];
+    moveTabStop(button);
+    if (featured === item) return;
+    selectedSpine?.setAttribute('aria-pressed', 'false');
+    selectedSpine = button;
+    button.setAttribute('aria-pressed', 'true');
+    featured = item;
+    sleeve.dataset.itemId = item.id;
+    sleeve.setAttribute('aria-label', `查看详情 / Details · ${item.title || item.id}`);
+    recordId.textContent = item.id;
+    for (const [key, label, value] of fields) {
+      value.textContent = item[key] || `${label}待补充`;
+      value.classList.toggle('record-pending', !item[key]);
+      value.lang = hasCJK(value.textContent) ? 'zh-CN' : 'en';
+    }
+
     const disc = document.createElement('span');
     disc.className = 'record-disc';
-    const sleeve = document.createElement('span');
-    sleeve.className = 'record-sleeve';
-    display.setAttribute('aria-hidden', 'true');
+    disc.setAttribute('aria-hidden', 'true');
+    addPhoto(disc, item.disc_images);
+    const cover = document.createElement('span');
+    cover.className = 'record-cover';
     if (item.card_images?.length) {
-      const image = document.createElement('img');
-      image.alt = '';
-      image.loading = 'lazy';
-      image.src = withV(item.card_images[0].src);
-      image.srcset = srcset(item.card_images);
-      image.sizes = '(max-width: 650px) 38vw, 170px';
-      sleeve.append(image);
+      addPhoto(cover, item.card_images);
     } else {
       const number = document.createElement('span');
+      number.className = 'record-cover-number';
       number.textContent = item.number;
-      sleeve.append(number);
+      const pending = document.createElement('span');
+      pending.className = 'record-cover-pending';
+      pending.innerHTML = '照片待补充 <span lang="en">/ Photo pending</span>';
+      cover.append(number, pending);
     }
-    display.append(disc, sleeve);
-    const caption = document.createElement('span');
-    caption.className = 'record-caption';
-    caption.textContent = item.name;
-    trigger.append(display, caption);
-    slot.append(trigger);
-    wall.append(slot);
+    sleeve.replaceChildren(cover);
+    sleeve.previousElementSibling?.remove();
+    sleeve.before(disc);
   }
-  view.append(wall);
+
+  row.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    const index = spines.indexOf(event.target);
+    if (index === -1) return;
+    event.preventDefault();
+    const next = index + (event.key === 'ArrowRight' ? 1 : -1);
+    const button = spines[Math.max(0, Math.min(spines.length - 1, next))];
+    moveTabStop(button);
+    button.focus({ preventScroll: true });
+  });
+
+  view.append(room);
+  select(Math.max(0, zone.items.indexOf('records-001')));
+  return item => {
+    select(items.indexOf(item));
+    openItem(item, sleeve);
+  };
 }
 
 function renderZone(zone) {
@@ -661,7 +755,7 @@ function renderZone(zone) {
   const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = `${zone.items.length} 件`;
   title.append(count); nav.append(title); view.append(nav);
   if (zone.layout === 'record-wall') {
-    renderRecordWall(view, zone);
+    openShelfItem = renderRecordShelf(view, zone);
     return;
   }
   const tabs = document.createElement('nav'); tabs.className = 'zone-tabs'; tabs.setAttribute('aria-label', '区域');
@@ -797,7 +891,10 @@ function route(event) {
     if (activeZone !== zone.id) { renderZone(zone); window.scrollTo(0, 0); }
     if (fromHub) window.scrollTo(0, 0);
     if (keyboardLink) $('zone-view').querySelector('h1').focus({ preventScroll: true });
-    if (item) requestAnimationFrame(() => openItem(item, $('zone-view').querySelector(`button[data-item-id="${item.id}"]`)));
+    if (item) {
+      if (zone.layout === 'record-wall') requestAnimationFrame(() => openShelfItem(item));
+      else requestAnimationFrame(() => openItem(item, $('zone-view').querySelector(`button[data-item-id="${item.id}"]`)));
+    }
   } else {
     window.scrollTo(0, 0);
     if (!fromHub && keyboardLink) $('room-tiles').querySelector(`[href="#/${previousCategory}"]`)?.focus();
