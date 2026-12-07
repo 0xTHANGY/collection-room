@@ -211,6 +211,8 @@ footer{font-size:12px}
 }
 /* Keep shoes on their shelves throughout pointer interactions. */
 #zone-view[data-category="shoes"] .layer-rest { transform: none; }
+#zone-view[data-category="toys"] .layer-rest { transform: none; }
+#zone-view[data-category="posters"] .layer-rest { transform: none; }
 .hotspot-indicator {
   position: absolute;
   z-index: 100;

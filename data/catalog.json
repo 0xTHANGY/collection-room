@@ -87,7 +87,7 @@
       "label_en": "Shoes",
       "order": 10,
       "cover_zone": "shoes-a",
-      "count": 62
+      "count": 63
     },
     {
       "id": "hats",
@@ -96,6 +96,22 @@
       "order": 11,
       "cover_zone": "hats-a",
       "count": 98
+    },
+    {
+      "id": "toys",
+      "label": "玩具",
+      "label_en": "Toys",
+      "order": 12,
+      "cover_zone": "toys-a",
+      "count": 26
+    },
+    {
+      "id": "posters",
+      "label": "海报",
+      "label_en": "Posters",
+      "order": 13,
+      "cover_zone": "posters-a",
+      "count": 13
     }
   ],
   "zones": [
@@ -2188,7 +2204,8 @@
         "shoes-n041",
         "shoes-n053",
         "shoes-n001",
-        "shoes-n023"
+        "shoes-n023",
+        "shoes-n061"
       ]
     },
     {
@@ -2726,6 +2743,115 @@
         "batch2-144",
         "batch2-233",
         "batch2-212"
+      ]
+    },
+    {
+      "id": "toys-a",
+      "category": "toys",
+      "letter": "a",
+      "images": [
+        {
+          "src": "assets/zones/toys-a-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/toys-a-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/toys-a-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/toys-a-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "toys-001",
+        "toys-002",
+        "toys-003",
+        "toys-004",
+        "toys-005",
+        "toys-006",
+        "toys-007",
+        "toys-008",
+        "toys-009",
+        "toys-010",
+        "toys-011",
+        "toys-012",
+        "toys-013",
+        "toys-014",
+        "toys-015",
+        "toys-016",
+        "toys-017",
+        "toys-018",
+        "toys-019",
+        "toys-020",
+        "toys-021",
+        "toys-022",
+        "toys-023",
+        "toys-025",
+        "toys-027",
+        "toys-028"
+      ]
+    },
+    {
+      "id": "posters-a",
+      "category": "posters",
+      "letter": "a",
+      "images": [
+        {
+          "src": "assets/zones/posters-a-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/posters-a-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/posters-a-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/posters-a-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "poster-001",
+        "poster-002",
+        "poster-003",
+        "poster-004",
+        "poster-005",
+        "poster-006",
+        "poster-007",
+        "poster-008",
+        "poster-009",
+        "poster-010",
+        "poster-011",
+        "poster-012",
+        "poster-013"
       ]
     }
   ],
@@ -424490,6 +424616,3126 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 8
+      }
+    },
+    {
+      "id": "toys-001",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "001",
+      "name": "KAWS Companion Flayed (open edition) #1",
+      "display_name": "KAWS Companion Flayed (open edition) #1",
+      "brand": "KAWS",
+      "type": "figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-001-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-001-600.webp",
+          "width": 278,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-001-400.webp",
+          "width": 186,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-001.webp",
+        "left": 12.369791666666668,
+        "top": 53.125,
+        "width": 2.669270833333333,
+        "height": 9.5703125,
+        "rect": {
+          "left": 12.369791666666668,
+          "top": 53.125,
+          "width": 2.669270833333333,
+          "height": 9.5703125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 12.369791666666668,
+        "top": 53.125,
+        "width": 2.669270833333333,
+        "height": 9.5703125,
+        "clip": [
+          [
+            4.878,
+            0
+          ],
+          [
+            65.8537,
+            2.0408
+          ],
+          [
+            85.3659,
+            10.2041
+          ],
+          [
+            97.561,
+            65.3061
+          ],
+          [
+            92.6829,
+            93.8776
+          ],
+          [
+            80.4878,
+            98.9796
+          ],
+          [
+            2.439,
+            96.9388
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-002",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "002",
+      "name": "KAWS Companion Flayed (open edition) #2",
+      "display_name": "KAWS Companion Flayed (open edition) #2",
+      "brand": "KAWS",
+      "type": "figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-002-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-002-600.webp",
+          "width": 271,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-002-400.webp",
+          "width": 180,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-002.webp",
+        "left": 18.033854166666664,
+        "top": 53.125,
+        "width": 2.604166666666667,
+        "height": 9.5703125,
+        "rect": {
+          "left": 18.033854166666664,
+          "top": 53.125,
+          "width": 2.604166666666667,
+          "height": 9.5703125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 18.033854166666664,
+        "top": 53.125,
+        "width": 2.604166666666667,
+        "height": 9.5703125,
+        "clip": [
+          [
+            52.5,
+            0
+          ],
+          [
+            80.0,
+            9.1837
+          ],
+          [
+            97.5,
+            41.8367
+          ],
+          [
+            87.5,
+            94.898
+          ],
+          [
+            80.0,
+            98.9796
+          ],
+          [
+            10.0,
+            98.9796
+          ],
+          [
+            0,
+            1.0204
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-003",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "003",
+      "name": "KAWS Companion Flayed (open edition) #3",
+      "display_name": "KAWS Companion Flayed (open edition) #3",
+      "brand": "KAWS",
+      "type": "figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-003-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-003-600.webp",
+          "width": 282,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-003-400.webp",
+          "width": 188,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-003.webp",
+        "left": 23.6328125,
+        "top": 53.125,
+        "width": 2.734375,
+        "height": 9.5703125,
+        "rect": {
+          "left": 23.6328125,
+          "top": 53.125,
+          "width": 2.734375,
+          "height": 9.5703125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 23.6328125,
+        "top": 53.125,
+        "width": 2.734375,
+        "height": 9.5703125,
+        "clip": [
+          [
+            64.2857,
+            1.0204
+          ],
+          [
+            97.619,
+            45.9184
+          ],
+          [
+            80.9524,
+            97.9592
+          ],
+          [
+            16.6667,
+            98.9796
+          ],
+          [
+            0,
+            62.2449
+          ],
+          [
+            0,
+            1.0204
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-004",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "004",
+      "name": "KAWS Companion Flayed (open edition) #4",
+      "display_name": "KAWS Companion Flayed (open edition) #4",
+      "brand": "KAWS",
+      "type": "figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-004-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-004-600.webp",
+          "width": 310,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-004-400.webp",
+          "width": 206,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-004.webp",
+        "left": 29.361979166666668,
+        "top": 53.125,
+        "width": 3.059895833333333,
+        "height": 9.5703125,
+        "rect": {
+          "left": 29.361979166666668,
+          "top": 53.125,
+          "width": 3.059895833333333,
+          "height": 9.5703125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 29.361979166666668,
+        "top": 53.125,
+        "width": 3.059895833333333,
+        "height": 9.5703125,
+        "clip": [
+          [
+            2.1277,
+            0
+          ],
+          [
+            55.3191,
+            0
+          ],
+          [
+            70.2128,
+            8.1633
+          ],
+          [
+            97.8723,
+            46.9388
+          ],
+          [
+            80.8511,
+            98.9796
+          ],
+          [
+            23.4043,
+            97.9592
+          ],
+          [
+            10.6383,
+            91.8367
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-005",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "005",
+      "name": "Supreme x SIGG 0.6 L bottle (red)",
+      "display_name": "Supreme x SIGG 0.6 L bottle (red)",
+      "brand": "Supreme x SIGG",
+      "type": "bottle",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-005-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-005-600.webp",
+          "width": 224,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-005-400.webp",
+          "width": 149,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-005.webp",
+        "left": 26.888020833333332,
+        "top": 36.5234375,
+        "width": 1.8229166666666667,
+        "height": 8.59375,
+        "rect": {
+          "left": 26.888020833333332,
+          "top": 36.5234375,
+          "width": 1.8229166666666667,
+          "height": 8.59375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 26.888020833333332,
+        "top": 36.5234375,
+        "width": 1.8229166666666667,
+        "height": 8.59375,
+        "clip": [
+          [
+            67.8571,
+            0
+          ],
+          [
+            96.4286,
+            23.8636
+          ],
+          [
+            96.4286,
+            96.5909
+          ],
+          [
+            14.2857,
+            98.8636
+          ],
+          [
+            0,
+            96.5909
+          ],
+          [
+            0,
+            22.7273
+          ],
+          [
+            25.0,
+            1.1364
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-006",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "006",
+      "name": "Supreme x Thermos 16 oz food jar (white)",
+      "display_name": "Supreme x Thermos 16 oz food jar (white)",
+      "brand": "Supreme x Thermos",
+      "type": "food jar",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-006-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-006-600.webp",
+          "width": 361,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-006-400.webp",
+          "width": 241,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-006.webp",
+        "left": 37.17447916666667,
+        "top": 40.33203125,
+        "width": 1.8229166666666667,
+        "height": 4.78515625,
+        "rect": {
+          "left": 37.17447916666667,
+          "top": 40.33203125,
+          "width": 1.8229166666666667,
+          "height": 4.78515625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 37.17447916666667,
+        "top": 40.33203125,
+        "width": 1.8229166666666667,
+        "height": 4.78515625,
+        "clip": [
+          [
+            78.5714,
+            0
+          ],
+          [
+            96.4286,
+            28.5714
+          ],
+          [
+            96.4286,
+            93.8776
+          ],
+          [
+            85.7143,
+            97.9592
+          ],
+          [
+            3.5714,
+            97.9592
+          ],
+          [
+            3.5714,
+            6.1224
+          ],
+          [
+            14.2857,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-007",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "007",
+      "name": "Thermos 16 oz food jar (white)",
+      "display_name": "Thermos 16 oz food jar (white)",
+      "brand": "Thermos",
+      "type": "food jar",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-007-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-007-600.webp",
+          "width": 357,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-007-400.webp",
+          "width": 238,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-007.webp",
+        "left": 41.9921875,
+        "top": 40.33203125,
+        "width": 1.8229166666666667,
+        "height": 4.78515625,
+        "rect": {
+          "left": 41.9921875,
+          "top": 40.33203125,
+          "width": 1.8229166666666667,
+          "height": 4.78515625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 41.9921875,
+        "top": 40.33203125,
+        "width": 1.8229166666666667,
+        "height": 4.78515625,
+        "clip": [
+          [
+            82.1429,
+            0
+          ],
+          [
+            96.4286,
+            24.4898
+          ],
+          [
+            96.4286,
+            93.8776
+          ],
+          [
+            89.2857,
+            97.9592
+          ],
+          [
+            0,
+            95.9184
+          ],
+          [
+            7.1429,
+            4.0816
+          ],
+          [
+            14.2857,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-008",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "008",
+      "name": "Cactus Jack x McDonald’s Cactus Pack thermos",
+      "display_name": "Cactus Jack x McDonald’s Cactus Pack thermos",
+      "brand": "Cactus Jack x McDonald’s",
+      "type": "thermos",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-008-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-008-600.webp",
+          "width": 343,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-008-400.webp",
+          "width": 229,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-008.webp",
+        "left": 31.705729166666668,
+        "top": 38.28125,
+        "width": 2.473958333333333,
+        "height": 6.8359375,
+        "rect": {
+          "left": 31.705729166666668,
+          "top": 38.28125,
+          "width": 2.473958333333333,
+          "height": 6.8359375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 31.705729166666668,
+        "top": 38.28125,
+        "width": 2.473958333333333,
+        "height": 6.8359375,
+        "clip": [
+          [
+            68.4211,
+            0
+          ],
+          [
+            97.3684,
+            15.7143
+          ],
+          [
+            86.8421,
+            91.4286
+          ],
+          [
+            71.0526,
+            98.5714
+          ],
+          [
+            7.8947,
+            98.5714
+          ],
+          [
+            0,
+            95.7143
+          ],
+          [
+            0,
+            5.7143
+          ],
+          [
+            13.1579,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-009",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "009",
+      "name": "Sir Jack’s x BAYC sterling 6 oz hip flask",
+      "display_name": "Sir Jack’s x BAYC sterling 6 oz hip flask",
+      "brand": "Sir Jack’s x BAYC",
+      "type": "flask",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-009-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-009-600.webp",
+          "width": 416,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-009-400.webp",
+          "width": 277,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-009.webp",
+        "left": 46.80989583333333,
+        "top": 40.8203125,
+        "width": 1.8880208333333333,
+        "height": 4.296875,
+        "rect": {
+          "left": 46.80989583333333,
+          "top": 40.8203125,
+          "width": 1.8880208333333333,
+          "height": 4.296875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 46.80989583333333,
+        "top": 40.8203125,
+        "width": 1.8880208333333333,
+        "height": 4.296875,
+        "clip": [
+          [
+            65.5172,
+            0
+          ],
+          [
+            96.5517,
+            18.1818
+          ],
+          [
+            96.5517,
+            97.7273
+          ],
+          [
+            0,
+            97.7273
+          ],
+          [
+            0,
+            15.9091
+          ],
+          [
+            27.5862,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-010",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "010",
+      "name": "BAYC lighter / hand warmer (in sleeve)",
+      "display_name": "BAYC lighter / hand warmer (in sleeve)",
+      "brand": "BAYC",
+      "type": "lighter",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-010-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-010-600.webp",
+          "width": 600,
+          "height": 417
+        },
+        {
+          "src": "assets/items/v2/toys-010-400.webp",
+          "width": 400,
+          "height": 278
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-010.webp",
+        "left": 51.692708333333336,
+        "top": 42.578125,
+        "width": 2.473958333333333,
+        "height": 2.5390625,
+        "rect": {
+          "left": 51.692708333333336,
+          "top": 42.578125,
+          "width": 2.473958333333333,
+          "height": 2.5390625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 51.692708333333336,
+        "top": 42.578125,
+        "width": 2.473958333333333,
+        "height": 2.5390625,
+        "clip": [
+          [
+            97.3684,
+            23.0769
+          ],
+          [
+            97.3684,
+            50.0
+          ],
+          [
+            89.4737,
+            65.3846
+          ],
+          [
+            36.8421,
+            96.1538
+          ],
+          [
+            13.1579,
+            96.1538
+          ],
+          [
+            0,
+            19.2308
+          ],
+          [
+            57.8947,
+            0
+          ],
+          [
+            81.5789,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-011",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "011",
+      "name": "Cactus Jack x McDonald’s chicken nugget pillow",
+      "display_name": "Cactus Jack x McDonald’s chicken nugget pillow",
+      "brand": "Cactus Jack x McDonald’s",
+      "type": "pillow",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-011-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-011-600.webp",
+          "width": 600,
+          "height": 282
+        },
+        {
+          "src": "assets/items/v2/toys-011-400.webp",
+          "width": 400,
+          "height": 188
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-011.webp",
+        "left": 39.84375,
+        "top": 74.4140625,
+        "width": 9.114583333333332,
+        "height": 5.859375,
+        "rect": {
+          "left": 39.84375,
+          "top": 74.4140625,
+          "width": 9.114583333333332,
+          "height": 5.859375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 39.84375,
+        "top": 74.4140625,
+        "width": 9.114583333333332,
+        "height": 5.859375,
+        "clip": [
+          [
+            99.2857,
+            33.3333
+          ],
+          [
+            95.7143,
+            65.0
+          ],
+          [
+            75.7143,
+            85.0
+          ],
+          [
+            10.0,
+            98.3333
+          ],
+          [
+            0,
+            83.3333
+          ],
+          [
+            1.4286,
+            43.3333
+          ],
+          [
+            22.8571,
+            1.6667
+          ],
+          [
+            76.4286,
+            1.6667
+          ],
+          [
+            88.5714,
+            10.0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-012",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "012",
+      "name": "Supreme braided-chain logo skateboard deck",
+      "display_name": "Supreme braided-chain logo skateboard deck",
+      "brand": "Supreme",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-012-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-012-600.webp",
+          "width": 202,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-012-400.webp",
+          "width": 135,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-012.webp",
+        "left": 12.6953125,
+        "top": 5.078125,
+        "width": 5.208333333333334,
+        "height": 27.734375,
+        "rect": {
+          "left": 12.6953125,
+          "top": 5.078125,
+          "width": 5.208333333333334,
+          "height": 27.734375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 12.6953125,
+        "top": 5.078125,
+        "width": 5.208333333333334,
+        "height": 27.734375,
+        "clip": [
+          [
+            60.0,
+            0
+          ],
+          [
+            83.75,
+            3.8732
+          ],
+          [
+            97.5,
+            14.0845
+          ],
+          [
+            98.75,
+            87.3239
+          ],
+          [
+            77.5,
+            98.5915
+          ],
+          [
+            28.75,
+            99.6479
+          ],
+          [
+            0,
+            88.7324
+          ],
+          [
+            0,
+            10.2113
+          ],
+          [
+            23.75,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-013",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "013",
+      "name": "Supreme x KAWS chalk logo skateboard deck",
+      "display_name": "Supreme x KAWS chalk logo skateboard deck",
+      "brand": "Supreme x KAWS",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-013-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-013-600.webp",
+          "width": 204,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-013-400.webp",
+          "width": 136,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-013.webp",
+        "left": 24.21875,
+        "top": 5.078125,
+        "width": 5.338541666666666,
+        "height": 27.734375,
+        "rect": {
+          "left": 24.21875,
+          "top": 5.078125,
+          "width": 5.338541666666666,
+          "height": 27.734375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 24.21875,
+        "top": 5.078125,
+        "width": 5.338541666666666,
+        "height": 27.734375,
+        "clip": [
+          [
+            64.6341,
+            0
+          ],
+          [
+            98.7805,
+            11.2676
+          ],
+          [
+            98.7805,
+            83.8028
+          ],
+          [
+            81.7073,
+            96.831
+          ],
+          [
+            31.7073,
+            99.6479
+          ],
+          [
+            1.2195,
+            88.0282
+          ],
+          [
+            1.2195,
+            14.7887
+          ],
+          [
+            19.5122,
+            1.7606
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-014",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "014",
+      "name": "Santa Cruz Homer Simpson screaming cruiser",
+      "display_name": "Santa Cruz Homer Simpson screaming cruiser",
+      "brand": "Santa Cruz",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-014-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-014-600.webp",
+          "width": 248,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-014-400.webp",
+          "width": 165,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-014.webp",
+        "left": 69.921875,
+        "top": 5.078125,
+        "width": 6.575520833333333,
+        "height": 26.953125,
+        "rect": {
+          "left": 69.921875,
+          "top": 5.078125,
+          "width": 6.575520833333333,
+          "height": 26.953125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 69.921875,
+        "top": 5.078125,
+        "width": 6.575520833333333,
+        "height": 26.953125,
+        "clip": [
+          [
+            62.3762,
+            0
+          ],
+          [
+            97.0297,
+            7.6087
+          ],
+          [
+            96.0396,
+            90.942
+          ],
+          [
+            72.2772,
+            98.913
+          ],
+          [
+            31.6832,
+            99.6377
+          ],
+          [
+            0,
+            82.6087
+          ],
+          [
+            2.9703,
+            6.5217
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-015",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "015",
+      "name": "Santa Cruz Homer Simpson shaped cruiser",
+      "display_name": "Santa Cruz Homer Simpson shaped cruiser",
+      "brand": "Santa Cruz",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-015-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-015-600.webp",
+          "width": 245,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-015-400.webp",
+          "width": 163,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-015.webp",
+        "left": 81.51041666666666,
+        "top": 5.078125,
+        "width": 6.575520833333333,
+        "height": 27.34375,
+        "rect": {
+          "left": 81.51041666666666,
+          "top": 5.078125,
+          "width": 6.575520833333333,
+          "height": 27.34375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 81.51041666666666,
+        "top": 5.078125,
+        "width": 6.575520833333333,
+        "height": 27.34375,
+        "clip": [
+          [
+            31.6832,
+            0
+          ],
+          [
+            98.0198,
+            13.5714
+          ],
+          [
+            99.0099,
+            77.8571
+          ],
+          [
+            56.4356,
+            99.6429
+          ],
+          [
+            10.8911,
+            88.5714
+          ],
+          [
+            0,
+            78.9286
+          ],
+          [
+            0.9901,
+            12.5
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-016",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "016",
+      "name": "Supreme pills skateboard deck",
+      "display_name": "Supreme pills skateboard deck",
+      "brand": "Supreme",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-016-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-016-600.webp",
+          "width": 198,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-016-400.webp",
+          "width": 132,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-016.webp",
+        "left": 35.9375,
+        "top": 5.078125,
+        "width": 5.143229166666666,
+        "height": 27.63671875,
+        "rect": {
+          "left": 35.9375,
+          "top": 5.078125,
+          "width": 5.143229166666666,
+          "height": 27.63671875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 35.9375,
+        "top": 5.078125,
+        "width": 5.143229166666666,
+        "height": 27.63671875,
+        "clip": [
+          [
+            64.557,
+            0
+          ],
+          [
+            98.7342,
+            12.3675
+          ],
+          [
+            98.7342,
+            88.3392
+          ],
+          [
+            77.2152,
+            98.2332
+          ],
+          [
+            30.3797,
+            99.6466
+          ],
+          [
+            0,
+            89.3993
+          ],
+          [
+            0,
+            11.3074
+          ],
+          [
+            20.2532,
+            1.4134
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-017",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "017",
+      "name": "Supreme building skateboard deck",
+      "display_name": "Supreme building skateboard deck",
+      "brand": "Supreme",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-017-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-017-600.webp",
+          "width": 184,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-017-400.webp",
+          "width": 123,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-017.webp",
+        "left": 47.72135416666667,
+        "top": 5.078125,
+        "width": 4.6875,
+        "height": 27.734375,
+        "rect": {
+          "left": 47.72135416666667,
+          "top": 5.078125,
+          "width": 4.6875,
+          "height": 27.734375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 47.72135416666667,
+        "top": 5.078125,
+        "width": 4.6875,
+        "height": 27.734375,
+        "clip": [
+          [
+            65.2778,
+            0
+          ],
+          [
+            98.6111,
+            10.2113
+          ],
+          [
+            98.6111,
+            88.3803
+          ],
+          [
+            76.3889,
+            98.2394
+          ],
+          [
+            34.7222,
+            99.6479
+          ],
+          [
+            0,
+            87.3239
+          ],
+          [
+            0,
+            10.5634
+          ],
+          [
+            19.4444,
+            1.7606
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-018",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "018",
+      "name": "Round21 x BAYC basketball (boxed, BA YC)",
+      "display_name": "Round21 x BAYC basketball (boxed, BA YC)",
+      "brand": "Round21 x BAYC",
+      "type": "basketball",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-018-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-018-600.webp",
+          "width": 600,
+          "height": 516
+        },
+        {
+          "src": "assets/items/v2/toys-018-400.webp",
+          "width": 400,
+          "height": 344
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-018.webp",
+        "left": 21.549479166666664,
+        "top": 72.16796875,
+        "width": 6.380208333333333,
+        "height": 8.10546875,
+        "rect": {
+          "left": 21.549479166666664,
+          "top": 72.16796875,
+          "width": 6.380208333333333,
+          "height": 8.10546875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 21.549479166666664,
+        "top": 72.16796875,
+        "width": 6.380208333333333,
+        "height": 8.10546875,
+        "clip": [
+          [
+            3.0612,
+            0
+          ],
+          [
+            85.7143,
+            3.6145
+          ],
+          [
+            98.9796,
+            13.253
+          ],
+          [
+            83.6735,
+            98.7952
+          ],
+          [
+            0,
+            98.7952
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-019",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "019",
+      "name": "Round21 x BAYC basketball (boxed, skull)",
+      "display_name": "Round21 x BAYC basketball (boxed, skull)",
+      "brand": "Round21 x BAYC",
+      "type": "basketball",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-019-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-019-600.webp",
+          "width": 600,
+          "height": 447
+        },
+        {
+          "src": "assets/items/v2/toys-019-400.webp",
+          "width": 400,
+          "height": 298
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-019.webp",
+        "left": 30.924479166666668,
+        "top": 73.828125,
+        "width": 5.924479166666666,
+        "height": 6.4453125,
+        "rect": {
+          "left": 30.924479166666668,
+          "top": 73.828125,
+          "width": 5.924479166666666,
+          "height": 6.4453125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 30.924479166666668,
+        "top": 73.828125,
+        "width": 5.924479166666666,
+        "height": 6.4453125,
+        "clip": [
+          [
+            0,
+            0
+          ],
+          [
+            98.9011,
+            4.5455
+          ],
+          [
+            95.6044,
+            98.4848
+          ],
+          [
+            0,
+            98.4848
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-020",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "020",
+      "name": "Marshall Kilburn Bluetooth speaker (cream)",
+      "display_name": "Marshall Kilburn Bluetooth speaker (cream)",
+      "brand": "Marshall",
+      "type": "speaker",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-020-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-020-600.webp",
+          "width": 600,
+          "height": 407
+        },
+        {
+          "src": "assets/items/v2/toys-020-400.webp",
+          "width": 400,
+          "height": 271
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-020.webp",
+        "left": 12.369791666666668,
+        "top": 39.74609375,
+        "width": 5.46875,
+        "height": 5.37109375,
+        "rect": {
+          "left": 12.369791666666668,
+          "top": 39.74609375,
+          "width": 5.46875,
+          "height": 5.37109375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 12.369791666666668,
+        "top": 39.74609375,
+        "width": 5.46875,
+        "height": 5.37109375,
+        "clip": [
+          [
+            98.8095,
+            14.5455
+          ],
+          [
+            91.6667,
+            98.1818
+          ],
+          [
+            7.1429,
+            96.3636
+          ],
+          [
+            0,
+            12.7273
+          ],
+          [
+            35.7143,
+            0
+          ],
+          [
+            85.7143,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-021",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "021",
+      "name": "Supreme x Bialetti Moka Express",
+      "display_name": "Supreme x Bialetti Moka Express",
+      "brand": "Supreme x Bialetti",
+      "type": "moka pot",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-021-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-021-600.webp",
+          "width": 507,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-021-400.webp",
+          "width": 338,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-021.webp",
+        "left": 20.833333333333336,
+        "top": 39.6484375,
+        "width": 3.059895833333333,
+        "height": 5.46875,
+        "rect": {
+          "left": 20.833333333333336,
+          "top": 39.6484375,
+          "width": 3.059895833333333,
+          "height": 5.46875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 20.833333333333336,
+        "top": 39.6484375,
+        "width": 3.059895833333333,
+        "height": 5.46875,
+        "clip": [
+          [
+            91.4894,
+            12.5
+          ],
+          [
+            97.8723,
+            35.7143
+          ],
+          [
+            70.2128,
+            92.8571
+          ],
+          [
+            61.7021,
+            98.2143
+          ],
+          [
+            23.4043,
+            98.2143
+          ],
+          [
+            14.8936,
+            89.2857
+          ],
+          [
+            0,
+            16.0714
+          ],
+          [
+            34.0426,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-022",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "022",
+      "name": "Supreme Lucano 2-step ladder (red)",
+      "display_name": "Supreme Lucano 2-step ladder (red)",
+      "brand": "Supreme",
+      "type": "step ladder",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-022-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-022-600.webp",
+          "width": 535,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-022-400.webp",
+          "width": 357,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-022.webp",
+        "left": 78.45052083333334,
+        "top": 61.5234375,
+        "width": 11.067708333333332,
+        "height": 18.75,
+        "rect": {
+          "left": 78.45052083333334,
+          "top": 61.5234375,
+          "width": 11.067708333333332,
+          "height": 18.75
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 8
+      },
+      "hotspot": {
+        "left": 78.45052083333334,
+        "top": 61.5234375,
+        "width": 11.067708333333332,
+        "height": 18.75,
+        "clip": [
+          [
+            92.3529,
+            6.7708
+          ],
+          [
+            99.4118,
+            97.3958
+          ],
+          [
+            0,
+            97.3958
+          ],
+          [
+            7.0588,
+            57.8125
+          ],
+          [
+            46.4706,
+            0.5208
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-023",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "023",
+      "name": "MAYC skateboard deck",
+      "display_name": "MAYC skateboard deck",
+      "brand": "MAYC",
+      "type": "skateboard",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-023-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-023-600.webp",
+          "width": 186,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-023-400.webp",
+          "width": 124,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-023.webp",
+        "left": 59.309895833333336,
+        "top": 5.078125,
+        "width": 4.6875,
+        "height": 27.734375,
+        "rect": {
+          "left": 59.309895833333336,
+          "top": 5.078125,
+          "width": 4.6875,
+          "height": 27.734375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 59.309895833333336,
+        "top": 5.078125,
+        "width": 4.6875,
+        "height": 27.734375,
+        "clip": [
+          [
+            65.2778,
+            0
+          ],
+          [
+            98.6111,
+            10.5634
+          ],
+          [
+            98.6111,
+            89.0845
+          ],
+          [
+            75.0,
+            98.5915
+          ],
+          [
+            33.3333,
+            99.6479
+          ],
+          [
+            0,
+            88.7324
+          ],
+          [
+            0,
+            10.9155
+          ],
+          [
+            26.3889,
+            0.7042
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-025",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "025",
+      "name": "Grogu statue on display base",
+      "display_name": "Grogu statue on display base",
+      "brand": "Star Wars",
+      "type": "statue",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-025-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-025-600.webp",
+          "width": 422,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-025-400.webp",
+          "width": 281,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-025.webp",
+        "left": 12.369791666666668,
+        "top": 66.6015625,
+        "width": 6.184895833333334,
+        "height": 13.671875,
+        "rect": {
+          "left": 12.369791666666668,
+          "top": 66.6015625,
+          "width": 6.184895833333334,
+          "height": 13.671875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 12.369791666666668,
+        "top": 66.6015625,
+        "width": 6.184895833333334,
+        "height": 13.671875,
+        "clip": [
+          [
+            60.0,
+            0
+          ],
+          [
+            96.8421,
+            10.7143
+          ],
+          [
+            98.9474,
+            52.8571
+          ],
+          [
+            80.0,
+            94.2857
+          ],
+          [
+            33.6842,
+            99.2857
+          ],
+          [
+            13.6842,
+            89.2857
+          ],
+          [
+            0,
+            10.7143
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-027",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "027",
+      "name": "Gold chrome Be@rbrick-style bear",
+      "display_name": "Gold chrome Be@rbrick-style bear",
+      "brand": "Be@rbrick",
+      "type": "figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-027-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-027-600.webp",
+          "width": 303,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-027-400.webp",
+          "width": 202,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-027.webp",
+        "left": 39.84375,
+        "top": 58.59375,
+        "width": 1.3020833333333335,
+        "height": 4.1015625,
+        "rect": {
+          "left": 39.84375,
+          "top": 58.59375,
+          "width": 1.3020833333333335,
+          "height": 4.1015625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 39.84375,
+        "top": 58.59375,
+        "width": 1.3020833333333335,
+        "height": 4.1015625,
+        "clip": [
+          [
+            95.0,
+            0
+          ],
+          [
+            95.0,
+            76.1905
+          ],
+          [
+            80.0,
+            97.619
+          ],
+          [
+            15.0,
+            97.619
+          ],
+          [
+            0,
+            76.1905
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "toys-028",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "028",
+      "name": "The Mandalorian figure on rock base",
+      "display_name": "The Mandalorian figure on rock base",
+      "brand": "Star Wars",
+      "type": "figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-028-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-028-600.webp",
+          "width": 358,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-028-400.webp",
+          "width": 239,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-028.webp",
+        "left": 35.41666666666667,
+        "top": 58.984375,
+        "width": 1.4322916666666665,
+        "height": 3.7109375,
+        "rect": {
+          "left": 35.41666666666667,
+          "top": 58.984375,
+          "width": 1.4322916666666665,
+          "height": 3.7109375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 35.41666666666667,
+        "top": 58.984375,
+        "width": 1.4322916666666665,
+        "height": 3.7109375,
+        "clip": [
+          [
+            90.9091,
+            2.6316
+          ],
+          [
+            95.4545,
+            50.0
+          ],
+          [
+            86.3636,
+            97.3684
+          ],
+          [
+            0,
+            97.3684
+          ],
+          [
+            0,
+            7.8947
+          ],
+          [
+            9.0909,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shoes-n061",
+      "category": "shoes",
+      "zone": "shoes-a",
+      "number": "674",
+      "name": "Aimé Leon Dore x New Balance 1000 Black/Black (M1000AD1)",
+      "display_name": "Aimé Leon Dore x New Balance 1000 Black/Black (M1000AD1)",
+      "brand": "Aimé Leon Dore x New Balance",
+      "type": "sneakers",
+      "story": "款号 M1000AD1，US 11.5 / UK 11 / EU 45.5 / 28.5 CM，2024 年 2 月生产。",
+      "image": "assets/items/v2/shoes-n061-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/shoes-n061-600.webp",
+          "width": 428,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/shoes-n061-400.webp",
+          "width": 285,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/shoes-n061-side.webp",
+        "left": 7.552083333333333,
+        "top": 78.61328125,
+        "width": 15.625,
+        "height": 11.03515625,
+        "rect": {
+          "left": 7.552083333333333,
+          "top": 78.61328125,
+          "width": 15.625,
+          "height": 11.03515625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 7.552083333333333,
+        "top": 78.61328125,
+        "width": 15.625,
+        "height": 11.03515625,
+        "clip": [
+          [
+            99.5833,
+            92.0354
+          ],
+          [
+            92.0833,
+            99.115
+          ],
+          [
+            15.4167,
+            99.115
+          ],
+          [
+            0,
+            78.7611
+          ],
+          [
+            2.9167,
+            56.6372
+          ],
+          [
+            66.6667,
+            0
+          ],
+          [
+            93.75,
+            12.3894
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-001",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "001",
+      "name": "ApeFest “THANK YOU / Have a boring day” tote bag (framed)",
+      "display_name": "ApeFest “THANK YOU / Have a boring day” tote bag (framed)",
+      "brand": "ApeFest",
+      "type": "poster",
+      "story": "ApeFest 1st Annual, New York — Oct 31st – Nov 6th, 2021 tote bag, framed.",
+      "image": "assets/items/v2/poster-001-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-001-600.webp",
+          "width": 455,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-001-400.webp",
+          "width": 303,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-001.webp",
+        "left": 11.393229166666668,
+        "top": 12.109375,
+        "width": 12.109375,
+        "height": 24.609375,
+        "rect": {
+          "left": 11.393229166666668,
+          "top": 12.109375,
+          "width": 12.109375,
+          "height": 24.609375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 11.393229166666668,
+        "top": 12.109375,
+        "width": 12.109375,
+        "height": 24.609375,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-002",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "002",
+      "name": "New York State of Mind – Day 1",
+      "display_name": "New York State of Mind – Day 1",
+      "brand": "ApeFest 2022",
+      "type": "poster",
+      "story": "Pier 17, New York City, June 20–23, 2022.",
+      "image": "assets/items/v2/poster-002-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-002-600.webp",
+          "width": 432,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-002-400.webp",
+          "width": 288,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-002.webp",
+        "left": 26.627604166666668,
+        "top": 15.4296875,
+        "width": 8.333333333333332,
+        "height": 17.87109375,
+        "rect": {
+          "left": 26.627604166666668,
+          "top": 15.4296875,
+          "width": 8.333333333333332,
+          "height": 17.87109375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 26.627604166666668,
+        "top": 15.4296875,
+        "width": 8.333333333333332,
+        "height": 17.87109375,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-003",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "003",
+      "name": "New York State of Mind – Day 2",
+      "display_name": "New York State of Mind – Day 2",
+      "brand": "ApeFest 2022",
+      "type": "poster",
+      "story": "Pier 17, New York City, June 20–23, 2022.",
+      "image": "assets/items/v2/poster-003-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-003-600.webp",
+          "width": 435,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-003-400.webp",
+          "width": 290,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-003.webp",
+        "left": 38.0859375,
+        "top": 15.52734375,
+        "width": 8.333333333333332,
+        "height": 17.7734375,
+        "rect": {
+          "left": 38.0859375,
+          "top": 15.52734375,
+          "width": 8.333333333333332,
+          "height": 17.7734375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 38.0859375,
+        "top": 15.52734375,
+        "width": 8.333333333333332,
+        "height": 17.7734375,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-004",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "004",
+      "name": "New York State of Mind – Day 3",
+      "display_name": "New York State of Mind – Day 3",
+      "brand": "ApeFest 2022",
+      "type": "poster",
+      "story": "Pier 17, New York City, June 20–23, 2022.",
+      "image": "assets/items/v2/poster-004-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-004-600.webp",
+          "width": 436,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-004-400.webp",
+          "width": 291,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-004.webp",
+        "left": 49.54427083333333,
+        "top": 15.625,
+        "width": 8.333333333333332,
+        "height": 17.67578125,
+        "rect": {
+          "left": 49.54427083333333,
+          "top": 15.625,
+          "width": 8.333333333333332,
+          "height": 17.67578125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 49.54427083333333,
+        "top": 15.625,
+        "width": 8.333333333333332,
+        "height": 17.67578125,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-005",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "005",
+      "name": "New York State of Mind – Day 4",
+      "display_name": "New York State of Mind – Day 4",
+      "brand": "ApeFest 2022",
+      "type": "poster",
+      "story": "Pier 17, New York City, June 20–23, 2022.",
+      "image": "assets/items/v2/poster-005-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-005-600.webp",
+          "width": 439,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-005-400.webp",
+          "width": 293,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-005.webp",
+        "left": 61.067708333333336,
+        "top": 15.625,
+        "width": 8.333333333333332,
+        "height": 17.578125,
+        "rect": {
+          "left": 61.067708333333336,
+          "top": 15.625,
+          "width": 8.333333333333332,
+          "height": 17.578125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 61.067708333333336,
+        "top": 15.625,
+        "width": 8.333333333333332,
+        "height": 17.578125,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-006",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "006",
+      "name": "ApeFest 2021 bananas poster",
+      "display_name": "ApeFest 2021 bananas poster",
+      "brand": "ApeFest 2021",
+      "type": "poster",
+      "story": "BAYC presents, November 3rd, Brooklyn Steel.",
+      "image": "assets/items/v2/poster-006-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-006-600.webp",
+          "width": 432,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-006-400.webp",
+          "width": 288,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-006.webp",
+        "left": 11.393229166666668,
+        "top": 50.390625,
+        "width": 8.333333333333332,
+        "height": 17.87109375,
+        "rect": {
+          "left": 11.393229166666668,
+          "top": 50.390625,
+          "width": 8.333333333333332,
+          "height": 17.87109375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 11.393229166666668,
+        "top": 50.390625,
+        "width": 8.333333333333332,
+        "height": 17.87109375,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-007",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "007",
+      "name": "Mutant Ape Yacht Club poster (black / green)",
+      "display_name": "Mutant Ape Yacht Club poster (black / green)",
+      "brand": "MAYC",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-007-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-007-600.webp",
+          "width": 524,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-007-400.webp",
+          "width": 349,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-007.webp",
+        "left": 22.786458333333336,
+        "top": 50.09765625,
+        "width": 10.677083333333332,
+        "height": 18.5546875,
+        "rect": {
+          "left": 22.786458333333336,
+          "top": 50.09765625,
+          "width": 10.677083333333332,
+          "height": 18.5546875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 22.786458333333336,
+        "top": 50.09765625,
+        "width": 10.677083333333332,
+        "height": 18.5546875,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-008",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "008",
+      "name": "Coachella 2016 campfire bear print",
+      "display_name": "Coachella 2016 campfire bear print",
+      "brand": "Coachella (Tim Doyle)",
+      "type": "poster",
+      "story": "April 15–17 | April 22–24, 2016. Poster by Tim Doyle.",
+      "image": "assets/items/v2/poster-008-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-008-600.webp",
+          "width": 474,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-008-400.webp",
+          "width": 316,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-008.webp",
+        "left": 36.5234375,
+        "top": 47.65625,
+        "width": 12.109375,
+        "height": 23.4375,
+        "rect": {
+          "left": 36.5234375,
+          "top": 47.65625,
+          "width": 12.109375,
+          "height": 23.4375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 36.5234375,
+        "top": 47.65625,
+        "width": 12.109375,
+        "height": 23.4375,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-009",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "009",
+      "name": "Coachella 2017 bowl bear print",
+      "display_name": "Coachella 2017 bowl bear print",
+      "brand": "Coachella",
+      "type": "poster",
+      "story": "April 14–16 | April 21–23, 2017.",
+      "image": "assets/items/v2/poster-009-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-009-600.webp",
+          "width": 465,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-009-400.webp",
+          "width": 310,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-009.webp",
+        "left": 51.627604166666664,
+        "top": 47.36328125,
+        "width": 12.109375,
+        "height": 24.0234375,
+        "rect": {
+          "left": 51.627604166666664,
+          "top": 47.36328125,
+          "width": 12.109375,
+          "height": 24.0234375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 51.627604166666664,
+        "top": 47.36328125,
+        "width": 12.109375,
+        "height": 24.0234375,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-010",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "010",
+      "name": "Coachella 2018 truck bear print",
+      "display_name": "Coachella 2018 truck bear print",
+      "brand": "Coachella",
+      "type": "poster",
+      "story": "April 13–15 | April 20–22, 2018.",
+      "image": "assets/items/v2/poster-010-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-010-600.webp",
+          "width": 468,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-010-400.webp",
+          "width": 312,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-010.webp",
+        "left": 66.796875,
+        "top": 47.4609375,
+        "width": 12.109375,
+        "height": 23.828125,
+        "rect": {
+          "left": 66.796875,
+          "top": 47.4609375,
+          "width": 12.109375,
+          "height": 23.828125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 66.796875,
+        "top": 47.4609375,
+        "width": 12.109375,
+        "height": 23.828125,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-011",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "011",
+      "name": "Coachella astronaut bear print",
+      "display_name": "Coachella astronaut bear print",
+      "brand": "Coachella",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-011-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-011-600.webp",
+          "width": 478,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-011-400.webp",
+          "width": 319,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-011.webp",
+        "left": 81.96614583333334,
+        "top": 47.75390625,
+        "width": 12.109375,
+        "height": 23.2421875,
+        "rect": {
+          "left": 81.96614583333334,
+          "top": 47.75390625,
+          "width": 12.109375,
+          "height": 23.2421875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 81.96614583333334,
+        "top": 47.75390625,
+        "width": 12.109375,
+        "height": 23.2421875,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-012",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "012",
+      "name": "ApeFest Lisbon 18–20 Oct 2024 sardine can print",
+      "display_name": "ApeFest Lisbon 18–20 Oct 2024 sardine can print",
+      "brand": "ApeFest",
+      "type": "poster",
+      "story": "Numbered edition 2320 / 2500. Unframed print, framed here.",
+      "image": "assets/items/v2/poster-012-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-012-600.webp",
+          "width": 529,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-012-400.webp",
+          "width": 353,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-012.webp",
+        "left": 72.52604166666666,
+        "top": 14.0625,
+        "width": 12.109375,
+        "height": 20.80078125,
+        "rect": {
+          "left": 72.52604166666666,
+          "top": 14.0625,
+          "width": 12.109375,
+          "height": 20.80078125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 72.52604166666666,
+        "top": 14.0625,
+        "width": 12.109375,
+        "height": 20.80078125,
+        "clip": [
+          [
+            100,
+            0
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            0,
+            100
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "poster-013",
+      "category": "posters",
+      "zone": "posters-a",
+      "number": "013",
+      "name": "KAWS sketch panel set of 4",
+      "display_name": "KAWS sketch panel set of 4",
+      "brand": "KAWS",
+      "type": "poster",
+      "story": "Four small sketch panels hung together as one set.",
+      "image": "assets/items/v2/poster-013-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-013-600.webp",
+          "width": 469,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-013-400.webp",
+          "width": 313,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-013.webp",
+        "left": 87.76041666666666,
+        "top": 18.1640625,
+        "width": 6.315104166666667,
+        "height": 12.40234375,
+        "rect": {
+          "left": 87.76041666666666,
+          "top": 18.1640625,
+          "width": 6.315104166666667,
+          "height": 12.40234375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 87.76041666666666,
+        "top": 18.1640625,
+        "width": 6.315104166666667,
+        "height": 12.40234375,
+        "clip": [
+          [
+            100,
+            52.381
+          ],
+          [
+            100,
+            100
+          ],
+          [
+            53.125,
+            100
+          ],
+          [
+            53.125,
+            52.381
+          ]
+        ]
       }
     }
   ],
