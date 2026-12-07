@@ -168,10 +168,13 @@ function openItem(item, trigger) {
   currentItem = item;
   originSnapshot = originRectFor(trigger, item);
   dialog.dataset.itemId = item.id;
-  const brandText = (!item.brand || item.brand === 'Unknown') ? '品牌待补充' : item.brand;
+  const isRecord = item.category === 'records';
+  const brandText = isRecord
+    ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
+    : (!item.brand || item.brand === 'Unknown') ? '品牌待补充' : item.brand;
   $('detail-brand').textContent = brandText;
-  $('detail-brand').hidden = false;
-  $('detail-brand').lang = (!item.brand || item.brand === 'Unknown') ? 'zh-CN' : 'en';
+  $('detail-brand').hidden = !brandText;
+  $('detail-brand').lang = isRecord ? (hasCJK(brandText) ? 'zh-CN' : 'en') : (!item.brand || item.brand === 'Unknown') ? 'zh-CN' : 'en';
   $('detail-id').textContent = `${item.id} / ${item.number}`;
   const detailName = item.display_name || item.id;
   $('detail-name').textContent = detailName;
@@ -181,6 +184,23 @@ function openItem(item, trigger) {
   const photo = $('detail-image');
   const status = $('photo-status');
   const request = ++imageRequest;
+  for (const figure of $('detail-photo').querySelectorAll('.record-photo-link')) figure.remove();
+  if (isRecord) {
+    for (const [images, label, className] of [
+      [item.disc_images, '唱片盘面照片', 'disc'],
+      [item.back_images, '封套背面照片', 'back'],
+    ]) {
+      const path = images?.at(-1)?.src;
+      if (!isSafePath(path)) continue;
+      const link = document.createElement('a');
+      link.className = `record-photo-link record-photo-${className}`;
+      link.href = withV(path);
+      link.textContent = label;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      $('detail-photo').append(link);
+    }
+  }
   photo.hidden = true;
   photo.alt = item.display_name || item.id;
   status.hidden = false;
@@ -189,7 +209,7 @@ function openItem(item, trigger) {
   const sources = details?.length ? details : cards;
   const source = details?.[0]?.src || details?.[1]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
   const unavailable = `照片暂时无法显示 · ${item.display_name || item.id}`;
-  status.textContent = unavailable;
+  status.textContent = isRecord && !source ? '照片待补充 · Photo coming' : unavailable;
   if (source) {
     status.textContent = '照片加载中…';
     const loader = new Image();
@@ -312,7 +332,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261207c';
+const ASSET_V = '20261207d';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -582,10 +602,52 @@ function pickHotspotAt(clientX, clientY, hotspotEls, minSize = 44) {
   }
   return best;
 }
+function renderRecordWall(view, zone) {
+  const wall = document.createElement('ul');
+  wall.className = 'record-wall';
+  const itemsById = new Map(catalog.items.map(item => [item.id, item]));
+  for (const id of zone.items) {
+    const item = itemsById.get(id);
+    const slot = document.createElement('li');
+    const trigger = makeButton('', () => openItem(item, trigger), 'record-slot');
+    trigger.dataset.itemId = id;
+    trigger.setAttribute('aria-haspopup', 'dialog');
+    const display = document.createElement('span');
+    display.className = 'record-display';
+    const disc = document.createElement('span');
+    disc.className = 'record-disc';
+    const sleeve = document.createElement('span');
+    sleeve.className = 'record-sleeve';
+    display.setAttribute('aria-hidden', 'true');
+    if (item.card_images?.length) {
+      const image = document.createElement('img');
+      image.alt = '';
+      image.loading = 'lazy';
+      image.src = withV(item.card_images[0].src);
+      image.srcset = srcset(item.card_images);
+      image.sizes = '(max-width: 650px) 38vw, 170px';
+      sleeve.append(image);
+    } else {
+      const number = document.createElement('span');
+      number.textContent = item.number;
+      sleeve.append(number);
+    }
+    display.append(disc, sleeve);
+    const caption = document.createElement('span');
+    caption.className = 'record-caption';
+    caption.textContent = item.name;
+    trigger.append(display, caption);
+    slot.append(trigger);
+    wall.append(slot);
+  }
+  view.append(wall);
+}
+
 function renderZone(zone) {
   activeZone = zone.id;
   const view = $('zone-view'); view.replaceChildren();
   view.dataset.category = zone.category;
+  view.dataset.zoneId = zone.id;
   const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', '分室导航');
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
   const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = '←';
@@ -595,6 +657,10 @@ function renderZone(zone) {
   title.append(document.createTextNode(`${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`));
   const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = `${zone.items.length} 件`;
   title.append(count); nav.append(title); view.append(nav);
+  if (zone.layout === 'record-wall') {
+    renderRecordWall(view, zone);
+    return;
+  }
   const tabs = document.createElement('nav'); tabs.className = 'zone-tabs'; tabs.setAttribute('aria-label', '区域');
   const siblings = catalog.zones.filter(z => z.category === zone.category); const index = siblings.indexOf(zone);
   const prev = makeButton('← 上一区', () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
@@ -602,7 +668,6 @@ function renderZone(zone) {
   for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
   tabs.append(letters);
   const next = makeButton('下一区 →', () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
-  view.dataset.zoneId = zone.id;
   const painting = zone.images?.[1] || zone.images?.[0];
   const hasLayout = painting && zone.has_layout;
   const note = document.createElement('p'); note.className = 'list-note'; note.textContent = hasLayout ? '点击物件，或从清单打开收藏卡片。' : '物件位置待补充，请从清单打开收藏卡片。';
@@ -699,6 +764,11 @@ async function initCatalog() {
       if (cover) {
         const img = document.createElement('img'); img.loading = 'lazy'; img.src = withV(cover.src); img.srcset = `${withV(cover.src)} ${cover.width}w`; img.sizes = '(max-width: 650px) 45vw, 300px'; img.width = cover.width; img.height = cover.height; img.alt = '';
         a.append(img);
+      } else if (z?.layout === 'record-wall') {
+        const preview = document.createElement('span');
+        preview.className = 'records-preview';
+        preview.setAttribute('aria-hidden', 'true');
+        a.append(preview);
       } else {
         a.classList.add('room-tile-text');
       }

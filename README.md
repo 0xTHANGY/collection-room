@@ -95,3 +95,18 @@ The "new shoes" delivery (Bruce, 2026-11-16, 59 pairs) is merged into the existi
 The catalog adds 226 rows marked 新 from the 2026-11-18 CSV. Ten new zones use the existing list-only fallback and have no new zone art. Totes have a text-only hub tile. Item names use the CSV’s 角标文字, with Toni’s names used for T109, T111 and T117. All stories are 故事待补充.
 
 Run `/workspace/ocrenv/bin/python tools/today_prep.py` from the site directory to prepare the card images and write the cutout log. The script uses an edge-based cutout and falls back to the original full frame with the catalogue label filled from the nearby background. The three 豆包 items are catalogued without site photos. Their derivatives go in `../pending-doubao/` when prep runs. The footer remains V2.4.0.
+
+## Records room
+
+Open `#/records` or `#/records/a`. Add, remove or reorder rows in
+`data/records.csv` to set the slots and their order. Keep each record's
+`records-001` style ID stable for shared item links. Fill in title, artist,
+year, label, format and story as available. An empty title uses the numbered
+placeholder, and an empty story displays 故事待补充.
+
+Drop photos into `assets/records/src/` using the
+[naming guide](assets/records/README.md), then run
+`python3 tools/records_import.py` from the repository root. Pillow is needed
+when importing photos. Run the importer again after rebuilding the main
+catalog with `tools/build_v2.py`. Bump the site cache stamp in `app.js` and
+`index.html` when publishing updates.
