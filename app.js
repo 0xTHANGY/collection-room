@@ -24,6 +24,7 @@ function invertTransform(from, to) {
 }
 function originRectFor(trigger, item) {
   if (trigger?.classList.contains('list-item')) return trigger.getBoundingClientRect();
+  if (trigger?.closest('#featured-grid')) return trigger.getBoundingClientRect();
   const scope = trigger?.closest('#zone-view') || $('hub-view');
   const layer = item?.id ? scope.querySelector(`[data-layer-item-id="${item.id}"] .layer`) || layersById.get(item.id) : null;
   if (layer) return layer.getBoundingClientRect();
@@ -155,9 +156,7 @@ function openItem(item, trigger) {
   if (flipState !== 'idle') return;
   stopFlip();  // a previous card may still be flying home
   opener = trigger;
-  // v2.3 history fix: a card never adds a history entry and never calls history.back(), so no async
-  // navigation can race a following zone switch. On a zone page the card replaces the zone URL with its
-  // own (#/item/<id>, shareable); closing restores the zone URL. The hub keeps its URL unchanged.
+  // Keep room cards on the existing history entry. Featured links push their own entry.
   cardReturnHash = null;
   if (item.zone && !$('zone-view').hidden) {
     const z = catalog.zones.find(z => z.id === item.zone);
@@ -173,7 +172,7 @@ function openItem(item, trigger) {
   $('detail-brand').hidden = false;
   $('detail-brand').lang = (!item.brand || item.brand === 'Unknown') ? 'zh-CN' : 'en';
   $('detail-id').textContent = `${item.id} / ${item.number}`;
-  const detailName = item.display_name || item.id;
+  const detailName = item.display_name || item.name || item.id;
   $('detail-name').textContent = detailName;
   $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
   $('detail-category').textContent = categoryLabel(item.category);
@@ -187,7 +186,7 @@ function openItem(item, trigger) {
   const details = item.detail_images;
   const cards = item.card_images;
   const sources = details?.length ? details : cards;
-  const source = details?.[0]?.src || details?.[1]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
+  const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
   const unavailable = `照片暂时无法显示 · ${item.display_name || item.id}`;
   status.textContent = unavailable;
   if (source) {
@@ -207,7 +206,7 @@ function openItem(item, trigger) {
       status.textContent = unavailable;
       syncGhostPhoto();
     };
-    loader.sizes = '(max-width: 650px) 90vw, 430px';
+    loader.sizes = '(max-width: 650px) 96vw, (max-width: 1250px) 55vw, 690px';
     loader.srcset = sources?.length ? srcset(sources) : `${withV(source)} 800w`;
     loader.src = withV(source);
   } else {
@@ -217,7 +216,6 @@ function openItem(item, trigger) {
   closeQueued = false;
   const copy = dialog.querySelector('.detail-copy');
   dialog.showModal();
-  fitName($('detail-name'), 14);
   copy.scrollTop = 0;
   document.body.classList.add('modal-open');
   dialog.classList.add('is-open');
@@ -233,6 +231,11 @@ function openItem(item, trigger) {
 function requestClose() {
   if (flipState === 'idle' || flipState === 'closing') return;
   if (!dialog.open) { settleClose(true); return; }
+  if (history.state?.featuredCard && location.hash === `#/item/${currentItem.id}`) {
+    flipState = 'closing';
+    history.back();
+    return;
+  }
   const last = dialog.getBoundingClientRect();  // the real dialog is never transformed
   const origin = originRectFor(opener, currentItem) || originSnapshot;
   const backdrop = Number(getComputedStyle(dialog, '::backdrop').opacity);
@@ -267,7 +270,7 @@ function requestClose() {
   if (!reduceMotion.matches && backdrop > 0) {
     veil = document.createElement('div');
     veil.className = 'card-veil';
-    Object.assign(veil.style, { position: 'fixed', inset: '0', width: 'auto', height: 'auto', margin: '0', padding: '0', border: '0', background: '#25271f80', backdropFilter: 'blur(4px)', pointerEvents: 'none', zIndex: '2147483646' });
+    Object.assign(veil.style, { position: 'fixed', inset: '0', width: 'auto', height: 'auto', margin: '0', padding: '0', border: '0', background: '#25271f99', pointerEvents: 'none', zIndex: '2147483646' });
     showOnTop(veil);
     veil.animate([{ opacity: backdrop }, { opacity: 0 }], { duration, easing: FLIP_EASE, fill: 'forwards' });
     if (g.matches(':popover-open')) { g.hidePopover(); g.showPopover(); }  // keep the card above its veil
@@ -312,7 +315,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261207c';
+const ASSET_V = '20261207e';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -530,7 +533,7 @@ function fitListNames(root) { for (const el of root.querySelectorAll('.list-item
 let fitTimer = 0;
 function refitNames() {
   clearTimeout(fitTimer);
-  fitTimer = setTimeout(() => { const v = $('zone-view'); if (v && !v.hidden) fitListNames(v); if (dialog.open) fitName($('detail-name'), 14); }, 120);
+  fitTimer = setTimeout(() => { const v = $('zone-view'); if (v && !v.hidden) fitListNames(v); }, 120);
 }
 window.addEventListener('resize', refitNames);
 mobileNames.addEventListener?.('change', refitNames);
@@ -648,17 +651,50 @@ function renderZone(zone) {
     letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
   });
 }
+function appendGalleryEntry(grid, href, label, images, sizes, item) {
+  const entry = document.createElement('li');
+  const link = document.createElement('a');
+  link.href = href;
+  if (images.length) {
+    const source = images.find(image => image.width === 400) || images[0];
+    const image = document.createElement('img');
+    image.alt = '';
+    image.loading = 'lazy';
+    image.width = source.width;
+    image.height = source.height;
+    image.sizes = sizes;
+    image.srcset = srcset(images);
+    image.src = withV(source.src);
+    link.append(image);
+  }
+  const caption = document.createElement('span');
+  caption.textContent = label;
+  caption.lang = hasCJK(label) ? 'zh-CN' : 'en';
+  link.append(caption);
+  entry.append(link);
+  grid.append(entry);
+  if (item) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.pushState({ featuredCard: true }, '', href);
+      openItem(item, link);
+    });
+  }
+}
 let keyboardRoomLink = null;
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
-  keyboardRoomLink = event.detail === 0 && link?.matches('#room-tiles .room-tile, #zone-view .zone-back, .wordmark') ? link : null;
+  keyboardRoomLink = event.detail === 0 && link?.matches('#room-tiles .room-tile, #zone-view .zone-back, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
 function route(event) {
   if (!catalog) return;
   // A card opened right after our own back-navigation already owns this URL: nothing to route.
   if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
+  const returningToFeatured = dialog.open && location.hash === '#/featured' && !$('featured-view').hidden;
   // Any real navigation (Back/Forward, zone tabs, links) closes an open or closing card immediately.
-  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(false); }
+  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToFeatured); }
   if (ghost || veil) stopFlip();  // a card still flying home does not follow us to another page
   const rawHash = location.hash.replace(/^#\/?/, '');
   const redirectTo = catalog.redirects?.[rawHash] || catalog.redirects?.[rawHash.replace(/\/+$/, '')];
@@ -670,7 +706,10 @@ function route(event) {
   // Back/Forward onto an entry whose card was opened in-page (tagged state) returns to the zone only:
   // the card is not reopened and the entry is rewritten to the zone URL. Typed/shared #/item links
   // and a reload still open the card (no tag, or not a navigation event).
-  const zone = item ? catalog.zones.find(z => z.id === item.zone) : catalog.zones.find(z => z.category === parts[0] && (!parts[1] || z.letter === parts[1] || z.id === parts[1]));
+  const featuredCard = item && history.state?.featuredCard &&
+    $('featured-grid').querySelector(`[href="#/item/${item.id}"]`);
+  const gallery = featuredCard || parts[0] === 'featured' ? 'featured' : parts[0] === 'overview' ? 'overview' : null;
+  const zone = gallery ? null : item ? catalog.zones.find(z => z.id === item.zone) : catalog.zones.find(z => z.category === parts[0] && (!parts[1] || z.letter === parts[1] || z.id === parts[1]));
   if (item && zone && event && history.state?.collectionCard) {
     history.replaceState(null, '', zoneHash(zone));
     item = null;
@@ -679,11 +718,20 @@ function route(event) {
   const keyboardLink = keyboardRoomLink;
   keyboardRoomLink = null;
   const previousCategory = $('zone-view').dataset.category;
-  $('hub-view').hidden = !!zone; $('zone-view').hidden = !zone;
+  $('hub-view').hidden = !!(zone || gallery);
+  $('zone-view').hidden = !zone;
+  $('featured-view').hidden = gallery !== 'featured';
+  $('overview-view').hidden = gallery !== 'overview';
+  if (gallery) {
+    if (!returningToFeatured && !featuredCard) window.scrollTo(0, 0);
+    if (keyboardLink) $(`${gallery}-title`).focus({ preventScroll: true });
+    if (featuredCard) openItem(item, featuredCard);
+    return;
+  }
   if (zone) {
     if (activeZone !== zone.id) { renderZone(zone); window.scrollTo(0, 0); }
     if (fromHub) window.scrollTo(0, 0);
-    if (fromHub && keyboardLink) $('zone-view').querySelector('h1').focus({ preventScroll: true });
+    if (keyboardLink) $('zone-view').querySelector('h1').focus({ preventScroll: true });
     if (item) requestAnimationFrame(() => openItem(item, $('zone-view').querySelector(`button[data-item-id="${item.id}"]`)));
   } else {
     window.scrollTo(0, 0);
@@ -703,6 +751,24 @@ async function initCatalog() {
         a.classList.add('room-tile-text');
       }
       const label = document.createElement('span'); label.textContent = `${c.label} / ${c.label_en} `; const count = document.createElement('small'); count.textContent = `${c.count} 件`; a.append(label,count); $('room-tiles').append(a);
+    }
+    for (const c of catalog.categories) {
+      const zone = catalog.zones.find(z => z.id === c.cover_zone);
+      const images = zone?.cover ? [zone.cover] : zone?.images || [];
+      appendGalleryEntry($('overview-grid'), `#/${c.id}`, `${c.label} / ${c.label_en}`, images, '(max-width: 650px) 46vw, 30vw');
+    }
+    try {
+      const featuredResponse = await fetch(withV('data/featured.json'));
+      if (!featuredResponse.ok) throw new Error('Featured photos unavailable');
+      const ids = await featuredResponse.json();
+      for (const id of ids) {
+        const item = catalog.items.find(entry => entry.id === id);
+        if (!item?.detail_images?.length) continue;
+        appendGalleryEntry($('featured-grid'), `#/item/${id}`, item.display_name || item.name || id,
+          item.detail_images, '(max-width: 650px) 46vw, 31vw', item);
+      }
+    } catch (error) {
+      console.error(error);
     }
     route();
   } catch (error) { $('data-status').textContent = '分室清单加载失败，请刷新重试。'; console.error(error); }
