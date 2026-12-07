@@ -424698,7 +424698,19 @@
             96.9388
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-001-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-001-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-002",
@@ -424780,7 +424792,19 @@
             1.0204
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-002-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-002-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-003",
@@ -424858,7 +424882,19 @@
             1.0204
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-003-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-003-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-004",
@@ -424940,7 +424976,19 @@
             91.8367
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-004-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-004-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-005",
@@ -425022,7 +425070,19 @@
             1.1364
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-005-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-005-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-006",
@@ -425104,7 +425164,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-006-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-006-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-007",
@@ -425186,7 +425258,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-007-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-007-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-008",
@@ -425272,7 +425356,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-008-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-008-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-009",
@@ -425350,7 +425446,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-009-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-009-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-010",
@@ -425436,7 +425544,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-010-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-010-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-011",
@@ -425526,7 +425646,19 @@
             10.0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-011-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-011-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-012",
@@ -425616,7 +425748,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-012-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-012-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-013",
@@ -425702,7 +425846,19 @@
             1.7606
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-013-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-013-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-014",
@@ -425784,7 +425940,19 @@
             6.5217
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-014-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-014-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-015",
@@ -425866,7 +426034,19 @@
             12.5
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-015-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-015-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-016",
@@ -425952,7 +426132,19 @@
             1.4134
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-016-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-016-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-017",
@@ -426038,7 +426230,19 @@
             1.7606
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-017-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-017-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-018",
@@ -426112,7 +426316,19 @@
             98.7952
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-018-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-018-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-019",
@@ -426182,7 +426398,19 @@
             98.4848
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-019-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-019-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-020",
@@ -426260,7 +426488,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-020-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-020-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-021",
@@ -426346,7 +426586,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-021-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-021-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-022",
@@ -426420,7 +426672,19 @@
             0.5208
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-022-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-022-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-023",
@@ -426506,7 +426770,19 @@
             0.7042
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-023-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-023-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-025",
@@ -426588,7 +426864,19 @@
             10.7143
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-025-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-025-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-027",
@@ -426666,7 +426954,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-027-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-027-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "toys-028",
@@ -426744,7 +427044,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-028-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-028-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "shoes-n061",
@@ -426822,7 +427134,19 @@
             99.115
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/shoes-n061-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/shoes-n061-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-001",
@@ -426892,7 +427216,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-001-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-001-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-002",
@@ -426962,7 +427298,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-002-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-002-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-003",
@@ -427032,7 +427380,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-003-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-003-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-004",
@@ -427102,7 +427462,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-004-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-004-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-005",
@@ -427172,7 +427544,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-005-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-005-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-006",
@@ -427242,7 +427626,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-006-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-006-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-007",
@@ -427312,7 +427708,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-007-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-007-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-008",
@@ -427382,7 +427790,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-008-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-008-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-009",
@@ -427452,7 +427872,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-009-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-009-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-010",
@@ -427522,7 +427954,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-010-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-010-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-011",
@@ -427592,7 +428036,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-011-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-011-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-012",
@@ -427662,7 +428118,19 @@
             0
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-012-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-012-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "poster-013",
@@ -427732,7 +428200,19 @@
             52.381
           ]
         ]
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-013-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-013-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     }
   ],
   "redirects": {
