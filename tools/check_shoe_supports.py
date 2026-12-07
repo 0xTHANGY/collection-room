@@ -140,7 +140,8 @@ def check(catalog) -> list[str]:
     zones = {z["id"]: z for z in catalog["zones"]}
     errors = []
     details = []
-    for zid in ("shoes-a", "shoes-b", "shoes-c", "shoes-d", "shoes-e"):
+    shoe_zones = sorted(z["id"] for z in catalog["zones"] if z["id"].startswith("shoes-"))
+    for zid in shoe_zones:
         rgb = plate_rgb(zones[zid])
         shelves, posts, rug_y = furniture(rgb, rug_top_y(rgb))
         items = [it for it in catalog["items"] if it["zone"] == zid]
@@ -183,7 +184,7 @@ def check(catalog) -> list[str]:
             if not ok_post:
                 errors.append(f"{zid}/{it['id']}: overlaps a rack post by {overlap} opaque px")
     return errors, details, {zid: furniture(plate_rgb(zones[zid]), rug_top_y(plate_rgb(zones[zid])))
-                             for zid in ("shoes-a", "shoes-b", "shoes-c", "shoes-d", "shoes-e")}
+                             for zid in shoe_zones}
 
 
 def main():
