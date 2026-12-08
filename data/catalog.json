@@ -103,7 +103,7 @@
       "label_en": "Toys",
       "order": 12,
       "cover_zone": "toys-a",
-      "count": 26
+      "count": 31
     },
     {
       "id": "posters",
@@ -2811,7 +2811,12 @@
         "toys-023",
         "toys-025",
         "toys-027",
-        "toys-028"
+        "toys-028",
+        "toys-029",
+        "toys-030",
+        "toys-031",
+        "toys-032",
+        "toys-033"
       ]
     },
     {
@@ -434786,6 +434791,131 @@
       "card_images": [],
       "disc_images": [],
       "back_images": []
+    },
+    {
+      "id": "toys-029",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "029",
+      "name": "DSNY Home Waste Basket 2026 Champions Edition",
+      "display_name": "DSNY Home Waste Basket 2026 Champions Edition",
+      "brand": "DSNY",
+      "type": "waste basket",
+      "story": "Limited-edition cobalt and orange colorway. Officially licensed interpretation of New York City's iconic wire mesh trash cans. Inspired by the custom-painted DSNY trash cans created for the city's championship parade. Heavy duty stainless steel. Durable diamond wire mesh. Powder-coated finish. Heat transfer decals. Measures 15\" H x 11.5\" W.",
+      "image": null,
+      "card_images": [],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-029-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-029-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-030",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "030",
+      "name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
+      "display_name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
+      "brand": "DSNY",
+      "type": "pen holder",
+      "story": "Limited-edition cobalt and orange colorway. Officially licensed replica of New York City's iconic wire mesh trash cans. Functional desktop accessory. Inspired by the custom-painted DSNY trash cans created for the city's championship parade. Solid metal construction. Powder coated finish. Heat transfer decals. Measures 3.5\" W x 4.25\" H. Officially Licensed by the DSNY.",
+      "image": null,
+      "card_images": [],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-030-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-030-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-031",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "031",
+      "name": "STAR WARS™ | Kith for Hasbro Darth Vader Action Figure",
+      "display_name": "STAR WARS™ | Kith for Hasbro Darth Vader Action Figure",
+      "brand": "STAR WARS™ | Kith",
+      "type": "action figure",
+      "story": "STAR WARS™ | Kith: The Sith Collection. Fully posable head, arms, and legs. 25 points of articulation. Kith & STAR WARS™ co-branded details. 1:12 scale action figure. Custom collector's box. Packaging dimensions: H 9.75\" x W 7\" x D 2\". Four accessories: one Kith-branded Lightsaber Swoosh, one Lightsaber and blade, one base, and one Kith-branded triangular insert. Style: g52465l00. Color: Multi.",
+      "image": null,
+      "card_images": [],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-031-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-031-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-032",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "032",
+      "name": "Faces of Ecstasy",
+      "display_name": "Faces of Ecstasy",
+      "brand": "Lecturis",
+      "type": "book",
+      "story": "故事待补充",
+      "image": null,
+      "card_images": [],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-032-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-032-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-033",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "033",
+      "name": "McAtlas Revised Edition",
+      "display_name": "McAtlas Revised Edition",
+      "brand": "Unknown",
+      "type": "book",
+      "story": "Featuring photographs and research acquired through field work in over 50 countries, McAtlas is a must-read for the travel obsessed, history buffs, and fans of the Golden Arches everywhere. ISBN 979-8-218-91836-1. Hardcover. Weight 4.5 pounds. Trim 8.25 x 11.5 inches. 500 pages.",
+      "image": null,
+      "card_images": [],
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-033-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-033-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     }
   ],
   "redirects": {

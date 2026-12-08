@@ -1,0 +1,72 @@
+{
+  "note": "Owner facts that have no catalog field (price, source URL, bibliographic details, alternate photos). Not served by the site.",
+  "items": [
+    {
+      "id": "toys-029",
+      "name": "DSNY Home Waste Basket 2026 Champions Edition",
+      "price": "$168 USD",
+      "source": "https://onlyny.com/products/dsny-home-waste-basket-2026-champion-edition",
+      "detail_photo": "IMG_3610.JPG",
+      "other_photos": [
+        "IMG_3611.JPG",
+        "IMG_3612.JPG"
+      ]
+    },
+    {
+      "id": "toys-030",
+      "name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
+      "price": "$58 USD",
+      "source": "https://onlyny.com/products/dsny-trash-can-pen-holder-2026-championship-edition",
+      "detail_photo": "IMG_3608.JPG",
+      "other_photos": []
+    },
+    {
+      "id": "toys-031",
+      "name": "STAR WARS™ | Kith for Hasbro Darth Vader Action Figure",
+      "collection": "STAR WARS™ | Kith: The Sith Collection",
+      "price": "$45.00",
+      "source": "https://kith.com/collections/star-wars-kith-the-sith-collection",
+      "style": "g52465l00",
+      "color": "Multi",
+      "detail_photo": "IMG_3602.JPG",
+      "other_photos": [
+        "IMG_3603.JPG (box back)"
+      ]
+    },
+    {
+      "id": "toys-032",
+      "name": "Faces of Ecstasy",
+      "authors": [
+        "Adam Fierman",
+        "Peter Andrew Lusztyk"
+      ],
+      "appeared": "October 22, 2026",
+      "language": "English",
+      "pages": 616,
+      "size": "240 x 300 mm",
+      "edition": "hardcover",
+      "isbn": "9789462265905",
+      "year": 2026,
+      "publisher": "Lecturis",
+      "design": "Marc Koppen",
+      "detail_photo": "IMG_3573.JPG",
+      "other_photos": []
+    },
+    {
+      "id": "toys-033",
+      "name": "McAtlas Revised Edition",
+      "price": "$49.95 USD",
+      "isbn": "979-8-218-91836-1",
+      "edition": "Hardcover",
+      "weight": "4.5 pounds",
+      "trim": "8.25 x 11.5 inches",
+      "pages": 500,
+      "detail_photo": "IMG_3575.JPG (signed copy)",
+      "other_photos": []
+    }
+  ],
+  "excluded_photos": {
+    "IMG_2996.JPG": "Hello Kitty keychain — no owner details",
+    "IMG_3537.JPG": "Supreme ball rack — no owner details"
+  }
+}
