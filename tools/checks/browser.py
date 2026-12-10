@@ -1,4 +1,4 @@
-"""Exercise the same modal entry points as the earlier Playwright verifier."""
+"""Exercise modal entry points and the Records shelf in Chromium."""
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -10,6 +10,54 @@ ITEM_OPEN = """id => {
     return dialog.open && dialog.dataset.itemId === id &&
         !image.hidden && image.complete && image.naturalWidth > 0;
 }"""
+
+
+def record_spines(ctx):
+    from playwright.sync_api import sync_playwright
+
+    widths = (320, 390, 768, 1024, 1440, 1920)
+    zone = next(zone for zone in ctx.catalog["zones"] if zone["id"] == "records-a")
+    problems = []
+    with sync_playwright() as driver:
+        launch = {}
+        if not Path(driver.chromium.executable_path).is_file():
+            launch["channel"] = "chrome"
+        with driver.chromium.launch(**launch) as browser:
+            for width in widths:
+                mobile = width <= 650
+                page = browser.new_page(viewport={"width": width, "height": 900},
+                                        is_mobile=mobile, has_touch=mobile, reduced_motion="reduce")
+                page.set_default_timeout(2500)
+                page.goto(ctx.origin + "#/records/a")
+                row = page.locator('#zone-view[data-zone-id="records-a"] .record-spines')
+                row.wait_for()
+                spines = row.locator(".record-spine")
+                count = spines.count()
+                if count != len(zone["items"]):
+                    problems.append(f"{width}px: expected {len(zone['items'])} spines, got {count}")
+                    page.close()
+                    continue
+                if page.evaluate("document.documentElement.scrollWidth > innerWidth"):
+                    problems.append(f"{width}px: page scrolls horizontally")
+                if width >= 1440 and row.evaluate("el => el.scrollWidth > el.clientWidth"):
+                    problems.append(f"{width}px: desktop shelf requires horizontal scrolling")
+                for edge, spine in (("first", spines.first), ("last", spines.last)):
+                    outside = spine.evaluate("""async (button, edge) => {
+                        const row = button.closest('.record-spines');
+                        row.scrollTo({ left: edge === 'first' ? 0 : row.scrollWidth,
+                                       behavior: 'instant' });
+                        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+                        const { left, right } = button.getBoundingClientRect();
+                        const start = row.getBoundingClientRect().left + row.clientLeft;
+                        const style = getComputedStyle(row);
+                        const min = Math.max(0, start + parseFloat(style.paddingLeft));
+                        const max = Math.min(innerWidth, start + row.clientWidth - parseFloat(style.paddingRight));
+                        return Math.max(min - left, right - max);
+                    }""", edge)
+                    if outside > 0.5:
+                        problems.append(f"{width}px: {edge} spine exceeds the padded shelf or viewport by {outside:.2f}px")
+                page.close()
+    return result(f"Records shelf endpoints checked at {', '.join(map(str, widths))}px", problems)
 
 
 def modals(ctx):

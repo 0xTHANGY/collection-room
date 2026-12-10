@@ -693,9 +693,11 @@ footer{font-size:12px}
   list-style: none;
 }
 .record-spines li {
-  flex: 0 0 51px;
+  flex: 0 1 51px;
+  min-inline-size: 44px;
   scroll-snap-align: start;
 }
+.record-spines li:last-child { scroll-snap-align: end; }
 .record-spine {
   --spine-hue: calc(18 + mod(var(--record-number) * 37, 70));
   --spine-lightness: calc(57% + mod(var(--record-number) * 13%, 18%));

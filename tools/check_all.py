@@ -28,6 +28,7 @@ CHECKS = {
     "zone_images": (images.zone_images, ""),
     "orphan_details": (images.orphan_details, ""),
     "csp": (scope.csp, ""),
+    "record_spines": (browser.record_spines, "slow"),
     "modals": (browser.modals, "slow"),
 }
 MAX_OFFENDERS = 8
@@ -67,7 +68,7 @@ def run(selected, base, origin, slow):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", metavar="REF", help=f"diff reference (default: merge-base with {BASE})")
-    parser.add_argument("--slow", action="store_true", help="also sweep item modals in Chromium")
+    parser.add_argument("--slow", action="store_true", help="also check the Records shelf and item modals in Chromium")
     parser.add_argument("--port", type=int, default=0, help="start the local test server on this port (default: free port)")
     parser.add_argument("--only", choices=CHECKS, metavar="NAME", help="run just one named check")
     parser.add_argument("--list", action="store_true", help="list check names")
