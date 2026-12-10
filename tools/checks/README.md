@@ -1,7 +1,19 @@
 # Collection Room checks
 
-Run `python3 tools/check_all.py` for the fast checks or add `--slow` to check the Records shelf and item modals in Chromium. The suite needs Python 3.10+, Pillow and, for the browser checks, Playwright with Chromium. The existing shoe-support verifier also needs its existing NumPy and OpenCV dependencies. Checks start and stop their own loopback server when needed. Use `--port PORT` to choose its port, `--list` for check names, and `--only NAME` to run a single check.
+Run `python3 tools/check_all.py` for the fast checks or add `--slow` to check the Records shelf and item modals in Chromium. The suite needs Python 3.10+, Pillow and, for the browser checks, Playwright with Chromium. The existing shoe-support verifier also needs its existing NumPy and OpenCV dependencies. Checks start and stop their own loopback server when needed. It shares the runtime-only preview handler and verifies HTTP 404 for GET and HEAD requests to `data/source/owner-items-20261207b.json`. Use `--port PORT` to choose its port, `--list` for check names, and `--only NAME` to run a single check.
 
-Diff checks default to the merge base of HEAD and `cc239d2`. Pass `--base REF` to compare a standalone change against its actual starting commit. Tracked, unstaged and untracked changes are included. When a detail asset changes, the whitelist permits detail files, edits to item `detail_images`, and edits to cache tokens only.
+## Catalog and snapshots
 
-Use `python3 tools/check_all.py --update-baseline` **only with owner approval**. It replaces the ID and story snapshots using the working catalog and original hub data. The initial snapshots came directly from `cc239d2`. Review and commit the snapshot diff alongside the approved change.
+Records in `records-a` use `records-NNN` IDs matching their nonzero item numbers. They require the common names and placement fields and the Records metadata fields `title`, `artist`, `year`, `label` and `format`, which may be empty strings. `brand` and `type` are optional for Records. Each record requires a story, nullable `image` and `cover_image` fields, a null `hotspot`, and `card_images`, `disc_images` and `back_images` arrays, which may be empty. Populated image arrays use the Records importer's 400px and 800px WebPs, and the cover pair is square. The modal check verifies the existing photo placeholder for records without a cover.
+
+The five additions to `toys-a` require a brand, type and story. Within that batch, `toys-032` may use `故事待补充` for its story and `toys-033` may use `待补充` or `Unknown` for its brand. The story check counts the exact `故事待补充` sentinel explicitly and compares every field, including placeholders, against the snapshot. Blank stories still fail.
+
+Use `python3 tools/check_all.py --update-baseline` **only with owner approval**. It replaces the ID and story snapshots using the working catalog and original hub data. The snapshots began at `cc239d2` and now include the 24 Records entries and `toys-029` through `toys-033`. Review and commit the snapshot diff alongside the approved change.
+
+## Diff checks
+
+Diff checks default to the merge base of HEAD and `a963496`. This is the shared base for the toy photo review and Records shelf fix, with the five new toy entries already present. `1eb8ecb` is the live deployment reference. Use `--base REF` to compare with that commit or another starting point. The checks include staged, unstaged and untracked changes.
+
+When a detail asset changes, `detail-diff` permits detail WebPs, edits to item `detail_images`, and cache-token edits in `app.js` and `index.html`. It also accepts the five reviewed `toys-a` entries when comparing with a base that predates them, including their zone membership and category count. Their card image fields can point to the matching `400` and `600` WebPs in `assets/items/v2/`. The mixed diff allows `.surgeignore`, the preview README, check tooling, the exact Records stylesheet from `349c4ce`, and the unchanged owner source JSON from `a963496` if it was absent at the comparison base. Other catalog metadata, room layers, card assets outside this batch, and unrelated frontend changes still fail the whitelist.
+
+Both favicon URLs participate in `cache_version`. Their `20261123h` stamps differ from the shared version and are reported as a failure pending the owner's decision.

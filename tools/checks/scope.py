@@ -1,11 +1,12 @@
 """Diff boundaries, static asset references and cache tokens."""
 from html.parser import HTMLParser
-import json
 import re
 from urllib.parse import urlsplit
+from urllib.request import HTTPError, Request, urlopen
 
+from .catalog import NEW_TOYS, variants
 from .common import (
-    ASSET_SUFFIXES, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git,
+    ASSET_SUFFIXES, BASE, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git,
     looks_like_asset, result, site_path, walk_strings,
 )
 
@@ -14,6 +15,8 @@ URL_VERSION = re.compile(r"([?&]v=)([a-zA-Z0-9._~%+-]+)")
 CSS_REF = re.compile(
     r"""url\(\s*(['"]?)([^)'"]+?)\1\s*\)|@import\s+(['"])([^'"]+)\3""", re.I)
 JS_STRING = re.compile(r"""(['"`])((?:\\.|(?!\1)[^\\\n])*)\1""")
+OWNER_SOURCE = "data/source/owner-items-20261207b.json"
+RECORDS_SPINE_FIX = "349c4ce"
 
 
 class Page(HTMLParser):
@@ -89,37 +92,102 @@ def csp(ctx):
     return result("same-origin CSP and no inline script/style", problems)
 
 
+def private_source(ctx):
+    problems = []
+    for method in ("GET", "HEAD"):
+        request = Request(ctx.origin + OWNER_SOURCE, method=method)
+        try:
+            with urlopen(request, timeout=10) as response:
+                status = response.status
+        except HTTPError as exc:
+            status = exc.code
+            exc.close()
+        if status != 404:
+            problems.append(f"{method} /{OWNER_SOURCE}: expected HTTP 404, got {status}")
+    return result(f"GET and HEAD /{OWNER_SOURCE} checked for HTTP 404", problems)
+
+
 def only_cache_tokens(text):
     text = ASSET_V.sub(r"\1<VERSION>\3", text)
     return URL_VERSION.sub(r"\1<VERSION>", text)
 
 
-def without_details(catalog):
-    catalog["items"] = [{k: v for k, v in item.items() if k != "detail_images"}
-                        for item in catalog["items"]]
-    return catalog
+def reviewed_card_paths(item):
+    iid = item["id"]
+    if iid not in NEW_TOYS or item.get("category") != "toys" or item.get("zone") != "toys-a":
+        return set()
+    expected = {f"assets/items/v2/{iid}-{size}.webp" for size in (400, 600)}
+    entries = item.get("card_images")
+    if (variants(entries) and len(entries) == 2 and
+            {site_path(entry["src"]) for entry in entries} == expected and site_path(item.get("image")) in expected):
+        return expected
+    return set()
+
+
+def item_without_photos(item, include_cards):
+    photo_fields = {"detail_images", "image", "card_images"} if include_cards else {"detail_images"}
+    return {key: value for key, value in item.items() if key not in photo_fields}
+
+
+def without_allowed_catalog_changes(catalog, card_ids, added_ids):
+    return {
+        **catalog,
+        "items": [item_without_photos(item, item["id"] in card_ids) for item in catalog["items"]
+                  if item["id"] not in added_ids],
+        "zones": [{**zone, "items": [iid for iid in zone["items"] if iid not in added_ids]}
+                  if zone["id"] == "toys-a" else zone for zone in catalog["zones"]],
+        "categories": [{**category, "count": category["count"] - len(added_ids)}
+                       if category["id"] == "toys" else category for category in catalog["categories"]],
+    }
+
+
+def catalog_change_allowed(before, after, card_ids):
+    existing = {item["id"] for item in before["items"]}
+    added = [item for item in after["items"] if item["id"] not in existing]
+    added_ids = {item["id"] for item in added}
+    if added:
+        if not added_ids <= NEW_TOYS:
+            return False
+        reviewed = json_from_git(BASE, "data/catalog.json")
+        approved = [item_without_photos(item, True) for item in reviewed["items"] if item["id"] in added_ids]
+        if [item_without_photos(item, True) for item in added] != approved:
+            return False
+        members = next(zone["items"] for zone in after["zones"] if zone["id"] == "toys-a")
+        if [iid for iid in members if iid in added_ids] != [item["id"] for item in added]:
+            return False
+    return (without_allowed_catalog_changes(before, card_ids, set()) ==
+            without_allowed_catalog_changes(after, card_ids, added_ids))
 
 
 def detail_diff(ctx):
     changed = ctx.changes
     if not any(path.startswith(DETAIL_DIR) for path in changed):
         return result("no detail asset changed", [])
+    cards = {item["id"]: paths for item in ctx.catalog["items"] if (paths := reviewed_card_paths(item))}
+    card_paths = set().union(*cards.values())
     problems = []
     for path in changed:
-        if path.startswith(DETAIL_DIR):
+        if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
+            continue
+        if path in card_paths and (ROOT / path).is_file():
+            continue
+        if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
         if path == "data/catalog.json":
             before = json_from_git(ctx.base, path)
-            after = json.loads((ROOT / path).read_text()) if (ROOT / path).is_file() else None
-            if after is None or without_details(before) != without_details(after):
-                problems.append(f"{path}: fields outside item detail_images changed")
+            if not catalog_change_allowed(before, ctx.catalog, cards.keys()):
+                problems.append(f"{path}: edits outside detail photos and reviewed toys-a additions or card photos")
         elif path in CACHE_FILES:
             before = git("show", f"{ctx.base}:{path}").decode()
             if not (ROOT / path).is_file() or only_cache_tokens(before) != only_cache_tokens((ROOT / path).read_text()):
                 problems.append(f"{path}: edits outside cache tokens")
+        elif path in {"styles.css", OWNER_SOURCE}:
+            reviewed_ref = RECORDS_SPINE_FIX if path == "styles.css" else BASE
+            if not (ROOT / path).is_file() or (ROOT / path).read_bytes() != git("show", f"{reviewed_ref}:{path}"):
+                problems.append(f"{path}: differs from the reviewed file at {reviewed_ref}")
         else:
             problems.append(path)
-    return result("detail-only diff whitelist", problems)
+    return result("detail WebPs and reviewed companion changes", problems)
 
 
 def asset_version(source):
@@ -133,9 +201,16 @@ def cache_version(ctx):
     if not current:
         problems.append("app.js: expected one ASSET_V assignment")
     for name in ("index.html", "app.js", "styles.css", "favicon.svg"):
-        for _, version in URL_VERSION.findall((ROOT / name).read_text()):
+        source = (ROOT / name).read_text()
+        for match in URL_VERSION.finditer(source):
+            version = match[2]
             if version != current:
-                problems.append(f"{name}: v={version}, expected {current}")
+                favicon = next((path for path in ("favicon.svg", "favicon.ico")
+                                if name == "index.html" and source.endswith(path, 0, match.start())), None)
+                if favicon:
+                    problems.append(f"{name} {favicon}: v={version}, expected {current} (pending owner decision)")
+                else:
+                    problems.append(f"{name}: v={version}, expected {current}")
     for owner, url in data_references(ctx):
         for _, version in URL_VERSION.findall(url):
             if version != current:

@@ -16,6 +16,7 @@ MARKERS = re.compile(
     rb"\b(?:c2pa|jumbf?|openai|dall[ ._-]*e?|midjourney|stable[ _-]*diffusion|"
     rb"firefly|trainedalgorithmicmedia)\b", re.I)
 WEBP_PIXELS = {b"VP8 ", b"VP8L", b"VP8X", b"ALPH", b"ANIM", b"ANMF"}
+RECORD_PHOTOS = ("card_images", "disc_images", "back_images")
 
 
 def check_decoded(url, expected_size=None, modes=None):
@@ -96,6 +97,21 @@ def card_images(ctx):
     count = 0
     for item in ctx.catalog["items"]:
         iid = item["id"]
+        if item["category"] == "records":
+            for key in RECORD_PHOTOS:
+                entries = item.get(key)
+                if not variants(entries):
+                    problems.append(f"{iid}.{key}: invalid Records image descriptors")
+                    continue
+                if entries and (sorted(entry["width"] for entry in entries) != [400, 800] or
+                                key == "card_images" and any(e["width"] != e["height"] for e in entries)):
+                    problems.append(f"{iid}.{key}: expected 400px and 800px wide variants, square for covers")
+                for entry in entries:
+                    count += 1
+                    issue = check_decoded(entry["src"], (entry["width"], entry["height"]), ("RGB",))
+                    if issue:
+                        problems.append(f"{iid}/{entry['src']}: {issue}")
+            continue
         entries = item.get("card_images")
         if not entries and not item.get("image"):
             continue  # The app supports an explicitly unavailable photo.
@@ -112,7 +128,7 @@ def card_images(ctx):
             issue = check_decoded(entry["src"], (entry["width"], entry["height"]), ("RGBA",))
             if issue:
                 problems.append(f"{iid}/{entry['src']}: {issue}")
-    return result(f"{count} decoded card WebP variants", problems)
+    return result(f"{count} decoded card and Records WebP variants", problems)
 
 
 def layer_images(ctx):
@@ -206,9 +222,10 @@ def image_paths(ctx, group):
                              if p.is_file() and p.suffix.lower() in {".webp", ".png", ".jpg", ".jpeg", ".avif"}}
     items = [*ctx.catalog["items"], *ctx.hub]
     if group == "card":
-        return ({site_path(i.get("image")) for i in items} |
-                {site_path(e.get("src")) for i in items for e in i.get("card_images", [])
-                 if isinstance(e, dict)})
+        return ({site_path(item.get("image")) for item in items} |
+                {site_path(entry.get("src")) for item in items
+                 for field in (RECORD_PHOTOS if item.get("category") == "records" else ("card_images",))
+                 for entry in item.get(field, []) if isinstance(entry, dict)})
     return {site_path((i.get("layer") or {}).get("image")) for i in items}
 
 

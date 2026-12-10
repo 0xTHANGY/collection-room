@@ -12,7 +12,7 @@ from urllib.parse import unquote, urlsplit
 
 from .preview import PreviewHandler, ROOT
 
-BASE = "cc239d2"
+BASE = "a963496"
 DETAIL_DIR = "assets/items/detail/"
 CACHE_FILES = ("app.js", "index.html")
 ASSET_SUFFIXES = {

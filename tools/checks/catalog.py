@@ -4,11 +4,14 @@ from math import isfinite
 import json
 import re
 
-from .common import ROOT, json_file, result
+from .common import ROOT, json_file, result, site_path
 
 BASELINES = ROOT / "tools/checks/baseline"
 STORY_FIELD = re.compile(r"stor(?:y|ies)|anecdote|backstory", re.I)
 ROUTE_ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]*")
+RECORD_NUMBER = re.compile(r"(?!000)[0-9]{3}")
+STORY_PLACEHOLDER = "故事待补充"
+NEW_TOYS = frozenset(f"toys-{number:03d}" for number in range(29, 34))
 
 
 def record_fields(value, prefix=""):
@@ -75,6 +78,7 @@ def stories(ctx):
     baseline = json_file(BASELINES / "stories.json")
     current = snapshots(ctx.catalog, ctx.hub)["stories.json"]
     problems = []
+    placeholders = 0
     for group, original in baseline.items():
         items = ctx.catalog["items"] if group == "catalog" else ctx.hub
         for item in items:
@@ -82,7 +86,9 @@ def stories(ctx):
             fields = dict(record_fields(item))
             for key, value in fields.items():
                 where = f"{group}/{iid}.{key}"
-                if blank_story(value):
+                if key == "story" and value == STORY_PLACEHOLDER:
+                    placeholders += 1
+                elif blank_story(value):
                     problems.append(f"{where}: blank story text")
                 if key not in original.get(iid, {}):
                     problems.append(f"{where}: added a story field")
@@ -93,7 +99,8 @@ def stories(ctx):
         # A legitimately removed item may still resolve via an ID redirect. Its former
         # story is retained in the snapshot so reintroducing it cannot change the text.
     count = sum(len(fields) for group in current.values() for fields in group.values())
-    return result(f"{count} story-like fields compared with owner-approved snapshots", problems)
+    return result(f"{count} story-like fields compared with owner-approved snapshots; "
+                  f"{placeholders} explicit placeholders", problems)
 
 
 def text(value):
@@ -136,6 +143,65 @@ def route_id(value):
     return text(value) and bool(ROUTE_ID.fullmatch(value))
 
 
+def required_fields(row, required, label):
+    return [f"{label}.{key}: missing or invalid" for key, validate in required.items()
+            if key not in row or not validate(row[key])]
+
+
+def record_schema(row, label):
+    required = dict.fromkeys(("title", "artist", "year", "label", "format"),
+                             lambda value: value == "" or text(value))
+    required.update({
+        "story": text,
+        "image": lambda value: value is None or bool(site_path(value)),
+        "cover_image": lambda value: value is None or bool(site_path(value)),
+        "hotspot": lambda value: value is None,
+        "card_images": variants, "disc_images": variants, "back_images": variants,
+    })
+    problems = required_fields(row, required, label)
+    if row.get("category") != "records" or row.get("zone") != "records-a":
+        problems.append(f"{label}: Records items must belong to records-a")
+    number = row.get("number")
+    if not isinstance(number, str) or not RECORD_NUMBER.fullmatch(number) or row.get("id") != f"records-{number}":
+        problems.append(f"{label}.id: expected records-NNN matching a nonzero item number")
+    if not problems:
+        cover_paths = {entry["src"] for entry in row["card_images"]} or {None}
+        if row["image"] != row["cover_image"] or row["cover_image"] not in cover_paths:
+            problems.append(f"{label}.cover_image: must match image and a cover variant, or be null with no variants")
+    return problems
+
+
+def item_schema(row, label):
+    iid = row.get("id")
+    is_record = (row.get("category") == "records" or row.get("zone") == "records-a"
+                 or isinstance(iid, str) and iid.startswith("records-"))
+    is_new_toy = isinstance(iid, str) and iid in NEW_TOYS
+    is_toy = is_new_toy or row.get("category") == "toys"
+    problems = record_schema(row, label) if is_record else []
+    if not is_record or "brand" in row:
+        brand = row.get("brand")
+        if not text(brand):
+            problems.append(f"{label}.brand: missing or invalid")
+        elif (brand.strip() == "待补充" or (is_toy and brand.strip() == "Unknown")) and not (
+                iid == "toys-033" and row.get("zone") == "toys-a" and brand in ("待补充", "Unknown")):
+            problems.append(f"{label}.brand: unapproved placeholder")
+    if (not is_record or "type" in row) and not text(row.get("type")):
+        problems.append(f"{label}.type: missing or invalid")
+    story = row.get("story")
+    if not is_record and (is_new_toy or "story" in row) and not text(story):
+        problems.append(f"{label}.story: expected nonblank text or {STORY_PLACEHOLDER}")
+    if text(story) and story.strip() == STORY_PLACEHOLDER and (
+            story != STORY_PLACEHOLDER or (is_new_toy and iid != "toys-032")):
+        problems.append(f"{label}.story: unapproved placeholder")
+    if is_new_toy and (row.get("category") != "toys" or row.get("zone") != "toys-a"
+                       or row.get("number") != iid.removeprefix("toys-")):
+        problems.append(f"{label}: expected toys-a and a number matching the item ID")
+    for key in ("visual", "notes"):
+        if key in row:
+            problems.append(f"{label}.{key}: source-only field")
+    return problems
+
+
 def catalog_schema(ctx):
     problems = []
     sections = {
@@ -147,8 +213,7 @@ def catalog_schema(ctx):
                   "items": lambda v: isinstance(v, list) and all(map(route_id, v))},
         "items": {"id": route_id, "category": route_id, "zone": route_id,
                   "number": lambda v: text(v) and bool(re.fullmatch(r"[0-9]{3}", v)),
-                  "name": text, "display_name": text, "brand": lambda v: isinstance(v, str),
-                  "type": text},
+                  "name": text, "display_name": text},
     }
     if not text(ctx.catalog.get("version")):
         problems.append("version: required string")
@@ -164,15 +229,9 @@ def catalog_schema(ctx):
                 problems.append(f"{section}[{index}]: expected an object")
                 continue
             label = f"{section}/{row.get('id', index)}"
-            for key, validate in required.items():
-                if key not in row or not validate(row[key]):
-                    problems.append(f"{label}.{key}: missing or invalid")
+            problems.extend(required_fields(row, required, label))
             if section == "items":
-                if "story" in row and not isinstance(row["story"], str):
-                    problems.append(f"{label}.story: expected text")
-                for key in ("visual", "notes"):
-                    if key in row:
-                        problems.append(f"{label}.{key}: source-only field")
+                problems.extend(item_schema(row, label))
             if section == "zones":
                 if row.get("cover") is not None and not variant(row["cover"]):
                     problems.append(f"{label}.cover: invalid image descriptor")

@@ -28,6 +28,7 @@ CHECKS = {
     "zone_images": (images.zone_images, ""),
     "orphan_details": (images.orphan_details, ""),
     "csp": (scope.csp, ""),
+    "private_source": (scope.private_source, "http"),
     "record_spines": (browser.record_spines, "slow"),
     "modals": (browser.modals, "slow"),
 }

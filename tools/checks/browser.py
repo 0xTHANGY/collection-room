@@ -4,11 +4,13 @@ from urllib.parse import urlsplit
 
 from .common import result
 
-ITEM_OPEN = """id => {
+ITEM_OPEN = """([id, expectsPhoto]) => {
     const dialog = document.querySelector('#item-dialog');
+    if (!dialog.open || dialog.dataset.itemId !== id) return false;
     const image = document.querySelector('#detail-image');
-    return dialog.open && dialog.dataset.itemId === id &&
-        !image.hidden && image.complete && image.naturalWidth > 0;
+    if (expectsPhoto) return !image.hidden && image.complete && image.naturalWidth > 0;
+    const status = document.querySelector('#photo-status');
+    return image.hidden && !status.hidden && status.textContent === '照片待补充 · Photo coming';
 }"""
 
 
@@ -68,6 +70,7 @@ def modals(ctx):
     problems = []
     attempted = set()
     loaded = 0
+    placeholders = 0
     with sync_playwright() as driver:
         launch = {}
         if not Path(driver.chromium.executable_path).is_file():
@@ -101,25 +104,36 @@ def modals(ctx):
                         problems.append(f"{zone['id']}/{iid}: item missing")
                         continue
                     attempted.add(iid)
+                    item = items[iid]
+                    is_record = zone.get("layout") == "record-wall"
+                    photos = item.get("detail_images") or item.get("card_images")
+                    expects_photo = not is_record or bool(photos or item.get("image"))
                     # The list is the normal accessible modal entry point even where
                     # a painted hotspot is absent or has a clipped, irregular shape.
                     trigger = page.locator(f'#zone-view .zone-item-list button[data-item-id="{iid}"]')
                     try:
-                        if loaded == 0:
+                        if is_record:
+                            spine = page.locator(f'#zone-view .record-spine[data-item-id="{iid}"]')
+                            spine.evaluate("button => button.click()")
+                            trigger = page.locator(f'#zone-view .record-sleeve[data-item-id="{iid}"]')
+                        first = loaded + placeholders == 0
+                        if first:
                             trigger.focus()
                             page.keyboard.press("Enter")
                         else:
                             trigger.evaluate("(button) => { button.focus(); button.click(); }")
-                        page.wait_for_function(ITEM_OPEN, arg=iid)
-                        photo = page.locator("#detail-image").evaluate(
-                            "(image) => [image.src, image.currentSrc]")
-                        details = items[iid].get("detail_images")
-                        if details:
-                            paths = {urlsplit(e["src"]).path for e in details}
+                        page.wait_for_function(ITEM_OPEN, arg=[iid, expects_photo])
+                        if expects_photo:
+                            sources = [entry["src"] for entry in photos] if photos else [item["image"]]
+                            paths = {urlsplit(source).path for source in sources}
+                            photo = page.locator("#detail-image").evaluate(
+                                "(image) => [image.src, image.currentSrc]")
                             for source in photo:
                                 if urlsplit(source).path.lstrip("/") not in paths:
-                                    problems.append(f"{iid}: unexpected detail image {source}")
-                        if loaded == 0:
+                                    problems.append(f"{iid}: unexpected modal image {source}")
+                        if "story" in item and page.locator("#detail-story").text_content() != item["story"]:
+                            problems.append(f"{iid}: modal story differs from catalog")
+                        if first:
                             page.keyboard.press("Escape")
                             if not trigger.evaluate("(el) => document.activeElement === el"):
                                 problems.append(f"{iid}: Escape did not restore focus")
@@ -127,7 +141,8 @@ def modals(ctx):
                             page.locator("#close-dialog").evaluate("(button) => button.click()")
                         if page.locator("#item-dialog").evaluate("(d) => d.open"):
                             problems.append(f"{iid}: dialog did not close on input")
-                        loaded += 1
+                        loaded += expects_photo
+                        placeholders += not expects_photo
                     except Error as exc:
                         problems.append(f"{iid}: {str(exc).splitlines()[0]}")
                         page.locator("#close-dialog").evaluate("(button) => button.click()")
@@ -136,5 +151,6 @@ def modals(ctx):
                     problems.append(f"{zone['id']}: horizontal overflow at 375px")
                 page.set_viewport_size({"width": 1440, "height": 900})
             problems.extend(f"{iid}: no reachable zone list entry" for iid in sorted(items.keys() - attempted))
-    return result(f"{loaded}/{len(items)} modal photos loaded across {len(catalog['zones'])} zones",
+    return result(f"{loaded + placeholders}/{len(items)} modals checked across {len(catalog['zones'])} zones; "
+                  f"{loaded} photos loaded and {placeholders} Records photo placeholders displayed",
                   list(dict.fromkeys(problems)))
