@@ -2,15 +2,16 @@
 from contextlib import contextmanager
 from dataclasses import dataclass
 from functools import cached_property, partial
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from http.server import ThreadingHTTPServer
 import json
-from pathlib import Path, PurePosixPath
+from pathlib import PurePosixPath
 import re
 import subprocess
 from threading import Thread
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[2]
+from .preview import PreviewHandler, ROOT
+
 BASE = "cc239d2"
 DETAIL_DIR = "assets/items/detail/"
 CACHE_FILES = ("app.js", "index.html")
@@ -110,7 +111,7 @@ def looks_like_asset(value):
             and not re.search(r"[\s<>]", path))
 
 
-class QuietHandler(SimpleHTTPRequestHandler):
+class QuietHandler(PreviewHandler):
     def log_message(self, *args):
         pass
 
