@@ -35,3 +35,9 @@ brands use the existing modal placeholder. Stories awaiting owner input use
 the existing story sentinel and remain covered by the baseline.
 
 The Main Room review at `e798378` adds the four room WebPs and the featured lobby card. For older diff bases, the checker verifies the reviewed catalog relocation and frontend edits before comparing the rest of the diff with the existing rules. The two relocated IDs and their source stories retain their existing baseline entries. The browser check expects the English placeholder in their detail cards.
+
+The Objects and Rugs migration at `e9f66f4` is the detail-diff review checkpoint for
+descendant checkouts. The detail scope rules apply to changes after the checkpoint
+when the selected diff base predates it. The cache check still uses the selected
+diff base. Catalog schema checks pin the approved gallery assignments, and the ID
+and story snapshots still cover all original items.

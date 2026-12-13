@@ -4,9 +4,10 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
-from .catalog import BATCH_DISPLAY, BATCH_ITEMS, MAIN_ROOM_ITEMS, NEW_TOYS, SHELF_TOYS, variants
+from .catalog import (BATCH_DISPLAY, BATCH_ITEMS, GALLERY_DISPLAY, MAIN_ROOM_ITEMS,
+                      NEW_TOYS, SHELF_TOYS, variants)
 from .common import (
-    ASSET_SUFFIXES, BASE, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git,
+    ASSET_SUFFIXES, BASE, CACHE_FILES, DETAIL_DIR, ROOT, Context, git, json_from_git,
     looks_like_asset, result, site_path, walk_strings,
 )
 
@@ -18,6 +19,7 @@ JS_STRING = re.compile(r"""(['"`])((?:\\.|(?!\1)[^\\\n])*)\1""")
 OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
 MAIN_ROOM_REVIEW = "e798378"
+GALLERY_REVIEW = "e9f66f4e1a18c99cf2ff0445d5ef56c8110c9b3a"
 MAIN_ROOM_ASSETS = {f"assets/zones/main-room-a-{size}.webp"
                     for size in ("640", "1024", "1600", "cover-960")}
 TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
@@ -129,7 +131,7 @@ def only_cache_tokens(text):
 POSTERS_GLOW_SELECTOR = '#zone-view[data-category="posters"] .layer-wrap.is-glow'
 RECTIFIED_POSTERS = {
     "posters-a": frozenset(range(1, 14)),
-    "posters-b": frozenset({14, 15, 16, 17, 20, 21, 22, 23}),
+    "posters-b": frozenset({14, 15, 16, 17, 20, 21, 22, 23, 24, 25}),
     "posters-c": frozenset({24, 25}),
 }
 POSTER_WALL_ASSETS = {
@@ -145,11 +147,14 @@ def is_rectified_poster(item):
     return item.get("category") == "posters" and number in RECTIFIED_POSTERS.get(item.get("zone"), ())
 
 
-def reviewed_card_paths(item):
+def reviewed_card_paths(item, gallery_reviewed):
     iid = item["id"]
     zone = item.get("zone")
     if iid in BATCH_ITEMS:
-        if iid not in BATCH_DISPLAY.get(zone, ()) and not (zone == "main-room-a" and iid in MAIN_ROOM_ITEMS):
+        assigned = iid in BATCH_DISPLAY.get(zone, ()) or (zone == "main-room-a" and iid in MAIN_ROOM_ITEMS)
+        if gallery_reviewed and iid in GALLERY_DISPLAY:
+            assigned = zone == GALLERY_DISPLAY[iid]
+        if not assigned:
             return set()
     elif not is_rectified_poster(item) and (
             iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or zone != "toys-a"):
@@ -294,10 +299,15 @@ def without_batch_additions(before, after, added_ids, existing_ids):
 
 
 def detail_diff(ctx):
+    # The room migration is a reviewed feature diff. Future mixed detail edits
+    # compare against that immutable tree, including staged and untracked files.
+    gallery_reviewed = git("merge-base", "HEAD", GALLERY_REVIEW).decode().strip() == GALLERY_REVIEW
+    if gallery_reviewed and git("merge-base", ctx.base, GALLERY_REVIEW).decode().strip() == ctx.base:
+        ctx = Context(GALLERY_REVIEW, ctx.origin)
     changed = ctx.changes
     if not any(path.startswith(DETAIL_DIR) for path in changed):
-        return result("no detail asset changed", [])
-    cards = {item["id"]: paths for item in ctx.catalog["items"] if (paths := reviewed_card_paths(item))}
+        return result(f"no detail asset changed vs {ctx.base[:7]}", [])
+    cards = {item["id"]: paths for item in ctx.catalog["items"] if (paths := reviewed_card_paths(item, gallery_reviewed))}
     card_paths = set().union(*cards.values())
     poster_assets = {f"assets/zones/layers/{item['id']}.webp" for item in ctx.catalog["items"]
                      if item["id"] in cards and is_rectified_poster(item)}
@@ -338,12 +348,14 @@ def detail_diff(ctx):
             if only_cache_tokens(before) != only_cache_tokens(current):
                 problems.append(f"{path}: edits outside cache tokens and the reviewed Toys A modal total")
         elif path in {"styles.css", OWNER_SOURCE}:
-            reviewed_ref = RECORDS_SPINE_FIX if path == "styles.css" else BASE
+            reviewed_ref = BASE
+            if path == "styles.css":
+                reviewed_ref = GALLERY_REVIEW if gallery_reviewed else RECORDS_SPINE_FIX
             current = (ROOT / path).read_bytes() if (ROOT / path).is_file() else None
             expected = git("show", f"{reviewed_ref}:{path}")
-            if path == "styles.css" and current:
+            if path == "styles.css" and current and not gallery_reviewed:
                 current = prior_frontend_if_reviewed(path, current.decode()).encode()
-            if path == "styles.css" and current and shelf_assets:
+            if path == "styles.css" and current and shelf_assets and not gallery_reviewed:
                 if poster_assets:
                     current = current.replace(f",\n{POSTERS_GLOW_SELECTOR}".encode(), b"", 1)
                 current = current.replace(TOYS_GLOW.encode(), b"", 1)
