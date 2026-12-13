@@ -110,16 +110,16 @@
       "label": "玩具",
       "label_en": "Toys",
       "order": 12,
-      "cover_zone": "toys-f",
-      "count": 110
+      "cover_zone": "toys-a",
+      "count": 45
     },
     {
       "id": "posters",
       "label": "海报",
       "label_en": "Posters",
       "order": 13,
-      "cover_zone": "posters-c",
-      "count": 24
+      "cover_zone": "posters-b",
+      "count": 23
     },
     {
       "id": "records",
@@ -128,6 +128,22 @@
       "order": 14,
       "cover_zone": "records-a",
       "count": 24
+    },
+    {
+      "id": "objects",
+      "label": "摆件",
+      "label_en": "Objects",
+      "order": 15,
+      "cover_zone": "objects-a",
+      "count": 65
+    },
+    {
+      "id": "rugs",
+      "label": "地毯",
+      "label_en": "Rugs",
+      "order": 16,
+      "cover_zone": "rugs-a",
+      "count": 1
     }
   ],
   "zones": [
@@ -2832,37 +2848,21 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
-        "toys-001",
-        "toys-002",
-        "toys-003",
-        "toys-004",
-        "toys-005",
-        "toys-006",
-        "toys-007",
-        "toys-008",
-        "toys-009",
-        "toys-010",
-        "toys-011",
         "toys-012",
         "toys-013",
         "toys-014",
         "toys-015",
         "toys-016",
         "toys-017",
-        "toys-018",
-        "toys-019",
-        "toys-020",
-        "toys-021",
-        "toys-022",
         "toys-023",
+        "toys-001",
+        "toys-002",
+        "toys-003",
+        "toys-004",
         "toys-025",
         "toys-027",
         "toys-028",
-        "toys-029",
-        "toys-030",
         "toys-031",
-        "toys-032",
-        "toys-033",
         "toys-034",
         "toys-035",
         "toys-036",
@@ -2870,10 +2870,7 @@
         "toys-038",
         "toys-039",
         "toys-040",
-        "toys-041",
-        "toys-042",
-        "toys-043",
-        "toys-044"
+        "toys-041"
       ]
     },
     {
@@ -2994,161 +2991,28 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
-        "toys-045",
-        "toys-046",
-        "toys-047",
-        "toys-048",
-        "toys-049",
-        "toys-050",
-        "toys-051",
-        "toys-052",
-        "toys-061",
-        "toys-071",
-        "toys-073",
-        "toys-075"
-      ]
-    },
-    {
-      "id": "toys-c",
-      "category": "toys",
-      "letter": "c",
-      "images": [
-        {
-          "src": "assets/zones/toys-c-1600.webp",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "src": "assets/zones/toys-c-1024.webp",
-          "width": 1024,
-          "height": 683
-        },
-        {
-          "src": "assets/zones/toys-c-640.webp",
-          "width": 640,
-          "height": 427
-        }
-      ],
-      "cover": {
-        "src": "assets/zones/toys-c-cover-640.webp",
-        "width": 640,
-        "height": 427
-      },
-      "natural_size": [
-        1536,
-        1024
-      ],
-      "aspect": 1.5,
-      "has_layout": true,
-      "items": [
-        "toys-055",
-        "toys-057",
-        "toys-058",
+        "toys-042",
+        "toys-043",
+        "toys-044",
         "toys-059",
-        "toys-060",
         "toys-062",
         "toys-063",
         "toys-064",
-        "toys-069",
-        "toys-070",
-        "toys-076",
-        "toys-077"
-      ]
-    },
-    {
-      "id": "toys-d",
-      "category": "toys",
-      "letter": "d",
-      "images": [
-        {
-          "src": "assets/zones/toys-d-1600.webp",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "src": "assets/zones/toys-d-1024.webp",
-          "width": 1024,
-          "height": 683
-        },
-        {
-          "src": "assets/zones/toys-d-640.webp",
-          "width": 640,
-          "height": 427
-        }
-      ],
-      "cover": {
-        "src": "assets/zones/toys-d-cover-640.webp",
-        "width": 640,
-        "height": 427
-      },
-      "natural_size": [
-        1536,
-        1024
-      ],
-      "aspect": 1.5,
-      "has_layout": true,
-      "items": [
-        "toys-053",
-        "toys-054",
-        "toys-056",
-        "toys-065",
+        "toys-055",
         "toys-066",
         "toys-067",
-        "toys-068",
-        "toys-072",
-        "toys-074",
-        "toys-078",
-        "toys-079",
-        "toys-080",
-        "toys-081"
-      ]
-    },
-    {
-      "id": "toys-e",
-      "category": "toys",
-      "letter": "e",
-      "images": [
-        {
-          "src": "assets/zones/toys-e-1600.webp",
-          "width": 1536,
-          "height": 1024
-        },
-        {
-          "src": "assets/zones/toys-e-1024.webp",
-          "width": 1024,
-          "height": 683
-        },
-        {
-          "src": "assets/zones/toys-e-640.webp",
-          "width": 640,
-          "height": 427
-        }
-      ],
-      "cover": {
-        "src": "assets/zones/toys-e-cover-640.webp",
-        "width": 640,
-        "height": 427
-      },
-      "natural_size": [
-        1536,
-        1024
-      ],
-      "aspect": 1.5,
-      "has_layout": true,
-      "items": [
+        "toys-070",
+        "toys-077",
         "toys-082",
         "toys-083",
-        "toys-084",
-        "toys-085",
-        "toys-086",
-        "toys-087",
-        "toys-088",
-        "toys-089",
+        "toys-110",
+        "toys-018",
+        "toys-019",
         "toys-090",
         "toys-091",
-        "toys-092",
-        "toys-093",
-        "toys-094"
+        "toys-108",
+        "toys-109",
+        "toys-112"
       ]
     },
     {
@@ -3184,6 +3048,7 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
+        "poster-024",
         "poster-014",
         "poster-015",
         "poster-016",
@@ -3191,32 +3056,33 @@
         "poster-020",
         "poster-021",
         "poster-022",
-        "poster-023"
+        "poster-023",
+        "poster-025"
       ]
     },
     {
-      "id": "toys-f",
-      "category": "toys",
-      "letter": "f",
+      "id": "objects-a",
+      "category": "objects",
+      "letter": "a",
       "images": [
         {
-          "src": "assets/zones/toys-f-1600.webp",
+          "src": "assets/zones/objects-a-1600.webp",
           "width": 1536,
           "height": 1024
         },
         {
-          "src": "assets/zones/toys-f-1024.webp",
+          "src": "assets/zones/objects-a-1024.webp",
           "width": 1024,
           "height": 683
         },
         {
-          "src": "assets/zones/toys-f-640.webp",
+          "src": "assets/zones/objects-a-640.webp",
           "width": 640,
           "height": 427
         }
       ],
       "cover": {
-        "src": "assets/zones/toys-f-cover-640.webp",
+        "src": "assets/zones/objects-a-cover-640.webp",
         "width": 640,
         "height": 427
       },
@@ -3227,41 +3093,46 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
+        "toys-045",
+        "toys-047",
+        "toys-050",
         "toys-095",
-        "toys-096",
-        "toys-097",
         "toys-098",
+        "toys-046",
+        "toys-051",
+        "toys-071",
+        "toys-096",
         "toys-099",
-        "toys-100",
+        "toys-049",
+        "toys-052",
         "toys-101",
         "toys-102",
-        "toys-103",
-        "toys-104"
+        "toys-103"
       ]
     },
     {
-      "id": "toys-g",
-      "category": "toys",
-      "letter": "g",
+      "id": "objects-b",
+      "category": "objects",
+      "letter": "b",
       "images": [
         {
-          "src": "assets/zones/toys-g-1600.webp",
+          "src": "assets/zones/objects-b-1600.webp",
           "width": 1536,
           "height": 1024
         },
         {
-          "src": "assets/zones/toys-g-1024.webp",
+          "src": "assets/zones/objects-b-1024.webp",
           "width": 1024,
           "height": 683
         },
         {
-          "src": "assets/zones/toys-g-640.webp",
+          "src": "assets/zones/objects-b-640.webp",
           "width": 640,
           "height": 427
         }
       ],
       "cover": {
-        "src": "assets/zones/toys-g-cover-640.webp",
+        "src": "assets/zones/objects-b-cover-640.webp",
         "width": 640,
         "height": 427
       },
@@ -3272,39 +3143,44 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
-        "toys-105",
-        "toys-106",
-        "toys-107",
-        "toys-108",
-        "toys-109",
-        "toys-110",
-        "toys-111",
-        "toys-112"
+        "toys-048",
+        "toys-086",
+        "toys-097",
+        "toys-100",
+        "toys-060",
+        "toys-061",
+        "toys-073",
+        "toys-075",
+        "toys-076",
+        "toys-074",
+        "toys-087",
+        "toys-088",
+        "toys-021"
       ]
     },
     {
-      "id": "posters-c",
-      "category": "posters",
+      "id": "objects-c",
+      "category": "objects",
       "letter": "c",
       "images": [
         {
-          "src": "assets/zones/posters-c-1600.webp",
+          "src": "assets/zones/objects-c-1600.webp",
           "width": 1536,
           "height": 1024
         },
         {
-          "src": "assets/zones/posters-c-1024.webp",
+          "src": "assets/zones/objects-c-1024.webp",
           "width": 1024,
           "height": 683
         },
         {
-          "src": "assets/zones/posters-c-640.webp",
+          "src": "assets/zones/objects-c-640.webp",
           "width": 640,
           "height": 427
         }
       ],
       "cover": {
-        "src": "assets/zones/posters-c-cover-640.webp",
+        "src": "assets/zones/objects-c-cover-640.webp",
         "width": 640,
         "height": 427
       },
@@ -3315,8 +3191,113 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
-        "poster-024",
-        "poster-025",
+        "toys-053",
+        "toys-056",
+        "toys-092",
+        "toys-093",
+        "toys-094",
+        "toys-105",
+        "toys-072",
+        "toys-084",
+        "toys-085",
+        "toys-104",
+        "toys-107",
+        "toys-054",
+        "toys-078",
+        "toys-079",
+        "toys-080",
+        "toys-106"
+      ]
+    },
+    {
+      "id": "objects-d",
+      "category": "objects",
+      "letter": "d",
+      "images": [
+        {
+          "src": "assets/zones/objects-d-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/objects-d-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/objects-d-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/objects-d-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "toys-005",
+        "toys-006",
+        "toys-007",
+        "toys-008",
+        "toys-009",
+        "toys-010",
+        "toys-089",
+        "toys-011",
+        "toys-020",
+        "toys-029",
+        "toys-030",
+        "toys-032",
+        "toys-033",
+        "toys-069",
+        "toys-022",
+        "toys-057",
+        "toys-058",
+        "toys-065",
+        "toys-068",
+        "toys-081",
+        "toys-111"
+      ]
+    },
+    {
+      "id": "rugs-a",
+      "category": "rugs",
+      "letter": "a",
+      "images": [
+        {
+          "src": "assets/zones/rugs-a-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/rugs-a-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/rugs-a-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/rugs-a-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
         "poster-026"
       ]
     }
@@ -431157,15 +431138,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-001.webp",
-        "left": 12.369791666666668,
-        "top": 53.125,
-        "width": 2.669270833333333,
-        "height": 9.5703125,
+        "left": 15.19995,
+        "top": 42.87109,
+        "width": 2.66927,
+        "height": 9.57031,
         "rect": {
-          "left": 12.369791666666668,
-          "top": 53.125,
-          "width": 2.669270833333333,
-          "height": 9.5703125
+          "left": 15.19995,
+          "top": 42.87109,
+          "width": 2.66927,
+          "height": 9.57031
         },
         "pivot": {
           "x": 50,
@@ -431178,40 +431159,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 12.369791666666668,
-        "top": 53.125,
-        "width": 2.669270833333333,
-        "height": 9.5703125,
-        "clip": [
-          [
-            4.878,
-            0
-          ],
-          [
-            65.8537,
-            2.0408
-          ],
-          [
-            85.3659,
-            10.2041
-          ],
-          [
-            97.561,
-            65.3061
-          ],
-          [
-            92.6829,
-            93.8776
-          ],
-          [
-            80.4878,
-            98.9796
-          ],
-          [
-            2.439,
-            96.9388
-          ]
-        ]
+        "left": 15.19995,
+        "top": 42.87109,
+        "width": 2.66927,
+        "height": 9.57031
       },
       "detail_images": [
         {
@@ -431251,15 +431202,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-002.webp",
-        "left": 18.033854166666664,
-        "top": 53.125,
-        "width": 2.604166666666667,
-        "height": 9.5703125,
+        "left": 23.75928,
+        "top": 42.87109,
+        "width": 2.60417,
+        "height": 9.57031,
         "rect": {
-          "left": 18.033854166666664,
-          "top": 53.125,
-          "width": 2.604166666666667,
-          "height": 9.5703125
+          "left": 23.75928,
+          "top": 42.87109,
+          "width": 2.60417,
+          "height": 9.57031
         },
         "pivot": {
           "x": 50,
@@ -431272,40 +431223,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 18.033854166666664,
-        "top": 53.125,
-        "width": 2.604166666666667,
-        "height": 9.5703125,
-        "clip": [
-          [
-            52.5,
-            0
-          ],
-          [
-            80.0,
-            9.1837
-          ],
-          [
-            97.5,
-            41.8367
-          ],
-          [
-            87.5,
-            94.898
-          ],
-          [
-            80.0,
-            98.9796
-          ],
-          [
-            10.0,
-            98.9796
-          ],
-          [
-            0,
-            1.0204
-          ]
-        ]
+        "left": 23.75928,
+        "top": 42.87109,
+        "width": 2.60417,
+        "height": 9.57031
       },
       "detail_images": [
         {
@@ -431345,15 +431266,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-003.webp",
-        "left": 23.6328125,
-        "top": 53.125,
-        "width": 2.734375,
-        "height": 9.5703125,
+        "left": 32.2535,
+        "top": 42.87109,
+        "width": 2.73438,
+        "height": 9.57031,
         "rect": {
-          "left": 23.6328125,
-          "top": 53.125,
-          "width": 2.734375,
-          "height": 9.5703125
+          "left": 32.2535,
+          "top": 42.87109,
+          "width": 2.73438,
+          "height": 9.57031
         },
         "pivot": {
           "x": 50,
@@ -431366,36 +431287,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 23.6328125,
-        "top": 53.125,
-        "width": 2.734375,
-        "height": 9.5703125,
-        "clip": [
-          [
-            64.2857,
-            1.0204
-          ],
-          [
-            97.619,
-            45.9184
-          ],
-          [
-            80.9524,
-            97.9592
-          ],
-          [
-            16.6667,
-            98.9796
-          ],
-          [
-            0,
-            62.2449
-          ],
-          [
-            0,
-            1.0204
-          ]
-        ]
+        "left": 32.2535,
+        "top": 42.87109,
+        "width": 2.73438,
+        "height": 9.57031
       },
       "detail_images": [
         {
@@ -431435,15 +431330,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-004.webp",
-        "left": 29.361979166666668,
-        "top": 53.125,
-        "width": 3.059895833333333,
-        "height": 9.5703125,
+        "left": 40.87793,
+        "top": 42.87109,
+        "width": 3.0599,
+        "height": 9.57031,
         "rect": {
-          "left": 29.361979166666668,
-          "top": 53.125,
-          "width": 3.059895833333333,
-          "height": 9.5703125
+          "left": 40.87793,
+          "top": 42.87109,
+          "width": 3.0599,
+          "height": 9.57031
         },
         "pivot": {
           "x": 50,
@@ -431456,40 +431351,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 29.361979166666668,
-        "top": 53.125,
-        "width": 3.059895833333333,
-        "height": 9.5703125,
-        "clip": [
-          [
-            2.1277,
-            0
-          ],
-          [
-            55.3191,
-            0
-          ],
-          [
-            70.2128,
-            8.1633
-          ],
-          [
-            97.8723,
-            46.9388
-          ],
-          [
-            80.8511,
-            98.9796
-          ],
-          [
-            23.4043,
-            97.9592
-          ],
-          [
-            10.6383,
-            91.8367
-          ]
-        ]
+        "left": 40.87793,
+        "top": 42.87109,
+        "width": 3.0599,
+        "height": 9.57031
       },
       "detail_images": [
         {
@@ -431506,8 +431371,8 @@
     },
     {
       "id": "toys-005",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "005",
       "name": "Supreme x SIGG 0.6 L bottle (red)",
       "display_name": "Supreme x SIGG 0.6 L bottle (red)",
@@ -431529,15 +431394,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-005.webp",
-        "left": 26.888020833333332,
-        "top": 36.5234375,
-        "width": 1.8229166666666667,
-        "height": 8.59375,
+        "left": 15.76041,
+        "top": 12.69531,
+        "width": 3.10724,
+        "height": 14.64844,
         "rect": {
-          "left": 26.888020833333332,
-          "top": 36.5234375,
-          "width": 1.8229166666666667,
-          "height": 8.59375
+          "left": 15.76041,
+          "top": 12.69531,
+          "width": 3.10724,
+          "height": 14.64844
         },
         "pivot": {
           "x": 50,
@@ -431550,40 +431415,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 26.888020833333332,
-        "top": 36.5234375,
-        "width": 1.8229166666666667,
-        "height": 8.59375,
-        "clip": [
-          [
-            67.8571,
-            0
-          ],
-          [
-            96.4286,
-            23.8636
-          ],
-          [
-            96.4286,
-            96.5909
-          ],
-          [
-            14.2857,
-            98.8636
-          ],
-          [
-            0,
-            96.5909
-          ],
-          [
-            0,
-            22.7273
-          ],
-          [
-            25.0,
-            1.1364
-          ]
-        ]
+        "left": 15.76041,
+        "top": 12.69531,
+        "width": 3.10724,
+        "height": 14.64844
       },
       "detail_images": [
         {
@@ -431600,8 +431435,8 @@
     },
     {
       "id": "toys-006",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "006",
       "name": "Supreme x Thermos 16 oz food jar (white)",
       "display_name": "Supreme x Thermos 16 oz food jar (white)",
@@ -431623,15 +431458,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-006.webp",
-        "left": 37.17447916666667,
-        "top": 40.33203125,
-        "width": 1.8229166666666667,
-        "height": 4.78515625,
+        "left": 25.31816,
+        "top": 16.99219,
+        "width": 3.94345,
+        "height": 10.35156,
         "rect": {
-          "left": 37.17447916666667,
-          "top": 40.33203125,
-          "width": 1.8229166666666667,
-          "height": 4.78515625
+          "left": 25.31816,
+          "top": 16.99219,
+          "width": 3.94345,
+          "height": 10.35156
         },
         "pivot": {
           "x": 50,
@@ -431644,40 +431479,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 37.17447916666667,
-        "top": 40.33203125,
-        "width": 1.8229166666666667,
-        "height": 4.78515625,
-        "clip": [
-          [
-            78.5714,
-            0
-          ],
-          [
-            96.4286,
-            28.5714
-          ],
-          [
-            96.4286,
-            93.8776
-          ],
-          [
-            85.7143,
-            97.9592
-          ],
-          [
-            3.5714,
-            97.9592
-          ],
-          [
-            3.5714,
-            6.1224
-          ],
-          [
-            14.2857,
-            0
-          ]
-        ]
+        "left": 25.31816,
+        "top": 16.99219,
+        "width": 3.94345,
+        "height": 10.35156
       },
       "detail_images": [
         {
@@ -431694,8 +431499,8 @@
     },
     {
       "id": "toys-007",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "007",
       "name": "Thermos 16 oz food jar (white)",
       "display_name": "Thermos 16 oz food jar (white)",
@@ -431717,15 +431522,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-007.webp",
-        "left": 41.9921875,
-        "top": 40.33203125,
-        "width": 1.8229166666666667,
-        "height": 4.78515625,
+        "left": 35.71212,
+        "top": 16.99219,
+        "width": 3.94345,
+        "height": 10.35156,
         "rect": {
-          "left": 41.9921875,
-          "top": 40.33203125,
-          "width": 1.8229166666666667,
-          "height": 4.78515625
+          "left": 35.71212,
+          "top": 16.99219,
+          "width": 3.94345,
+          "height": 10.35156
         },
         "pivot": {
           "x": 50,
@@ -431738,40 +431543,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 41.9921875,
-        "top": 40.33203125,
-        "width": 1.8229166666666667,
-        "height": 4.78515625,
-        "clip": [
-          [
-            82.1429,
-            0
-          ],
-          [
-            96.4286,
-            24.4898
-          ],
-          [
-            96.4286,
-            93.8776
-          ],
-          [
-            89.2857,
-            97.9592
-          ],
-          [
-            0,
-            95.9184
-          ],
-          [
-            7.1429,
-            4.0816
-          ],
-          [
-            14.2857,
-            0
-          ]
-        ]
+        "left": 35.71212,
+        "top": 16.99219,
+        "width": 3.94345,
+        "height": 10.35156
       },
       "detail_images": [
         {
@@ -431788,8 +431563,8 @@
     },
     {
       "id": "toys-008",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "008",
       "name": "Cactus Jack x McDonald’s Cactus Pack thermos",
       "display_name": "Cactus Jack x McDonald’s Cactus Pack thermos",
@@ -431811,15 +431586,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-008.webp",
-        "left": 31.705729166666668,
-        "top": 38.28125,
-        "width": 2.473958333333333,
-        "height": 6.8359375,
+        "left": 46.10609,
+        "top": 13.67188,
+        "width": 4.94792,
+        "height": 13.67188,
         "rect": {
-          "left": 31.705729166666668,
-          "top": 38.28125,
-          "width": 2.473958333333333,
-          "height": 6.8359375
+          "left": 46.10609,
+          "top": 13.67188,
+          "width": 4.94792,
+          "height": 13.67188
         },
         "pivot": {
           "x": 50,
@@ -431832,44 +431607,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 31.705729166666668,
-        "top": 38.28125,
-        "width": 2.473958333333333,
-        "height": 6.8359375,
-        "clip": [
-          [
-            68.4211,
-            0
-          ],
-          [
-            97.3684,
-            15.7143
-          ],
-          [
-            86.8421,
-            91.4286
-          ],
-          [
-            71.0526,
-            98.5714
-          ],
-          [
-            7.8947,
-            98.5714
-          ],
-          [
-            0,
-            95.7143
-          ],
-          [
-            0,
-            5.7143
-          ],
-          [
-            13.1579,
-            0
-          ]
-        ]
+        "left": 46.10609,
+        "top": 13.67188,
+        "width": 4.94792,
+        "height": 13.67188
       },
       "detail_images": [
         {
@@ -431886,8 +431627,8 @@
     },
     {
       "id": "toys-009",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "009",
       "name": "Sir Jack’s x BAYC sterling 6 oz hip flask",
       "display_name": "Sir Jack’s x BAYC sterling 6 oz hip flask",
@@ -431909,15 +431650,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-009.webp",
-        "left": 46.80989583333333,
-        "top": 40.8203125,
-        "width": 1.8880208333333333,
-        "height": 4.296875,
+        "left": 57.50452,
+        "top": 19.04297,
+        "width": 3.64731,
+        "height": 8.30078,
         "rect": {
-          "left": 46.80989583333333,
-          "top": 40.8203125,
-          "width": 1.8880208333333333,
-          "height": 4.296875
+          "left": 57.50452,
+          "top": 19.04297,
+          "width": 3.64731,
+          "height": 8.30078
         },
         "pivot": {
           "x": 50,
@@ -431930,36 +431671,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 46.80989583333333,
-        "top": 40.8203125,
-        "width": 1.8880208333333333,
-        "height": 4.296875,
-        "clip": [
-          [
-            65.5172,
-            0
-          ],
-          [
-            96.5517,
-            18.1818
-          ],
-          [
-            96.5517,
-            97.7273
-          ],
-          [
-            0,
-            97.7273
-          ],
-          [
-            0,
-            15.9091
-          ],
-          [
-            27.5862,
-            0
-          ]
-        ]
+        "left": 57.50452,
+        "top": 19.04297,
+        "width": 3.64731,
+        "height": 8.30078
       },
       "detail_images": [
         {
@@ -431976,8 +431691,8 @@
     },
     {
       "id": "toys-010",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "010",
       "name": "BAYC lighter / hand warmer (in sleeve)",
       "display_name": "BAYC lighter / hand warmer (in sleeve)",
@@ -431999,15 +431714,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-010.webp",
-        "left": 51.692708333333336,
-        "top": 42.578125,
-        "width": 2.473958333333333,
-        "height": 2.5390625,
+        "left": 67.60234,
+        "top": 21.875,
+        "width": 5.32853,
+        "height": 5.46875,
         "rect": {
-          "left": 51.692708333333336,
-          "top": 42.578125,
-          "width": 2.473958333333333,
-          "height": 2.5390625
+          "left": 67.60234,
+          "top": 21.875,
+          "width": 5.32853,
+          "height": 5.46875
         },
         "pivot": {
           "x": 50,
@@ -432020,44 +431735,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 51.692708333333336,
-        "top": 42.578125,
-        "width": 2.473958333333333,
-        "height": 2.5390625,
-        "clip": [
-          [
-            97.3684,
-            23.0769
-          ],
-          [
-            97.3684,
-            50.0
-          ],
-          [
-            89.4737,
-            65.3846
-          ],
-          [
-            36.8421,
-            96.1538
-          ],
-          [
-            13.1579,
-            96.1538
-          ],
-          [
-            0,
-            19.2308
-          ],
-          [
-            57.8947,
-            0
-          ],
-          [
-            81.5789,
-            0
-          ]
-        ]
+        "left": 67.60234,
+        "top": 21.875,
+        "width": 5.32853,
+        "height": 5.46875
       },
       "detail_images": [
         {
@@ -432074,8 +431755,8 @@
     },
     {
       "id": "toys-011",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "011",
       "name": "Cactus Jack x McDonald’s chicken nugget pillow",
       "display_name": "Cactus Jack x McDonald’s chicken nugget pillow",
@@ -432097,15 +431778,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-011.webp",
-        "left": 39.84375,
-        "top": 74.4140625,
-        "width": 9.114583333333332,
-        "height": 5.859375,
+        "left": 12.21877,
+        "top": 46.58203,
+        "width": 9.11458,
+        "height": 5.85938,
         "rect": {
-          "left": 39.84375,
-          "top": 74.4140625,
-          "width": 9.114583333333332,
-          "height": 5.859375
+          "left": 12.21877,
+          "top": 46.58203,
+          "width": 9.11458,
+          "height": 5.85938
         },
         "pivot": {
           "x": 50,
@@ -432118,48 +431799,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 39.84375,
-        "top": 74.4140625,
-        "width": 9.114583333333332,
-        "height": 5.859375,
-        "clip": [
-          [
-            99.2857,
-            33.3333
-          ],
-          [
-            95.7143,
-            65.0
-          ],
-          [
-            75.7143,
-            85.0
-          ],
-          [
-            10.0,
-            98.3333
-          ],
-          [
-            0,
-            83.3333
-          ],
-          [
-            1.4286,
-            43.3333
-          ],
-          [
-            22.8571,
-            1.6667
-          ],
-          [
-            76.4286,
-            1.6667
-          ],
-          [
-            88.5714,
-            10.0
-          ]
-        ]
+        "left": 12.21877,
+        "top": 46.58203,
+        "width": 9.11458,
+        "height": 5.85938
       },
       "detail_images": [
         {
@@ -432199,15 +431842,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-012.webp",
-        "left": 12.6953125,
-        "top": 5.078125,
-        "width": 5.208333333333334,
-        "height": 27.734375,
+        "left": 15.57968,
+        "top": 4.39453,
+        "width": 4.30971,
+        "height": 22.94922,
         "rect": {
-          "left": 12.6953125,
-          "top": 5.078125,
-          "width": 5.208333333333334,
-          "height": 27.734375
+          "left": 15.57968,
+          "top": 4.39453,
+          "width": 4.30971,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -432220,48 +431863,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 12.6953125,
-        "top": 5.078125,
-        "width": 5.208333333333334,
-        "height": 27.734375,
-        "clip": [
-          [
-            60.0,
-            0
-          ],
-          [
-            83.75,
-            3.8732
-          ],
-          [
-            97.5,
-            14.0845
-          ],
-          [
-            98.75,
-            87.3239
-          ],
-          [
-            77.5,
-            98.5915
-          ],
-          [
-            28.75,
-            99.6479
-          ],
-          [
-            0,
-            88.7324
-          ],
-          [
-            0,
-            10.2113
-          ],
-          [
-            23.75,
-            0
-          ]
-        ]
+        "left": 15.57968,
+        "top": 4.39453,
+        "width": 4.30971,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -432301,15 +431906,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-013.webp",
-        "left": 24.21875,
-        "top": 5.078125,
-        "width": 5.338541666666666,
-        "height": 27.734375,
+        "left": 26.15917,
+        "top": 4.39453,
+        "width": 4.41746,
+        "height": 22.94922,
         "rect": {
-          "left": 24.21875,
-          "top": 5.078125,
-          "width": 5.338541666666666,
-          "height": 27.734375
+          "left": 26.15917,
+          "top": 4.39453,
+          "width": 4.41746,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -432322,44 +431927,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 24.21875,
-        "top": 5.078125,
-        "width": 5.338541666666666,
-        "height": 27.734375,
-        "clip": [
-          [
-            64.6341,
-            0
-          ],
-          [
-            98.7805,
-            11.2676
-          ],
-          [
-            98.7805,
-            83.8028
-          ],
-          [
-            81.7073,
-            96.831
-          ],
-          [
-            31.7073,
-            99.6479
-          ],
-          [
-            1.2195,
-            88.0282
-          ],
-          [
-            1.2195,
-            14.7887
-          ],
-          [
-            19.5122,
-            1.7606
-          ]
-        ]
+        "left": 26.15917,
+        "top": 4.39453,
+        "width": 4.41746,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -432399,15 +431970,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-014.webp",
-        "left": 69.921875,
-        "top": 5.078125,
-        "width": 6.575520833333333,
-        "height": 26.953125,
+        "left": 36.84641,
+        "top": 4.39453,
+        "width": 5.59872,
+        "height": 22.94922,
         "rect": {
-          "left": 69.921875,
-          "top": 5.078125,
-          "width": 6.575520833333333,
-          "height": 26.953125
+          "left": 36.84641,
+          "top": 4.39453,
+          "width": 5.59872,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -432420,40 +431991,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 69.921875,
-        "top": 5.078125,
-        "width": 6.575520833333333,
-        "height": 26.953125,
-        "clip": [
-          [
-            62.3762,
-            0
-          ],
-          [
-            97.0297,
-            7.6087
-          ],
-          [
-            96.0396,
-            90.942
-          ],
-          [
-            72.2772,
-            98.913
-          ],
-          [
-            31.6832,
-            99.6377
-          ],
-          [
-            0,
-            82.6087
-          ],
-          [
-            2.9703,
-            6.5217
-          ]
-        ]
+        "left": 36.84641,
+        "top": 4.39453,
+        "width": 5.59872,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -432493,15 +432034,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-015.webp",
-        "left": 81.51041666666666,
-        "top": 5.078125,
-        "width": 6.575520833333333,
-        "height": 27.34375,
+        "left": 48.71491,
+        "top": 4.39453,
+        "width": 5.51874,
+        "height": 22.94922,
         "rect": {
-          "left": 81.51041666666666,
-          "top": 5.078125,
-          "width": 6.575520833333333,
-          "height": 27.34375
+          "left": 48.71491,
+          "top": 4.39453,
+          "width": 5.51874,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -432514,40 +432055,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 81.51041666666666,
-        "top": 5.078125,
-        "width": 6.575520833333333,
-        "height": 27.34375,
-        "clip": [
-          [
-            31.6832,
-            0
-          ],
-          [
-            98.0198,
-            13.5714
-          ],
-          [
-            99.0099,
-            77.8571
-          ],
-          [
-            56.4356,
-            99.6429
-          ],
-          [
-            10.8911,
-            88.5714
-          ],
-          [
-            0,
-            78.9286
-          ],
-          [
-            0.9901,
-            12.5
-          ]
-        ]
+        "left": 48.71491,
+        "top": 4.39453,
+        "width": 5.51874,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -432587,15 +432098,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-016.webp",
-        "left": 35.9375,
-        "top": 5.078125,
-        "width": 5.143229166666666,
-        "height": 27.63671875,
+        "left": 60.50344,
+        "top": 4.39453,
+        "width": 4.27088,
+        "height": 22.94922,
         "rect": {
-          "left": 35.9375,
-          "top": 5.078125,
-          "width": 5.143229166666666,
-          "height": 27.63671875
+          "left": 60.50344,
+          "top": 4.39453,
+          "width": 4.27088,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -432608,44 +432119,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.9375,
-        "top": 5.078125,
-        "width": 5.143229166666666,
-        "height": 27.63671875,
-        "clip": [
-          [
-            64.557,
-            0
-          ],
-          [
-            98.7342,
-            12.3675
-          ],
-          [
-            98.7342,
-            88.3392
-          ],
-          [
-            77.2152,
-            98.2332
-          ],
-          [
-            30.3797,
-            99.6466
-          ],
-          [
-            0,
-            89.3993
-          ],
-          [
-            0,
-            11.3074
-          ],
-          [
-            20.2532,
-            1.4134
-          ]
-        ]
+        "left": 60.50344,
+        "top": 4.39453,
+        "width": 4.27088,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -432685,15 +432162,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-017.webp",
-        "left": 47.72135416666667,
-        "top": 5.078125,
-        "width": 4.6875,
-        "height": 27.734375,
+        "left": 71.0441,
+        "top": 4.39453,
+        "width": 3.87874,
+        "height": 22.94922,
         "rect": {
-          "left": 47.72135416666667,
-          "top": 5.078125,
-          "width": 4.6875,
-          "height": 27.734375
+          "left": 71.0441,
+          "top": 4.39453,
+          "width": 3.87874,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -432706,44 +432183,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 47.72135416666667,
-        "top": 5.078125,
-        "width": 4.6875,
-        "height": 27.734375,
-        "clip": [
-          [
-            65.2778,
-            0
-          ],
-          [
-            98.6111,
-            10.2113
-          ],
-          [
-            98.6111,
-            88.3803
-          ],
-          [
-            76.3889,
-            98.2394
-          ],
-          [
-            34.7222,
-            99.6479
-          ],
-          [
-            0,
-            87.3239
-          ],
-          [
-            0,
-            10.5634
-          ],
-          [
-            19.4444,
-            1.7606
-          ]
-        ]
+        "left": 71.0441,
+        "top": 4.39453,
+        "width": 3.87874,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -432761,7 +432204,7 @@
     {
       "id": "toys-018",
       "category": "toys",
-      "zone": "toys-a",
+      "zone": "toys-b",
       "number": "018",
       "name": "Round21 x BAYC basketball (boxed, BA YC)",
       "display_name": "Round21 x BAYC basketball (boxed, BA YC)",
@@ -432783,15 +432226,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-018.webp",
-        "left": 21.549479166666664,
-        "top": 72.16796875,
-        "width": 6.380208333333333,
-        "height": 8.10546875,
+        "left": 11.10026,
+        "top": 71.91386,
+        "width": 4.58161,
+        "height": 5.82052,
         "rect": {
-          "left": 21.549479166666664,
-          "top": 72.16796875,
-          "width": 6.380208333333333,
-          "height": 8.10546875
+          "left": 11.10026,
+          "top": 71.91386,
+          "width": 4.58161,
+          "height": 5.82052
         },
         "pivot": {
           "x": 50,
@@ -432804,32 +432247,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 21.549479166666664,
-        "top": 72.16796875,
-        "width": 6.380208333333333,
-        "height": 8.10546875,
-        "clip": [
-          [
-            3.0612,
-            0
-          ],
-          [
-            85.7143,
-            3.6145
-          ],
-          [
-            98.9796,
-            13.253
-          ],
-          [
-            83.6735,
-            98.7952
-          ],
-          [
-            0,
-            98.7952
-          ]
-        ]
+        "left": 11.10026,
+        "top": 71.91386,
+        "width": 4.58161,
+        "height": 5.82052
       },
       "detail_images": [
         {
@@ -432847,7 +432268,7 @@
     {
       "id": "toys-019",
       "category": "toys",
-      "zone": "toys-a",
+      "zone": "toys-b",
       "number": "019",
       "name": "Round21 x BAYC basketball (boxed, skull)",
       "display_name": "Round21 x BAYC basketball (boxed, skull)",
@@ -432869,15 +432290,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-019.webp",
-        "left": 30.924479166666668,
-        "top": 73.828125,
-        "width": 5.924479166666666,
-        "height": 6.4453125,
+        "left": 17.47224,
+        "top": 73.10601,
+        "width": 4.25436,
+        "height": 4.62837,
         "rect": {
-          "left": 30.924479166666668,
-          "top": 73.828125,
-          "width": 5.924479166666666,
-          "height": 6.4453125
+          "left": 17.47224,
+          "top": 73.10601,
+          "width": 4.25436,
+          "height": 4.62837
         },
         "pivot": {
           "x": 50,
@@ -432890,28 +432311,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 30.924479166666668,
-        "top": 73.828125,
-        "width": 5.924479166666666,
-        "height": 6.4453125,
-        "clip": [
-          [
-            0,
-            0
-          ],
-          [
-            98.9011,
-            4.5455
-          ],
-          [
-            95.6044,
-            98.4848
-          ],
-          [
-            0,
-            98.4848
-          ]
-        ]
+        "left": 17.47224,
+        "top": 73.10601,
+        "width": 4.25436,
+        "height": 4.62837
       },
       "detail_images": [
         {
@@ -432928,8 +432331,8 @@
     },
     {
       "id": "toys-020",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "020",
       "name": "Marshall Kilburn Bluetooth speaker (cream)",
       "display_name": "Marshall Kilburn Bluetooth speaker (cream)",
@@ -432951,15 +432354,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-020.webp",
-        "left": 12.369791666666668,
-        "top": 39.74609375,
+        "left": 24.24222,
+        "top": 47.07031,
         "width": 5.46875,
-        "height": 5.37109375,
+        "height": 5.37109,
         "rect": {
-          "left": 12.369791666666668,
-          "top": 39.74609375,
+          "left": 24.24222,
+          "top": 47.07031,
           "width": 5.46875,
-          "height": 5.37109375
+          "height": 5.37109
         },
         "pivot": {
           "x": 50,
@@ -432972,36 +432375,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 12.369791666666668,
-        "top": 39.74609375,
+        "left": 24.24222,
+        "top": 47.07031,
         "width": 5.46875,
-        "height": 5.37109375,
-        "clip": [
-          [
-            98.8095,
-            14.5455
-          ],
-          [
-            91.6667,
-            98.1818
-          ],
-          [
-            7.1429,
-            96.3636
-          ],
-          [
-            0,
-            12.7273
-          ],
-          [
-            35.7143,
-            0
-          ],
-          [
-            85.7143,
-            0
-          ]
-        ]
+        "height": 5.37109
       },
       "detail_images": [
         {
@@ -433018,8 +432395,8 @@
     },
     {
       "id": "toys-021",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "021",
       "name": "Supreme x Bialetti Moka Express",
       "display_name": "Supreme x Bialetti Moka Express",
@@ -433041,15 +432418,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-021.webp",
-        "left": 20.833333333333336,
-        "top": 39.6484375,
-        "width": 3.059895833333333,
-        "height": 5.46875,
+        "left": 76.15453,
+        "top": 66.89453,
+        "width": 6.06515,
+        "height": 10.83984,
         "rect": {
-          "left": 20.833333333333336,
-          "top": 39.6484375,
-          "width": 3.059895833333333,
-          "height": 5.46875
+          "left": 76.15453,
+          "top": 66.89453,
+          "width": 6.06515,
+          "height": 10.83984
         },
         "pivot": {
           "x": 50,
@@ -433062,44 +432439,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 20.833333333333336,
-        "top": 39.6484375,
-        "width": 3.059895833333333,
-        "height": 5.46875,
-        "clip": [
-          [
-            91.4894,
-            12.5
-          ],
-          [
-            97.8723,
-            35.7143
-          ],
-          [
-            70.2128,
-            92.8571
-          ],
-          [
-            61.7021,
-            98.2143
-          ],
-          [
-            23.4043,
-            98.2143
-          ],
-          [
-            14.8936,
-            89.2857
-          ],
-          [
-            0,
-            16.0714
-          ],
-          [
-            34.0426,
-            0
-          ]
-        ]
+        "left": 76.15453,
+        "top": 66.89453,
+        "width": 6.06515,
+        "height": 10.83984
       },
       "detail_images": [
         {
@@ -433116,8 +432459,8 @@
     },
     {
       "id": "toys-022",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "022",
       "name": "Supreme Lucano 2-step ladder (red)",
       "display_name": "Supreme Lucano 2-step ladder (red)",
@@ -433139,15 +432482,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-022.webp",
-        "left": 78.45052083333334,
-        "top": 61.5234375,
-        "width": 11.067708333333332,
-        "height": 18.75,
+        "left": 11.10026,
+        "top": 69.97284,
+        "width": 9.94238,
+        "height": 16.84357,
         "rect": {
-          "left": 78.45052083333334,
-          "top": 61.5234375,
-          "width": 11.067708333333332,
-          "height": 18.75
+          "left": 11.10026,
+          "top": 69.97284,
+          "width": 9.94238,
+          "height": 16.84357
         },
         "pivot": {
           "x": 50,
@@ -433160,32 +432503,10 @@
         "zIndex": 8
       },
       "hotspot": {
-        "left": 78.45052083333334,
-        "top": 61.5234375,
-        "width": 11.067708333333332,
-        "height": 18.75,
-        "clip": [
-          [
-            92.3529,
-            6.7708
-          ],
-          [
-            99.4118,
-            97.3958
-          ],
-          [
-            0,
-            97.3958
-          ],
-          [
-            7.0588,
-            57.8125
-          ],
-          [
-            46.4706,
-            0.5208
-          ]
-        ]
+        "left": 11.10026,
+        "top": 69.97284,
+        "width": 9.94238,
+        "height": 16.84357
       },
       "detail_images": [
         {
@@ -433225,15 +432546,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-023.webp",
-        "left": 59.309895833333336,
-        "top": 5.078125,
-        "width": 4.6875,
-        "height": 27.734375,
+        "left": 81.19262,
+        "top": 4.39453,
+        "width": 3.87874,
+        "height": 22.94922,
         "rect": {
-          "left": 59.309895833333336,
-          "top": 5.078125,
-          "width": 4.6875,
-          "height": 27.734375
+          "left": 81.19262,
+          "top": 4.39453,
+          "width": 3.87874,
+          "height": 22.94922
         },
         "pivot": {
           "x": 50,
@@ -433246,44 +432567,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 59.309895833333336,
-        "top": 5.078125,
-        "width": 4.6875,
-        "height": 27.734375,
-        "clip": [
-          [
-            65.2778,
-            0
-          ],
-          [
-            98.6111,
-            10.5634
-          ],
-          [
-            98.6111,
-            89.0845
-          ],
-          [
-            75.0,
-            98.5915
-          ],
-          [
-            33.3333,
-            99.6479
-          ],
-          [
-            0,
-            88.7324
-          ],
-          [
-            0,
-            10.9155
-          ],
-          [
-            26.3889,
-            0.7042
-          ]
-        ]
+        "left": 81.19262,
+        "top": 4.39453,
+        "width": 3.87874,
+        "height": 22.94922
       },
       "detail_images": [
         {
@@ -433323,15 +432610,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-025.webp",
-        "left": 12.369791666666668,
-        "top": 66.6015625,
-        "width": 6.184895833333334,
-        "height": 13.671875,
+        "left": 49.82788,
+        "top": 38.76953,
+        "width": 6.1849,
+        "height": 13.67188,
         "rect": {
-          "left": 12.369791666666668,
-          "top": 66.6015625,
-          "width": 6.184895833333334,
-          "height": 13.671875
+          "left": 49.82788,
+          "top": 38.76953,
+          "width": 6.1849,
+          "height": 13.67188
         },
         "pivot": {
           "x": 50,
@@ -433344,40 +432631,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 12.369791666666668,
-        "top": 66.6015625,
-        "width": 6.184895833333334,
-        "height": 13.671875,
-        "clip": [
-          [
-            60.0,
-            0
-          ],
-          [
-            96.8421,
-            10.7143
-          ],
-          [
-            98.9474,
-            52.8571
-          ],
-          [
-            80.0,
-            94.2857
-          ],
-          [
-            33.6842,
-            99.2857
-          ],
-          [
-            13.6842,
-            89.2857
-          ],
-          [
-            0,
-            10.7143
-          ]
-        ]
+        "left": 49.82788,
+        "top": 38.76953,
+        "width": 6.1849,
+        "height": 13.67188
       },
       "detail_images": [
         {
@@ -433417,15 +432674,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-027.webp",
-        "left": 39.84375,
-        "top": 58.59375,
-        "width": 1.3020833333333335,
-        "height": 4.1015625,
+        "left": 61.90283,
+        "top": 48.33984,
+        "width": 1.30208,
+        "height": 4.10156,
         "rect": {
-          "left": 39.84375,
-          "top": 58.59375,
-          "width": 1.3020833333333335,
-          "height": 4.1015625
+          "left": 61.90283,
+          "top": 48.33984,
+          "width": 1.30208,
+          "height": 4.10156
         },
         "pivot": {
           "x": 50,
@@ -433438,36 +432695,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 39.84375,
-        "top": 58.59375,
-        "width": 1.3020833333333335,
-        "height": 4.1015625,
-        "clip": [
-          [
-            95.0,
-            0
-          ],
-          [
-            95.0,
-            76.1905
-          ],
-          [
-            80.0,
-            97.619
-          ],
-          [
-            15.0,
-            97.619
-          ],
-          [
-            0,
-            76.1905
-          ],
-          [
-            0,
-            0
-          ]
-        ]
+        "left": 61.90283,
+        "top": 48.33984,
+        "width": 1.30208,
+        "height": 4.10156
       },
       "detail_images": [
         {
@@ -433507,15 +432738,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-028.webp",
-        "left": 35.41666666666667,
-        "top": 58.984375,
-        "width": 1.4322916666666665,
-        "height": 3.7109375,
+        "left": 69.09496,
+        "top": 48.73047,
+        "width": 1.43229,
+        "height": 3.71094,
         "rect": {
-          "left": 35.41666666666667,
-          "top": 58.984375,
-          "width": 1.4322916666666665,
-          "height": 3.7109375
+          "left": 69.09496,
+          "top": 48.73047,
+          "width": 1.43229,
+          "height": 3.71094
         },
         "pivot": {
           "x": 50,
@@ -433528,36 +432759,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.41666666666667,
-        "top": 58.984375,
-        "width": 1.4322916666666665,
-        "height": 3.7109375,
-        "clip": [
-          [
-            90.9091,
-            2.6316
-          ],
-          [
-            95.4545,
-            50.0
-          ],
-          [
-            86.3636,
-            97.3684
-          ],
-          [
-            0,
-            97.3684
-          ],
-          [
-            0,
-            7.8947
-          ],
-          [
-            9.0909,
-            0
-          ]
-        ]
+        "left": 69.09496,
+        "top": 48.73047,
+        "width": 1.43229,
+        "height": 3.71094
       },
       "detail_images": [
         {
@@ -434976,8 +434181,8 @@
     },
     {
       "id": "toys-029",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "029",
       "name": "DSNY Home Waste Basket 2026 Champions Edition",
       "display_name": "DSNY Home Waste Basket 2026 Champions Edition",
@@ -435008,12 +434213,40 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-029.webp",
+        "motion": "rest",
+        "fallback": false,
+        "pivotX": 50,
+        "pivotY": 50,
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "zIndex": 7,
+        "left": 32.61984,
+        "top": 32.71484,
+        "width": 8.25438,
+        "height": 19.72656,
+        "rect": {
+          "left": 32.61984,
+          "top": 32.71484,
+          "width": 8.25438,
+          "height": 19.72656
+        }
+      },
+      "hotspot": {
+        "left": 32.61984,
+        "top": 32.71484,
+        "width": 8.25438,
+        "height": 19.72656
+      }
     },
     {
       "id": "toys-030",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "030",
       "name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
       "display_name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
@@ -435044,7 +434277,35 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-030.webp",
+        "motion": "rest",
+        "fallback": false,
+        "pivotX": 50,
+        "pivotY": 50,
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "zIndex": 7,
+        "left": 43.78309,
+        "top": 41.21094,
+        "width": 5.02659,
+        "height": 11.23047,
+        "rect": {
+          "left": 43.78309,
+          "top": 41.21094,
+          "width": 5.02659,
+          "height": 11.23047
+        }
+      },
+      "hotspot": {
+        "left": 43.78309,
+        "top": 41.21094,
+        "width": 5.02659,
+        "height": 11.23047
+      }
     },
     {
       "id": "toys-031",
@@ -435080,12 +434341,40 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-031.webp",
+        "motion": "rest",
+        "fallback": false,
+        "pivotX": 50,
+        "pivotY": 50,
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "zIndex": 7,
+        "left": 76.41731,
+        "top": 35.64453,
+        "width": 9.03378,
+        "height": 16.79688,
+        "rect": {
+          "left": 76.41731,
+          "top": 35.64453,
+          "width": 9.03378,
+          "height": 16.79688
+        }
+      },
+      "hotspot": {
+        "left": 76.41731,
+        "top": 35.64453,
+        "width": 9.03378,
+        "height": 16.79688
+      }
     },
     {
       "id": "toys-032",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "032",
       "name": "Faces of Ecstasy",
       "display_name": "Faces of Ecstasy",
@@ -435116,12 +434405,40 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-032.webp",
+        "motion": "rest",
+        "fallback": false,
+        "pivotX": 50,
+        "pivotY": 50,
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "zIndex": 7,
+        "left": 51.71855,
+        "top": 38.47656,
+        "width": 7.86242,
+        "height": 13.96484,
+        "rect": {
+          "left": 51.71855,
+          "top": 38.47656,
+          "width": 7.86242,
+          "height": 13.96484
+        }
+      },
+      "hotspot": {
+        "left": 51.71855,
+        "top": 38.47656,
+        "width": 7.86242,
+        "height": 13.96484
+      }
     },
     {
       "id": "toys-033",
-      "category": "toys",
-      "zone": "toys-a",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "033",
       "name": "McAtlas Revised Edition",
       "display_name": "McAtlas Revised Edition",
@@ -435152,7 +434469,35 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-033.webp",
+        "motion": "rest",
+        "fallback": false,
+        "pivotX": 50,
+        "pivotY": 50,
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "zIndex": 7,
+        "left": 62.48984,
+        "top": 37.5,
+        "width": 7.64732,
+        "height": 14.94141,
+        "rect": {
+          "left": 62.48984,
+          "top": 37.5,
+          "width": 7.64732,
+          "height": 14.94141
+        }
+      },
+      "hotspot": {
+        "left": 62.48984,
+        "top": 37.5,
+        "width": 7.64732,
+        "height": 14.94141
+      }
     },
     {
       "id": "toys-034",
@@ -435179,15 +434524,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-034.webp",
-        "left": 41.86197916666667,
-        "top": 58.49609375,
-        "width": 3.059895833333333,
-        "height": 4.00390625,
+        "left": 15.35807,
+        "top": 72.3291,
+        "width": 4.13086,
+        "height": 5.40527,
         "rect": {
-          "left": 41.86197916666667,
-          "top": 58.49609375,
-          "width": 3.059895833333333,
-          "height": 4.00390625
+          "left": 15.35807,
+          "top": 72.3291,
+          "width": 4.13086,
+          "height": 5.40527
         },
         "pivot": {
           "x": 50,
@@ -435200,10 +434545,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 41.86197916666667,
-        "top": 58.49609375,
-        "width": 3.059895833333333,
-        "height": 4.00390625
+        "left": 15.35807,
+        "top": 72.3291,
+        "width": 4.13086,
+        "height": 5.40527
       },
       "detail_images": [
         {
@@ -435243,15 +434588,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-035.webp",
-        "left": 45.83333333333333,
-        "top": 58.30078125,
-        "width": 1.953125,
-        "height": 4.19921875,
+        "left": 25.53711,
+        "top": 72.06543,
+        "width": 2.63672,
+        "height": 5.66895,
         "rect": {
-          "left": 45.83333333333333,
-          "top": 58.30078125,
-          "width": 1.953125,
-          "height": 4.19921875
+          "left": 25.53711,
+          "top": 72.06543,
+          "width": 2.63672,
+          "height": 5.66895
         },
         "pivot": {
           "x": 50,
@@ -435264,10 +434609,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 45.83333333333333,
-        "top": 58.30078125,
-        "width": 1.953125,
-        "height": 4.19921875
+        "left": 25.53711,
+        "top": 72.06543,
+        "width": 2.63672,
+        "height": 5.66895
       },
       "detail_images": [
         {
@@ -435307,15 +434652,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-036.webp",
-        "left": 48.56770833333333,
-        "top": 59.375,
-        "width": 2.734375,
-        "height": 3.125,
+        "left": 34.22201,
+        "top": 73.51562,
+        "width": 3.69141,
+        "height": 4.21875,
         "rect": {
-          "left": 48.56770833333333,
-          "top": 59.375,
-          "width": 2.734375,
-          "height": 3.125
+          "left": 34.22201,
+          "top": 73.51562,
+          "width": 3.69141,
+          "height": 4.21875
         },
         "pivot": {
           "x": 50,
@@ -435328,10 +434673,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 48.56770833333333,
-        "top": 59.375,
-        "width": 2.734375,
-        "height": 3.125
+        "left": 34.22201,
+        "top": 73.51562,
+        "width": 3.69141,
+        "height": 4.21875
       },
       "detail_images": [
         {
@@ -435371,15 +434716,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-037.webp",
-        "left": 51.953125,
-        "top": 59.27734375,
-        "width": 3.1901041666666665,
-        "height": 3.22265625,
+        "left": 43.96159,
+        "top": 73.38379,
+        "width": 4.30664,
+        "height": 4.35059,
         "rect": {
-          "left": 51.953125,
-          "top": 59.27734375,
-          "width": 3.1901041666666665,
-          "height": 3.22265625
+          "left": 43.96159,
+          "top": 73.38379,
+          "width": 4.30664,
+          "height": 4.35059
         },
         "pivot": {
           "x": 50,
@@ -435392,10 +434737,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 51.953125,
-        "top": 59.27734375,
-        "width": 3.1901041666666665,
-        "height": 3.22265625
+        "left": 43.96159,
+        "top": 73.38379,
+        "width": 4.30664,
+        "height": 4.35059
       },
       "detail_images": [
         {
@@ -435435,15 +434780,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-038.webp",
-        "left": 56.0546875,
-        "top": 59.27734375,
-        "width": 2.1484375,
-        "height": 3.22265625,
+        "left": 54.31641,
+        "top": 73.38379,
+        "width": 2.90039,
+        "height": 4.35059,
         "rect": {
-          "left": 56.0546875,
-          "top": 59.27734375,
-          "width": 2.1484375,
-          "height": 3.22265625
+          "left": 54.31641,
+          "top": 73.38379,
+          "width": 2.90039,
+          "height": 4.35059
         },
         "pivot": {
           "x": 50,
@@ -435456,10 +434801,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 56.0546875,
-        "top": 59.27734375,
-        "width": 2.1484375,
-        "height": 3.22265625
+        "left": 54.31641,
+        "top": 73.38379,
+        "width": 2.90039,
+        "height": 4.35059
       },
       "detail_images": [
         {
@@ -435499,15 +434844,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-039.webp",
-        "left": 59.049479166666664,
-        "top": 58.49609375,
-        "width": 2.213541666666667,
-        "height": 4.00390625,
+        "left": 63.26497,
+        "top": 72.3291,
+        "width": 2.98828,
+        "height": 5.40527,
         "rect": {
-          "left": 59.049479166666664,
-          "top": 58.49609375,
-          "width": 2.213541666666667,
-          "height": 4.00390625
+          "left": 63.26497,
+          "top": 72.3291,
+          "width": 2.98828,
+          "height": 5.40527
         },
         "pivot": {
           "x": 50,
@@ -435520,10 +434865,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 59.049479166666664,
-        "top": 58.49609375,
-        "width": 2.213541666666667,
-        "height": 4.00390625
+        "left": 63.26497,
+        "top": 72.3291,
+        "width": 2.98828,
+        "height": 5.40527
       },
       "detail_images": [
         {
@@ -435563,15 +434908,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-040.webp",
-        "left": 62.3046875,
-        "top": 58.3984375,
-        "width": 2.669270833333333,
-        "height": 4.1015625,
+        "left": 72.30143,
+        "top": 72.19727,
+        "width": 3.60352,
+        "height": 5.53711,
         "rect": {
-          "left": 62.3046875,
-          "top": 58.3984375,
-          "width": 2.669270833333333,
-          "height": 4.1015625
+          "left": 72.30143,
+          "top": 72.19727,
+          "width": 3.60352,
+          "height": 5.53711
         },
         "pivot": {
           "x": 50,
@@ -435584,10 +434929,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 62.3046875,
-        "top": 58.3984375,
-        "width": 2.669270833333333,
-        "height": 4.1015625
+        "left": 72.30143,
+        "top": 72.19727,
+        "width": 3.60352,
+        "height": 5.53711
       },
       "detail_images": [
         {
@@ -435627,15 +434972,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-041.webp",
-        "left": 65.69010416666666,
-        "top": 58.3984375,
-        "width": 2.473958333333333,
-        "height": 4.1015625,
+        "left": 81.95312,
+        "top": 72.19727,
+        "width": 3.33984,
+        "height": 5.53711,
         "rect": {
-          "left": 65.69010416666666,
-          "top": 58.3984375,
-          "width": 2.473958333333333,
-          "height": 4.1015625
+          "left": 81.95312,
+          "top": 72.19727,
+          "width": 3.33984,
+          "height": 5.53711
         },
         "pivot": {
           "x": 50,
@@ -435648,10 +434993,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 65.69010416666666,
-        "top": 58.3984375,
-        "width": 2.473958333333333,
-        "height": 4.1015625
+        "left": 81.95312,
+        "top": 72.19727,
+        "width": 3.33984,
+        "height": 5.53711
       },
       "detail_images": [
         {
@@ -435669,7 +435014,7 @@
     {
       "id": "toys-042",
       "category": "toys",
-      "zone": "toys-a",
+      "zone": "toys-b",
       "number": "042",
       "name": "GODZILLA × Sanrio Characters Mascot (A) Hello Kitty",
       "display_name": "GODZILLA × Sanrio Characters Mascot (A) Hello Kitty",
@@ -435691,15 +435036,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-042.webp",
-        "left": 56.575520833333336,
-        "top": 34.765625,
-        "width": 3.5807291666666665,
-        "height": 10.25390625,
+        "left": 11.08218,
+        "top": 18.6141,
+        "width": 3.04845,
+        "height": 8.72965,
         "rect": {
-          "left": 56.575520833333336,
-          "top": 34.765625,
-          "width": 3.5807291666666665,
-          "height": 10.25390625
+          "left": 11.08218,
+          "top": 18.6141,
+          "width": 3.04845,
+          "height": 8.72965
         },
         "pivot": {
           "x": 50,
@@ -435712,10 +435057,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 56.575520833333336,
-        "top": 34.765625,
-        "width": 3.5807291666666665,
-        "height": 10.25390625
+        "left": 11.08218,
+        "top": 18.6141,
+        "width": 3.04845,
+        "height": 8.72965
       },
       "detail_images": [
         {
@@ -435733,7 +435078,7 @@
     {
       "id": "toys-043",
       "category": "toys",
-      "zone": "toys-a",
+      "zone": "toys-b",
       "number": "043",
       "name": "GODZILLA × Sanrio Characters Random Mini Sofubi — Hello Kitty",
       "display_name": "GODZILLA × Sanrio Characters Random Mini Sofubi — Hello Kitty",
@@ -435755,15 +435100,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-043.webp",
-        "left": 61.979166666666664,
-        "top": 42.3828125,
-        "width": 1.3020833333333335,
-        "height": 2.63671875,
+        "left": 15.9029,
+        "top": 25.09898,
+        "width": 1.10853,
+        "height": 2.24477,
         "rect": {
-          "left": 61.979166666666664,
-          "top": 42.3828125,
-          "width": 1.3020833333333335,
-          "height": 2.63671875
+          "left": 15.9029,
+          "top": 25.09898,
+          "width": 1.10853,
+          "height": 2.24477
         },
         "pivot": {
           "x": 50,
@@ -435776,10 +435121,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 61.979166666666664,
-        "top": 42.3828125,
-        "width": 1.3020833333333335,
-        "height": 2.63671875
+        "left": 15.9029,
+        "top": 25.09898,
+        "width": 1.10853,
+        "height": 2.24477
       },
       "detail_images": [
         {
@@ -435797,7 +435142,7 @@
     {
       "id": "toys-044",
       "category": "toys",
-      "zone": "toys-a",
+      "zone": "toys-b",
       "number": "044",
       "name": "A24 Collectible Robert Pattinson Nesting Dolls",
       "display_name": "A24 Collectible Robert Pattinson Nesting Dolls",
@@ -435819,15 +435164,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-044.webp",
-        "left": 54.557291666666664,
-        "top": 72.8515625,
-        "width": 8.658854166666668,
-        "height": 7.421875,
+        "left": 18.78371,
+        "top": 21.02515,
+        "width": 7.39018,
+        "height": 6.3186,
         "rect": {
-          "left": 54.557291666666664,
-          "top": 72.8515625,
-          "width": 8.658854166666668,
-          "height": 7.421875
+          "left": 18.78371,
+          "top": 21.02515,
+          "width": 7.39018,
+          "height": 6.3186
         },
         "pivot": {
           "x": 50,
@@ -435840,10 +435185,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 54.557291666666664,
-        "top": 72.8515625,
-        "width": 8.658854166666668,
-        "height": 7.421875
+        "left": 18.78371,
+        "top": 21.02515,
+        "width": 7.39018,
+        "height": 6.3186
       },
       "detail_images": [
         {
@@ -435860,8 +435205,8 @@
     },
     {
       "id": "toys-045",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "045",
       "name": "Fluted ceramic bowl",
       "display_name": "Fluted ceramic bowl",
@@ -435883,15 +435228,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-045.webp",
-        "left": 11.067708333333334,
-        "top": 11.328125,
-        "width": 17.96875,
-        "height": 16.015625,
+        "left": 11.15451,
+        "top": 13.30723,
+        "width": 15.77849,
+        "height": 14.03652,
         "rect": {
-          "left": 11.067708333333334,
-          "top": 11.328125,
-          "width": 17.96875,
-          "height": 16.015625
+          "left": 11.15451,
+          "top": 13.30723,
+          "width": 15.77849,
+          "height": 14.03652
         },
         "pivot": {
           "x": 50,
@@ -435904,10 +435249,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 11.067708333333334,
-        "top": 11.328125,
-        "width": 17.96875,
-        "height": 16.015625
+        "left": 11.15451,
+        "top": 13.30723,
+        "width": 15.77849,
+        "height": 14.03652
       },
       "detail_images": [
         {
@@ -435924,8 +435269,8 @@
     },
     {
       "id": "toys-046",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "046",
       "name": "Mon Cher cup",
       "display_name": "Mon Cher cup",
@@ -435947,15 +435292,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-046.webp",
-        "left": 33.072916666666664,
-        "top": 8.10546875,
-        "width": 15.625,
-        "height": 19.23828125,
+        "left": 11.88691,
+        "top": 33.20312,
+        "width": 15.61075,
+        "height": 19.23828,
         "rect": {
-          "left": 33.072916666666664,
-          "top": 8.10546875,
-          "width": 15.625,
-          "height": 19.23828125
+          "left": 11.88691,
+          "top": 33.20312,
+          "width": 15.61075,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -435968,10 +435313,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 33.072916666666664,
-        "top": 8.10546875,
-        "width": 15.625,
-        "height": 19.23828125
+        "left": 11.88691,
+        "top": 33.20312,
+        "width": 15.61075,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -435988,8 +435333,8 @@
     },
     {
       "id": "toys-047",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "047",
       "name": "Scalloped ceramic bowl",
       "display_name": "Scalloped ceramic bowl",
@@ -436011,15 +435356,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-047.webp",
-        "left": 52.734375,
-        "top": 11.23046875,
-        "width": 17.96875,
-        "height": 16.11328125,
+        "left": 28.77762,
+        "top": 13.22164,
+        "width": 15.74629,
+        "height": 14.12211,
         "rect": {
-          "left": 52.734375,
-          "top": 11.23046875,
-          "width": 17.96875,
-          "height": 16.11328125
+          "left": 28.77762,
+          "top": 13.22164,
+          "width": 15.74629,
+          "height": 14.12211
         },
         "pivot": {
           "x": 50,
@@ -436032,10 +435377,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 52.734375,
-        "top": 11.23046875,
-        "width": 17.96875,
-        "height": 16.11328125
+        "left": 28.77762,
+        "top": 13.22164,
+        "width": 15.74629,
+        "height": 14.12211
       },
       "detail_images": [
         {
@@ -436052,8 +435397,8 @@
     },
     {
       "id": "toys-048",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "048",
       "name": "A Dozen Roses vase",
       "display_name": "A Dozen Roses vase",
@@ -436075,15 +435420,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-048.webp",
-        "left": 79.16666666666667,
-        "top": 8.10546875,
-        "width": 6.8359375,
-        "height": 19.23828125,
+        "left": 20.85907,
+        "top": 8.10547,
+        "width": 6.84999,
+        "height": 19.23828,
         "rect": {
-          "left": 79.16666666666667,
-          "top": 8.10546875,
-          "width": 6.8359375,
-          "height": 19.23828125
+          "left": 20.85907,
+          "top": 8.10547,
+          "width": 6.84999,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -436096,10 +435441,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 79.16666666666667,
-        "top": 8.10546875,
-        "width": 6.8359375,
-        "height": 19.23828125
+        "left": 20.85907,
+        "top": 8.10547,
+        "width": 6.84999,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -436116,8 +435461,8 @@
     },
     {
       "id": "toys-049",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "049",
       "name": "Scalloped ceramic platter",
       "display_name": "Scalloped ceramic platter",
@@ -436139,15 +435484,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-049.webp",
-        "left": 11.067708333333334,
-        "top": 35.83984375,
-        "width": 17.96875,
-        "height": 16.6015625,
+        "left": 11.15451,
+        "top": 62.37255,
+        "width": 16.63597,
+        "height": 15.36183,
         "rect": {
-          "left": 11.067708333333334,
-          "top": 35.83984375,
-          "width": 17.96875,
-          "height": 16.6015625
+          "left": 11.15451,
+          "top": 62.37255,
+          "width": 16.63597,
+          "height": 15.36183
         },
         "pivot": {
           "x": 50,
@@ -436160,10 +435505,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 11.067708333333334,
-        "top": 35.83984375,
-        "width": 17.96875,
-        "height": 16.6015625
+        "left": 11.15451,
+        "top": 62.37255,
+        "width": 16.63597,
+        "height": 15.36183
       },
       "detail_images": [
         {
@@ -436180,8 +435525,8 @@
     },
     {
       "id": "toys-050",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "050",
       "name": "Simple Soup Plate",
       "display_name": "Simple Soup Plate",
@@ -436203,15 +435548,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-050.webp",
-        "left": 31.901041666666668,
-        "top": 37.40234375,
-        "width": 17.96875,
-        "height": 15.0390625,
+        "left": 46.36853,
+        "top": 14.16311,
+        "width": 15.70771,
+        "height": 13.18064,
         "rect": {
-          "left": 31.901041666666668,
-          "top": 37.40234375,
-          "width": 17.96875,
-          "height": 15.0390625
+          "left": 46.36853,
+          "top": 14.16311,
+          "width": 15.70771,
+          "height": 13.18064
         },
         "pivot": {
           "x": 50,
@@ -436224,10 +435569,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 31.901041666666668,
-        "top": 37.40234375,
-        "width": 17.96875,
-        "height": 15.0390625
+        "left": 46.36853,
+        "top": 14.16311,
+        "width": 15.70771,
+        "height": 13.18064
       },
       "detail_images": [
         {
@@ -436244,8 +435589,8 @@
     },
     {
       "id": "toys-051",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "051",
       "name": "Regence Bowl",
       "display_name": "Regence Bowl",
@@ -436267,15 +435612,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-051.webp",
-        "left": 53.841145833333336,
-        "top": 33.203125,
-        "width": 15.755208333333334,
-        "height": 19.23828125,
+        "left": 30.07467,
+        "top": 33.20312,
+        "width": 15.77799,
+        "height": 19.23828,
         "rect": {
-          "left": 53.841145833333336,
-          "top": 33.203125,
-          "width": 15.755208333333334,
-          "height": 19.23828125
+          "left": 30.07467,
+          "top": 33.20312,
+          "width": 15.77799,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -436288,10 +435633,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 53.841145833333336,
-        "top": 33.203125,
-        "width": 15.755208333333334,
-        "height": 19.23828125
+        "left": 30.07467,
+        "top": 33.20312,
+        "width": 15.77799,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -436308,8 +435653,8 @@
     },
     {
       "id": "toys-052",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "052",
       "name": "Simple ceramic dish",
       "display_name": "Simple ceramic dish",
@@ -436331,15 +435676,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-052.webp",
-        "left": 73.56770833333333,
-        "top": 34.47265625,
-        "width": 17.96875,
-        "height": 17.96875,
+        "left": 29.6351,
+        "top": 61.10746,
+        "width": 16.61198,
+        "height": 16.62692,
         "rect": {
-          "left": 73.56770833333333,
-          "top": 34.47265625,
-          "width": 17.96875,
-          "height": 17.96875
+          "left": 29.6351,
+          "top": 61.10746,
+          "width": 16.61198,
+          "height": 16.62692
         },
         "pivot": {
           "x": 50,
@@ -436352,10 +435697,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 73.56770833333333,
-        "top": 34.47265625,
-        "width": 17.96875,
-        "height": 17.96875
+        "left": 29.6351,
+        "top": 61.10746,
+        "width": 16.61198,
+        "height": 16.62692
       },
       "detail_images": [
         {
@@ -436372,8 +435717,8 @@
     },
     {
       "id": "toys-053",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "053",
       "name": "SHIU 25 eau de parfum",
       "display_name": "SHIU 25 eau de parfum",
@@ -436395,15 +435740,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-053.webp",
-        "left": 17.317708333333332,
-        "top": 8.10546875,
-        "width": 5.46875,
-        "height": 19.23828125,
+        "left": 13.12539,
+        "top": 8.10547,
+        "width": 5.47222,
+        "height": 19.23828,
         "rect": {
-          "left": 17.317708333333332,
-          "top": 8.10546875,
-          "width": 5.46875,
-          "height": 19.23828125
+          "left": 13.12539,
+          "top": 8.10547,
+          "width": 5.47222,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -436416,10 +435761,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 17.317708333333332,
-        "top": 8.10546875,
-        "width": 5.46875,
-        "height": 19.23828125
+        "left": 13.12539,
+        "top": 8.10547,
+        "width": 5.47222,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -436436,8 +435781,8 @@
     },
     {
       "id": "toys-054",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "054",
       "name": "Assorted cookie tins",
       "display_name": "Assorted cookie tins",
@@ -436459,15 +435804,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-054.webp",
-        "left": 14.6484375,
-        "top": 33.203125,
-        "width": 6.640625,
-        "height": 19.23828125,
+        "left": 15.57623,
+        "top": 58.49609,
+        "width": 6.65502,
+        "height": 19.23828,
         "rect": {
-          "left": 14.6484375,
-          "top": 33.203125,
-          "width": 6.640625,
-          "height": 19.23828125
+          "left": 15.57623,
+          "top": 58.49609,
+          "width": 6.65502,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -436480,10 +435825,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 14.6484375,
-        "top": 33.203125,
-        "width": 6.640625,
-        "height": 19.23828125
+        "left": 15.57623,
+        "top": 58.49609,
+        "width": 6.65502,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -436501,7 +435846,7 @@
     {
       "id": "toys-055",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "055",
       "name": "2026 membership gift set",
       "display_name": "2026 membership gift set",
@@ -436523,15 +435868,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-055.webp",
-        "left": 15.0390625,
-        "top": 8.10546875,
-        "width": 10.026041666666666,
-        "height": 19.23828125,
+        "left": 81.04273,
+        "top": 10.96527,
+        "width": 8.52613,
+        "height": 16.37848,
         "rect": {
-          "left": 15.0390625,
-          "top": 8.10546875,
-          "width": 10.026041666666666,
-          "height": 19.23828125
+          "left": 81.04273,
+          "top": 10.96527,
+          "width": 8.52613,
+          "height": 16.37848
         },
         "pivot": {
           "x": 50,
@@ -436544,10 +435889,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 15.0390625,
-        "top": 8.10546875,
-        "width": 10.026041666666666,
-        "height": 19.23828125
+        "left": 81.04273,
+        "top": 10.96527,
+        "width": 8.52613,
+        "height": 16.37848
       },
       "detail_images": [
         {
@@ -436564,8 +435909,8 @@
     },
     {
       "id": "toys-056",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "056",
       "name": "Prada Touch compacts",
       "display_name": "Prada Touch compacts",
@@ -436587,15 +435932,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-056.webp",
-        "left": 28.385416666666668,
-        "top": 33.203125,
-        "width": 12.434895833333334,
-        "height": 19.23828125,
+        "left": 22.41311,
+        "top": 8.10547,
+        "width": 12.44489,
+        "height": 19.23828,
         "rect": {
-          "left": 28.385416666666668,
-          "top": 33.203125,
-          "width": 12.434895833333334,
-          "height": 19.23828125
+          "left": 22.41311,
+          "top": 8.10547,
+          "width": 12.44489,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -436608,10 +435953,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 28.385416666666668,
-        "top": 33.203125,
-        "width": 12.434895833333334,
-        "height": 19.23828125
+        "left": 22.41311,
+        "top": 8.10547,
+        "width": 12.44489,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -436628,8 +435973,8 @@
     },
     {
       "id": "toys-057",
-      "category": "toys",
-      "zone": "toys-c",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "057",
       "name": "Chair covered with black and white dog plushes",
       "display_name": "Chair covered with black and white dog plushes",
@@ -436651,15 +435996,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-057.webp",
-        "left": 13.802083333333334,
-        "top": 36.5869140625,
-        "width": 12.434895833333334,
-        "height": 15.8544921875,
+        "left": 22.83301,
+        "top": 70.41224,
+        "width": 12.86602,
+        "height": 16.40417,
         "rect": {
-          "left": 13.802083333333334,
-          "top": 36.5869140625,
-          "width": 12.434895833333334,
-          "height": 15.8544921875
+          "left": 22.83301,
+          "top": 70.41224,
+          "width": 12.86602,
+          "height": 16.40417
         },
         "pivot": {
           "x": 50,
@@ -436672,10 +436017,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 13.802083333333334,
-        "top": 36.5869140625,
-        "width": 12.434895833333334,
-        "height": 15.8544921875
+        "left": 22.83301,
+        "top": 70.41224,
+        "width": 12.86602,
+        "height": 16.40417
       },
       "detail_images": [
         {
@@ -436692,8 +436037,8 @@
     },
     {
       "id": "toys-058",
-      "category": "toys",
-      "zone": "toys-c",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "058",
       "name": "I’m Special rug",
       "display_name": "I’m Special rug",
@@ -436715,15 +436060,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-058.webp",
-        "left": 11.067708333333334,
-        "top": 71.6796875,
-        "width": 17.96875,
-        "height": 5.859375,
+        "left": 37.48939,
+        "top": 81.6901,
+        "width": 15.77324,
+        "height": 5.1263,
         "rect": {
-          "left": 11.067708333333334,
-          "top": 71.6796875,
-          "width": 17.96875,
-          "height": 5.859375
+          "left": 37.48939,
+          "top": 81.6901,
+          "width": 15.77324,
+          "height": 5.1263
         },
         "pivot": {
           "x": 50,
@@ -436736,10 +436081,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 11.067708333333334,
-        "top": 71.6796875,
-        "width": 17.96875,
-        "height": 5.859375
+        "left": 37.48939,
+        "top": 81.6901,
+        "width": 15.77324,
+        "height": 5.1263
       },
       "detail_images": [
         {
@@ -436757,7 +436102,7 @@
     {
       "id": "toys-059",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "059",
       "name": "Daruma 2go, black",
       "display_name": "Daruma 2go, black",
@@ -436779,15 +436124,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-059.webp",
-        "left": 35.416666666666664,
-        "top": 8.10546875,
-        "width": 10.872395833333334,
-        "height": 19.23828125,
+        "left": 27.94617,
+        "top": 10.96527,
+        "width": 9.28114,
+        "height": 16.37848,
         "rect": {
-          "left": 35.416666666666664,
-          "top": 8.10546875,
-          "width": 10.872395833333334,
-          "height": 19.23828125
+          "left": 27.94617,
+          "top": 10.96527,
+          "width": 9.28114,
+          "height": 16.37848
         },
         "pivot": {
           "x": 50,
@@ -436800,10 +436145,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.416666666666664,
-        "top": 8.10546875,
-        "width": 10.872395833333334,
-        "height": 19.23828125
+        "left": 27.94617,
+        "top": 10.96527,
+        "width": 9.28114,
+        "height": 16.37848
       },
       "detail_images": [
         {
@@ -436820,8 +436165,8 @@
     },
     {
       "id": "toys-060",
-      "category": "toys",
-      "zone": "toys-c",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "060",
       "name": "Illustrated N’s Yard coasters",
       "display_name": "Illustrated N’s Yard coasters",
@@ -436843,15 +436188,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-060.webp",
-        "left": 31.901041666666668,
-        "top": 68.75,
-        "width": 17.96875,
-        "height": 8.7890625,
+        "left": 11.15451,
+        "top": 44.08062,
+        "width": 17.17969,
+        "height": 8.36078,
         "rect": {
-          "left": 31.901041666666668,
-          "top": 68.75,
-          "width": 17.96875,
-          "height": 8.7890625
+          "left": 11.15451,
+          "top": 44.08062,
+          "width": 17.17969,
+          "height": 8.36078
         },
         "pivot": {
           "x": 50,
@@ -436864,10 +436209,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 31.901041666666668,
-        "top": 68.75,
-        "width": 17.96875,
-        "height": 8.7890625
+        "left": 11.15451,
+        "top": 44.08062,
+        "width": 17.17969,
+        "height": 8.36078
       },
       "detail_images": [
         {
@@ -436884,8 +436229,8 @@
     },
     {
       "id": "toys-061",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "061",
       "name": "Too Young to Die ashtray",
       "display_name": "Too Young to Die ashtray",
@@ -436907,15 +436252,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-061.webp",
-        "left": 12.890625,
-        "top": 58.30078125,
-        "width": 14.322916666666666,
-        "height": 19.23828125,
+        "left": 30.17882,
+        "top": 34.14058,
+        "width": 13.62344,
+        "height": 18.30082,
         "rect": {
-          "left": 12.890625,
-          "top": 58.30078125,
-          "width": 14.322916666666666,
-          "height": 19.23828125
+          "left": 30.17882,
+          "top": 34.14058,
+          "width": 13.62344,
+          "height": 18.30082
         },
         "pivot": {
           "x": 50,
@@ -436928,10 +436273,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 12.890625,
-        "top": 58.30078125,
-        "width": 14.322916666666666,
-        "height": 19.23828125
+        "left": 30.17882,
+        "top": 34.14058,
+        "width": 13.62344,
+        "height": 18.30082
       },
       "detail_images": [
         {
@@ -436971,15 +436316,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-014.webp",
-        "left": 19.565621516164995,
-        "top": 16.2109375,
-        "width": 12.345840301003346,
-        "height": 18.45703125,
+        "left": 31.84792,
+        "top": 17.5293,
+        "width": 12.34584,
+        "height": 18.45703,
         "rect": {
-          "left": 19.565621516164995,
-          "top": 16.2109375,
-          "width": 12.345840301003346,
-          "height": 18.45703125
+          "left": 31.84792,
+          "top": 17.5293,
+          "width": 12.34584,
+          "height": 18.45703
         },
         "pivot": {
           "x": 50,
@@ -436992,10 +436337,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 19.565621516164995,
-        "top": 16.2109375,
-        "width": 12.345840301003346,
-        "height": 18.45703125
+        "left": 31.84792,
+        "top": 17.5293,
+        "width": 12.34584,
+        "height": 18.45703
       },
       "detail_images": [
         {
@@ -437013,7 +436358,7 @@
     {
       "id": "toys-062",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "062",
       "name": "Blue hooded figure with closed eyes",
       "display_name": "Blue hooded figure with closed eyes",
@@ -437035,15 +436380,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-062.webp",
-        "left": 58.203125,
-        "top": 8.10546875,
-        "width": 7.096354166666667,
-        "height": 19.23828125,
+        "left": 38.99959,
+        "top": 10.96527,
+        "width": 6.02971,
+        "height": 16.37848,
         "rect": {
-          "left": 58.203125,
-          "top": 8.10546875,
-          "width": 7.096354166666667,
-          "height": 19.23828125
+          "left": 38.99959,
+          "top": 10.96527,
+          "width": 6.02971,
+          "height": 16.37848
         },
         "pivot": {
           "x": 50,
@@ -437056,10 +436401,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 58.203125,
-        "top": 8.10546875,
-        "width": 7.096354166666667,
-        "height": 19.23828125
+        "left": 38.99959,
+        "top": 10.96527,
+        "width": 6.02971,
+        "height": 16.37848
       },
       "detail_images": [
         {
@@ -437077,7 +436422,7 @@
     {
       "id": "toys-063",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "063",
       "name": "Red, orange, and brown character-head containers",
       "display_name": "Red, orange, and brown character-head containers",
@@ -437099,15 +436444,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-063.webp",
-        "left": 52.734375,
-        "top": 39.35546875,
-        "width": 17.96875,
-        "height": 13.0859375,
+        "left": 46.80158,
+        "top": 16.20305,
+        "width": 15.36648,
+        "height": 11.1407,
         "rect": {
-          "left": 52.734375,
-          "top": 39.35546875,
-          "width": 17.96875,
-          "height": 13.0859375
+          "left": 46.80158,
+          "top": 16.20305,
+          "width": 15.36648,
+          "height": 11.1407
         },
         "pivot": {
           "x": 50,
@@ -437120,10 +436465,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 52.734375,
-        "top": 39.35546875,
-        "width": 17.96875,
-        "height": 13.0859375
+        "left": 46.80158,
+        "top": 16.20305,
+        "width": 15.36648,
+        "height": 11.1407
       },
       "detail_images": [
         {
@@ -437141,7 +436486,7 @@
     {
       "id": "toys-064",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "064",
       "name": "Numbered party-hat figures",
       "display_name": "Numbered party-hat figures",
@@ -437163,15 +436508,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-064.webp",
-        "left": 31.901041666666668,
-        "top": 33.984375,
-        "width": 17.96875,
-        "height": 18.45703125,
+        "left": 63.94034,
+        "top": 11.63038,
+        "width": 15.33012,
+        "height": 15.71337,
         "rect": {
-          "left": 31.901041666666668,
-          "top": 33.984375,
-          "width": 17.96875,
-          "height": 18.45703125
+          "left": 63.94034,
+          "top": 11.63038,
+          "width": 15.33012,
+          "height": 15.71337
         },
         "pivot": {
           "x": 50,
@@ -437184,10 +436529,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 31.901041666666668,
-        "top": 33.984375,
-        "width": 17.96875,
-        "height": 18.45703125
+        "left": 63.94034,
+        "top": 11.63038,
+        "width": 15.33012,
+        "height": 15.71337
       },
       "detail_images": [
         {
@@ -437227,15 +436572,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-015.webp",
-        "left": 35.22385706018518,
-        "top": 13.18359375,
-        "width": 13.581452546296296,
-        "height": 24.4140625,
+        "left": 46.5426,
+        "top": 14.55078,
+        "width": 13.58145,
+        "height": 24.41406,
         "rect": {
-          "left": 35.22385706018518,
-          "top": 13.18359375,
-          "width": 13.581452546296296,
-          "height": 24.4140625
+          "left": 46.5426,
+          "top": 14.55078,
+          "width": 13.58145,
+          "height": 24.41406
         },
         "pivot": {
           "x": 50,
@@ -437248,10 +436593,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.22385706018518,
-        "top": 13.18359375,
-        "width": 13.581452546296296,
-        "height": 24.4140625
+        "left": 46.5426,
+        "top": 14.55078,
+        "width": 13.58145,
+        "height": 24.41406
       },
       "detail_images": [
         {
@@ -437291,15 +436636,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-016.webp",
-        "left": 51.96705729166666,
-        "top": 13.96484375,
-        "width": 12.712239583333332,
-        "height": 22.8515625,
+        "left": 62.47289,
+        "top": 15.33203,
+        "width": 12.71224,
+        "height": 22.85156,
         "rect": {
-          "left": 51.96705729166666,
-          "top": 13.96484375,
-          "width": 12.712239583333332,
-          "height": 22.8515625
+          "left": 62.47289,
+          "top": 15.33203,
+          "width": 12.71224,
+          "height": 22.85156
         },
         "pivot": {
           "x": 50,
@@ -437312,10 +436657,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 51.96705729166666,
-        "top": 13.96484375,
-        "width": 12.712239583333332,
-        "height": 22.8515625
+        "left": 62.47289,
+        "top": 15.33203,
+        "width": 12.71224,
+        "height": 22.85156
       },
       "detail_images": [
         {
@@ -437332,8 +436677,8 @@
     },
     {
       "id": "toys-065",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "065",
       "name": "Hamburger table lamp",
       "display_name": "Hamburger table lamp",
@@ -437355,15 +436700,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-065.webp",
-        "left": 36.5234375,
-        "top": 8.10546875,
-        "width": 8.723958333333334,
-        "height": 19.23828125,
+        "left": 55.05299,
+        "top": 72.38952,
+        "width": 6.5295,
+        "height": 14.42688,
         "rect": {
-          "left": 36.5234375,
-          "top": 8.10546875,
-          "width": 8.723958333333334,
-          "height": 19.23828125
+          "left": 55.05299,
+          "top": 72.38952,
+          "width": 6.5295,
+          "height": 14.42688
         },
         "pivot": {
           "x": 50,
@@ -437376,10 +436721,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 36.5234375,
-        "top": 8.10546875,
-        "width": 8.723958333333334,
-        "height": 19.23828125
+        "left": 55.05299,
+        "top": 72.38952,
+        "width": 6.5295,
+        "height": 14.42688
       },
       "detail_images": [
         {
@@ -437397,7 +436742,7 @@
     {
       "id": "toys-066",
       "category": "toys",
-      "zone": "toys-d",
+      "zone": "toys-b",
       "number": "066",
       "name": "Figure in black suit and red tie",
       "display_name": "Figure in black suit and red tie",
@@ -437419,15 +436764,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-066.webp",
-        "left": 48.177083333333336,
-        "top": 33.203125,
-        "width": 6.315104166666667,
-        "height": 19.23828125,
+        "left": 11.67604,
+        "top": 33.20312,
+        "width": 6.33922,
+        "height": 19.23828,
         "rect": {
-          "left": 48.177083333333336,
-          "top": 33.203125,
-          "width": 6.315104166666667,
-          "height": 19.23828125
+          "left": 11.67604,
+          "top": 33.20312,
+          "width": 6.33922,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -437440,10 +436785,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 48.177083333333336,
-        "top": 33.203125,
-        "width": 6.315104166666667,
-        "height": 19.23828125
+        "left": 11.67604,
+        "top": 33.20312,
+        "width": 6.33922,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -437461,7 +436806,7 @@
     {
       "id": "toys-067",
       "category": "toys",
-      "zone": "toys-d",
+      "zone": "toys-b",
       "number": "067",
       "name": "Black four-legged figure",
       "display_name": "Black four-legged figure",
@@ -437483,14 +436828,14 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-067.webp",
-        "left": 61.067708333333336,
-        "top": 41.50390625,
-        "width": 13.802083333333334,
+        "left": 20.3814,
+        "top": 41.50391,
+        "width": 13.83065,
         "height": 10.9375,
         "rect": {
-          "left": 61.067708333333336,
-          "top": 41.50390625,
-          "width": 13.802083333333334,
+          "left": 20.3814,
+          "top": 41.50391,
+          "width": 13.83065,
           "height": 10.9375
         },
         "pivot": {
@@ -437504,9 +436849,9 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 61.067708333333336,
-        "top": 41.50390625,
-        "width": 13.802083333333334,
+        "left": 20.3814,
+        "top": 41.50391,
+        "width": 13.83065,
         "height": 10.9375
       },
       "detail_images": [
@@ -437524,8 +436869,8 @@
     },
     {
       "id": "toys-068",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "068",
       "name": "White monkey lamp",
       "display_name": "White monkey lamp",
@@ -437547,15 +436892,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-068.webp",
-        "left": 79.296875,
-        "top": 33.203125,
-        "width": 10.7421875,
-        "height": 19.23828125,
+        "left": 63.37286,
+        "top": 72.38952,
+        "width": 8.05768,
+        "height": 14.42688,
         "rect": {
-          "left": 79.296875,
-          "top": 33.203125,
-          "width": 10.7421875,
-          "height": 19.23828125
+          "left": 63.37286,
+          "top": 72.38952,
+          "width": 8.05768,
+          "height": 14.42688
         },
         "pivot": {
           "x": 50,
@@ -437568,10 +436913,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 79.296875,
-        "top": 33.203125,
-        "width": 10.7421875,
-        "height": 19.23828125
+        "left": 63.37286,
+        "top": 72.38952,
+        "width": 8.05768,
+        "height": 14.42688
       },
       "detail_images": [
         {
@@ -437611,15 +436956,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-017.webp",
-        "left": 68.70729166666666,
-        "top": 11.537461690017514,
+        "left": 77.53397,
+        "top": 12.90465,
         "width": 11.71875,
-        "height": 27.706326619964972,
+        "height": 27.70633,
         "rect": {
-          "left": 68.70729166666666,
-          "top": 11.537461690017514,
+          "left": 77.53397,
+          "top": 12.90465,
           "width": 11.71875,
-          "height": 27.706326619964972
+          "height": 27.70633
         },
         "pivot": {
           "x": 50,
@@ -437632,10 +436977,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 68.70729166666666,
-        "top": 11.537461690017514,
+        "left": 77.53397,
+        "top": 12.90465,
         "width": 11.71875,
-        "height": 27.706326619964972
+        "height": 27.70633
       },
       "detail_images": [
         {
@@ -437780,8 +437125,8 @@
     },
     {
       "id": "toys-069",
-      "category": "toys",
-      "zone": "toys-c",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "069",
       "name": "Two illustrated-character snow globes",
       "display_name": "Two illustrated-character snow globes",
@@ -437803,15 +437148,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-069.webp",
-        "left": 74.86979166666667,
-        "top": 33.203125,
-        "width": 15.364583333333334,
-        "height": 19.23828125,
+        "left": 73.04603,
+        "top": 33.20312,
+        "width": 15.38625,
+        "height": 19.23828,
         "rect": {
-          "left": 74.86979166666667,
-          "top": 33.203125,
-          "width": 15.364583333333334,
-          "height": 19.23828125
+          "left": 73.04603,
+          "top": 33.20312,
+          "width": 15.38625,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -437824,10 +437169,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 74.86979166666667,
-        "top": 33.203125,
-        "width": 15.364583333333334,
-        "height": 19.23828125
+        "left": 73.04603,
+        "top": 33.20312,
+        "width": 15.38625,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -437845,7 +437190,7 @@
     {
       "id": "toys-070",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "070",
       "name": "Dog figures and plushes shelf group",
       "display_name": "Dog figures and plushes shelf group",
@@ -437867,15 +437212,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-070.webp",
-        "left": 55.989583333333336,
-        "top": 58.30078125,
-        "width": 11.5234375,
-        "height": 19.23828125,
+        "left": 36.57819,
+        "top": 33.20312,
+        "width": 11.55722,
+        "height": 19.23828,
         "rect": {
-          "left": 55.989583333333336,
-          "top": 58.30078125,
-          "width": 11.5234375,
-          "height": 19.23828125
+          "left": 36.57819,
+          "top": 33.20312,
+          "width": 11.55722,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -437888,10 +437233,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 55.989583333333336,
-        "top": 58.30078125,
-        "width": 11.5234375,
-        "height": 19.23828125
+        "left": 36.57819,
+        "top": 33.20312,
+        "width": 11.55722,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -437972,12 +437317,12 @@
     },
     {
       "id": "toys-071",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "071",
       "name": "White patchwork bowl",
       "display_name": "White patchwork bowl",
-      "brand": "Unknown",
+      "brand": "Astier de Villatte × sacai",
       "type": "ceramic",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-071-600.webp",
@@ -437985,25 +437330,25 @@
         {
           "src": "assets/items/v2/toys-071-600.webp",
           "width": 600,
-          "height": 475
+          "height": 394
         },
         {
           "src": "assets/items/v2/toys-071-400.webp",
           "width": 400,
-          "height": 316
+          "height": 263
         }
       ],
       "layer": {
         "image": "assets/zones/layers/toys-071.webp",
-        "left": 32.8125,
-        "top": 58.30078125,
-        "width": 16.2109375,
-        "height": 19.23828125,
+        "left": 48.42967,
+        "top": 36.45517,
+        "width": 16.21094,
+        "height": 15.98623,
         "rect": {
-          "left": 32.8125,
-          "top": 58.30078125,
-          "width": 16.2109375,
-          "height": 19.23828125
+          "left": 48.42967,
+          "top": 36.45517,
+          "width": 16.21094,
+          "height": 15.98623
         },
         "pivot": {
           "x": 50,
@@ -438016,10 +437361,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 32.8125,
-        "top": 58.30078125,
-        "width": 16.2109375,
-        "height": 19.23828125
+        "left": 48.42967,
+        "top": 36.45517,
+        "width": 16.21094,
+        "height": 15.98623
       },
       "detail_images": [
         {
@@ -438059,15 +437404,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-020.webp",
-        "left": 18.88563946759259,
-        "top": 52.34375,
-        "width": 13.797887731481481,
-        "height": 27.63671875,
+        "left": 11.26554,
+        "top": 52.19727,
+        "width": 13.79789,
+        "height": 27.63672,
         "rect": {
-          "left": 18.88563946759259,
-          "top": 52.34375,
-          "width": 13.797887731481481,
-          "height": 27.63671875
+          "left": 11.26554,
+          "top": 52.19727,
+          "width": 13.79789,
+          "height": 27.63672
         },
         "pivot": {
           "x": 50,
@@ -438080,10 +437425,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 18.88563946759259,
-        "top": 52.34375,
-        "width": 13.797887731481481,
-        "height": 27.63671875
+        "left": 11.26554,
+        "top": 52.19727,
+        "width": 13.79789,
+        "height": 27.63672
       },
       "detail_images": [
         {
@@ -438100,8 +437445,8 @@
     },
     {
       "id": "toys-072",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "072",
       "name": "Pasta Water candle",
       "display_name": "Pasta Water candle",
@@ -438123,15 +437468,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-072.webp",
-        "left": 57.291666666666664,
-        "top": 8.10546875,
-        "width": 8.854166666666666,
-        "height": 19.23828125,
+        "left": 16.58823,
+        "top": 33.20312,
+        "width": 8.82111,
+        "height": 19.23828,
         "rect": {
-          "left": 57.291666666666664,
-          "top": 8.10546875,
-          "width": 8.854166666666666,
-          "height": 19.23828125
+          "left": 16.58823,
+          "top": 33.20312,
+          "width": 8.82111,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438144,10 +437489,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 57.291666666666664,
-        "top": 8.10546875,
-        "width": 8.854166666666666,
-        "height": 19.23828125
+        "left": 16.58823,
+        "top": 33.20312,
+        "width": 8.82111,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438164,8 +437509,8 @@
     },
     {
       "id": "toys-073",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "073",
       "name": "The Birth of Venus decorative plate",
       "display_name": "The Birth of Venus decorative plate",
@@ -438187,15 +437532,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-073.webp",
-        "left": 55.2734375,
-        "top": 58.30078125,
-        "width": 12.890625,
-        "height": 19.23828125,
+        "left": 45.64688,
+        "top": 34.14058,
+        "width": 12.25502,
+        "height": 18.30082,
         "rect": {
-          "left": 55.2734375,
-          "top": 58.30078125,
-          "width": 12.890625,
-          "height": 19.23828125
+          "left": 45.64688,
+          "top": 34.14058,
+          "width": 12.25502,
+          "height": 18.30082
         },
         "pivot": {
           "x": 50,
@@ -438208,10 +437553,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 55.2734375,
-        "top": 58.30078125,
-        "width": 12.890625,
-        "height": 19.23828125
+        "left": 45.64688,
+        "top": 34.14058,
+        "width": 12.25502,
+        "height": 18.30082
       },
       "detail_images": [
         {
@@ -438251,15 +437596,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-021.webp",
-        "left": 35.094479166666666,
-        "top": 57.94683159722222,
-        "width": 13.932291666666666,
-        "height": 16.625868055555554,
+        "left": 27.4097,
+        "top": 57.70269,
+        "width": 13.93229,
+        "height": 16.62587,
         "rect": {
-          "left": 35.094479166666666,
-          "top": 57.94683159722222,
-          "width": 13.932291666666666,
-          "height": 16.625868055555554
+          "left": 27.4097,
+          "top": 57.70269,
+          "width": 13.93229,
+          "height": 16.62587
         },
         "pivot": {
           "x": 50,
@@ -438272,10 +437617,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.094479166666666,
-        "top": 57.94683159722222,
-        "width": 13.932291666666666,
-        "height": 16.625868055555554
+        "left": 27.4097,
+        "top": 57.70269,
+        "width": 13.93229,
+        "height": 16.62587
       },
       "detail_images": [
         {
@@ -438292,8 +437637,8 @@
     },
     {
       "id": "toys-074",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "074",
       "name": "Human Made Cup Noodle cups",
       "display_name": "Human Made Cup Noodle cups",
@@ -438315,15 +437660,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-074.webp",
-        "left": 15.625,
-        "top": 58.30078125,
-        "width": 8.7890625,
-        "height": 19.23828125,
+        "left": 18.43136,
+        "top": 58.49609,
+        "width": 8.78341,
+        "height": 19.23828,
         "rect": {
-          "left": 15.625,
-          "top": 58.30078125,
-          "width": 8.7890625,
-          "height": 19.23828125
+          "left": 18.43136,
+          "top": 58.49609,
+          "width": 8.78341,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438336,10 +437681,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 15.625,
-        "top": 58.30078125,
-        "width": 8.7890625,
-        "height": 19.23828125
+        "left": 18.43136,
+        "top": 58.49609,
+        "width": 8.78341,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438356,8 +437701,8 @@
     },
     {
       "id": "toys-075",
-      "category": "toys",
-      "zone": "toys-b",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "075",
       "name": "Cocaine and Heroin ceramic shaker pair",
       "display_name": "Cocaine and Heroin ceramic shaker pair",
@@ -438379,15 +437724,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-075.webp",
-        "left": 74.34895833333333,
-        "top": 58.30078125,
-        "width": 16.471354166666668,
-        "height": 19.23828125,
+        "left": 59.74651,
+        "top": 34.14058,
+        "width": 15.66404,
+        "height": 18.30082,
         "rect": {
-          "left": 74.34895833333333,
-          "top": 58.30078125,
-          "width": 16.471354166666668,
-          "height": 19.23828125
+          "left": 59.74651,
+          "top": 34.14058,
+          "width": 15.66404,
+          "height": 18.30082
         },
         "pivot": {
           "x": 50,
@@ -438400,10 +437745,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 74.34895833333333,
-        "top": 58.30078125,
-        "width": 16.471354166666668,
-        "height": 19.23828125
+        "left": 59.74651,
+        "top": 34.14058,
+        "width": 15.66404,
+        "height": 18.30082
       },
       "detail_images": [
         {
@@ -438420,8 +437765,8 @@
     },
     {
       "id": "toys-076",
-      "category": "toys",
-      "zone": "toys-c",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "076",
       "name": "Yoshitomo Nara Coasters",
       "display_name": "Yoshitomo Nara Coasters",
@@ -438443,15 +437788,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-076.webp",
-        "left": 76.10677083333333,
-        "top": 58.30078125,
-        "width": 12.890625,
-        "height": 19.23828125,
+        "left": 77.25517,
+        "top": 34.14058,
+        "width": 12.24135,
+        "height": 18.30082,
         "rect": {
-          "left": 76.10677083333333,
-          "top": 58.30078125,
-          "width": 12.890625,
-          "height": 19.23828125
+          "left": 77.25517,
+          "top": 34.14058,
+          "width": 12.24135,
+          "height": 18.30082
         },
         "pivot": {
           "x": 50,
@@ -438464,10 +437809,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 76.10677083333333,
-        "top": 58.30078125,
-        "width": 12.890625,
-        "height": 19.23828125
+        "left": 77.25517,
+        "top": 34.14058,
+        "width": 12.24135,
+        "height": 18.30082
       },
       "detail_images": [
         {
@@ -438485,7 +437830,7 @@
     {
       "id": "toys-077",
       "category": "toys",
-      "zone": "toys-c",
+      "zone": "toys-b",
       "number": "077",
       "name": "Walk On plush doll",
       "display_name": "Walk On plush doll",
@@ -438507,15 +437852,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-077.webp",
-        "left": 77.60416666666667,
-        "top": 8.10546875,
-        "width": 9.9609375,
-        "height": 19.23828125,
+        "left": 50.50156,
+        "top": 33.20312,
+        "width": 9.97541,
+        "height": 19.23828,
         "rect": {
-          "left": 77.60416666666667,
-          "top": 8.10546875,
-          "width": 9.9609375,
-          "height": 19.23828125
+          "left": 50.50156,
+          "top": 33.20312,
+          "width": 9.97541,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438528,10 +437873,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 77.60416666666667,
-        "top": 8.10546875,
-        "width": 9.9609375,
-        "height": 19.23828125
+        "left": 50.50156,
+        "top": 33.20312,
+        "width": 9.97541,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438548,8 +437893,8 @@
     },
     {
       "id": "toys-078",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "078",
       "name": "Supreme boxed spice tins",
       "display_name": "Supreme boxed spice tins",
@@ -438571,15 +437916,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-078.webp",
-        "left": 35.15625,
-        "top": 58.30078125,
-        "width": 11.458333333333334,
-        "height": 19.23828125,
+        "left": 28.49759,
+        "top": 58.49609,
+        "width": 11.46674,
+        "height": 19.23828,
         "rect": {
-          "left": 35.15625,
-          "top": 58.30078125,
-          "width": 11.458333333333334,
-          "height": 19.23828125
+          "left": 28.49759,
+          "top": 58.49609,
+          "width": 11.46674,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438592,10 +437937,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.15625,
-        "top": 58.30078125,
-        "width": 11.458333333333334,
-        "height": 19.23828125
+        "left": 28.49759,
+        "top": 58.49609,
+        "width": 11.46674,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438612,8 +437957,8 @@
     },
     {
       "id": "toys-079",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "079",
       "name": "Hello Kitty spice tin",
       "display_name": "Hello Kitty spice tin",
@@ -438635,15 +437980,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-079.webp",
-        "left": 57.161458333333336,
-        "top": 58.30078125,
-        "width": 9.114583333333334,
-        "height": 19.23828125,
+        "left": 46.23067,
+        "top": 58.49609,
+        "width": 9.13055,
+        "height": 19.23828,
         "rect": {
-          "left": 57.161458333333336,
-          "top": 58.30078125,
-          "width": 9.114583333333334,
-          "height": 19.23828125
+          "left": 46.23067,
+          "top": 58.49609,
+          "width": 9.13055,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438656,10 +438001,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 57.161458333333336,
-        "top": 58.30078125,
-        "width": 9.114583333333334,
-        "height": 19.23828125
+        "left": 46.23067,
+        "top": 58.49609,
+        "width": 9.13055,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438676,8 +438021,8 @@
     },
     {
       "id": "toys-080",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "080",
       "name": "Suica’s Penguin spice tin",
       "display_name": "Suica’s Penguin spice tin",
@@ -438699,15 +438044,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-080.webp",
-        "left": 78.19010416666667,
-        "top": 58.30078125,
-        "width": 8.723958333333334,
-        "height": 19.23828125,
+        "left": 61.62756,
+        "top": 58.49609,
+        "width": 8.71282,
+        "height": 19.23828,
         "rect": {
-          "left": 78.19010416666667,
-          "top": 58.30078125,
-          "width": 8.723958333333334,
-          "height": 19.23828125
+          "left": 61.62756,
+          "top": 58.49609,
+          "width": 8.71282,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438720,10 +438065,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 78.19010416666667,
-        "top": 58.30078125,
-        "width": 8.723958333333334,
-        "height": 19.23828125
+        "left": 61.62756,
+        "top": 58.49609,
+        "width": 8.71282,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438740,8 +438085,8 @@
     },
     {
       "id": "toys-081",
-      "category": "toys",
-      "zone": "toys-d",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "081",
       "name": "Supreme paper lantern table lamp",
       "display_name": "Supreme paper lantern table lamp",
@@ -438763,15 +438108,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-081.webp",
-        "left": 77.99479166666667,
-        "top": 8.10546875,
-        "width": 9.049479166666666,
-        "height": 19.23828125,
+        "left": 73.2209,
+        "top": 73.34155,
+        "width": 6.34815,
+        "height": 13.47485,
         "rect": {
-          "left": 77.99479166666667,
-          "top": 8.10546875,
-          "width": 9.049479166666666,
-          "height": 19.23828125
+          "left": 73.2209,
+          "top": 73.34155,
+          "width": 6.34815,
+          "height": 13.47485
         },
         "pivot": {
           "x": 50,
@@ -438784,10 +438129,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 77.99479166666667,
-        "top": 8.10546875,
-        "width": 9.049479166666666,
-        "height": 19.23828125
+        "left": 73.2209,
+        "top": 73.34155,
+        "width": 6.34815,
+        "height": 13.47485
       },
       "detail_images": [
         {
@@ -438805,7 +438150,7 @@
     {
       "id": "toys-082",
       "category": "toys",
-      "zone": "toys-e",
+      "zone": "toys-b",
       "number": "082",
       "name": "White Hello Kitty robot figure",
       "display_name": "White Hello Kitty robot figure",
@@ -438827,15 +438172,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-082.webp",
-        "left": 16.145833333333332,
-        "top": 8.10546875,
-        "width": 7.747395833333333,
-        "height": 19.23828125,
+        "left": 62.84311,
+        "top": 33.20312,
+        "width": 7.73335,
+        "height": 19.23828,
         "rect": {
-          "left": 16.145833333333332,
-          "top": 8.10546875,
-          "width": 7.747395833333333,
-          "height": 19.23828125
+          "left": 62.84311,
+          "top": 33.20312,
+          "width": 7.73335,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438848,10 +438193,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 16.145833333333332,
-        "top": 8.10546875,
-        "width": 7.747395833333333,
-        "height": 19.23828125
+        "left": 62.84311,
+        "top": 33.20312,
+        "width": 7.73335,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438869,7 +438214,7 @@
     {
       "id": "toys-083",
       "category": "toys",
-      "zone": "toys-e",
+      "zone": "toys-b",
       "number": "083",
       "name": "Cream plush-suit figure",
       "display_name": "Cream plush-suit figure",
@@ -438891,15 +438236,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-083.webp",
-        "left": 37.630208333333336,
-        "top": 8.10546875,
-        "width": 6.575520833333333,
-        "height": 19.23828125,
+        "left": 72.9426,
+        "top": 33.20312,
+        "width": 6.54102,
+        "height": 19.23828,
         "rect": {
-          "left": 37.630208333333336,
-          "top": 8.10546875,
-          "width": 6.575520833333333,
-          "height": 19.23828125
+          "left": 72.9426,
+          "top": 33.20312,
+          "width": 6.54102,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438912,10 +438257,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 37.630208333333336,
-        "top": 8.10546875,
-        "width": 6.575520833333333,
-        "height": 19.23828125
+        "left": 72.9426,
+        "top": 33.20312,
+        "width": 6.54102,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438932,8 +438277,8 @@
     },
     {
       "id": "toys-084",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "084",
       "name": "Loewe candle in a cream ribbed vessel",
       "display_name": "Loewe candle in a cream ribbed vessel",
@@ -438955,15 +438300,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-084.webp",
-        "left": 57.8125,
-        "top": 8.10546875,
-        "width": 7.8125,
-        "height": 19.23828125,
+        "left": 32.68768,
+        "top": 33.20312,
+        "width": 7.78784,
+        "height": 19.23828,
         "rect": {
-          "left": 57.8125,
-          "top": 8.10546875,
-          "width": 7.8125,
-          "height": 19.23828125
+          "left": 32.68768,
+          "top": 33.20312,
+          "width": 7.78784,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -438976,10 +438321,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 57.8125,
-        "top": 8.10546875,
-        "width": 7.8125,
-        "height": 19.23828125
+        "left": 32.68768,
+        "top": 33.20312,
+        "width": 7.78784,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -438996,8 +438341,8 @@
     },
     {
       "id": "toys-085",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "085",
       "name": "Loewe candle in a dark green ribbed vessel",
       "display_name": "Loewe candle in a dark green ribbed vessel",
@@ -439019,15 +438364,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-085.webp",
-        "left": 78.38541666666667,
-        "top": 8.10546875,
-        "width": 8.3984375,
-        "height": 19.23828125,
+        "left": 47.75386,
+        "top": 33.20312,
+        "width": 8.40293,
+        "height": 19.23828,
         "rect": {
-          "left": 78.38541666666667,
-          "top": 8.10546875,
-          "width": 8.3984375,
-          "height": 19.23828125
+          "left": 47.75386,
+          "top": 33.20312,
+          "width": 8.40293,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439040,10 +438385,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 78.38541666666667,
-        "top": 8.10546875,
-        "width": 8.3984375,
-        "height": 19.23828125
+        "left": 47.75386,
+        "top": 33.20312,
+        "width": 8.40293,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439060,8 +438405,8 @@
     },
     {
       "id": "toys-086",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "086",
       "name": "White vase with multicolored lettering",
       "display_name": "White vase with multicolored lettering",
@@ -439083,15 +438428,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-086.webp",
-        "left": 16.276041666666668,
-        "top": 33.203125,
-        "width": 7.486979166666667,
-        "height": 19.23828125,
+        "left": 39.25825,
+        "top": 8.10547,
+        "width": 7.48155,
+        "height": 19.23828,
         "rect": {
-          "left": 16.276041666666668,
-          "top": 33.203125,
-          "width": 7.486979166666667,
-          "height": 19.23828125
+          "left": 39.25825,
+          "top": 8.10547,
+          "width": 7.48155,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439104,10 +438449,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 16.276041666666668,
-        "top": 33.203125,
-        "width": 7.486979166666667,
-        "height": 19.23828125
+        "left": 39.25825,
+        "top": 8.10547,
+        "width": 7.48155,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439124,8 +438469,8 @@
     },
     {
       "id": "toys-087",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "087",
       "name": "Human Made duck-footed mug",
       "display_name": "Human Made duck-footed mug",
@@ -439147,15 +438492,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-087.webp",
-        "left": 35.523148148148145,
-        "top": 33.203125,
-        "width": 10.65943287037037,
-        "height": 19.23828125,
+        "left": 36.33623,
+        "top": 58.49609,
+        "width": 10.65943,
+        "height": 19.23828,
         "rect": {
-          "left": 35.523148148148145,
-          "top": 33.203125,
-          "width": 10.65943287037037,
-          "height": 19.23828125
+          "left": 36.33623,
+          "top": 58.49609,
+          "width": 10.65943,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439168,10 +438513,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.523148148148145,
-        "top": 33.203125,
-        "width": 10.65943287037037,
-        "height": 19.23828125
+        "left": 36.33623,
+        "top": 58.49609,
+        "width": 10.65943,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439188,8 +438533,8 @@
     },
     {
       "id": "toys-088",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "088",
       "name": "Nine mugs in a clear display rack",
       "display_name": "Nine mugs in a clear display rack",
@@ -439211,15 +438556,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-088.webp",
-        "left": 56.25,
-        "top": 33.203125,
-        "width": 10.9375,
-        "height": 19.23828125,
+        "left": 56.11713,
+        "top": 58.49609,
+        "width": 10.91594,
+        "height": 19.23828,
         "rect": {
-          "left": 56.25,
-          "top": 33.203125,
-          "width": 10.9375,
-          "height": 19.23828125
+          "left": 56.11713,
+          "top": 58.49609,
+          "width": 10.91594,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439232,10 +438577,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 56.25,
-        "top": 33.203125,
-        "width": 10.9375,
-        "height": 19.23828125
+        "left": 56.11713,
+        "top": 58.49609,
+        "width": 10.91594,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439252,8 +438597,8 @@
     },
     {
       "id": "toys-089",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "089",
       "name": "Ape-themed bottle with yellow balls",
       "display_name": "Ape-themed bottle with yellow balls",
@@ -439275,15 +438620,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-089.webp",
-        "left": 79.16666666666667,
-        "top": 33.203125,
-        "width": 6.770833333333333,
-        "height": 19.23828125,
+        "left": 79.38138,
+        "top": 11.71875,
+        "width": 5.50926,
+        "height": 15.625,
         "rect": {
-          "left": 79.16666666666667,
-          "top": 33.203125,
-          "width": 6.770833333333333,
-          "height": 19.23828125
+          "left": 79.38138,
+          "top": 11.71875,
+          "width": 5.50926,
+          "height": 15.625
         },
         "pivot": {
           "x": 50,
@@ -439296,10 +438641,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 79.16666666666667,
-        "top": 33.203125,
-        "width": 6.770833333333333,
-        "height": 19.23828125
+        "left": 79.38138,
+        "top": 11.71875,
+        "width": 5.50926,
+        "height": 15.625
       },
       "detail_images": [
         {
@@ -439317,7 +438662,7 @@
     {
       "id": "toys-090",
       "category": "toys",
-      "zone": "toys-e",
+      "zone": "toys-b",
       "number": "090",
       "name": "Three figures in street clothes",
       "display_name": "Three figures in street clothes",
@@ -439339,15 +438684,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-090.webp",
-        "left": 11.067708333333334,
-        "top": 60.9375,
-        "width": 13.802083333333334,
-        "height": 16.6015625,
+        "left": 23.51696,
+        "top": 65.81283,
+        "width": 9.92084,
+        "height": 11.92155,
         "rect": {
-          "left": 11.067708333333334,
-          "top": 60.9375,
-          "width": 13.802083333333334,
-          "height": 16.6015625
+          "left": 23.51696,
+          "top": 65.81283,
+          "width": 9.92084,
+          "height": 11.92155
         },
         "pivot": {
           "x": 50,
@@ -439360,10 +438705,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 11.067708333333334,
-        "top": 60.9375,
-        "width": 13.802083333333334,
-        "height": 16.6015625
+        "left": 23.51696,
+        "top": 65.81283,
+        "width": 9.92084,
+        "height": 11.92155
       },
       "detail_images": [
         {
@@ -439381,7 +438726,7 @@
     {
       "id": "toys-091",
       "category": "toys",
-      "zone": "toys-e",
+      "zone": "toys-b",
       "number": "091",
       "name": "E.T. figure wearing a Supreme hoodie",
       "display_name": "E.T. figure wearing a Supreme hoodie",
@@ -439403,15 +438748,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-091.webp",
-        "left": 27.734375,
-        "top": 58.3984375,
-        "width": 13.802083333333334,
-        "height": 19.140625,
+        "left": 35.22817,
+        "top": 63.98953,
+        "width": 9.88838,
+        "height": 13.74484,
         "rect": {
-          "left": 27.734375,
-          "top": 58.3984375,
-          "width": 13.802083333333334,
-          "height": 19.140625
+          "left": 35.22817,
+          "top": 63.98953,
+          "width": 9.88838,
+          "height": 13.74484
         },
         "pivot": {
           "x": 50,
@@ -439424,10 +438769,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 27.734375,
-        "top": 58.3984375,
-        "width": 13.802083333333334,
-        "height": 19.140625
+        "left": 35.22817,
+        "top": 63.98953,
+        "width": 9.88838,
+        "height": 13.74484
       },
       "detail_images": [
         {
@@ -439444,8 +438789,8 @@
     },
     {
       "id": "toys-092",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "092",
       "name": "Space Rage Travx fragrance",
       "display_name": "Space Rage Travx fragrance",
@@ -439467,15 +438812,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-092.webp",
-        "left": 46.875,
-        "top": 58.30078125,
-        "width": 8.854166666666666,
-        "height": 19.23828125,
+        "left": 38.67349,
+        "top": 8.10547,
+        "width": 8.85763,
+        "height": 19.23828,
         "rect": {
-          "left": 46.875,
-          "top": 58.30078125,
-          "width": 8.854166666666666,
-          "height": 19.23828125
+          "left": 38.67349,
+          "top": 8.10547,
+          "width": 8.85763,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439488,10 +438833,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 46.875,
-        "top": 58.30078125,
-        "width": 8.854166666666666,
-        "height": 19.23828125
+        "left": 38.67349,
+        "top": 8.10547,
+        "width": 8.85763,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439508,8 +438853,8 @@
     },
     {
       "id": "toys-093",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "093",
       "name": "Celine amber fragrance bottle",
       "display_name": "Celine amber fragrance bottle",
@@ -439531,15 +438876,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-093.webp",
-        "left": 64.84955804806363,
-        "top": 58.30078125,
-        "width": 6.1732797372060855,
-        "height": 19.23828125,
+        "left": 51.34661,
+        "top": 8.10547,
+        "width": 6.17328,
+        "height": 19.23828,
         "rect": {
-          "left": 64.84955804806363,
-          "top": 58.30078125,
-          "width": 6.1732797372060855,
-          "height": 19.23828125
+          "left": 51.34661,
+          "top": 8.10547,
+          "width": 6.17328,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439552,10 +438897,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 64.84955804806363,
-        "top": 58.30078125,
-        "width": 6.1732797372060855,
-        "height": 19.23828125
+        "left": 51.34661,
+        "top": 8.10547,
+        "width": 6.17328,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439572,8 +438917,8 @@
     },
     {
       "id": "toys-094",
-      "category": "toys",
-      "zone": "toys-e",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "094",
       "name": "Gold-toned fragrance bottle with black cap",
       "display_name": "Gold-toned fragrance bottle with black cap",
@@ -439595,15 +438940,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-094.webp",
-        "left": 81.70572916666667,
-        "top": 58.30078125,
-        "width": 5.859375,
-        "height": 19.23828125,
+        "left": 61.33539,
+        "top": 8.10547,
+        "width": 5.85938,
+        "height": 19.23828,
         "rect": {
-          "left": 81.70572916666667,
-          "top": 58.30078125,
-          "width": 5.859375,
-          "height": 19.23828125
+          "left": 61.33539,
+          "top": 8.10547,
+          "width": 5.85938,
+          "height": 19.23828
         },
         "pivot": {
           "x": 50,
@@ -439616,10 +438961,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 81.70572916666667,
-        "top": 58.30078125,
-        "width": 5.859375,
-        "height": 19.23828125
+        "left": 61.33539,
+        "top": 8.10547,
+        "width": 5.85938,
+        "height": 19.23828
       },
       "detail_images": [
         {
@@ -439659,15 +439004,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-022.webp",
-        "left": 52.54550636574074,
-        "top": 55.2734375,
-        "width": 11.582320601851853,
-        "height": 21.77734375,
+        "left": 43.68826,
+        "top": 55.12695,
+        "width": 11.58232,
+        "height": 21.77734,
         "rect": {
-          "left": 52.54550636574074,
-          "top": 55.2734375,
-          "width": 11.582320601851853,
-          "height": 21.77734375
+          "left": 43.68826,
+          "top": 55.12695,
+          "width": 11.58232,
+          "height": 21.77734
         },
         "pivot": {
           "x": 50,
@@ -439680,10 +439025,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 52.54550636574074,
-        "top": 55.2734375,
-        "width": 11.582320601851853,
-        "height": 21.77734375
+        "left": 43.68826,
+        "top": 55.12695,
+        "width": 11.58232,
+        "height": 21.77734
       },
       "detail_images": [
         {
@@ -439723,15 +439068,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-023.webp",
-        "left": 68.10464265046296,
-        "top": 53.3203125,
-        "width": 13.01613136574074,
-        "height": 25.87890625,
+        "left": 57.61685,
+        "top": 53.07617,
+        "width": 13.01613,
+        "height": 25.87891,
         "rect": {
-          "left": 68.10464265046296,
-          "top": 53.3203125,
-          "width": 13.01613136574074,
-          "height": 25.87890625
+          "left": 57.61685,
+          "top": 53.07617,
+          "width": 13.01613,
+          "height": 25.87891
         },
         "pivot": {
           "x": 50,
@@ -439744,10 +439089,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 68.10464265046296,
-        "top": 53.3203125,
-        "width": 13.01613136574074,
-        "height": 25.87890625
+        "left": 57.61685,
+        "top": 53.07617,
+        "width": 13.01613,
+        "height": 25.87891
       },
       "detail_images": [
         {
@@ -439764,8 +439109,8 @@
     },
     {
       "id": "toys-095",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "095",
       "name": "Deep, finely fluted ceramic bowl",
       "display_name": "Deep, finely fluted ceramic bowl",
@@ -439787,15 +439132,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-095.webp",
-        "left": 13.28125,
-        "top": 15.0390625,
-        "width": 13.932291666666666,
-        "height": 12.3046875,
+        "left": 63.92087,
+        "top": 16.55959,
+        "width": 12.24867,
+        "height": 10.78416,
         "rect": {
-          "left": 13.28125,
-          "top": 15.0390625,
-          "width": 13.932291666666666,
-          "height": 12.3046875
+          "left": 63.92087,
+          "top": 16.55959,
+          "width": 12.24867,
+          "height": 10.78416
         },
         "pivot": {
           "x": 50,
@@ -439808,10 +439153,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 13.28125,
-        "top": 15.0390625,
-        "width": 13.932291666666666,
-        "height": 12.3046875
+        "left": 63.92087,
+        "top": 16.55959,
+        "width": 12.24867,
+        "height": 10.78416
       },
       "detail_images": [
         {
@@ -439828,8 +439173,8 @@
     },
     {
       "id": "toys-096",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "096",
       "name": "Simple Tea Cup",
       "display_name": "Simple Tea Cup",
@@ -439851,15 +439196,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-096.webp",
-        "left": 34.440104166666664,
-        "top": 16.30859375,
-        "width": 11.263020833333334,
-        "height": 11.03515625,
+        "left": 67.21762,
+        "top": 41.40625,
+        "width": 11.2629,
+        "height": 11.03516,
         "rect": {
-          "left": 34.440104166666664,
-          "top": 16.30859375,
-          "width": 11.263020833333334,
-          "height": 11.03515625
+          "left": 67.21762,
+          "top": 41.40625,
+          "width": 11.2629,
+          "height": 11.03516
         },
         "pivot": {
           "x": 50,
@@ -439872,10 +439217,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 34.440104166666664,
-        "top": 16.30859375,
-        "width": 11.263020833333334,
-        "height": 11.03515625
+        "left": 67.21762,
+        "top": 41.40625,
+        "width": 11.2629,
+        "height": 11.03516
       },
       "detail_images": [
         {
@@ -439892,8 +439237,8 @@
     },
     {
       "id": "toys-097",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "097",
       "name": "Totem Candlestick",
       "display_name": "Totem Candlestick",
@@ -439915,15 +439260,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-097.webp",
-        "left": 57.2265625,
-        "top": 8.30078125,
-        "width": 5.403645833333333,
-        "height": 19.04296875,
+        "left": 58.28898,
+        "top": 8.30078,
+        "width": 5.40194,
+        "height": 19.04297,
         "rect": {
-          "left": 57.2265625,
-          "top": 8.30078125,
-          "width": 5.403645833333333,
-          "height": 19.04296875
+          "left": 58.28898,
+          "top": 8.30078,
+          "width": 5.40194,
+          "height": 19.04297
         },
         "pivot": {
           "x": 50,
@@ -439936,10 +439281,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 57.2265625,
-        "top": 8.30078125,
-        "width": 5.403645833333333,
-        "height": 19.04296875
+        "left": 58.28898,
+        "top": 8.30078,
+        "width": 5.40194,
+        "height": 19.04297
       },
       "detail_images": [
         {
@@ -439956,8 +439301,8 @@
     },
     {
       "id": "toys-098",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "098",
       "name": "White flower-shaped ceramic plate",
       "display_name": "White flower-shaped ceramic plate",
@@ -439979,15 +439324,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-098.webp",
-        "left": 73.2421875,
-        "top": 15.52734375,
-        "width": 13.0859375,
-        "height": 11.81640625,
+        "left": 78.01416,
+        "top": 16.98753,
+        "width": 11.48237,
+        "height": 10.35622,
         "rect": {
-          "left": 73.2421875,
-          "top": 15.52734375,
-          "width": 13.0859375,
-          "height": 11.81640625
+          "left": 78.01416,
+          "top": 16.98753,
+          "width": 11.48237,
+          "height": 10.35622
         },
         "pivot": {
           "x": 50,
@@ -440000,10 +439345,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 73.2421875,
-        "top": 15.52734375,
-        "width": 13.0859375,
-        "height": 11.81640625
+        "left": 78.01416,
+        "top": 16.98753,
+        "width": 11.48237,
+        "height": 10.35622
       },
       "detail_images": [
         {
@@ -440020,8 +439365,8 @@
     },
     {
       "id": "toys-099",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "099",
       "name": "Handleless ceramic cup with relief medallion",
       "display_name": "Handleless ceramic cup with relief medallion",
@@ -440043,15 +439388,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-099.webp",
-        "left": 19.661458333333332,
-        "top": 40.91796875,
-        "width": 7.682291666666667,
-        "height": 11.5234375,
+        "left": 81.05753,
+        "top": 40.91797,
+        "width": 7.7066,
+        "height": 11.52344,
         "rect": {
-          "left": 19.661458333333332,
-          "top": 40.91796875,
-          "width": 7.682291666666667,
-          "height": 11.5234375
+          "left": 81.05753,
+          "top": 40.91797,
+          "width": 7.7066,
+          "height": 11.52344
         },
         "pivot": {
           "x": 50,
@@ -440064,10 +439409,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 19.661458333333332,
-        "top": 40.91796875,
-        "width": 7.682291666666667,
-        "height": 11.5234375
+        "left": 81.05753,
+        "top": 40.91797,
+        "width": 7.7066,
+        "height": 11.52344
       },
       "detail_images": [
         {
@@ -440084,8 +439429,8 @@
     },
     {
       "id": "toys-100",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-b",
       "number": "100",
       "name": "Régence Vase",
       "display_name": "Régence Vase",
@@ -440107,14 +439452,14 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-100.webp",
-        "left": 47.721354166666664,
-        "top": 32.91015625,
-        "width": 4.557291666666667,
+        "left": 75.24009,
+        "top": 7.8125,
+        "width": 4.55187,
         "height": 19.53125,
         "rect": {
-          "left": 47.721354166666664,
-          "top": 32.91015625,
-          "width": 4.557291666666667,
+          "left": 75.24009,
+          "top": 7.8125,
+          "width": 4.55187,
           "height": 19.53125
         },
         "pivot": {
@@ -440128,9 +439473,9 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 47.721354166666664,
-        "top": 32.91015625,
-        "width": 4.557291666666667,
+        "left": 75.24009,
+        "top": 7.8125,
+        "width": 4.55187,
         "height": 19.53125
       },
       "detail_images": [
@@ -440148,8 +439493,8 @@
     },
     {
       "id": "toys-101",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "101",
       "name": "The Tea Is Alive teapot",
       "display_name": "The Tea Is Alive teapot",
@@ -440171,15 +439516,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-101.webp",
-        "left": 69.3359375,
-        "top": 38.8671875,
-        "width": 14.322916666666666,
-        "height": 13.57421875,
+        "left": 48.0917,
+        "top": 65.17382,
+        "width": 13.26885,
+        "height": 12.56055,
         "rect": {
-          "left": 69.3359375,
-          "top": 38.8671875,
-          "width": 14.322916666666666,
-          "height": 13.57421875
+          "left": 48.0917,
+          "top": 65.17382,
+          "width": 13.26885,
+          "height": 12.56055
         },
         "pivot": {
           "x": 50,
@@ -440192,10 +439537,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 69.3359375,
-        "top": 38.8671875,
-        "width": 14.322916666666666,
-        "height": 13.57421875
+        "left": 48.0917,
+        "top": 65.17382,
+        "width": 13.26885,
+        "height": 12.56055
       },
       "detail_images": [
         {
@@ -440212,8 +439557,8 @@
     },
     {
       "id": "toys-102",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "102",
       "name": "Oval ceramic dish with relief medallion",
       "display_name": "Oval ceramic dish with relief medallion",
@@ -440235,15 +439580,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-102.webp",
-        "left": 16.666666666666668,
-        "top": 66.89453125,
-        "width": 13.736979166666666,
-        "height": 10.64453125,
+        "left": 63.20517,
+        "top": 67.88473,
+        "width": 12.65817,
+        "height": 9.84964,
         "rect": {
-          "left": 16.666666666666668,
-          "top": 66.89453125,
-          "width": 13.736979166666666,
-          "height": 10.64453125
+          "left": 63.20517,
+          "top": 67.88473,
+          "width": 12.65817,
+          "height": 9.84964
         },
         "pivot": {
           "x": 50,
@@ -440256,10 +439601,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 16.666666666666668,
-        "top": 66.89453125,
-        "width": 13.736979166666666,
-        "height": 10.64453125
+        "left": 63.20517,
+        "top": 67.88473,
+        "width": 12.65817,
+        "height": 9.84964
       },
       "detail_images": [
         {
@@ -440276,8 +439621,8 @@
     },
     {
       "id": "toys-103",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-a",
       "number": "103",
       "name": "Marguerite Dish with yellow goblet motif",
       "display_name": "Marguerite Dish with yellow goblet motif",
@@ -440299,15 +439644,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-103.webp",
-        "left": 43.619791666666664,
-        "top": 66.69921875,
-        "width": 12.6953125,
-        "height": 10.83984375,
+        "left": 77.70796,
+        "top": 67.70401,
+        "width": 11.78857,
+        "height": 10.03037,
         "rect": {
-          "left": 43.619791666666664,
-          "top": 66.69921875,
-          "width": 12.6953125,
-          "height": 10.83984375
+          "left": 77.70796,
+          "top": 67.70401,
+          "width": 11.78857,
+          "height": 10.03037
         },
         "pivot": {
           "x": 50,
@@ -440320,10 +439665,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 43.619791666666664,
-        "top": 66.69921875,
-        "width": 12.6953125,
-        "height": 10.83984375
+        "left": 77.70796,
+        "top": 67.70401,
+        "width": 11.78857,
+        "height": 10.03037
       },
       "detail_images": [
         {
@@ -440340,8 +439685,8 @@
     },
     {
       "id": "toys-104",
-      "category": "toys",
-      "zone": "toys-f",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "104",
       "name": "Cylindre Candle, mint scent",
       "display_name": "Cylindre Candle, mint scent",
@@ -440363,15 +439708,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-104.webp",
-        "left": 73.2421875,
-        "top": 65.234375,
-        "width": 6.510416666666667,
-        "height": 12.3046875,
+        "left": 63.43513,
+        "top": 40.13672,
+        "width": 6.51024,
+        "height": 12.30469,
         "rect": {
-          "left": 73.2421875,
-          "top": 65.234375,
-          "width": 6.510416666666667,
-          "height": 12.3046875
+          "left": 63.43513,
+          "top": 40.13672,
+          "width": 6.51024,
+          "height": 12.30469
         },
         "pivot": {
           "x": 50,
@@ -440384,10 +439729,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 73.2421875,
-        "top": 65.234375,
-        "width": 6.510416666666667,
-        "height": 12.3046875
+        "left": 63.43513,
+        "top": 40.13672,
+        "width": 6.51024,
+        "height": 12.30469
       },
       "detail_images": [
         {
@@ -440404,8 +439749,8 @@
     },
     {
       "id": "toys-105",
-      "category": "toys",
-      "zone": "toys-g",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "105",
       "name": "Byredo 00:00 and Mojave Ghost eau de parfum",
       "display_name": "Byredo 00:00 and Mojave Ghost eau de parfum",
@@ -440427,15 +439772,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-105.webp",
-        "left": 15.234375,
-        "top": 16.11328125,
-        "width": 16.536458333333332,
-        "height": 11.23046875,
+        "left": 71.01026,
+        "top": 16.11328,
+        "width": 16.5154,
+        "height": 11.23047,
         "rect": {
-          "left": 15.234375,
-          "top": 16.11328125,
-          "width": 16.536458333333332,
-          "height": 11.23046875
+          "left": 71.01026,
+          "top": 16.11328,
+          "width": 16.5154,
+          "height": 11.23047
         },
         "pivot": {
           "x": 50,
@@ -440448,10 +439793,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 15.234375,
-        "top": 16.11328125,
-        "width": 16.536458333333332,
-        "height": 11.23046875
+        "left": 71.01026,
+        "top": 16.11328,
+        "width": 16.5154,
+        "height": 11.23047
       },
       "detail_images": [
         {
@@ -440468,8 +439813,8 @@
     },
     {
       "id": "toys-106",
-      "category": "toys",
-      "zone": "toys-g",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "106",
       "name": "Round teal tin with “Improvise” printed insert",
       "display_name": "Round teal tin with “Improvise” printed insert",
@@ -440491,15 +439836,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-106.webp",
-        "left": 45.768229166666664,
-        "top": 15.72265625,
-        "width": 8.463541666666666,
-        "height": 11.62109375,
+        "left": 76.60672,
+        "top": 66.11328,
+        "width": 8.46808,
+        "height": 11.62109,
         "rect": {
-          "left": 45.768229166666664,
-          "top": 15.72265625,
-          "width": 8.463541666666666,
-          "height": 11.62109375
+          "left": 76.60672,
+          "top": 66.11328,
+          "width": 8.46808,
+          "height": 11.62109
         },
         "pivot": {
           "x": 50,
@@ -440512,10 +439857,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 45.768229166666664,
-        "top": 15.72265625,
-        "width": 8.463541666666666,
-        "height": 11.62109375
+        "left": 76.60672,
+        "top": 66.11328,
+        "width": 8.46808,
+        "height": 11.62109
       },
       "detail_images": [
         {
@@ -440532,8 +439877,8 @@
     },
     {
       "id": "toys-107",
-      "category": "toys",
-      "zone": "toys-g",
+      "category": "objects",
+      "zone": "objects-c",
       "number": "107",
       "name": "Loewe candle in a black ribbed vessel",
       "display_name": "Loewe candle in a black ribbed vessel",
@@ -440555,15 +439900,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-107.webp",
-        "left": 73.046875,
-        "top": 15.33203125,
-        "width": 6.8359375,
-        "height": 12.01171875,
+        "left": 77.2237,
+        "top": 40.42969,
+        "width": 6.8391,
+        "height": 12.01172,
         "rect": {
-          "left": 73.046875,
-          "top": 15.33203125,
-          "width": 6.8359375,
-          "height": 12.01171875
+          "left": 77.2237,
+          "top": 40.42969,
+          "width": 6.8391,
+          "height": 12.01172
         },
         "pivot": {
           "x": 50,
@@ -440576,10 +439921,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 73.046875,
-        "top": 15.33203125,
-        "width": 6.8359375,
-        "height": 12.01171875
+        "left": 77.2237,
+        "top": 40.42969,
+        "width": 6.8391,
+        "height": 12.01172
       },
       "detail_images": [
         {
@@ -440597,7 +439942,7 @@
     {
       "id": "toys-108",
       "category": "toys",
-      "zone": "toys-g",
+      "zone": "toys-b",
       "number": "108",
       "name": "Snoopy and Woodstock baseball figures",
       "display_name": "Snoopy and Woodstock baseball figures",
@@ -440619,15 +439964,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-108.webp",
-        "left": 17.838541666666668,
-        "top": 35.05859375,
-        "width": 11.393229166666666,
-        "height": 17.3828125,
+        "left": 46.90691,
+        "top": 65.25181,
+        "width": 8.19688,
+        "height": 12.48256,
         "rect": {
-          "left": 17.838541666666668,
-          "top": 35.05859375,
-          "width": 11.393229166666666,
-          "height": 17.3828125
+          "left": 46.90691,
+          "top": 65.25181,
+          "width": 8.19688,
+          "height": 12.48256
         },
         "pivot": {
           "x": 50,
@@ -440640,10 +439985,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 17.838541666666668,
-        "top": 35.05859375,
-        "width": 11.393229166666666,
-        "height": 17.3828125
+        "left": 46.90691,
+        "top": 65.25181,
+        "width": 8.19688,
+        "height": 12.48256
       },
       "detail_images": [
         {
@@ -440661,7 +440006,7 @@
     {
       "id": "toys-109",
       "category": "toys",
-      "zone": "toys-g",
+      "zone": "toys-b",
       "number": "109",
       "name": "Pink, black and blue figures with two companion figures",
       "display_name": "Pink, black and blue figures with two companion figures",
@@ -440683,15 +440028,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-109.webp",
-        "left": 38.606770833333336,
-        "top": 42.08984375,
-        "width": 22.786458333333332,
-        "height": 10.3515625,
+        "left": 56.89415,
+        "top": 70.30094,
+        "width": 16.39728,
+        "height": 7.43344,
         "rect": {
-          "left": 38.606770833333336,
-          "top": 42.08984375,
-          "width": 22.786458333333332,
-          "height": 10.3515625
+          "left": 56.89415,
+          "top": 70.30094,
+          "width": 16.39728,
+          "height": 7.43344
         },
         "pivot": {
           "x": 50,
@@ -440704,10 +440049,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 38.606770833333336,
-        "top": 42.08984375,
-        "width": 22.786458333333332,
-        "height": 10.3515625
+        "left": 56.89415,
+        "top": 70.30094,
+        "width": 16.39728,
+        "height": 7.43344
       },
       "detail_images": [
         {
@@ -440725,7 +440070,7 @@
     {
       "id": "toys-110",
       "category": "toys",
-      "zone": "toys-g",
+      "zone": "toys-b",
       "number": "110",
       "name": "Hello Kitty plush in red striped dress",
       "display_name": "Hello Kitty plush in red striped dress",
@@ -440747,15 +440092,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-110.webp",
-        "left": 72.91666666666667,
-        "top": 35.83984375,
-        "width": 7.096354166666667,
-        "height": 16.6015625,
+        "left": 81.84976,
+        "top": 35.83984,
+        "width": 7.12525,
+        "height": 16.60156,
         "rect": {
-          "left": 72.91666666666667,
-          "top": 35.83984375,
-          "width": 7.096354166666667,
-          "height": 16.6015625
+          "left": 81.84976,
+          "top": 35.83984,
+          "width": 7.12525,
+          "height": 16.60156
         },
         "pivot": {
           "x": 50,
@@ -440768,10 +440113,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 72.91666666666667,
-        "top": 35.83984375,
-        "width": 7.096354166666667,
-        "height": 16.6015625
+        "left": 81.84976,
+        "top": 35.83984,
+        "width": 7.12525,
+        "height": 16.60156
       },
       "detail_images": [
         {
@@ -440788,8 +440133,8 @@
     },
     {
       "id": "toys-111",
-      "category": "toys",
-      "zone": "toys-g",
+      "category": "objects",
+      "zone": "objects-d",
       "number": "111",
       "name": "Red Supreme-logo rolling drawer unit",
       "display_name": "Red Supreme-logo rolling drawer unit",
@@ -440811,15 +440156,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-111.webp",
-        "left": 25.130208333333332,
-        "top": 56.34765625,
-        "width": 10.091145833333334,
-        "height": 21.19140625,
+        "left": 81.35942,
+        "top": 69.60667,
+        "width": 8.19136,
+        "height": 17.20973,
         "rect": {
-          "left": 25.130208333333332,
-          "top": 56.34765625,
-          "width": 10.091145833333334,
-          "height": 21.19140625
+          "left": 81.35942,
+          "top": 69.60667,
+          "width": 8.19136,
+          "height": 17.20973
         },
         "pivot": {
           "x": 50,
@@ -440832,10 +440177,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 25.130208333333332,
-        "top": 56.34765625,
-        "width": 10.091145833333334,
-        "height": 21.19140625
+        "left": 81.35942,
+        "top": 69.60667,
+        "width": 8.19136,
+        "height": 17.20973
       },
       "detail_images": [
         {
@@ -440853,7 +440198,7 @@
     {
       "id": "toys-112",
       "category": "toys",
-      "zone": "toys-g",
+      "zone": "toys-b",
       "number": "112",
       "name": "Two seated figures and an illustrated bowling pin",
       "display_name": "Two seated figures and an illustrated bowling pin",
@@ -440875,15 +440220,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-112.webp",
-        "left": 59.765625,
-        "top": 60.25390625,
-        "width": 20.182291666666668,
-        "height": 17.28515625,
+        "left": 75.0818,
+        "top": 65.32194,
+        "width": 14.46898,
+        "height": 12.41243,
         "rect": {
-          "left": 59.765625,
-          "top": 60.25390625,
-          "width": 20.182291666666668,
-          "height": 17.28515625
+          "left": 75.0818,
+          "top": 65.32194,
+          "width": 14.46898,
+          "height": 12.41243
         },
         "pivot": {
           "x": 50,
@@ -440896,10 +440241,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 59.765625,
-        "top": 60.25390625,
-        "width": 20.182291666666668,
-        "height": 17.28515625
+        "left": 75.0818,
+        "top": 65.32194,
+        "width": 14.46898,
+        "height": 12.41243
       },
       "detail_images": [
         {
@@ -440917,7 +440262,7 @@
     {
       "id": "poster-024",
       "category": "posters",
-      "zone": "posters-c",
+      "zone": "posters-b",
       "number": "024",
       "name": "Green and white abstract artwork",
       "display_name": "Green and white abstract artwork",
@@ -440939,15 +440284,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-024.webp",
-        "left": 15.29857494212963,
-        "top": 21.2890625,
-        "width": 18.23097511574074,
-        "height": 41.50390625,
+        "left": 11.26811,
+        "top": 6.00586,
+        "width": 18.23098,
+        "height": 41.50391,
         "rect": {
-          "left": 15.29857494212963,
-          "top": 21.2890625,
-          "width": 18.23097511574074,
-          "height": 41.50390625
+          "left": 11.26811,
+          "top": 6.00586,
+          "width": 18.23098,
+          "height": 41.50391
         },
         "pivot": {
           "x": 50,
@@ -440960,10 +440305,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 15.29857494212963,
-        "top": 21.2890625,
-        "width": 18.23097511574074,
-        "height": 41.50390625
+        "left": 11.26811,
+        "top": 6.00586,
+        "width": 18.23098,
+        "height": 41.50391
       },
       "detail_images": [
         {
@@ -440981,7 +440326,7 @@
     {
       "id": "poster-025",
       "category": "posters",
-      "zone": "posters-c",
+      "zone": "posters-b",
       "number": "025",
       "name": "Akari 1AV Green Bowtie print",
       "display_name": "Akari 1AV Green Bowtie print",
@@ -441003,15 +440348,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-025.webp",
-        "left": 39.713541666666664,
-        "top": 24.959120639534884,
-        "width": 16.276041666666664,
-        "height": 34.06613372093023,
+        "left": 72.97925,
+        "top": 48.98256,
+        "width": 16.27604,
+        "height": 34.06613,
         "rect": {
-          "left": 39.713541666666664,
-          "top": 24.959120639534884,
-          "width": 16.276041666666664,
-          "height": 34.06613372093023
+          "left": 72.97925,
+          "top": 48.98256,
+          "width": 16.27604,
+          "height": 34.06613
         },
         "pivot": {
           "x": 50,
@@ -441024,10 +440369,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 39.713541666666664,
-        "top": 24.959120639534884,
-        "width": 16.276041666666664,
-        "height": 34.06613372093023
+        "left": 72.97925,
+        "top": 48.98256,
+        "width": 16.27604,
+        "height": 34.06613
       },
       "detail_images": [
         {
@@ -441044,8 +440389,8 @@
     },
     {
       "id": "poster-026",
-      "category": "posters",
-      "zone": "posters-c",
+      "category": "rugs",
+      "zone": "rugs-a",
       "number": "026",
       "name": "MARKERAD WET GRASS high-pile rug",
       "display_name": "MARKERAD WET GRASS high-pile rug",
@@ -441067,15 +440412,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-026.webp",
-        "left": 63.151041666666664,
-        "top": 30.078125,
-        "width": 23.111979166666668,
-        "height": 23.73046875,
+        "left": 21.67969,
+        "top": 13.01833,
+        "width": 56.64062,
+        "height": 57.94772,
         "rect": {
-          "left": 63.151041666666664,
-          "top": 30.078125,
-          "width": 23.111979166666668,
-          "height": 23.73046875
+          "left": 21.67969,
+          "top": 13.01833,
+          "width": 56.64062,
+          "height": 57.94772
         },
         "pivot": {
           "x": 50,
@@ -441088,10 +440433,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 63.151041666666664,
-        "top": 30.078125,
-        "width": 23.111979166666668,
-        "height": 23.73046875
+        "left": 21.67969,
+        "top": 13.01833,
+        "width": 56.64062,
+        "height": 57.94772
       },
       "detail_images": [
         {
@@ -441167,6 +440512,198 @@
     "posters/b/poster-018": "#/item/poster-018",
     "posters/posters-b/poster-018": "#/item/poster-018",
     "posters/b/poster-019": "#/item/poster-019",
-    "posters/posters-b/poster-019": "#/item/poster-019"
+    "posters/posters-b/poster-019": "#/item/poster-019",
+    "toys/c": "#/toys/b",
+    "toys/toys-c": "#/toys/b",
+    "toys/d": "#/toys/b",
+    "toys/toys-d": "#/toys/b",
+    "toys/e": "#/toys/b",
+    "toys/toys-e": "#/toys/b",
+    "toys/f": "#/objects/a",
+    "toys/toys-f": "#/objects/a",
+    "toys/g": "#/toys/b",
+    "toys/toys-g": "#/toys/b",
+    "posters/c": "#/posters/b",
+    "posters/posters-c": "#/posters/b",
+    "toys/a/toys-005": "#/item/toys-005",
+    "toys/toys-a/toys-005": "#/item/toys-005",
+    "toys/a/toys-006": "#/item/toys-006",
+    "toys/toys-a/toys-006": "#/item/toys-006",
+    "toys/a/toys-007": "#/item/toys-007",
+    "toys/toys-a/toys-007": "#/item/toys-007",
+    "toys/a/toys-008": "#/item/toys-008",
+    "toys/toys-a/toys-008": "#/item/toys-008",
+    "toys/a/toys-009": "#/item/toys-009",
+    "toys/toys-a/toys-009": "#/item/toys-009",
+    "toys/a/toys-010": "#/item/toys-010",
+    "toys/toys-a/toys-010": "#/item/toys-010",
+    "toys/a/toys-011": "#/item/toys-011",
+    "toys/toys-a/toys-011": "#/item/toys-011",
+    "toys/a/toys-018": "#/item/toys-018",
+    "toys/toys-a/toys-018": "#/item/toys-018",
+    "toys/a/toys-019": "#/item/toys-019",
+    "toys/toys-a/toys-019": "#/item/toys-019",
+    "toys/a/toys-020": "#/item/toys-020",
+    "toys/toys-a/toys-020": "#/item/toys-020",
+    "toys/a/toys-021": "#/item/toys-021",
+    "toys/toys-a/toys-021": "#/item/toys-021",
+    "toys/a/toys-022": "#/item/toys-022",
+    "toys/toys-a/toys-022": "#/item/toys-022",
+    "toys/a/toys-029": "#/item/toys-029",
+    "toys/toys-a/toys-029": "#/item/toys-029",
+    "toys/a/toys-030": "#/item/toys-030",
+    "toys/toys-a/toys-030": "#/item/toys-030",
+    "toys/a/toys-032": "#/item/toys-032",
+    "toys/toys-a/toys-032": "#/item/toys-032",
+    "toys/a/toys-033": "#/item/toys-033",
+    "toys/toys-a/toys-033": "#/item/toys-033",
+    "toys/a/toys-042": "#/item/toys-042",
+    "toys/toys-a/toys-042": "#/item/toys-042",
+    "toys/a/toys-043": "#/item/toys-043",
+    "toys/toys-a/toys-043": "#/item/toys-043",
+    "toys/a/toys-044": "#/item/toys-044",
+    "toys/toys-a/toys-044": "#/item/toys-044",
+    "toys/b/toys-045": "#/item/toys-045",
+    "toys/toys-b/toys-045": "#/item/toys-045",
+    "toys/b/toys-046": "#/item/toys-046",
+    "toys/toys-b/toys-046": "#/item/toys-046",
+    "toys/b/toys-047": "#/item/toys-047",
+    "toys/toys-b/toys-047": "#/item/toys-047",
+    "toys/b/toys-048": "#/item/toys-048",
+    "toys/toys-b/toys-048": "#/item/toys-048",
+    "toys/b/toys-049": "#/item/toys-049",
+    "toys/toys-b/toys-049": "#/item/toys-049",
+    "toys/b/toys-050": "#/item/toys-050",
+    "toys/toys-b/toys-050": "#/item/toys-050",
+    "toys/b/toys-051": "#/item/toys-051",
+    "toys/toys-b/toys-051": "#/item/toys-051",
+    "toys/b/toys-052": "#/item/toys-052",
+    "toys/toys-b/toys-052": "#/item/toys-052",
+    "toys/b/toys-061": "#/item/toys-061",
+    "toys/toys-b/toys-061": "#/item/toys-061",
+    "toys/b/toys-071": "#/item/toys-071",
+    "toys/toys-b/toys-071": "#/item/toys-071",
+    "toys/b/toys-073": "#/item/toys-073",
+    "toys/toys-b/toys-073": "#/item/toys-073",
+    "toys/b/toys-075": "#/item/toys-075",
+    "toys/toys-b/toys-075": "#/item/toys-075",
+    "toys/c/toys-055": "#/item/toys-055",
+    "toys/toys-c/toys-055": "#/item/toys-055",
+    "toys/c/toys-057": "#/item/toys-057",
+    "toys/toys-c/toys-057": "#/item/toys-057",
+    "toys/c/toys-058": "#/item/toys-058",
+    "toys/toys-c/toys-058": "#/item/toys-058",
+    "toys/c/toys-059": "#/item/toys-059",
+    "toys/toys-c/toys-059": "#/item/toys-059",
+    "toys/c/toys-060": "#/item/toys-060",
+    "toys/toys-c/toys-060": "#/item/toys-060",
+    "toys/c/toys-062": "#/item/toys-062",
+    "toys/toys-c/toys-062": "#/item/toys-062",
+    "toys/c/toys-063": "#/item/toys-063",
+    "toys/toys-c/toys-063": "#/item/toys-063",
+    "toys/c/toys-064": "#/item/toys-064",
+    "toys/toys-c/toys-064": "#/item/toys-064",
+    "toys/c/toys-069": "#/item/toys-069",
+    "toys/toys-c/toys-069": "#/item/toys-069",
+    "toys/c/toys-070": "#/item/toys-070",
+    "toys/toys-c/toys-070": "#/item/toys-070",
+    "toys/c/toys-076": "#/item/toys-076",
+    "toys/toys-c/toys-076": "#/item/toys-076",
+    "toys/c/toys-077": "#/item/toys-077",
+    "toys/toys-c/toys-077": "#/item/toys-077",
+    "toys/d/toys-053": "#/item/toys-053",
+    "toys/toys-d/toys-053": "#/item/toys-053",
+    "toys/d/toys-054": "#/item/toys-054",
+    "toys/toys-d/toys-054": "#/item/toys-054",
+    "toys/d/toys-056": "#/item/toys-056",
+    "toys/toys-d/toys-056": "#/item/toys-056",
+    "toys/d/toys-065": "#/item/toys-065",
+    "toys/toys-d/toys-065": "#/item/toys-065",
+    "toys/d/toys-066": "#/item/toys-066",
+    "toys/toys-d/toys-066": "#/item/toys-066",
+    "toys/d/toys-067": "#/item/toys-067",
+    "toys/toys-d/toys-067": "#/item/toys-067",
+    "toys/d/toys-068": "#/item/toys-068",
+    "toys/toys-d/toys-068": "#/item/toys-068",
+    "toys/d/toys-072": "#/item/toys-072",
+    "toys/toys-d/toys-072": "#/item/toys-072",
+    "toys/d/toys-074": "#/item/toys-074",
+    "toys/toys-d/toys-074": "#/item/toys-074",
+    "toys/d/toys-078": "#/item/toys-078",
+    "toys/toys-d/toys-078": "#/item/toys-078",
+    "toys/d/toys-079": "#/item/toys-079",
+    "toys/toys-d/toys-079": "#/item/toys-079",
+    "toys/d/toys-080": "#/item/toys-080",
+    "toys/toys-d/toys-080": "#/item/toys-080",
+    "toys/d/toys-081": "#/item/toys-081",
+    "toys/toys-d/toys-081": "#/item/toys-081",
+    "toys/e/toys-082": "#/item/toys-082",
+    "toys/toys-e/toys-082": "#/item/toys-082",
+    "toys/e/toys-083": "#/item/toys-083",
+    "toys/toys-e/toys-083": "#/item/toys-083",
+    "toys/e/toys-084": "#/item/toys-084",
+    "toys/toys-e/toys-084": "#/item/toys-084",
+    "toys/e/toys-085": "#/item/toys-085",
+    "toys/toys-e/toys-085": "#/item/toys-085",
+    "toys/e/toys-086": "#/item/toys-086",
+    "toys/toys-e/toys-086": "#/item/toys-086",
+    "toys/e/toys-087": "#/item/toys-087",
+    "toys/toys-e/toys-087": "#/item/toys-087",
+    "toys/e/toys-088": "#/item/toys-088",
+    "toys/toys-e/toys-088": "#/item/toys-088",
+    "toys/e/toys-089": "#/item/toys-089",
+    "toys/toys-e/toys-089": "#/item/toys-089",
+    "toys/e/toys-090": "#/item/toys-090",
+    "toys/toys-e/toys-090": "#/item/toys-090",
+    "toys/e/toys-091": "#/item/toys-091",
+    "toys/toys-e/toys-091": "#/item/toys-091",
+    "toys/e/toys-092": "#/item/toys-092",
+    "toys/toys-e/toys-092": "#/item/toys-092",
+    "toys/e/toys-093": "#/item/toys-093",
+    "toys/toys-e/toys-093": "#/item/toys-093",
+    "toys/e/toys-094": "#/item/toys-094",
+    "toys/toys-e/toys-094": "#/item/toys-094",
+    "toys/f/toys-095": "#/item/toys-095",
+    "toys/toys-f/toys-095": "#/item/toys-095",
+    "toys/f/toys-096": "#/item/toys-096",
+    "toys/toys-f/toys-096": "#/item/toys-096",
+    "toys/f/toys-097": "#/item/toys-097",
+    "toys/toys-f/toys-097": "#/item/toys-097",
+    "toys/f/toys-098": "#/item/toys-098",
+    "toys/toys-f/toys-098": "#/item/toys-098",
+    "toys/f/toys-099": "#/item/toys-099",
+    "toys/toys-f/toys-099": "#/item/toys-099",
+    "toys/f/toys-100": "#/item/toys-100",
+    "toys/toys-f/toys-100": "#/item/toys-100",
+    "toys/f/toys-101": "#/item/toys-101",
+    "toys/toys-f/toys-101": "#/item/toys-101",
+    "toys/f/toys-102": "#/item/toys-102",
+    "toys/toys-f/toys-102": "#/item/toys-102",
+    "toys/f/toys-103": "#/item/toys-103",
+    "toys/toys-f/toys-103": "#/item/toys-103",
+    "toys/f/toys-104": "#/item/toys-104",
+    "toys/toys-f/toys-104": "#/item/toys-104",
+    "toys/g/toys-105": "#/item/toys-105",
+    "toys/toys-g/toys-105": "#/item/toys-105",
+    "toys/g/toys-106": "#/item/toys-106",
+    "toys/toys-g/toys-106": "#/item/toys-106",
+    "toys/g/toys-107": "#/item/toys-107",
+    "toys/toys-g/toys-107": "#/item/toys-107",
+    "toys/g/toys-108": "#/item/toys-108",
+    "toys/toys-g/toys-108": "#/item/toys-108",
+    "toys/g/toys-109": "#/item/toys-109",
+    "toys/toys-g/toys-109": "#/item/toys-109",
+    "toys/g/toys-110": "#/item/toys-110",
+    "toys/toys-g/toys-110": "#/item/toys-110",
+    "toys/g/toys-111": "#/item/toys-111",
+    "toys/toys-g/toys-111": "#/item/toys-111",
+    "toys/g/toys-112": "#/item/toys-112",
+    "toys/toys-g/toys-112": "#/item/toys-112",
+    "posters/c/poster-024": "#/item/poster-024",
+    "posters/posters-c/poster-024": "#/item/poster-024",
+    "posters/c/poster-025": "#/item/poster-025",
+    "posters/posters-c/poster-025": "#/item/poster-025",
+    "posters/c/poster-026": "#/item/poster-026",
+    "posters/posters-c/poster-026": "#/item/poster-026"
   }
 }

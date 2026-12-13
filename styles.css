@@ -802,3 +802,14 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
   #featured-room .room-tile,
   #zone-view[data-category="main-room"] .zone-item-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Resting objects use the same directional light as the gallery walls. */
+#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"]) .layer-wrap {
+  filter: drop-shadow(4px 6px 5px #32271a42);
+}
+#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"]) .layer-wrap.is-glow {
+  filter: drop-shadow(4px 6px 5px #32271a42) drop-shadow(0 0 7px #fff4dfa6) drop-shadow(0 0 16px #fff4df8c);
+}
+#zone-view:is([data-category="objects"], [data-category="rugs"]) .layer-rest { transform: none; }
+#zone-view:is([data-category="objects"], [data-category="rugs"]) .list-item:hover { background: #fff4df; }
+#zone-view:is([data-category="objects"], [data-category="rugs"]) .hotspot-indicator::after { background: #fff4df; }

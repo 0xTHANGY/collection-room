@@ -342,7 +342,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261213e';
+const ASSET_V = '20261213f';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -531,7 +531,14 @@ let routing = false;
 let catalog = null;
 let activeZone = null;
 const srcset = (images) => [...new Map(images.map(i => [i.width, i])).values()].map(i => `${withV(i.src)} ${i.width}w`).join(', ');
-const categoryLabel = (id) => catalog?.categories.find(c => c.id === id)?.label || id;
+const isBilingualRoom = id => id === 'objects' || id === 'rugs';
+const bilingualLabel = category => category.label === category.label_en
+  ? category.label_en : `${category.label} / ${category.label_en}`;
+const categoryLabel = id => {
+  const category = catalog?.categories.find(c => c.id === id);
+  if (!category) return id;
+  return isBilingualRoom(id) ? bilingualLabel(category) : category.label;
+};
 function hasCJK(text) {
   return typeof text === 'string' && /[\u3400-\u9FFF\u3040-\u30FF\uAC00-\uD7AF]/.test(text);
 }
@@ -760,7 +767,8 @@ function renderZone(zone) {
   home.append(backMark, document.createTextNode(isMainRoom ? 'Collection Room' : '收藏房间')); nav.append(home);
   const title = document.createElement('h1');
   title.tabIndex = -1;
-  const roomTitle = isMainRoom ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
+  const siblings = catalog.zones.filter(z => z.category === zone.category);
+  const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
   title.append(document.createTextNode(roomTitle));
   const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = isMainRoom ? `${zone.items.length} objects` : `${zone.items.length} 件`;
   title.append(count); nav.append(title); view.append(nav);
@@ -768,9 +776,10 @@ function renderZone(zone) {
     openShelfItem = renderRecordShelf(view, zone);
     return;
   }
-  if (!isMainRoom) {
-    const tabs = document.createElement('nav'); tabs.className = 'zone-tabs'; tabs.setAttribute('aria-label', '区域');
-    const siblings = catalog.zones.filter(z => z.category === zone.category); const index = siblings.indexOf(zone);
+  if (!isMainRoom && (!isBilingualRoom(zone.category) || siblings.length > 1)) {
+    const tabs = document.createElement('nav'); tabs.className = 'zone-tabs';
+    tabs.setAttribute('aria-label', isBilingualRoom(zone.category) ? categoryLabel(zone.category) : '区域');
+    const index = siblings.indexOf(zone);
     const prev = makeButton('← 上一区', () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
     const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
     for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
@@ -946,7 +955,7 @@ async function initCatalog() {
         $('featured-room').append(a);
       } else {
         const label = document.createElement('span');
-        label.textContent = `${c.label} / ${c.label_en} `;
+        label.textContent = bilingualLabel(c);
         count.textContent = `${c.count} 件`;
         a.append(label, count);
         $('room-tiles').append(a);
@@ -955,7 +964,7 @@ async function initCatalog() {
     for (const c of catalog.categories) {
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
-      appendGalleryEntry($('overview-grid'), `#/${c.id}`, c.label === c.label_en ? c.label_en : `${c.label} / ${c.label_en}`, images, '(max-width: 650px) 46vw, 30vw');
+      appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
     }
     try {
       const featuredResponse = await fetch(withV('data/featured.json'));

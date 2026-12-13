@@ -27,6 +27,23 @@ BATCH_DISPLAY = {
 BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())
 MAIN_ROOM_ITEMS = frozenset({"poster-018", "poster-019"})
 
+# The original batch assignments above still describe the historical diff baseline.
+GALLERY_ZONES = {
+    "toys-a": ("toys", (1, 2, 3, 4, 12, 13, 14, 15, 16, 17, 23, 25, 27, 28,
+                        31, 34, 35, 36, 37, 38, 39, 40, 41)),
+    "toys-b": ("toys", (18, 19, 42, 43, 44, 55, 59, 62, 63, 64, 66, 67, 70,
+                        77, 82, 83, 90, 91, 108, 109, 110, 112)),
+    "posters-b": ("poster", (14, 15, 16, 17, 20, 21, 22, 23, 24, 25)),
+    "objects-a": ("toys", (45, 46, 47, 49, 50, 51, 52, 71, 95, 96, 98, 99, 101, 102, 103)),
+    "objects-b": ("toys", (21, 48, 60, 61, 73, 74, 75, 76, 86, 87, 88, 97, 100)),
+    "objects-c": ("toys", (53, 54, 56, 72, 78, 79, 80, 84, 85, 92, 93, 94, 104, 105, 106, 107)),
+    "objects-d": ("toys", (5, 6, 7, 8, 9, 10, 11, 20, 22, 29, 30, 32, 33, 57, 58, 65,
+                           68, 69, 81, 89, 111)),
+    "rugs-a": ("poster", (26,)),
+}
+GALLERY_DISPLAY = {f"{prefix}-{number:03d}": zone
+                   for zone, (prefix, numbers) in GALLERY_ZONES.items() for number in numbers}
+
 
 def record_fields(value, prefix=""):
     if isinstance(value, dict):
@@ -197,7 +214,7 @@ def item_schema(row, label):
         if not text(brand):
             problems.append(f"{label}.brand: missing or invalid")
         elif (brand.strip() == "待补充" or (is_toy and brand.strip() == "Unknown")) and not (
-                (iid == "toys-033" and row.get("zone") == "toys-a" and brand in ("待补充", "Unknown"))
+                (iid == "toys-033" and row.get("zone") == "objects-d" and brand in ("待补充", "Unknown"))
                 or (iid in BATCH_ITEMS and brand == "Unknown")):
             problems.append(f"{label}.brand: unapproved placeholder")
     if (not is_record or "type" in row) and not text(row.get("type")):
@@ -208,12 +225,15 @@ def item_schema(row, label):
     if text(story) and story.strip() == STORY_PLACEHOLDER and (
             story != STORY_PLACEHOLDER or (is_new_toy and iid != "toys-032")):
         problems.append(f"{label}.story: unapproved placeholder")
-    if is_new_toy and (row.get("category") != "toys" or row.get("zone") != "toys-a"
-                       or row.get("number") != iid.removeprefix("toys-")):
-        problems.append(f"{label}: expected toys-a and a number matching the item ID")
+    if is_new_toy:
+        expected_zone = GALLERY_DISPLAY.get(iid, "toys-a")
+        if (row.get("zone") != expected_zone or row.get("category") != expected_zone.rsplit("-", 1)[0]
+                or row.get("number") != iid.removeprefix("toys-")):
+            problems.append(f"{label}: expected {expected_zone} and a number matching the item ID")
     if iid in BATCH_ITEMS:
         zone = row.get("zone")
-        assigned = zone == "main-room-a" if iid in MAIN_ROOM_ITEMS else iid in BATCH_DISPLAY.get(zone, ())
+        expected_zone = "main-room-a" if iid in MAIN_ROOM_ITEMS else GALLERY_DISPLAY.get(iid)
+        assigned = zone == expected_zone if expected_zone else iid in BATCH_DISPLAY.get(zone, ())
         if not assigned or row.get("number") != iid.rsplit("-", 1)[1]:
             problems.append(f"{label}: expected assigned display zone and item number")
         if not text(story):
