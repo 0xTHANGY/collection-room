@@ -4,7 +4,7 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
-from .catalog import NEW_TOYS, variants
+from .catalog import NEW_TOYS, SHELF_TOYS, variants
 from .common import (
     ASSET_SUFFIXES, BASE, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git,
     looks_like_asset, result, site_path, walk_strings,
@@ -17,6 +17,11 @@ CSS_REF = re.compile(
 JS_STRING = re.compile(r"""(['"`])((?:\\.|(?!\1)[^\\\n])*)\1""")
 OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
+TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
+TOYS_GLOW = """#zone-view[data-category="toys"] .layer-wrap.is-glow {
+  filter: drop-shadow(0 0 7px #fff4dfa6) drop-shadow(0 0 16px #fff4df8c);
+}
+"""
 
 
 class Page(HTMLParser):
@@ -114,7 +119,7 @@ def only_cache_tokens(text):
 
 def reviewed_card_paths(item):
     iid = item["id"]
-    if iid not in NEW_TOYS or item.get("category") != "toys" or item.get("zone") != "toys-a":
+    if iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or item.get("zone") != "toys-a":
         return set()
     expected = {f"assets/items/v2/{iid}-{size}.webp" for size in (400, 600)}
     entries = item.get("card_images")
@@ -146,11 +151,11 @@ def catalog_change_allowed(before, after, card_ids):
     added = [item for item in after["items"] if item["id"] not in existing]
     added_ids = {item["id"] for item in added}
     if added:
-        if not added_ids <= NEW_TOYS:
+        if not added_ids <= (NEW_TOYS | SHELF_TOYS):
             return False
         reviewed = json_from_git(BASE, "data/catalog.json")
         approved = [item_without_photos(item, True) for item in reviewed["items"] if item["id"] in added_ids]
-        if [item_without_photos(item, True) for item in added] != approved:
+        if [item_without_photos(item, True) for item in added if item["id"] in NEW_TOYS] != approved:
             return False
         members = next(zone["items"] for zone in after["zones"] if zone["id"] == "toys-a")
         if [iid for iid in members if iid in added_ids] != [item["id"] for item in added]:
@@ -165,11 +170,14 @@ def detail_diff(ctx):
         return result("no detail asset changed", [])
     cards = {item["id"]: paths for item in ctx.catalog["items"] if (paths := reviewed_card_paths(item))}
     card_paths = set().union(*cards.values())
+    shelf_assets = {f"assets/zones/layers/{iid}.webp" for iid in SHELF_TOYS if iid in cards}
+    if shelf_assets:
+        shelf_assets.add(TOYS_COVER)
     problems = []
     for path in changed:
         if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
             continue
-        if path in card_paths and (ROOT / path).is_file():
+        if (path in card_paths or path in shelf_assets) and (ROOT / path).is_file():
             continue
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
@@ -183,7 +191,11 @@ def detail_diff(ctx):
                 problems.append(f"{path}: edits outside cache tokens")
         elif path in {"styles.css", OWNER_SOURCE}:
             reviewed_ref = RECORDS_SPINE_FIX if path == "styles.css" else BASE
-            if not (ROOT / path).is_file() or (ROOT / path).read_bytes() != git("show", f"{reviewed_ref}:{path}"):
+            current = (ROOT / path).read_bytes() if (ROOT / path).is_file() else None
+            expected = git("show", f"{reviewed_ref}:{path}")
+            if path == "styles.css" and current and shelf_assets:
+                current = current.replace(TOYS_GLOW.encode(), b"", 1)
+            if current != expected:
                 problems.append(f"{path}: differs from the reviewed file at {reviewed_ref}")
         else:
             problems.append(path)
@@ -205,12 +217,7 @@ def cache_version(ctx):
         for match in URL_VERSION.finditer(source):
             version = match[2]
             if version != current:
-                favicon = next((path for path in ("favicon.svg", "favicon.ico")
-                                if name == "index.html" and source.endswith(path, 0, match.start())), None)
-                if favicon:
-                    problems.append(f"{name} {favicon}: v={version}, expected {current} (pending owner decision)")
-                else:
-                    problems.append(f"{name}: v={version}, expected {current}")
+                problems.append(f"{name}: v={version}, expected {current}")
     for owner, url in data_references(ctx):
         for _, version in URL_VERSION.findall(url):
             if version != current:

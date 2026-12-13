@@ -8,12 +8,17 @@ Records in `records-a` use `records-NNN` IDs matching their nonzero item numbers
 
 The five additions to `toys-a` require a brand, type and story. Within that batch, `toys-032` may use `故事待补充` for its story and `toys-033` may use `待补充` or `Unknown` for its brand. The story check counts the exact `故事待补充` sentinel explicitly and compares every field, including placeholders, against the snapshot. Blank stories still fail.
 
-Use `python3 tools/check_all.py --update-baseline` **only with owner approval**. It replaces the ID and story snapshots using the working catalog and original hub data. The snapshots began at `cc239d2` and now include the 24 Records entries and `toys-029` through `toys-033`. Review and commit the snapshot diff alongside the approved change.
+Use `python3 tools/check_all.py --update-baseline` **only with owner approval**. It replaces the ID and story snapshots using the working catalog and original hub data. The snapshots began at `cc239d2` and now include the 24 Records entries and `toys-029` through `toys-043`. Review and commit the snapshot diff alongside the approved change.
+
+The ten shelf toys (`toys-034` through `toys-043`) require a visible resting
+cutout with alpha, both item-specific detail photos and a hotspot. The overlap
+check compares their full hotspot rectangles against all neighboring hotspots,
+including those with polygon clips.
 
 ## Diff checks
 
 Diff checks default to the merge base of HEAD and `a963496`. This is the shared base for the toy photo review and Records shelf fix, with the five new toy entries already present. `1eb8ecb` is the live deployment reference. Use `--base REF` to compare with that commit or another starting point. The checks include staged, unstaged and untracked changes.
 
-When a detail asset changes, `detail-diff` permits detail WebPs, edits to item `detail_images`, and cache-token edits in `app.js` and `index.html`. It also accepts the five reviewed `toys-a` entries when comparing with a base that predates them, including their zone membership and category count. Their card image fields can point to the matching `400` and `600` WebPs in `assets/items/v2/`. The mixed diff allows `.surgeignore`, the preview README, check tooling, the exact Records stylesheet from `349c4ce`, and the unchanged owner source JSON from `a963496` if it was absent at the comparison base. Other catalog metadata, room layers, card assets outside this batch, and unrelated frontend changes still fail the whitelist.
+When a detail asset changes, `detail-diff` permits detail WebPs, edits to item `detail_images`, and cache-token edits in `app.js` and `index.html`. It also accepts the five reviewed `toys-a` entries when comparing with a base that predates them, including their zone membership and category count. Their card image fields can point to the matching `400` and `600` WebPs in `assets/items/v2/`. The mixed diff allows `.surgeignore`, the preview README, check tooling, the exact Records stylesheet from `349c4ce`, and the unchanged owner source JSON from `a963496` if it was absent at the comparison base. The ten shelf toys may also add matching card and layer WebPs, refresh the Toys A cover, and apply the Toys warm-white glow. Existing item metadata and unrelated frontend edits remain checked against the comparison base.
 
-Both favicon URLs participate in `cache_version`. Their `20261123h` stamps differ from the shared version and are reported as a failure pending the owner's decision.
+Both favicon URLs use the shared `cache_version` stamp along with the stylesheet and script.

@@ -103,7 +103,7 @@
       "label_en": "Toys",
       "order": 12,
       "cover_zone": "toys-a",
-      "count": 31
+      "count": 41
     },
     {
       "id": "posters",
@@ -2816,7 +2816,17 @@
         "toys-030",
         "toys-031",
         "toys-032",
-        "toys-033"
+        "toys-033",
+        "toys-034",
+        "toys-035",
+        "toys-036",
+        "toys-037",
+        "toys-038",
+        "toys-039",
+        "toys-040",
+        "toys-041",
+        "toys-042",
+        "toys-043"
       ]
     },
     {
@@ -434967,6 +434977,646 @@
         },
         {
           "src": "assets/items/detail/toys-033-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-034",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "034",
+      "name": "McDonald's Restaurant",
+      "display_name": "McDonald's Restaurant",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 1, November 13–19, 2026. Box code WHG-0123. 4 blocks and stickers. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-034-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-034-600.webp",
+          "width": 600,
+          "height": 529
+        },
+        {
+          "src": "assets/items/v2/toys-034-400.webp",
+          "width": 400,
+          "height": 352
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-034.webp",
+        "left": 41.86197916666667,
+        "top": 58.49609375,
+        "width": 3.059895833333333,
+        "height": 4.00390625,
+        "rect": {
+          "left": 41.86197916666667,
+          "top": 58.49609375,
+          "width": 3.059895833333333,
+          "height": 4.00390625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 41.86197916666667,
+        "top": 58.49609375,
+        "width": 3.059895833333333,
+        "height": 4.00390625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-034-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-034-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-035",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "035",
+      "name": "McFries (French Fries)",
+      "display_name": "McFries (French Fries)",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 1, November 13–19, 2026. Box code HXT-1234. 5 blocks, no stickers. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-035-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-035-600.webp",
+          "width": 408,
+          "height": 589
+        },
+        {
+          "src": "assets/items/v2/toys-035-400.webp",
+          "width": 272,
+          "height": 393
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-035.webp",
+        "left": 45.83333333333333,
+        "top": 58.30078125,
+        "width": 1.953125,
+        "height": 4.19921875,
+        "rect": {
+          "left": 45.83333333333333,
+          "top": 58.30078125,
+          "width": 1.953125,
+          "height": 4.19921875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 45.83333333333333,
+        "top": 58.30078125,
+        "width": 1.953125,
+        "height": 4.19921875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-035-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-035-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-036",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "036",
+      "name": "Chicken McNuggets",
+      "display_name": "Chicken McNuggets",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 1, November 13–19, 2026. Box code HXT-2345. Nugget box and 1 nugget block and M sticker. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-036-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-036-600.webp",
+          "width": 600,
+          "height": 454
+        },
+        {
+          "src": "assets/items/v2/toys-036-400.webp",
+          "width": 400,
+          "height": 303
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-036.webp",
+        "left": 48.56770833333333,
+        "top": 59.375,
+        "width": 2.734375,
+        "height": 3.125,
+        "rect": {
+          "left": 48.56770833333333,
+          "top": 59.375,
+          "width": 2.734375,
+          "height": 3.125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 48.56770833333333,
+        "top": 59.375,
+        "width": 2.734375,
+        "height": 3.125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-036-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-036-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-037",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "037",
+      "name": "McDonald's Truck",
+      "display_name": "McDonald's Truck",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 1, November 13–19, 2026. Box code HXT-3456. 3 blocks and stickers. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-037-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-037-600.webp",
+          "width": 600,
+          "height": 405
+        },
+        {
+          "src": "assets/items/v2/toys-037-400.webp",
+          "width": 400,
+          "height": 270
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-037.webp",
+        "left": 51.953125,
+        "top": 59.27734375,
+        "width": 3.1901041666666665,
+        "height": 3.22265625,
+        "rect": {
+          "left": 51.953125,
+          "top": 59.27734375,
+          "width": 3.1901041666666665,
+          "height": 3.22265625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 51.953125,
+        "top": 59.27734375,
+        "width": 3.1901041666666665,
+        "height": 3.22265625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-037-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-037-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-038",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "038",
+      "name": "Hamburger",
+      "display_name": "Hamburger",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 2, November 20–26, 2026. Box code CBG-4567. Patty, ketchup, mustard, buns and pickle stickers. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-038-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-038-600.webp",
+          "width": 549,
+          "height": 543
+        },
+        {
+          "src": "assets/items/v2/toys-038-400.webp",
+          "width": 366,
+          "height": 362
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-038.webp",
+        "left": 56.0546875,
+        "top": 59.27734375,
+        "width": 2.1484375,
+        "height": 3.22265625,
+        "rect": {
+          "left": 56.0546875,
+          "top": 59.27734375,
+          "width": 2.1484375,
+          "height": 3.22265625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 56.0546875,
+        "top": 59.27734375,
+        "width": 2.1484375,
+        "height": 3.22265625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-038-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-038-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-039",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "039",
+      "name": "Happy Set Box",
+      "display_name": "Happy Set Box",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 2, November 20–26, 2026. Box code EBD-5678. 4 red blocks. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-039-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-039-600.webp",
+          "width": 493,
+          "height": 595
+        },
+        {
+          "src": "assets/items/v2/toys-039-400.webp",
+          "width": 329,
+          "height": 397
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-039.webp",
+        "left": 59.049479166666664,
+        "top": 58.49609375,
+        "width": 2.213541666666667,
+        "height": 4.00390625,
+        "rect": {
+          "left": 59.049479166666664,
+          "top": 58.49609375,
+          "width": 2.213541666666667,
+          "height": 4.00390625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 59.049479166666664,
+        "top": 58.49609375,
+        "width": 2.213541666666667,
+        "height": 4.00390625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-039-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-039-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-040",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "040",
+      "name": "Order Counter",
+      "display_name": "Order Counter",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 2, November 20–26, 2026. Box code WBE-6789. 4 blocks and stickers. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-040-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-040-600.webp",
+          "width": 590,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-040-400.webp",
+          "width": 393,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-040.webp",
+        "left": 62.3046875,
+        "top": 58.3984375,
+        "width": 2.669270833333333,
+        "height": 4.1015625,
+        "rect": {
+          "left": 62.3046875,
+          "top": 58.3984375,
+          "width": 2.669270833333333,
+          "height": 4.1015625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 62.3046875,
+        "top": 58.3984375,
+        "width": 2.669270833333333,
+        "height": 4.1015625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-040-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-040-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-041",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "041",
+      "name": "Drive-Thru",
+      "display_name": "Drive-Thru",
+      "brand": "McDonald's Japan",
+      "type": "block toy",
+      "story": "McDonald's Japan Happy Set — McDonald's Blocks (2026). Wave 2, November 20–26, 2026. Box code CBH-7890. 4 blocks and stickers. Also available in the random assortment from November 27, 2026.",
+      "image": "assets/items/v2/toys-041-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-041-600.webp",
+          "width": 523,
+          "height": 583
+        },
+        {
+          "src": "assets/items/v2/toys-041-400.webp",
+          "width": 349,
+          "height": 389
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-041.webp",
+        "left": 65.69010416666666,
+        "top": 58.3984375,
+        "width": 2.473958333333333,
+        "height": 4.1015625,
+        "rect": {
+          "left": 65.69010416666666,
+          "top": 58.3984375,
+          "width": 2.473958333333333,
+          "height": 4.1015625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 65.69010416666666,
+        "top": 58.3984375,
+        "width": 2.473958333333333,
+        "height": 4.1015625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-041-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-041-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-042",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "042",
+      "name": "GODZILLA × Sanrio Characters Mascot (A) Hello Kitty",
+      "display_name": "GODZILLA × Sanrio Characters Mascot (A) Hello Kitty",
+      "brand": "GODZILLA × Sanrio Characters",
+      "type": "mascot",
+      "story": "Released July 22, 2026 through the Godzilla Store and TOHO Entertainment Online. Polyester. Approx. W100 × H125 × D70 mm, with an approx. 70 mm chain.",
+      "image": "assets/items/v2/toys-042-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-042-600.webp",
+          "width": 240,
+          "height": 457
+        },
+        {
+          "src": "assets/items/v2/toys-042-400.webp",
+          "width": 160,
+          "height": 305
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-042.webp",
+        "left": 56.575520833333336,
+        "top": 34.765625,
+        "width": 3.5807291666666665,
+        "height": 10.25390625,
+        "rect": {
+          "left": 56.575520833333336,
+          "top": 34.765625,
+          "width": 3.5807291666666665,
+          "height": 10.25390625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 56.575520833333336,
+        "top": 34.765625,
+        "width": 3.5807291666666665,
+        "height": 10.25390625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-042-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-042-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-043",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "043",
+      "name": "GODZILLA × Sanrio Characters Random Mini Sofubi — Hello Kitty",
+      "display_name": "GODZILLA × Sanrio Characters Random Mini Sofubi — Hello Kitty",
+      "brand": "GODZILLA × Sanrio Characters",
+      "type": "vinyl figure",
+      "story": "Released September 4, 2026. PVC. Approx. W36.9 × H50 × D39.5 mm or smaller (maximum per figure).",
+      "image": "assets/items/v2/toys-043-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-043-600.webp",
+          "width": 112,
+          "height": 155
+        },
+        {
+          "src": "assets/items/v2/toys-043-400.webp",
+          "width": 74,
+          "height": 103
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-043.webp",
+        "left": 61.979166666666664,
+        "top": 42.3828125,
+        "width": 1.3020833333333335,
+        "height": 2.63671875,
+        "rect": {
+          "left": 61.979166666666664,
+          "top": 42.3828125,
+          "width": 1.3020833333333335,
+          "height": 2.63671875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 61.979166666666664,
+        "top": 42.3828125,
+        "width": 1.3020833333333335,
+        "height": 2.63671875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-043-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-043-400.webp",
           "width": 400,
           "height": 400
         }

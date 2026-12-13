@@ -12,6 +12,7 @@ ROUTE_ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]*")
 RECORD_NUMBER = re.compile(r"(?!000)[0-9]{3}")
 STORY_PLACEHOLDER = "故事待补充"
 NEW_TOYS = frozenset(f"toys-{number:03d}" for number in range(29, 34))
+SHELF_TOYS = frozenset(f"toys-{number:03d}" for number in range(34, 44))
 
 
 def record_fields(value, prefix=""):
@@ -175,7 +176,7 @@ def item_schema(row, label):
     iid = row.get("id")
     is_record = (row.get("category") == "records" or row.get("zone") == "records-a"
                  or isinstance(iid, str) and iid.startswith("records-"))
-    is_new_toy = isinstance(iid, str) and iid in NEW_TOYS
+    is_new_toy = isinstance(iid, str) and iid in (NEW_TOYS | SHELF_TOYS)
     is_toy = is_new_toy or row.get("category") == "toys"
     problems = record_schema(row, label) if is_record else []
     if not is_record or "brand" in row:
@@ -196,6 +197,16 @@ def item_schema(row, label):
     if is_new_toy and (row.get("category") != "toys" or row.get("zone") != "toys-a"
                        or row.get("number") != iid.removeprefix("toys-")):
         problems.append(f"{label}: expected toys-a and a number matching the item ID")
+    if iid in SHELF_TOYS:
+        layer = row.get("layer") or {}
+        if (not rect(row.get("hotspot")) or not rect(layer)
+                or layer.get("image") != f"assets/zones/layers/{iid}.webp"
+                or layer.get("motion") != "rest" or layer.get("fallback") is not False):
+            problems.append(f"{label}: expected a visible resting cutout and a hotspot")
+        details = row.get("detail_images")
+        if not variants(details) or {entry["src"] for entry in details} != {
+                f"assets/items/detail/{iid}-{size}.webp" for size in (400, 800)}:
+            problems.append(f"{label}: expected both item-specific detail photos")
     for key in ("visual", "notes"):
         if key in row:
             problems.append(f"{label}.{key}: source-only field")
@@ -301,11 +312,13 @@ def hotspot_overlap(ctx):
     problems = []
     for group in groups:
         rectangles = [(item["id"], item["hotspot"]) for item in group
-                      if rect(item.get("hotspot")) and "clip" not in item["hotspot"]]
+                      if rect(item.get("hotspot"))]
         for (aid, a), (bid, b) in combinations(rectangles, 2):
+            if not ({aid, bid} & SHELF_TOYS) and ("clip" in a or "clip" in b):
+                continue
             pairs += 1
             overlap_x = min(a["left"] + a["width"], b["left"] + b["width"]) - max(a["left"], b["left"])
             overlap_y = min(a["top"] + a["height"], b["top"] + b["height"]) - max(a["top"], b["top"])
             if overlap_x > 0.01 and overlap_y > 0.01:
                 problems.append(f"{aid}/{bid}: rectangular hotspots overlap")
-    return result(f"{pairs} unclipped hotspot pairs compared", problems)
+    return result(f"{pairs} hotspot pairs compared, including clipped neighbors of the new toys", problems)

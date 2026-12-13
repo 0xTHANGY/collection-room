@@ -8,7 +8,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
-from .catalog import variants
+from .catalog import SHELF_TOYS, variants
 from .common import DETAIL_DIR, ROOT, result, site_path
 
 PNG_HEADER = b"\x89PNG\r\n\x1a\n"
@@ -141,12 +141,13 @@ def layer_images(ctx):
         url = item["layer"].get("image")
         # Rectangular objects can use an opaque WebP. Suspended/lifted cutouts
         # use an alpha channel, as do the hub sprites.
-        cutout = item in ctx.hub or item["layer"].get("motion") in {"hang", "lift"}
+        cutout = (item in ctx.hub or item["id"] in SHELF_TOYS
+                  or item["layer"].get("motion") in {"hang", "lift"})
         modes = ("RGBA",) if cutout else ("RGB", "RGBA")
         issue = check_decoded(url, modes=modes)
         if issue:
             problems.append(f"{item['id']}/{url}: {issue}")
-    return result(f"{count} decoded layer WebPs; alpha required for moving cutouts", problems)
+    return result(f"{count} decoded layer WebPs; alpha required for moving and new toy cutouts", problems)
 
 
 def riff_metadata(data):
