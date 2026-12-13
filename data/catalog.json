@@ -135,7 +135,7 @@
       "label_en": "Objects",
       "order": 15,
       "cover_zone": "objects-a",
-      "count": 65
+      "count": 66
     },
     {
       "id": "rugs",
@@ -3146,6 +3146,7 @@
         "toys-048",
         "toys-086",
         "toys-097",
+        "toys-113",
         "toys-100",
         "toys-060",
         "toys-061",
@@ -435420,12 +435421,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-048.webp",
-        "left": 20.85907,
+        "left": 14.57501,
         "top": 8.10547,
         "width": 6.84999,
         "height": 19.23828,
         "rect": {
-          "left": 20.85907,
+          "left": 14.57501,
           "top": 8.10547,
           "width": 6.84999,
           "height": 19.23828
@@ -435441,7 +435442,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 20.85907,
+        "left": 14.57501,
         "top": 8.10547,
         "width": 6.84999,
         "height": 19.23828
@@ -438428,12 +438429,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-086.webp",
-        "left": 39.25825,
+        "left": 30.25923,
         "top": 8.10547,
         "width": 7.48155,
         "height": 19.23828,
         "rect": {
-          "left": 39.25825,
+          "left": 30.25923,
           "top": 8.10547,
           "width": 7.48155,
           "height": 19.23828
@@ -438449,7 +438450,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 39.25825,
+        "left": 30.25923,
         "top": 8.10547,
         "width": 7.48155,
         "height": 19.23828
@@ -439260,12 +439261,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-097.webp",
-        "left": 58.28898,
+        "left": 47.29903,
         "top": 8.30078,
         "width": 5.40194,
         "height": 19.04297,
         "rect": {
-          "left": 58.28898,
+          "left": 47.29903,
           "top": 8.30078,
           "width": 5.40194,
           "height": 19.04297
@@ -439281,7 +439282,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 58.28898,
+        "left": 47.29903,
         "top": 8.30078,
         "width": 5.40194,
         "height": 19.04297
@@ -439452,12 +439453,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-100.webp",
-        "left": 75.24009,
+        "left": 79.72406,
         "top": 7.8125,
         "width": 4.55187,
         "height": 19.53125,
         "rect": {
-          "left": 75.24009,
+          "left": 79.72406,
           "top": 7.8125,
           "width": 4.55187,
           "height": 19.53125
@@ -439473,7 +439474,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 75.24009,
+        "left": 79.72406,
         "top": 7.8125,
         "width": 4.55187,
         "height": 19.53125
@@ -440254,6 +440255,70 @@
         },
         {
           "src": "assets/items/detail/toys-112-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-113",
+      "category": "objects",
+      "zone": "objects-b",
+      "number": "113",
+      "name": "White carved candleholder",
+      "display_name": "White carved candleholder",
+      "brand": "Unknown",
+      "type": "candleholder",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-113-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-113-600.webp",
+          "width": 307,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-113-400.webp",
+          "width": 205,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-113.webp",
+        "left": 62.7538,
+        "top": 8.30078,
+        "width": 6.49239,
+        "height": 19.04297,
+        "rect": {
+          "left": 62.7538,
+          "top": 8.30078,
+          "width": 6.49239,
+          "height": 19.04297
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 62.7538,
+        "top": 8.30078,
+        "width": 6.49239,
+        "height": 19.04297
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-113-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-113-400.webp",
           "width": 400,
           "height": 400
         }

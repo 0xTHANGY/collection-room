@@ -25,6 +25,9 @@ BATCH_DISPLAY = {
     "accessories-c": frozenset({"accessory-001"}),
 }
 BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())
+CANDLEHOLDER_ID = "toys-113"
+CANDLEHOLDER_ZONE = "objects-b"
+REVIEWED_CUTOUTS = BATCH_ITEMS | {CANDLEHOLDER_ID}
 MAIN_ROOM_ITEMS = frozenset({"poster-018", "poster-019"})
 
 # The original batch assignments above still describe the historical diff baseline.
@@ -35,7 +38,7 @@ GALLERY_ZONES = {
                         77, 82, 83, 90, 91, 108, 109, 110, 112)),
     "posters-b": ("poster", (14, 15, 16, 17, 20, 21, 22, 23, 24, 25)),
     "objects-a": ("toys", (45, 46, 47, 49, 50, 51, 52, 71, 95, 96, 98, 99, 101, 102, 103)),
-    "objects-b": ("toys", (21, 48, 60, 61, 73, 74, 75, 76, 86, 87, 88, 97, 100)),
+    "objects-b": ("toys", (21, 48, 60, 61, 73, 74, 75, 76, 86, 87, 88, 97, 100, 113)),
     "objects-c": ("toys", (53, 54, 56, 72, 78, 79, 80, 84, 85, 92, 93, 94, 104, 105, 106, 107)),
     "objects-d": ("toys", (5, 6, 7, 8, 9, 10, 11, 20, 22, 29, 30, 32, 33, 57, 58, 65,
                            68, 69, 81, 89, 111)),
@@ -238,7 +241,11 @@ def item_schema(row, label):
             problems.append(f"{label}: expected assigned display zone and item number")
         if not text(story):
             problems.append(f"{label}: missing story or explicit story placeholder")
-    if iid in SHELF_TOYS or iid in BATCH_ITEMS:
+    if iid == CANDLEHOLDER_ID and (
+            row.get("category") != "objects" or row.get("zone") != CANDLEHOLDER_ZONE
+            or row.get("number") != iid.removeprefix("toys-")):
+        problems.append(f"{label}: expected {CANDLEHOLDER_ZONE} and a number matching the item ID")
+    if iid in SHELF_TOYS or iid in REVIEWED_CUTOUTS:
         layer = row.get("layer") or {}
         if (not rect(row.get("hotspot")) or not rect(layer)
                 or layer.get("image") != f"assets/zones/layers/{iid}.webp"
@@ -355,7 +362,7 @@ def hotspot_overlap(ctx):
         rectangles = [(item["id"], item["hotspot"]) for item in group
                       if rect(item.get("hotspot"))]
         for (aid, a), (bid, b) in combinations(rectangles, 2):
-            if not ({aid, bid} & (SHELF_TOYS | BATCH_ITEMS)) and ("clip" in a or "clip" in b):
+            if not ({aid, bid} & (SHELF_TOYS | REVIEWED_CUTOUTS)) and ("clip" in a or "clip" in b):
                 continue
             pairs += 1
             overlap_x = min(a["left"] + a["width"], b["left"] + b["width"]) - max(a["left"], b["left"])

@@ -8,7 +8,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
-from .catalog import BATCH_ITEMS, SHELF_TOYS, variants
+from .catalog import REVIEWED_CUTOUTS, SHELF_TOYS, variants
 from .common import DETAIL_DIR, ROOT, result, site_path
 
 PNG_HEADER = b"\x89PNG\r\n\x1a\n"
@@ -141,13 +141,13 @@ def layer_images(ctx):
         url = item["layer"].get("image")
         # Rectangular objects can use an opaque WebP. Suspended/lifted cutouts
         # use an alpha channel, as do the hub sprites.
-        cutout = (item in ctx.hub or item["id"] in (SHELF_TOYS | BATCH_ITEMS)
+        cutout = (item in ctx.hub or item["id"] in (SHELF_TOYS | REVIEWED_CUTOUTS)
                   or item["layer"].get("motion") in {"hang", "lift"})
         modes = ("RGBA",) if cutout else ("RGB", "RGBA")
         issue = check_decoded(url, modes=modes)
         if issue:
             problems.append(f"{item['id']}/{url}: {issue}")
-        if not issue and item["id"] in BATCH_ITEMS:
+        if not issue and item["id"] in REVIEWED_CUTOUTS:
             with Image.open(ROOT / site_path(url)) as image:
                 if image.getchannel("A").getextrema() != (0, 255):
                     problems.append(f"{item['id']}/{url}: expected clear background and opaque subject pixels")
