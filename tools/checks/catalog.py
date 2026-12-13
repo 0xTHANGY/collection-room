@@ -37,12 +37,13 @@ GALLERY_ZONES = {
     "objects-a": ("toys", (45, 46, 47, 49, 50, 51, 52, 71, 95, 96, 98, 99, 101, 102, 103)),
     "objects-b": ("toys", (21, 48, 60, 61, 73, 74, 75, 76, 86, 87, 88, 97, 100)),
     "objects-c": ("toys", (53, 54, 56, 72, 78, 79, 80, 84, 85, 92, 93, 94, 104, 105, 106, 107)),
-    "objects-d": ("toys", (5, 6, 7, 8, 9, 10, 11, 20, 22, 29, 30, 32, 33, 57, 58, 65,
+    "objects-d": ("toys", (5, 6, 7, 8, 9, 10, 11, 20, 22, 29, 30, 32, 33, 57, 65,
                            68, 69, 81, 89, 111)),
     "rugs-a": ("poster", (26,)),
 }
 GALLERY_DISPLAY = {f"{prefix}-{number:03d}": zone
                    for zone, (prefix, numbers) in GALLERY_ZONES.items() for number in numbers}
+GALLERY_DISPLAY["toys-058"] = "rugs-a"
 
 
 def record_fields(value, prefix=""):

@@ -1,4 +1,5 @@
 """Diff boundaries, static asset references and cache tokens."""
+from copy import deepcopy
 from html.parser import HTMLParser
 import re
 from urllib.parse import urlsplit
@@ -298,6 +299,57 @@ def without_batch_additions(before, after, added_ids, existing_ids):
             "items": [item for item in after["items"] if item["id"] not in added_ids]}
 
 
+
+RELEASE_ROOM_ASSETS = {"assets/zones/layers/toys-058.webp"} | {
+    f"assets/zones/{zone}-cover-640.webp" for zone in ("objects-a", "objects-d", "rugs-a")
+}
+RELEASE_FLOOR_ITEMS = {"toys-022", "toys-057", "toys-065", "toys-068", "toys-081", "toys-111"}
+
+
+def with_reviewed_release_layout(before, after):
+    """Apply only the reviewed title, rug relocation and placement fields to the baseline."""
+    updated = deepcopy(before)
+    categories = {row["id"]: row for row in updated["categories"]}
+    zones = {row["id"]: row for row in updated["zones"]}
+    if not {"objects-d", "rugs-a"} <= zones.keys():
+        return before
+    if categories["main-room"]["label"] == "Main Room":
+        categories["main-room"]["label"] = "主房间"
+    moved = "toys-058" in zones["objects-d"]["items"]
+    if moved:
+        categories["objects"]["count"] -= 1
+        categories["rugs"]["count"] += 1
+        zones["objects-d"]["items"].remove("toys-058")
+        zones["rugs-a"]["items"].append("toys-058")
+        for alias in ("objects/d/toys-058", "objects/objects-d/toys-058"):
+            updated["redirects"][alias] = "#/item/toys-058"
+
+    current = {row["id"]: row for row in after["items"]}
+    for item in updated["items"]:
+        iid = item["id"]
+        if iid == "toys-058" and moved:
+            item.update(category="rugs", zone="rugs-a")
+        if iid not in current or iid not in RELEASE_FLOOR_ITEMS | {"toys-058", "toys-071"}:
+            continue
+        placement = current[iid]
+        keys = ("left",) if iid in RELEASE_FLOOR_ITEMS else ("left", "top", "width", "height")
+        for key in keys:
+            item["hotspot"][key] = placement["hotspot"][key]
+            item["layer"][key] = placement["layer"][key]
+            item["layer"]["rect"][key] = placement["layer"]["rect"][key]
+    return updated
+
+
+def with_reviewed_main_room_title(before):
+    return (before
+            .replace("id === 'objects' || id === 'rugs'",
+                     "id === 'main-room' || id === 'objects' || id === 'rugs'")
+            .replace("view.lang = isMainRoom ? 'en' : document.documentElement.lang;",
+                     "view.lang = document.documentElement.lang;")
+            .replace("        a.lang = 'en';\n", "")
+            .replace("title.textContent = c.label_en;", "title.textContent = bilingualLabel(c);"))
+
+
 def detail_diff(ctx):
     # The room migration is a reviewed feature diff. Future mixed detail edits
     # compare against that immutable tree, including staged and untracked files.
@@ -323,6 +375,9 @@ def detail_diff(ctx):
                             for zid in BATCH_DISPLAY if zid != BATCH_EXISTING_ZONE for width in (640, 1024, 1600))
     companion_assets = card_paths | shelf_assets | batch_assets | poster_assets
     base_catalog = json_from_git(ctx.base, "data/catalog.json")
+    if gallery_reviewed:
+        companion_assets |= RELEASE_ROOM_ASSETS
+        base_catalog = with_reviewed_release_layout(base_catalog, ctx.catalog)
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
     problems = []
     for path in changed:
@@ -345,8 +400,11 @@ def detail_diff(ctx):
                 current = prior_frontend_if_reviewed(path, current)
             if path == "app.js" and "toys-044" in cards and DETAIL_NUMBER in before:
                 before = before.replace(DETAIL_NUMBER, TOYS_ROOM_TOTAL, 1)
-            if only_cache_tokens(before) != only_cache_tokens(current):
-                problems.append(f"{path}: edits outside cache tokens and the reviewed Toys A modal total")
+            accepted = {only_cache_tokens(before)}
+            if path == "app.js" and gallery_reviewed:
+                accepted.add(only_cache_tokens(with_reviewed_main_room_title(before)))
+            if only_cache_tokens(current) not in accepted:
+                problems.append(f"{path}: edits outside cache tokens and the reviewed frontend changes")
         elif path in {"styles.css", OWNER_SOURCE}:
             reviewed_ref = BASE
             if path == "styles.css":
@@ -359,7 +417,14 @@ def detail_diff(ctx):
                 if poster_assets:
                     current = current.replace(f",\n{POSTERS_GLOW_SELECTOR}".encode(), b"", 1)
                 current = current.replace(TOYS_GLOW.encode(), b"", 1)
-            if current != expected:
+            accepted = {expected}
+            if path == "styles.css" and gallery_reviewed:
+                accepted.add(expected.replace(
+                    b"font-size: clamp(32px, 4vw, 60px); }",
+                    b"font-size: clamp(32px, 3.4vw, 52px); text-wrap: balance; }",
+                ) + b'\n#zone-view[data-category="rugs"] [data-layer-item-id="toys-058"]:not(.is-glow) {\n'
+                    b'  filter: drop-shadow(1px 1px 2px #32271a42);\n}\n')
+            if current not in accepted:
                 problems.append(f"{path}: differs from the reviewed file at {reviewed_ref}")
         else:
             problems.append(path)
