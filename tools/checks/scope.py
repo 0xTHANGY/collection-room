@@ -123,13 +123,33 @@ def only_cache_tokens(text):
     return URL_VERSION.sub(r"\1<VERSION>", text)
 
 
+POSTERS_GLOW_SELECTOR = '#zone-view[data-category="posters"] .layer-wrap.is-glow'
+RECTIFIED_POSTERS = {
+    "posters-a": frozenset(range(1, 14)),
+    "posters-b": frozenset({14, 15, 16, 17, 20, 21, 22, 23}),
+    "posters-c": frozenset({24, 25}),
+}
+POSTER_WALL_ASSETS = {
+    f"assets/zones/posters-a-{size}.webp" for size in (640, 1024, 1600)
+} | {f"assets/zones/posters-{zone}-cover-640.webp" for zone in "abc"}
+
+
+def is_rectified_poster(item):
+    iid = item["id"]
+    if re.fullmatch(r"poster-\d{3}", iid) is None:
+        return False
+    number = int(iid[-3:])
+    return item.get("category") == "posters" and number in RECTIFIED_POSTERS.get(item.get("zone"), ())
+
+
 def reviewed_card_paths(item):
     iid = item["id"]
     zone = item.get("zone")
     if iid in BATCH_ITEMS:
         if iid not in BATCH_DISPLAY.get(zone, ()):
             return set()
-    elif iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or zone != "toys-a":
+    elif not is_rectified_poster(item) and (
+            iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or zone != "toys-a"):
         return set()
     expected = {f"assets/items/v2/{iid}-{size}.webp" for size in (400, 600)}
     entries = item.get("card_images")
@@ -141,7 +161,12 @@ def reviewed_card_paths(item):
 
 def item_without_photos(item, include_cards):
     photo_fields = {"detail_images", "image", "card_images"} if include_cards else {"detail_images"}
-    return {key: value for key, value in item.items() if key not in photo_fields}
+    normalized = {key: value for key, value in item.items() if key not in photo_fields}
+    if include_cards and is_rectified_poster(item):
+        normalized.pop("hotspot", None)
+        geometry = {"left", "top", "width", "height", "rect"}
+        normalized["layer"] = {key: value for key, value in item["layer"].items() if key not in geometry}
+    return normalized
 
 
 def without_allowed_catalog_changes(catalog, card_ids, added_ids):
@@ -226,6 +251,10 @@ def detail_diff(ctx):
         return result("no detail asset changed", [])
     cards = {item["id"]: paths for item in ctx.catalog["items"] if (paths := reviewed_card_paths(item))}
     card_paths = set().union(*cards.values())
+    poster_assets = {f"assets/zones/layers/{item['id']}.webp" for item in ctx.catalog["items"]
+                     if item["id"] in cards and is_rectified_poster(item)}
+    if poster_assets:
+        poster_assets.update(POSTER_WALL_ASSETS)
     shelf_assets = {f"assets/zones/layers/{iid}.webp" for iid in SHELF_TOYS if iid in cards}
     if shelf_assets:
         shelf_assets.add(TOYS_COVER)
@@ -234,11 +263,12 @@ def detail_diff(ctx):
         batch_assets.update(f"assets/zones/{zid}-cover-640.webp" for zid in BATCH_DISPLAY)
         batch_assets.update(f"assets/zones/{zid}-{width}.webp"
                             for zid in BATCH_DISPLAY if zid != BATCH_EXISTING_ZONE for width in (640, 1024, 1600))
+    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets
     problems = []
     for path in changed:
         if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
             continue
-        if (path in card_paths or path in shelf_assets or path in batch_assets) and (ROOT / path).is_file():
+        if path in companion_assets and (ROOT / path).is_file():
             continue
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
@@ -258,6 +288,8 @@ def detail_diff(ctx):
             current = (ROOT / path).read_bytes() if (ROOT / path).is_file() else None
             expected = git("show", f"{reviewed_ref}:{path}")
             if path == "styles.css" and current and shelf_assets:
+                if poster_assets:
+                    current = current.replace(f",\n{POSTERS_GLOW_SELECTOR}".encode(), b"", 1)
                 current = current.replace(TOYS_GLOW.encode(), b"", 1)
             if current != expected:
                 problems.append(f"{path}: differs from the reviewed file at {reviewed_ref}")
