@@ -436597,26 +436597,26 @@
       "card_images": [
         {
           "src": "assets/items/v2/toys-057-600.webp",
-          "width": 581,
-          "height": 600
+          "width": 600,
+          "height": 510
         },
         {
           "src": "assets/items/v2/toys-057-400.webp",
-          "width": 387,
-          "height": 400
+          "width": 400,
+          "height": 340
         }
       ],
       "layer": {
         "image": "assets/zones/layers/toys-057.webp",
         "left": 13.802083333333334,
-        "top": 33.203125,
+        "top": 36.5869140625,
         "width": 12.434895833333334,
-        "height": 19.23828125,
+        "height": 15.8544921875,
         "rect": {
           "left": 13.802083333333334,
-          "top": 33.203125,
+          "top": 36.5869140625,
           "width": 12.434895833333334,
-          "height": 19.23828125
+          "height": 15.8544921875
         },
         "pivot": {
           "x": 50,
@@ -436630,9 +436630,9 @@
       },
       "hotspot": {
         "left": 13.802083333333334,
-        "top": 33.203125,
+        "top": 36.5869140625,
         "width": 12.434895833333334,
-        "height": 19.23828125
+        "height": 15.8544921875
       },
       "detail_images": [
         {
@@ -439093,25 +439093,25 @@
       "card_images": [
         {
           "src": "assets/items/v2/toys-087-600.webp",
-          "width": 534,
+          "width": 499,
           "height": 600
         },
         {
           "src": "assets/items/v2/toys-087-400.webp",
-          "width": 356,
+          "width": 332,
           "height": 400
         }
       ],
       "layer": {
         "image": "assets/zones/layers/toys-087.webp",
-        "left": 35.15625,
+        "left": 35.523148148148145,
         "top": 33.203125,
-        "width": 11.393229166666666,
+        "width": 10.65943287037037,
         "height": 19.23828125,
         "rect": {
-          "left": 35.15625,
+          "left": 35.523148148148145,
           "top": 33.203125,
-          "width": 11.393229166666666,
+          "width": 10.65943287037037,
           "height": 19.23828125
         },
         "pivot": {
@@ -439125,9 +439125,9 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 35.15625,
+        "left": 35.523148148148145,
         "top": 33.203125,
-        "width": 11.393229166666666,
+        "width": 10.65943287037037,
         "height": 19.23828125
       },
       "detail_images": [
