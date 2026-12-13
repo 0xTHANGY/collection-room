@@ -19,7 +19,7 @@ OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
 TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
 BATCH_EXISTING_ZONE = "accessories-c"
-BATCH_COVER_ZONES = {"toys": "toys-b", "posters": "posters-b", "accessories": BATCH_EXISTING_ZONE}
+BATCH_COVER_ZONES = {"toys": "toys-f", "posters": "posters-c", "accessories": BATCH_EXISTING_ZONE}
 DETAIL_NUMBER = "  $('detail-id').textContent = `${item.id} / ${item.number}`;"
 TOYS_ROOM_TOTAL = """  const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
   const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
@@ -160,7 +160,7 @@ def catalog_change_allowed(before, after, card_ids):
     existing = {item["id"] for item in before["items"]}
     batch_ids = {item["id"] for item in after["items"] if item["id"] in BATCH_ITEMS - existing}
     if batch_ids:
-        after = without_batch_additions(before, after, batch_ids)
+        after = without_batch_additions(before, after, batch_ids, existing)
         if after is None:
             return False
     added = [item for item in after["items"] if item["id"] not in existing]
@@ -179,19 +179,20 @@ def catalog_change_allowed(before, after, card_ids):
             without_allowed_catalog_changes(after, card_ids, added_ids))
 
 
-def without_batch_additions(before, after, added_ids):
-    if added_ids != BATCH_ITEMS:
+def without_batch_additions(before, after, added_ids, existing_ids):
+    if added_ids != BATCH_ITEMS - existing_ids:
         return None
     old_categories = {category["id"]: category for category in before["categories"]}
     normalized_zones = []
     counts = {}
     for zone in after["zones"]:
         zid, category = zone["id"], zone["category"]
-        if zid not in BATCH_DISPLAY:
+        expected_members = BATCH_DISPLAY.get(zid, frozenset()) - existing_ids
+        if not expected_members:
             normalized_zones.append(zone)
             continue
         members = [iid for iid in zone["items"] if iid in added_ids]
-        if category != zid.rsplit("-", 1)[0] or set(members) != BATCH_DISPLAY[zid]:
+        if category != zid.rsplit("-", 1)[0] or set(members) != expected_members:
             return None
         counts[category] = counts.get(category, 0) + len(members)
         remaining = [iid for iid in zone["items"] if iid not in added_ids]
@@ -209,11 +210,11 @@ def without_batch_additions(before, after, added_ids):
     normalized_categories = []
     for category in after["categories"]:
         cid = category["id"]
-        if cid in BATCH_COVER_ZONES:
+        if cid in counts:
             if category["cover_zone"] != BATCH_COVER_ZONES[cid]:
                 return None
             category = {**category, "cover_zone": old_categories[cid]["cover_zone"],
-                        "count": category["count"] - counts.get(cid, 0)}
+                        "count": category["count"] - counts[cid]}
         normalized_categories.append(category)
     return {**after, "zones": normalized_zones, "categories": normalized_categories,
             "items": [item for item in after["items"] if item["id"] not in added_ids]}

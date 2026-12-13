@@ -102,16 +102,16 @@
       "label": "玩具",
       "label_en": "Toys",
       "order": 12,
-      "cover_zone": "toys-b",
-      "count": 92
+      "cover_zone": "toys-f",
+      "count": 110
     },
     {
       "id": "posters",
       "label": "海报",
       "label_en": "Posters",
       "order": 13,
-      "cover_zone": "posters-b",
-      "count": 23
+      "cover_zone": "posters-c",
+      "count": 26
     },
     {
       "id": "records",
@@ -3149,6 +3149,132 @@
         "poster-021",
         "poster-022",
         "poster-023"
+      ]
+    },
+    {
+      "id": "toys-f",
+      "category": "toys",
+      "letter": "f",
+      "images": [
+        {
+          "src": "assets/zones/toys-f-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/toys-f-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/toys-f-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/toys-f-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "toys-095",
+        "toys-096",
+        "toys-097",
+        "toys-098",
+        "toys-099",
+        "toys-100",
+        "toys-101",
+        "toys-102",
+        "toys-103",
+        "toys-104"
+      ]
+    },
+    {
+      "id": "toys-g",
+      "category": "toys",
+      "letter": "g",
+      "images": [
+        {
+          "src": "assets/zones/toys-g-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/toys-g-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/toys-g-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/toys-g-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "toys-105",
+        "toys-106",
+        "toys-107",
+        "toys-108",
+        "toys-109",
+        "toys-110",
+        "toys-111",
+        "toys-112"
+      ]
+    },
+    {
+      "id": "posters-c",
+      "category": "posters",
+      "letter": "c",
+      "images": [
+        {
+          "src": "assets/zones/posters-c-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/posters-c-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/posters-c-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/posters-c-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "poster-024",
+        "poster-025",
+        "poster-026"
       ]
     }
   ],
@@ -439822,6 +439948,1350 @@
         },
         {
           "src": "assets/items/detail/poster-023-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-095",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "095",
+      "name": "Deep, finely fluted ceramic bowl",
+      "display_name": "Deep, finely fluted ceramic bowl",
+      "brand": "Astier de Villatte",
+      "type": "ceramic bowl",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-095-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-095-600.webp",
+          "width": 600,
+          "height": 352
+        },
+        {
+          "src": "assets/items/v2/toys-095-400.webp",
+          "width": 400,
+          "height": 235
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-095.webp",
+        "left": 13.28125,
+        "top": 15.0390625,
+        "width": 13.932291666666666,
+        "height": 12.3046875,
+        "rect": {
+          "left": 13.28125,
+          "top": 15.0390625,
+          "width": 13.932291666666666,
+          "height": 12.3046875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 13.28125,
+        "top": 15.0390625,
+        "width": 13.932291666666666,
+        "height": 12.3046875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-095-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-095-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-096",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "096",
+      "name": "Simple Tea Cup",
+      "display_name": "Simple Tea Cup",
+      "brand": "Astier de Villatte",
+      "type": "ceramic cup",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-096-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-096-600.webp",
+          "width": 600,
+          "height": 392
+        },
+        {
+          "src": "assets/items/v2/toys-096-400.webp",
+          "width": 400,
+          "height": 261
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-096.webp",
+        "left": 34.440104166666664,
+        "top": 16.30859375,
+        "width": 11.263020833333334,
+        "height": 11.03515625,
+        "rect": {
+          "left": 34.440104166666664,
+          "top": 16.30859375,
+          "width": 11.263020833333334,
+          "height": 11.03515625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 34.440104166666664,
+        "top": 16.30859375,
+        "width": 11.263020833333334,
+        "height": 11.03515625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-096-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-096-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-097",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "097",
+      "name": "Totem Candlestick",
+      "display_name": "Totem Candlestick",
+      "brand": "Astier de Villatte",
+      "type": "ceramic candlestick",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-097-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-097-600.webp",
+          "width": 255,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-097-400.webp",
+          "width": 170,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-097.webp",
+        "left": 57.2265625,
+        "top": 8.30078125,
+        "width": 5.403645833333333,
+        "height": 19.04296875,
+        "rect": {
+          "left": 57.2265625,
+          "top": 8.30078125,
+          "width": 5.403645833333333,
+          "height": 19.04296875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 57.2265625,
+        "top": 8.30078125,
+        "width": 5.403645833333333,
+        "height": 19.04296875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-097-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-097-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-098",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "098",
+      "name": "White flower-shaped ceramic plate",
+      "display_name": "White flower-shaped ceramic plate",
+      "brand": "Astier de Villatte",
+      "type": "ceramic plate",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-098-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-098-600.webp",
+          "width": 600,
+          "height": 361
+        },
+        {
+          "src": "assets/items/v2/toys-098-400.webp",
+          "width": 400,
+          "height": 241
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-098.webp",
+        "left": 73.2421875,
+        "top": 15.52734375,
+        "width": 13.0859375,
+        "height": 11.81640625,
+        "rect": {
+          "left": 73.2421875,
+          "top": 15.52734375,
+          "width": 13.0859375,
+          "height": 11.81640625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 73.2421875,
+        "top": 15.52734375,
+        "width": 13.0859375,
+        "height": 11.81640625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-098-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-098-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-099",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "099",
+      "name": "Handleless ceramic cup with relief medallion",
+      "display_name": "Handleless ceramic cup with relief medallion",
+      "brand": "Astier de Villatte",
+      "type": "ceramic cup",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-099-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-099-600.webp",
+          "width": 600,
+          "height": 598
+        },
+        {
+          "src": "assets/items/v2/toys-099-400.webp",
+          "width": 400,
+          "height": 399
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-099.webp",
+        "left": 19.661458333333332,
+        "top": 40.91796875,
+        "width": 7.682291666666667,
+        "height": 11.5234375,
+        "rect": {
+          "left": 19.661458333333332,
+          "top": 40.91796875,
+          "width": 7.682291666666667,
+          "height": 11.5234375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 19.661458333333332,
+        "top": 40.91796875,
+        "width": 7.682291666666667,
+        "height": 11.5234375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-099-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-099-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-100",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "100",
+      "name": "Régence Vase",
+      "display_name": "Régence Vase",
+      "brand": "Astier de Villatte",
+      "type": "ceramic vase",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-100-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-100-600.webp",
+          "width": 210,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-100-400.webp",
+          "width": 140,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-100.webp",
+        "left": 47.721354166666664,
+        "top": 32.91015625,
+        "width": 4.557291666666667,
+        "height": 19.53125,
+        "rect": {
+          "left": 47.721354166666664,
+          "top": 32.91015625,
+          "width": 4.557291666666667,
+          "height": 19.53125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 47.721354166666664,
+        "top": 32.91015625,
+        "width": 4.557291666666667,
+        "height": 19.53125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-100-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-100-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-101",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "101",
+      "name": "The Tea Is Alive teapot",
+      "display_name": "The Tea Is Alive teapot",
+      "brand": "David Shrigley / Shrig Shop",
+      "type": "ceramic teapot",
+      "story": "Product dimensions: H 13 × W 15 cm.",
+      "image": "assets/items/v2/toys-101-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-101-600.webp",
+          "width": 600,
+          "height": 379
+        },
+        {
+          "src": "assets/items/v2/toys-101-400.webp",
+          "width": 400,
+          "height": 252
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-101.webp",
+        "left": 69.3359375,
+        "top": 38.8671875,
+        "width": 14.322916666666666,
+        "height": 13.57421875,
+        "rect": {
+          "left": 69.3359375,
+          "top": 38.8671875,
+          "width": 14.322916666666666,
+          "height": 13.57421875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 69.3359375,
+        "top": 38.8671875,
+        "width": 14.322916666666666,
+        "height": 13.57421875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-101-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-101-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-102",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "102",
+      "name": "Oval ceramic dish with relief medallion",
+      "display_name": "Oval ceramic dish with relief medallion",
+      "brand": "Astier de Villatte",
+      "type": "ceramic dish",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-102-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-102-600.webp",
+          "width": 600,
+          "height": 311
+        },
+        {
+          "src": "assets/items/v2/toys-102-400.webp",
+          "width": 400,
+          "height": 208
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-102.webp",
+        "left": 16.666666666666668,
+        "top": 66.89453125,
+        "width": 13.736979166666666,
+        "height": 10.64453125,
+        "rect": {
+          "left": 16.666666666666668,
+          "top": 66.89453125,
+          "width": 13.736979166666666,
+          "height": 10.64453125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 16.666666666666668,
+        "top": 66.89453125,
+        "width": 13.736979166666666,
+        "height": 10.64453125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-102-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-102-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-103",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "103",
+      "name": "Marguerite Dish with yellow goblet motif",
+      "display_name": "Marguerite Dish with yellow goblet motif",
+      "brand": "Astier de Villatte",
+      "type": "ceramic dish",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-103-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-103-600.webp",
+          "width": 600,
+          "height": 340
+        },
+        {
+          "src": "assets/items/v2/toys-103-400.webp",
+          "width": 400,
+          "height": 227
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-103.webp",
+        "left": 43.619791666666664,
+        "top": 66.69921875,
+        "width": 12.6953125,
+        "height": 10.83984375,
+        "rect": {
+          "left": 43.619791666666664,
+          "top": 66.69921875,
+          "width": 12.6953125,
+          "height": 10.83984375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 43.619791666666664,
+        "top": 66.69921875,
+        "width": 12.6953125,
+        "height": 10.83984375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-103-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-103-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-104",
+      "category": "toys",
+      "zone": "toys-f",
+      "number": "104",
+      "name": "Cylindre Candle, mint scent",
+      "display_name": "Cylindre Candle, mint scent",
+      "brand": "Astier de Villatte",
+      "type": "candle",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-104-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-104-600.webp",
+          "width": 476,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-104-400.webp",
+          "width": 317,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-104.webp",
+        "left": 73.2421875,
+        "top": 65.234375,
+        "width": 6.510416666666667,
+        "height": 12.3046875,
+        "rect": {
+          "left": 73.2421875,
+          "top": 65.234375,
+          "width": 6.510416666666667,
+          "height": 12.3046875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 73.2421875,
+        "top": 65.234375,
+        "width": 6.510416666666667,
+        "height": 12.3046875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-104-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-104-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-105",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "105",
+      "name": "Byredo 00:00 and Mojave Ghost eau de parfum",
+      "display_name": "Byredo 00:00 and Mojave Ghost eau de parfum",
+      "brand": "Byredo",
+      "type": "fragrance pair",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-105-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-105-600.webp",
+          "width": 600,
+          "height": 272
+        },
+        {
+          "src": "assets/items/v2/toys-105-400.webp",
+          "width": 400,
+          "height": 181
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-105.webp",
+        "left": 15.234375,
+        "top": 16.11328125,
+        "width": 16.536458333333332,
+        "height": 11.23046875,
+        "rect": {
+          "left": 15.234375,
+          "top": 16.11328125,
+          "width": 16.536458333333332,
+          "height": 11.23046875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 15.234375,
+        "top": 16.11328125,
+        "width": 16.536458333333332,
+        "height": 11.23046875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-105-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-105-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-106",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "106",
+      "name": "Round teal tin with “Improvise” printed insert",
+      "display_name": "Round teal tin with “Improvise” printed insert",
+      "brand": "Unknown",
+      "type": "tin",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-106-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-106-600.webp",
+          "width": 600,
+          "height": 549
+        },
+        {
+          "src": "assets/items/v2/toys-106-400.webp",
+          "width": 400,
+          "height": 366
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-106.webp",
+        "left": 45.768229166666664,
+        "top": 15.72265625,
+        "width": 8.463541666666666,
+        "height": 11.62109375,
+        "rect": {
+          "left": 45.768229166666664,
+          "top": 15.72265625,
+          "width": 8.463541666666666,
+          "height": 11.62109375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 45.768229166666664,
+        "top": 15.72265625,
+        "width": 8.463541666666666,
+        "height": 11.62109375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-106-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-106-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-107",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "107",
+      "name": "Loewe candle in a black ribbed vessel",
+      "display_name": "Loewe candle in a black ribbed vessel",
+      "brand": "Loewe",
+      "type": "candle",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-107-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-107-600.webp",
+          "width": 512,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-107-400.webp",
+          "width": 342,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-107.webp",
+        "left": 73.046875,
+        "top": 15.33203125,
+        "width": 6.8359375,
+        "height": 12.01171875,
+        "rect": {
+          "left": 73.046875,
+          "top": 15.33203125,
+          "width": 6.8359375,
+          "height": 12.01171875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 73.046875,
+        "top": 15.33203125,
+        "width": 6.8359375,
+        "height": 12.01171875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-107-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-107-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-108",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "108",
+      "name": "Snoopy and Woodstock baseball figures",
+      "display_name": "Snoopy and Woodstock baseball figures",
+      "brand": "Unknown",
+      "type": "figure pair",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-108-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-108-600.webp",
+          "width": 591,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-108-400.webp",
+          "width": 394,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-108.webp",
+        "left": 17.838541666666668,
+        "top": 35.05859375,
+        "width": 11.393229166666666,
+        "height": 17.3828125,
+        "rect": {
+          "left": 17.838541666666668,
+          "top": 35.05859375,
+          "width": 11.393229166666666,
+          "height": 17.3828125
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 17.838541666666668,
+        "top": 35.05859375,
+        "width": 11.393229166666666,
+        "height": 17.3828125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-108-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-108-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-109",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "109",
+      "name": "Pink, black and blue figures with two companion figures",
+      "display_name": "Pink, black and blue figures with two companion figures",
+      "brand": "Unknown",
+      "type": "figure group",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-109-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-109-600.webp",
+          "width": 600,
+          "height": 181
+        },
+        {
+          "src": "assets/items/v2/toys-109-400.webp",
+          "width": 400,
+          "height": 121
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-109.webp",
+        "left": 38.606770833333336,
+        "top": 42.08984375,
+        "width": 22.786458333333332,
+        "height": 10.3515625,
+        "rect": {
+          "left": 38.606770833333336,
+          "top": 42.08984375,
+          "width": 22.786458333333332,
+          "height": 10.3515625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 38.606770833333336,
+        "top": 42.08984375,
+        "width": 22.786458333333332,
+        "height": 10.3515625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-109-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-109-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-110",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "110",
+      "name": "Hello Kitty plush in red striped dress",
+      "display_name": "Hello Kitty plush in red striped dress",
+      "brand": "Sanrio",
+      "type": "plush figure",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-110-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-110-600.webp",
+          "width": 386,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-110-400.webp",
+          "width": 258,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-110.webp",
+        "left": 72.91666666666667,
+        "top": 35.83984375,
+        "width": 7.096354166666667,
+        "height": 16.6015625,
+        "rect": {
+          "left": 72.91666666666667,
+          "top": 35.83984375,
+          "width": 7.096354166666667,
+          "height": 16.6015625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 72.91666666666667,
+        "top": 35.83984375,
+        "width": 7.096354166666667,
+        "height": 16.6015625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-110-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-110-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-111",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "111",
+      "name": "Red Supreme-logo rolling drawer unit",
+      "display_name": "Red Supreme-logo rolling drawer unit",
+      "brand": "Supreme",
+      "type": "rolling drawer unit",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-111-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-111-600.webp",
+          "width": 428,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-111-400.webp",
+          "width": 286,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-111.webp",
+        "left": 25.130208333333332,
+        "top": 56.34765625,
+        "width": 10.091145833333334,
+        "height": 21.19140625,
+        "rect": {
+          "left": 25.130208333333332,
+          "top": 56.34765625,
+          "width": 10.091145833333334,
+          "height": 21.19140625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 25.130208333333332,
+        "top": 56.34765625,
+        "width": 10.091145833333334,
+        "height": 21.19140625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-111-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-111-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-112",
+      "category": "toys",
+      "zone": "toys-g",
+      "number": "112",
+      "name": "Two seated figures and an illustrated bowling pin",
+      "display_name": "Two seated figures and an illustrated bowling pin",
+      "brand": "Unknown",
+      "type": "figure group",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-112-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-112-600.webp",
+          "width": 600,
+          "height": 343
+        },
+        {
+          "src": "assets/items/v2/toys-112-400.webp",
+          "width": 400,
+          "height": 229
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-112.webp",
+        "left": 59.765625,
+        "top": 60.25390625,
+        "width": 20.182291666666668,
+        "height": 17.28515625,
+        "rect": {
+          "left": 59.765625,
+          "top": 60.25390625,
+          "width": 20.182291666666668,
+          "height": 17.28515625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 59.765625,
+        "top": 60.25390625,
+        "width": 20.182291666666668,
+        "height": 17.28515625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-112-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-112-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-024",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "024",
+      "name": "Green and white abstract artwork",
+      "display_name": "Green and white abstract artwork",
+      "brand": "Unknown",
+      "type": "artwork",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-024-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-024-600.webp",
+          "width": 404,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-024-400.webp",
+          "width": 269,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-024.webp",
+        "left": 15.104166666666666,
+        "top": 21.2890625,
+        "width": 18.619791666666668,
+        "height": 41.50390625,
+        "rect": {
+          "left": 15.104166666666666,
+          "top": 21.2890625,
+          "width": 18.619791666666668,
+          "height": 41.50390625
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 15.104166666666666,
+        "top": 21.2890625,
+        "width": 18.619791666666668,
+        "height": 41.50390625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-024-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-024-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-025",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "025",
+      "name": "Akari 1AV Green Bowtie print",
+      "display_name": "Akari 1AV Green Bowtie print",
+      "brand": "Isamu Noguchi",
+      "type": "framed print",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-025-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-025-600.webp",
+          "width": 426,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-025-400.webp",
+          "width": 284,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-025.webp",
+        "left": 39.713541666666664,
+        "top": 24.8046875,
+        "width": 16.276041666666668,
+        "height": 34.375,
+        "rect": {
+          "left": 39.713541666666664,
+          "top": 24.8046875,
+          "width": 16.276041666666668,
+          "height": 34.375
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 39.713541666666664,
+        "top": 24.8046875,
+        "width": 16.276041666666668,
+        "height": 34.375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-025-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-025-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-026",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "026",
+      "name": "MARKERAD WET GRASS high-pile rug",
+      "display_name": "MARKERAD WET GRASS high-pile rug",
+      "brand": "IKEA × Virgil Abloh",
+      "type": "rug",
+      "story": "Product dimensions: 133 × 195 cm.",
+      "image": "assets/items/v2/poster-026-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-026-600.webp",
+          "width": 600,
+          "height": 410
+        },
+        {
+          "src": "assets/items/v2/poster-026-400.webp",
+          "width": 400,
+          "height": 274
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-026.webp",
+        "left": 63.151041666666664,
+        "top": 30.078125,
+        "width": 23.111979166666668,
+        "height": 23.73046875,
+        "rect": {
+          "left": 63.151041666666664,
+          "top": 30.078125,
+          "width": 23.111979166666668,
+          "height": 23.73046875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 63.151041666666664,
+        "top": 30.078125,
+        "width": 23.111979166666668,
+        "height": 23.73046875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-026-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-026-400.webp",
           "width": 400,
           "height": 400
         }

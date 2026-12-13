@@ -18,7 +18,10 @@ BATCH_DISPLAY = {
     "toys-c": frozenset(f"toys-{number:03d}" for number in (55, 57, 58, 59, 60, 62, 63, 64, 69, 70, 76, 77)),
     "toys-d": frozenset(f"toys-{number:03d}" for number in (53, 54, 56, 65, 66, 67, 68, 72, 74, 78, 79, 80, 81)),
     "toys-e": frozenset(f"toys-{number:03d}" for number in range(82, 95)),
+    "toys-f": frozenset(f"toys-{number:03d}" for number in range(95, 105)),
+    "toys-g": frozenset(f"toys-{number:03d}" for number in range(105, 113)),
     "posters-b": frozenset(f"poster-{number:03d}" for number in range(14, 24)),
+    "posters-c": frozenset(f"poster-{number:03d}" for number in range(24, 27)),
     "accessories-c": frozenset({"accessory-001"}),
 }
 BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())

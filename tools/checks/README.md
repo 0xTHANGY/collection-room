@@ -25,7 +25,7 @@ Both favicon URLs use the shared `cache_version` stamp along with the stylesheet
 
 ## December 13 photo imports
 
-The two photo batches add display items in Toys B–E, Posters B and Accessories C.
+The five photo batches add display items in Toys B–G, Posters B–C and Accessories C.
 The catalog check requires assigned zone membership, a resting layer with
 alpha, both detail sizes and a hotspot for each reviewed ID. The overlap check
 uses full rectangles for these additions, including clipped neighbors. The diff
