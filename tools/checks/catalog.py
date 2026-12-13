@@ -13,6 +13,15 @@ RECORD_NUMBER = re.compile(r"(?!000)[0-9]{3}")
 STORY_PLACEHOLDER = "故事待补充"
 NEW_TOYS = frozenset(f"toys-{number:03d}" for number in range(29, 34))
 SHELF_TOYS = frozenset(f"toys-{number:03d}" for number in range(34, 45))
+BATCH_DISPLAY = {
+    "toys-b": frozenset(f"toys-{number:03d}" for number in (45, 46, 47, 48, 49, 50, 51, 52, 61, 71, 73, 75)),
+    "toys-c": frozenset(f"toys-{number:03d}" for number in (55, 57, 58, 59, 60, 62, 63, 64, 69, 70, 76, 77)),
+    "toys-d": frozenset(f"toys-{number:03d}" for number in (53, 54, 56, 65, 66, 67, 68, 72, 74, 78, 79, 80, 81)),
+    "toys-e": frozenset(f"toys-{number:03d}" for number in range(82, 95)),
+    "posters-b": frozenset(f"poster-{number:03d}" for number in range(14, 24)),
+    "accessories-c": frozenset({"accessory-001"}),
+}
+BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())
 
 
 def record_fields(value, prefix=""):
@@ -184,7 +193,8 @@ def item_schema(row, label):
         if not text(brand):
             problems.append(f"{label}.brand: missing or invalid")
         elif (brand.strip() == "待补充" or (is_toy and brand.strip() == "Unknown")) and not (
-                iid == "toys-033" and row.get("zone") == "toys-a" and brand in ("待补充", "Unknown")):
+                (iid == "toys-033" and row.get("zone") == "toys-a" and brand in ("待补充", "Unknown"))
+                or (iid in BATCH_ITEMS and brand == "Unknown")):
             problems.append(f"{label}.brand: unapproved placeholder")
     if (not is_record or "type" in row) and not text(row.get("type")):
         problems.append(f"{label}.type: missing or invalid")
@@ -197,7 +207,13 @@ def item_schema(row, label):
     if is_new_toy and (row.get("category") != "toys" or row.get("zone") != "toys-a"
                        or row.get("number") != iid.removeprefix("toys-")):
         problems.append(f"{label}: expected toys-a and a number matching the item ID")
-    if iid in SHELF_TOYS:
+    if iid in BATCH_ITEMS:
+        zone = row.get("zone")
+        if iid not in BATCH_DISPLAY.get(zone, ()) or row.get("number") != iid.rsplit("-", 1)[1]:
+            problems.append(f"{label}: expected assigned display zone and item number")
+        if not text(story):
+            problems.append(f"{label}: missing story or explicit story placeholder")
+    if iid in SHELF_TOYS or iid in BATCH_ITEMS:
         layer = row.get("layer") or {}
         if (not rect(row.get("hotspot")) or not rect(layer)
                 or layer.get("image") != f"assets/zones/layers/{iid}.webp"
@@ -314,11 +330,11 @@ def hotspot_overlap(ctx):
         rectangles = [(item["id"], item["hotspot"]) for item in group
                       if rect(item.get("hotspot"))]
         for (aid, a), (bid, b) in combinations(rectangles, 2):
-            if not ({aid, bid} & SHELF_TOYS) and ("clip" in a or "clip" in b):
+            if not ({aid, bid} & (SHELF_TOYS | BATCH_ITEMS)) and ("clip" in a or "clip" in b):
                 continue
             pairs += 1
             overlap_x = min(a["left"] + a["width"], b["left"] + b["width"]) - max(a["left"], b["left"])
             overlap_y = min(a["top"] + a["height"], b["top"] + b["height"]) - max(a["top"], b["top"])
             if overlap_x > 0.01 and overlap_y > 0.01:
                 problems.append(f"{aid}/{bid}: rectangular hotspots overlap")
-    return result(f"{pairs} hotspot pairs compared, including clipped neighbors of the new toys", problems)
+    return result(f"{pairs} hotspot pairs compared, including clipped neighbors of the reviewed additions", problems)

@@ -4,7 +4,7 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
-from .catalog import NEW_TOYS, SHELF_TOYS, variants
+from .catalog import BATCH_DISPLAY, BATCH_ITEMS, NEW_TOYS, SHELF_TOYS, variants
 from .common import (
     ASSET_SUFFIXES, BASE, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git,
     looks_like_asset, result, site_path, walk_strings,
@@ -18,6 +18,8 @@ JS_STRING = re.compile(r"""(['"`])((?:\\.|(?!\1)[^\\\n])*)\1""")
 OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
 TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
+BATCH_EXISTING_ZONE = "accessories-c"
+BATCH_COVER_ZONES = {"toys": "toys-b", "posters": "posters-b", "accessories": BATCH_EXISTING_ZONE}
 DETAIL_NUMBER = "  $('detail-id').textContent = `${item.id} / ${item.number}`;"
 TOYS_ROOM_TOTAL = """  const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
   const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
@@ -123,7 +125,11 @@ def only_cache_tokens(text):
 
 def reviewed_card_paths(item):
     iid = item["id"]
-    if iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or item.get("zone") != "toys-a":
+    zone = item.get("zone")
+    if iid in BATCH_ITEMS:
+        if iid not in BATCH_DISPLAY.get(zone, ()):
+            return set()
+    elif iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or zone != "toys-a":
         return set()
     expected = {f"assets/items/v2/{iid}-{size}.webp" for size in (400, 600)}
     entries = item.get("card_images")
@@ -152,6 +158,11 @@ def without_allowed_catalog_changes(catalog, card_ids, added_ids):
 
 def catalog_change_allowed(before, after, card_ids):
     existing = {item["id"] for item in before["items"]}
+    batch_ids = {item["id"] for item in after["items"] if item["id"] in BATCH_ITEMS - existing}
+    if batch_ids:
+        after = without_batch_additions(before, after, batch_ids)
+        if after is None:
+            return False
     added = [item for item in after["items"] if item["id"] not in existing]
     added_ids = {item["id"] for item in added}
     if added:
@@ -168,6 +179,46 @@ def catalog_change_allowed(before, after, card_ids):
             without_allowed_catalog_changes(after, card_ids, added_ids))
 
 
+def without_batch_additions(before, after, added_ids):
+    if added_ids != BATCH_ITEMS:
+        return None
+    old_categories = {category["id"]: category for category in before["categories"]}
+    normalized_zones = []
+    counts = {}
+    for zone in after["zones"]:
+        zid, category = zone["id"], zone["category"]
+        if zid not in BATCH_DISPLAY:
+            normalized_zones.append(zone)
+            continue
+        members = [iid for iid in zone["items"] if iid in added_ids]
+        if category != zid.rsplit("-", 1)[0] or set(members) != BATCH_DISPLAY[zid]:
+            return None
+        counts[category] = counts.get(category, 0) + len(members)
+        remaining = [iid for iid in zone["items"] if iid not in added_ids]
+        if zid == BATCH_EXISTING_ZONE:
+            normalized_zones.append({**zone, "items": remaining})
+        elif remaining or zone != {
+            "id": zid, "category": category, "letter": zid[-1],
+            "images": [{"src": f"assets/zones/{zid}-{label}.webp", "width": width, "height": height}
+                       for label, width, height in ((1600, 1536, 1024), (1024, 1024, 683), (640, 640, 427))],
+            "cover": {"src": f"assets/zones/{zid}-cover-640.webp", "width": 640, "height": 427},
+            "natural_size": [1536, 1024], "aspect": 1.5, "has_layout": True, "items": members,
+        }:
+            return None
+
+    normalized_categories = []
+    for category in after["categories"]:
+        cid = category["id"]
+        if cid in BATCH_COVER_ZONES:
+            if category["cover_zone"] != BATCH_COVER_ZONES[cid]:
+                return None
+            category = {**category, "cover_zone": old_categories[cid]["cover_zone"],
+                        "count": category["count"] - counts.get(cid, 0)}
+        normalized_categories.append(category)
+    return {**after, "zones": normalized_zones, "categories": normalized_categories,
+            "items": [item for item in after["items"] if item["id"] not in added_ids]}
+
+
 def detail_diff(ctx):
     changed = ctx.changes
     if not any(path.startswith(DETAIL_DIR) for path in changed):
@@ -177,18 +228,23 @@ def detail_diff(ctx):
     shelf_assets = {f"assets/zones/layers/{iid}.webp" for iid in SHELF_TOYS if iid in cards}
     if shelf_assets:
         shelf_assets.add(TOYS_COVER)
+    batch_assets = {f"assets/zones/layers/{iid}.webp" for iid in BATCH_ITEMS & cards.keys()}
+    if batch_assets:
+        batch_assets.update(f"assets/zones/{zid}-cover-640.webp" for zid in BATCH_DISPLAY)
+        batch_assets.update(f"assets/zones/{zid}-{width}.webp"
+                            for zid in BATCH_DISPLAY if zid != BATCH_EXISTING_ZONE for width in (640, 1024, 1600))
     problems = []
     for path in changed:
         if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
             continue
-        if (path in card_paths or path in shelf_assets) and (ROOT / path).is_file():
+        if (path in card_paths or path in shelf_assets or path in batch_assets) and (ROOT / path).is_file():
             continue
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
         if path == "data/catalog.json":
             before = json_from_git(ctx.base, path)
             if not catalog_change_allowed(before, ctx.catalog, cards.keys()):
-                problems.append(f"{path}: edits outside detail photos and reviewed toys-a additions or card photos")
+                problems.append(f"{path}: edits outside detail photos and reviewed catalog additions")
         elif path in CACHE_FILES:
             before = git("show", f"{ctx.base}:{path}").decode()
             current = (ROOT / path).read_text() if (ROOT / path).is_file() else ""

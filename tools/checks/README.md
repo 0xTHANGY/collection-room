@@ -22,3 +22,14 @@ Diff checks default to the merge base of HEAD and `a963496`. This is the shared 
 When a detail asset changes, `detail-diff` permits detail WebPs, edits to item `detail_images`, and cache-token edits in `app.js` and `index.html`. It also accepts the five reviewed `toys-a` entries when comparing with a base that predates them, including their zone membership and category count. Their card image fields can point to the matching `400` and `600` WebPs in `assets/items/v2/`. The mixed diff allows `.surgeignore`, the preview README, check tooling, the exact Records stylesheet from `349c4ce`, and the unchanged owner source JSON from `a963496` if it was absent at the comparison base. The eleven shelf toys may also add matching card and layer WebPs, refresh the Toys A cover, and apply the Toys warm-white glow. The Toys A modal may display the room total. Existing item metadata and unrelated frontend edits remain checked against the comparison base.
 
 Both favicon URLs use the shared `cache_version` stamp along with the stylesheet and script.
+
+## December 13 photo imports
+
+The two photo batches add display items in Toys B–E, Posters B and Accessories C.
+The catalog check requires assigned zone membership, a resting layer with
+alpha, both detail sizes and a hotspot for each reviewed ID. The overlap check
+uses full rectangles for these additions, including clipped neighbors. The diff
+allows the new room plates and covers, each item's matched image assets, and
+the corresponding membership, cover pointers and count changes. Unverified
+brands use the existing modal placeholder. Stories awaiting owner input use
+the existing story sentinel and remain covered by the baseline.
