@@ -168,12 +168,16 @@ function openItem(item, trigger) {
   originSnapshot = originRectFor(trigger, item);
   dialog.dataset.itemId = item.id;
   const isRecord = item.category === 'records';
+  const isMainRoom = item.category === 'main-room';
+  dialog.lang = isMainRoom ? 'en' : document.documentElement.lang;
+  $('close-dialog').setAttribute('aria-label', isMainRoom ? 'Close item details' : '关闭收藏卡片');
+  $('story-label-translation').hidden = isMainRoom;
   const brandText = isRecord
     ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
-    : (!item.brand || item.brand === 'Unknown') ? '品牌待补充' : item.brand;
+    : (!item.brand || item.brand === 'Unknown') ? (isMainRoom ? 'Brand unknown' : '品牌待补充') : item.brand;
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
-  $('detail-brand').lang = isRecord ? (hasCJK(brandText) ? 'zh-CN' : 'en') : (!item.brand || item.brand === 'Unknown') ? 'zh-CN' : 'en';
+  $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
   const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
   const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
   $('detail-id').textContent = `${item.id} / ${detailNumber}`;
@@ -181,7 +185,8 @@ function openItem(item, trigger) {
   $('detail-name').textContent = detailName;
   $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
   $('detail-category').textContent = categoryLabel(item.category);
-  $('detail-story').textContent = typeof item.story === 'string' ? item.story : '故事待补充';
+  const story = typeof item.story === 'string' ? item.story : '故事待补充';
+  $('detail-story').textContent = isMainRoom && story === '故事待补充' ? 'Story pending.' : story;
   const photo = $('detail-image');
   const status = $('photo-status');
   const request = ++imageRequest;
@@ -209,10 +214,10 @@ function openItem(item, trigger) {
   const cards = item.card_images;
   const sources = details?.length ? details : cards;
   const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
-  const unavailable = `照片暂时无法显示 · ${item.display_name || item.id}`;
+  const unavailable = isMainRoom ? 'Photo unavailable.' : `照片暂时无法显示 · ${item.display_name || item.id}`;
   status.textContent = isRecord && !source ? '照片待补充 · Photo coming' : unavailable;
   if (source) {
-    status.textContent = '照片加载中…';
+    status.textContent = isMainRoom ? 'Loading photo…' : '照片加载中…';
     const loader = new Image();
     loader.onload = () => {
       if (request !== imageRequest) return;
@@ -337,7 +342,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261213d';
+const ASSET_V = '20261213e';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -569,8 +574,8 @@ function fillListButton(button, item) {
   const rows = [
     ['number', item.number, null],
     ['item-name', name, hasCJK(name) ? 'zh-CN' : 'en'],
-    ['item-category', itemCategoryLabel(item), 'zh-CN'],
   ];
+  if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), 'zh-CN']);
   for (const [className, text, lang] of rows) {
     const span = document.createElement('span');
     span.className = className;
@@ -747,35 +752,44 @@ function renderZone(zone) {
   const view = $('zone-view'); view.replaceChildren();
   view.dataset.category = zone.category;
   view.dataset.zoneId = zone.id;
-  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', '分室导航');
+  const isMainRoom = zone.category === 'main-room';
+  view.lang = isMainRoom ? 'en' : document.documentElement.lang;
+  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', isMainRoom ? 'Room navigation' : '分室导航');
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
   const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = '←';
-  home.append(backMark, document.createTextNode('收藏房间')); nav.append(home);
+  home.append(backMark, document.createTextNode(isMainRoom ? 'Collection Room' : '收藏房间')); nav.append(home);
   const title = document.createElement('h1');
   title.tabIndex = -1;
-  title.append(document.createTextNode(`${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`));
-  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = `${zone.items.length} 件`;
+  const roomTitle = isMainRoom ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
+  title.append(document.createTextNode(roomTitle));
+  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = isMainRoom ? `${zone.items.length} objects` : `${zone.items.length} 件`;
   title.append(count); nav.append(title); view.append(nav);
   if (zone.layout === 'record-wall') {
     openShelfItem = renderRecordShelf(view, zone);
     return;
   }
-  const tabs = document.createElement('nav'); tabs.className = 'zone-tabs'; tabs.setAttribute('aria-label', '区域');
-  const siblings = catalog.zones.filter(z => z.category === zone.category); const index = siblings.indexOf(zone);
-  const prev = makeButton('← 上一区', () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
-  const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
-  for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
-  tabs.append(letters);
-  const next = makeButton('下一区 →', () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
+  if (!isMainRoom) {
+    const tabs = document.createElement('nav'); tabs.className = 'zone-tabs'; tabs.setAttribute('aria-label', '区域');
+    const siblings = catalog.zones.filter(z => z.category === zone.category); const index = siblings.indexOf(zone);
+    const prev = makeButton('← 上一区', () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
+    const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
+    for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
+    tabs.append(letters);
+    const next = makeButton('下一区 →', () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
+    const currentLetter = letters.querySelector('[aria-current]');
+    if (currentLetter) requestAnimationFrame(() => {
+      letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
+    });
+  }
   const painting = zone.images?.[1] || zone.images?.[0];
   const hasLayout = painting && zone.has_layout;
   const note = document.createElement('p'); note.className = 'list-note'; note.textContent = hasLayout ? '点击物件，或从清单打开收藏卡片。' : '物件位置待补充，请从清单打开收藏卡片。';
-  view.append(note);
+  if (!isMainRoom) view.append(note);
   let room, layers, hotspots;
   if (painting) {
     room = document.createElement('div'); room.className = 'room zone-room'; room.style.setProperty('--room-aspect', zone.aspect);
     const stage = document.createElement('div'); stage.className = 'room-stage';
-    const image = document.createElement('img'); image.src = withV(painting.src); image.srcset = srcset(zone.images); image.sizes = '(max-width: 1043px) 92vw, 960px'; image.width = zone.natural_size[0]; image.height = zone.natural_size[1]; image.alt = `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`; stage.append(image);
+    const image = document.createElement('img'); image.src = withV(painting.src); image.srcset = srcset(zone.images); image.sizes = '(max-width: 1043px) 92vw, 960px'; image.width = zone.natural_size[0]; image.height = zone.natural_size[1]; image.alt = roomTitle; stage.append(image);
     layers = document.createElement('div'); layers.className = 'zone-layers'; layers.setAttribute('aria-hidden','true'); stage.append(layers);
     hotspots = document.createElement('div'); hotspots.className = 'zone-hotspots'; stage.append(hotspots);
     room.append(stage); view.append(room);
@@ -807,10 +821,6 @@ function renderZone(zone) {
   }
   if (room) setupMotion(entries, room);
   requestAnimationFrame(() => fitListNames(view));
-  const currentLetter = tabs.querySelector('.zone-tab-letters [aria-current]');
-  if (currentLetter) requestAnimationFrame(() => {
-    letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
-  });
 }
 function appendGalleryEntry(grid, href, label, images, sizes, item) {
   const entry = document.createElement('li');
@@ -847,7 +857,7 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
 let keyboardRoomLink = null;
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
-  keyboardRoomLink = event.detail === 0 && link?.matches('#room-tiles .room-tile, #zone-view .zone-back, .wordmark, .browse-nav a, .browse-view a') ? link : null;
+  keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
 function route(event) {
   if (!catalog) return;
@@ -899,17 +909,18 @@ function route(event) {
     }
   } else {
     window.scrollTo(0, 0);
-    if (!fromHub && keyboardLink) $('room-tiles').querySelector(`[href="#/${previousCategory}"]`)?.focus();
+    if (!fromHub && keyboardLink) $('hub-view').querySelector(`[href="#/${previousCategory}"]`)?.focus();
   }
 }
 async function initCatalog() {
   try {
     const response = await fetch(withV('data/catalog.json')); if (!response.ok) throw new Error('Catalog unavailable'); catalog = await response.json();
     for (const c of catalog.categories) {
+      const isMainRoom = c.id === 'main-room';
       const z = catalog.zones.find(z => z.id === c.cover_zone); const a = document.createElement('a'); a.className = 'room-tile'; a.href = `#/${c.id}`;
       const cover = z?.cover || z?.images?.at(-1);
       if (cover) {
-        const img = document.createElement('img'); img.loading = 'lazy'; img.src = withV(cover.src); img.srcset = `${withV(cover.src)} ${cover.width}w`; img.sizes = '(max-width: 650px) 45vw, 300px'; img.width = cover.width; img.height = cover.height; img.alt = '';
+        const img = document.createElement('img'); img.loading = isMainRoom ? 'eager' : 'lazy'; img.src = withV(cover.src); img.srcset = `${withV(cover.src)} ${cover.width}w`; img.sizes = isMainRoom ? '(max-width: 650px) 92vw, 660px' : '(max-width: 650px) 45vw, 300px'; img.width = cover.width; img.height = cover.height; img.alt = '';
         a.append(img);
       } else if (z?.layout === 'record-wall') {
         const preview = document.createElement('span');
@@ -919,12 +930,32 @@ async function initCatalog() {
       } else {
         a.classList.add('room-tile-text');
       }
-      const label = document.createElement('span'); label.textContent = `${c.label} / ${c.label_en} `; const count = document.createElement('small'); count.textContent = `${c.count} 件`; a.append(label,count); $('room-tiles').append(a);
+      const count = document.createElement('small');
+      if (isMainRoom) {
+        a.lang = 'en';
+        count.textContent = `${c.count} objects`;
+        const copy = document.createElement('div');
+        copy.className = 'featured-room-copy';
+        const title = document.createElement('h2');
+        title.textContent = c.label_en;
+        const action = document.createElement('span');
+        action.className = 'featured-room-action';
+        action.textContent = 'Enter room →';
+        copy.append(count, title, action);
+        a.append(copy);
+        $('featured-room').append(a);
+      } else {
+        const label = document.createElement('span');
+        label.textContent = `${c.label} / ${c.label_en} `;
+        count.textContent = `${c.count} 件`;
+        a.append(label, count);
+        $('room-tiles').append(a);
+      }
     }
     for (const c of catalog.categories) {
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
-      appendGalleryEntry($('overview-grid'), `#/${c.id}`, `${c.label} / ${c.label_en}`, images, '(max-width: 650px) 46vw, 30vw');
+      appendGalleryEntry($('overview-grid'), `#/${c.id}`, c.label === c.label_en ? c.label_en : `${c.label} / ${c.label_en}`, images, '(max-width: 650px) 46vw, 30vw');
     }
     try {
       const featuredResponse = await fetch(withV('data/featured.json'));
