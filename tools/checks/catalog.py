@@ -12,7 +12,7 @@ ROUTE_ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9_-]*")
 RECORD_NUMBER = re.compile(r"(?!000)[0-9]{3}")
 STORY_PLACEHOLDER = "故事待补充"
 NEW_TOYS = frozenset(f"toys-{number:03d}" for number in range(29, 34))
-SHELF_TOYS = frozenset(f"toys-{number:03d}" for number in range(34, 44))
+SHELF_TOYS = frozenset(f"toys-{number:03d}" for number in range(34, 45))
 
 
 def record_fields(value, prefix=""):

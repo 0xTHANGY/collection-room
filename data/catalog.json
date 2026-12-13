@@ -103,7 +103,7 @@
       "label_en": "Toys",
       "order": 12,
       "cover_zone": "toys-a",
-      "count": 41
+      "count": 42
     },
     {
       "id": "posters",
@@ -2826,7 +2826,8 @@
         "toys-040",
         "toys-041",
         "toys-042",
-        "toys-043"
+        "toys-043",
+        "toys-044"
       ]
     },
     {
@@ -435617,6 +435618,70 @@
         },
         {
           "src": "assets/items/detail/toys-043-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-044",
+      "category": "toys",
+      "zone": "toys-a",
+      "number": "044",
+      "name": "A24 Collectible Robert Pattinson Nesting Dolls",
+      "display_name": "A24 Collectible Robert Pattinson Nesting Dolls",
+      "brand": "A24",
+      "type": "nesting dolls",
+      "story": "Robert Pattinson in six parts, from The Rover to Primetime (and everything in between).\nChris Hansen, Primetime (2026)\nCharlie Thompson, The Drama (2026)\nEphraim Winslow/Thomas Howard, The Lighthouse (2019)\nMonte, High Life (2018)\nConstantine \"Connie\" Nikas, Good Time (2017)\nReynolds \"Rey\", The Rover (2014)\n100% Linden Wood · 5.75\" Tall",
+      "image": "assets/items/v2/toys-044-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-044-600.webp",
+          "width": 600,
+          "height": 342
+        },
+        {
+          "src": "assets/items/v2/toys-044-400.webp",
+          "width": 400,
+          "height": 228
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-044.webp",
+        "left": 54.557291666666664,
+        "top": 72.8515625,
+        "width": 8.658854166666668,
+        "height": 7.421875,
+        "rect": {
+          "left": 54.557291666666664,
+          "top": 72.8515625,
+          "width": 8.658854166666668,
+          "height": 7.421875
+        },
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7
+      },
+      "hotspot": {
+        "left": 54.557291666666664,
+        "top": 72.8515625,
+        "width": 8.658854166666668,
+        "height": 7.421875
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-044-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-044-400.webp",
           "width": 400,
           "height": 400
         }

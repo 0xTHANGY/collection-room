@@ -18,6 +18,10 @@ JS_STRING = re.compile(r"""(['"`])((?:\\.|(?!\1)[^\\\n])*)\1""")
 OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
 TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
+DETAIL_NUMBER = "  $('detail-id').textContent = `${item.id} / ${item.number}`;"
+TOYS_ROOM_TOTAL = """  const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
+  const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
+  $('detail-id').textContent = `${item.id} / ${detailNumber}`;"""
 TOYS_GLOW = """#zone-view[data-category="toys"] .layer-wrap.is-glow {
   filter: drop-shadow(0 0 7px #fff4dfa6) drop-shadow(0 0 16px #fff4df8c);
 }
@@ -187,8 +191,11 @@ def detail_diff(ctx):
                 problems.append(f"{path}: edits outside detail photos and reviewed toys-a additions or card photos")
         elif path in CACHE_FILES:
             before = git("show", f"{ctx.base}:{path}").decode()
-            if not (ROOT / path).is_file() or only_cache_tokens(before) != only_cache_tokens((ROOT / path).read_text()):
-                problems.append(f"{path}: edits outside cache tokens")
+            current = (ROOT / path).read_text() if (ROOT / path).is_file() else ""
+            if path == "app.js" and "toys-044" in cards and DETAIL_NUMBER in before:
+                before = before.replace(DETAIL_NUMBER, TOYS_ROOM_TOTAL, 1)
+            if only_cache_tokens(before) != only_cache_tokens(current):
+                problems.append(f"{path}: edits outside cache tokens and the reviewed Toys A modal total")
         elif path in {"styles.css", OWNER_SOURCE}:
             reviewed_ref = RECORDS_SPINE_FIX if path == "styles.css" else BASE
             current = (ROOT / path).read_bytes() if (ROOT / path).is_file() else None

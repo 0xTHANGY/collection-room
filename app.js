@@ -174,7 +174,9 @@ function openItem(item, trigger) {
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
   $('detail-brand').lang = isRecord ? (hasCJK(brandText) ? 'zh-CN' : 'en') : (!item.brand || item.brand === 'Unknown') ? 'zh-CN' : 'en';
-  $('detail-id').textContent = `${item.id} / ${item.number}`;
+  const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
+  const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
+  $('detail-id').textContent = `${item.id} / ${detailNumber}`;
   const detailName = item.display_name || item.name || item.id;
   $('detail-name').textContent = detailName;
   $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
@@ -335,7 +337,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261212a';
+const ASSET_V = '20261212b';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
