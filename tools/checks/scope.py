@@ -4,7 +4,7 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
-from .catalog import BATCH_DISPLAY, BATCH_ITEMS, NEW_TOYS, SHELF_TOYS, variants
+from .catalog import BATCH_DISPLAY, BATCH_ITEMS, MAIN_ROOM_ITEMS, NEW_TOYS, SHELF_TOYS, variants
 from .common import (
     ASSET_SUFFIXES, BASE, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git,
     looks_like_asset, result, site_path, walk_strings,
@@ -17,6 +17,9 @@ CSS_REF = re.compile(
 JS_STRING = re.compile(r"""(['"`])((?:\\.|(?!\1)[^\\\n])*)\1""")
 OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
+MAIN_ROOM_REVIEW = "e798378"
+MAIN_ROOM_ASSETS = {f"assets/zones/main-room-a-{size}.webp"
+                    for size in ("640", "1024", "1600", "cover-960")}
 TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
 BATCH_EXISTING_ZONE = "accessories-c"
 BATCH_COVER_ZONES = {"toys": "toys-f", "posters": "posters-c", "accessories": BATCH_EXISTING_ZONE}
@@ -146,7 +149,7 @@ def reviewed_card_paths(item):
     iid = item["id"]
     zone = item.get("zone")
     if iid in BATCH_ITEMS:
-        if iid not in BATCH_DISPLAY.get(zone, ()):
+        if iid not in BATCH_DISPLAY.get(zone, ()) and not (zone == "main-room-a" and iid in MAIN_ROOM_ITEMS):
             return set()
     elif not is_rectified_poster(item) and (
             iid not in (NEW_TOYS | SHELF_TOYS) or item.get("category") != "toys" or zone != "toys-a"):
@@ -181,7 +184,52 @@ def without_allowed_catalog_changes(catalog, card_ids, added_ids):
     }
 
 
+def without_main_room_move(catalog):
+    """Verify the reviewed relocation, then restore the old layout for older diff rules."""
+    prior = json_from_git(MAIN_ROOM_REVIEW + "^", "data/catalog.json")
+    reviewed = json_from_git(MAIN_ROOM_REVIEW, "data/catalog.json")
+    normalized = {**catalog}
+    for section in ("categories", "zones", "items"):
+        original_rows = {row["id"]: row for row in prior[section]}
+        updates = {row["id"]: row for row in reviewed[section] if row != original_rows.get(row["id"])}
+        current_rows = {row["id"]: row for row in catalog[section]}
+        for iid, approved in updates.items():
+            current = current_rows.get(iid, {})
+            # Item detail photos retain their existing diff allowance.
+            if section == "items":
+                if item_without_photos(current, False) != item_without_photos(approved, False):
+                    return None
+                current_rows[iid] = item_without_photos(original_rows[iid], False)
+                if "detail_images" in current:
+                    current_rows[iid]["detail_images"] = current["detail_images"]
+            elif current != approved:
+                return None
+            elif iid in original_rows:
+                current_rows[iid] = original_rows[iid]
+            else:
+                del current_rows[iid]
+        normalized[section] = list(current_rows.values())
+    redirects = dict(catalog["redirects"])
+    for alias in reviewed["redirects"].keys() - prior["redirects"].keys():
+        if redirects.pop(alias, None) != reviewed["redirects"][alias]:
+            return None
+    return {**normalized, "redirects": redirects}
+
+
+def prior_frontend_if_reviewed(path, current):
+    """Keep historical comparisons intact when the Main Room frontend matches its review."""
+    approved = git("show", f"{MAIN_ROOM_REVIEW}:{path}").decode()
+    if only_cache_tokens(current) == only_cache_tokens(approved):
+        return git("show", f"{MAIN_ROOM_REVIEW}^:{path}").decode()
+    return current
+
+
 def catalog_change_allowed(before, after, card_ids):
+    if any(zone["id"] == "main-room-a" for zone in after["zones"]) and not any(
+            zone["id"] == "main-room-a" for zone in before["zones"]):
+        after = without_main_room_move(after)
+        if after is None:
+            return False
     existing = {item["id"] for item in before["items"]}
     batch_ids = {item["id"] for item in after["items"] if item["id"] in BATCH_ITEMS - existing}
     if batch_ids:
@@ -264,21 +312,27 @@ def detail_diff(ctx):
         batch_assets.update(f"assets/zones/{zid}-{width}.webp"
                             for zid in BATCH_DISPLAY if zid != BATCH_EXISTING_ZONE for width in (640, 1024, 1600))
     companion_assets = card_paths | shelf_assets | batch_assets | poster_assets
+    base_catalog = json_from_git(ctx.base, "data/catalog.json")
+    predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
     problems = []
     for path in changed:
         if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
+            continue
+        if path in MAIN_ROOM_ASSETS and (ROOT / path).is_file() and (
+                (ROOT / path).read_bytes() == git("show", f"{MAIN_ROOM_REVIEW}:{path}")):
             continue
         if path in companion_assets and (ROOT / path).is_file():
             continue
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
         if path == "data/catalog.json":
-            before = json_from_git(ctx.base, path)
-            if not catalog_change_allowed(before, ctx.catalog, cards.keys()):
+            if not catalog_change_allowed(base_catalog, ctx.catalog, cards.keys()):
                 problems.append(f"{path}: edits outside detail photos and reviewed catalog additions")
         elif path in CACHE_FILES:
             before = git("show", f"{ctx.base}:{path}").decode()
             current = (ROOT / path).read_text() if (ROOT / path).is_file() else ""
+            if predates_main_room:
+                current = prior_frontend_if_reviewed(path, current)
             if path == "app.js" and "toys-044" in cards and DETAIL_NUMBER in before:
                 before = before.replace(DETAIL_NUMBER, TOYS_ROOM_TOTAL, 1)
             if only_cache_tokens(before) != only_cache_tokens(current):
@@ -287,6 +341,8 @@ def detail_diff(ctx):
             reviewed_ref = RECORDS_SPINE_FIX if path == "styles.css" else BASE
             current = (ROOT / path).read_bytes() if (ROOT / path).is_file() else None
             expected = git("show", f"{reviewed_ref}:{path}")
+            if path == "styles.css" and current:
+                current = prior_frontend_if_reviewed(path, current.decode()).encode()
             if path == "styles.css" and current and shelf_assets:
                 if poster_assets:
                     current = current.replace(f",\n{POSTERS_GLOW_SELECTOR}".encode(), b"", 1)

@@ -25,6 +25,7 @@ BATCH_DISPLAY = {
     "accessories-c": frozenset({"accessory-001"}),
 }
 BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())
+MAIN_ROOM_ITEMS = frozenset({"poster-018", "poster-019"})
 
 
 def record_fields(value, prefix=""):
@@ -212,7 +213,8 @@ def item_schema(row, label):
         problems.append(f"{label}: expected toys-a and a number matching the item ID")
     if iid in BATCH_ITEMS:
         zone = row.get("zone")
-        if iid not in BATCH_DISPLAY.get(zone, ()) or row.get("number") != iid.rsplit("-", 1)[1]:
+        assigned = zone == "main-room-a" if iid in MAIN_ROOM_ITEMS else iid in BATCH_DISPLAY.get(zone, ())
+        if not assigned or row.get("number") != iid.rsplit("-", 1)[1]:
             problems.append(f"{label}: expected assigned display zone and item number")
         if not text(story):
             problems.append(f"{label}: missing story or explicit story placeholder")

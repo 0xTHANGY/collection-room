@@ -33,3 +33,5 @@ allows the new room plates and covers, each item's matched image assets, and
 the corresponding membership, cover pointers and count changes. Unverified
 brands use the existing modal placeholder. Stories awaiting owner input use
 the existing story sentinel and remain covered by the baseline.
+
+The Main Room review at `e798378` adds the four room WebPs and the featured lobby card. For older diff bases, the checker verifies the reviewed catalog relocation and frontend edits before comparing the rest of the diff with the existing rules. The two relocated IDs and their source stories retain their existing baseline entries. The browser check expects the English placeholder in their detail cards.

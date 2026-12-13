@@ -2,6 +2,7 @@
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from .catalog import MAIN_ROOM_ITEMS, STORY_PLACEHOLDER
 from .common import result
 
 ITEM_OPEN = """([id, expectsPhoto]) => {
@@ -131,7 +132,10 @@ def modals(ctx):
                             for source in photo:
                                 if urlsplit(source).path.lstrip("/") not in paths:
                                     problems.append(f"{iid}: unexpected modal image {source}")
-                        if "story" in item and page.locator("#detail-story").text_content() != item["story"]:
+                        story = item.get("story")
+                        if iid in MAIN_ROOM_ITEMS and story == STORY_PLACEHOLDER:
+                            story = "Story pending."
+                        if story is not None and page.locator("#detail-story").text_content() != story:
                             problems.append(f"{iid}: modal story differs from catalog")
                         if first:
                             page.keyboard.press("Escape")
