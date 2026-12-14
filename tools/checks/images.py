@@ -16,6 +16,10 @@ MARKERS = re.compile(
     rb"\b(?:c2pa|jumbf?|openai|dall[ ._-]*e?|midjourney|stable[ _-]*diffusion|"
     rb"firefly|trainedalgorithmicmedia)\b", re.I)
 WEBP_PIXELS = {b"VP8 ", b"VP8L", b"VP8X", b"ALPH", b"ANIM", b"ANMF"}
+TRANSPARENT_DETAILS = {
+    "poster-017", "poster-026", "toys-068", "toys-071", "toys-075", "toys-080",
+    "toys-081", "toys-085", "toys-087", "toys-091", "toys-092", "toys-093", "toys-101",
+}
 RECORD_PHOTOS = ("card_images", "disc_images", "back_images")
 
 
@@ -74,7 +78,7 @@ def detail_images(ctx):
                 problems.append(f"{iid}: detail outside {DETAIL_DIR} or .webp convention ({url})")
                 continue
             urls.setdefault(url, set()).add(iid)
-            modes = ("RGBA",) if iid in {"toys-071", "toys-092"} else ("RGB",)
+            modes = ("RGBA",) if iid in TRANSPARENT_DETAILS else ("RGB",)
             issue = check_decoded(url, (entry["width"], entry["height"]), modes)
             if issue:
                 problems.append(f"{iid}/{url}: {issue}")

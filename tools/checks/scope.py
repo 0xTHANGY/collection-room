@@ -26,6 +26,22 @@ OBJECTS_SCALE_BASE = "bed7ec8"
 RECT_FIELDS = ("left", "top", "width", "height")
 RECUT_ITEM = "toys-092"
 RECUT_RECT = dict(zip(RECT_FIELDS, (38.66849, 8.12719, 8.86764, 19.21656)))
+PHASE_ONE_RECUT = "84a5eab"
+PHASE_TWO_ROOM_RECTS = {
+    "poster-017": ("posters-b", (77.13056, 12.90465, 12.52557, 27.70633)),
+    "shoes-n001": ("shoes-a", (53.41402, 49.21875, 16.41414, 11.42578125)),
+    "shoes-n037": ("shoes-b", (7.46415, 17.48046875, 15.80087, 14.2578125)),
+    "toys-029": ("objects-d", (32.38981, 32.71484, 9.63725, 19.72656)),
+    "toys-030": ("objects-d", (44.87796, 46.826175, 2.83686, 5.615235)),
+    "toys-068": ("objects-d", (58.41917, 72.38952, 10.59461, 14.42688)),
+    "toys-080": ("objects-c", (62.91766, 65.229488, 4.83262, 12.504882)),
+    "toys-091": ("toys-b", (36.60729, 63.98953, 7.13014, 13.74484)),
+}
+PHASE_TWO_ARTIFACTS = {
+    "reports/cutout-audit-refined.json", "reports/cutout-audit-refined.md",
+    "reports/recutout-skipped.json",
+    *(f"screens/recut/recut-sheet-{index:02d}.jpg" for index in range(1, 6)),
+}
 RECUT_REPORTS = {
     "reports/phase1.md",
     "reports/cutout-audit.json",
@@ -448,6 +464,31 @@ def with_reviewed_main_room_title(before):
             .replace("title.textContent = c.label_en;", "title.textContent = bilingualLabel(c);"))
 
 
+def normalize_phase_two_recuts(catalog):
+    """Restore only the approved geometry before running historical scope checks."""
+    original = {item["id"]: item for item in
+                json_from_git(PHASE_ONE_RECUT, "data/catalog.json")["items"]
+                if item["id"] in PHASE_TWO_ROOM_RECTS}
+    items = []
+    assets = set()
+    for item in catalog["items"]:
+        iid = item["id"]
+        if iid in original:
+            zone, coordinates = PHASE_TWO_ROOM_RECTS[iid]
+            expected = dict(zip(RECT_FIELDS, coordinates))
+            layer = item["layer"]
+            path = original[iid]["layer"]["image"]
+            if (item["zone"] == zone and layer["image"] == path
+                    and layer["rect"] == item["hotspot"] == expected
+                    and all(layer.get(key) == value for key, value in expected.items())):
+                old_layer = original[iid]["layer"]
+                item = {**item, "hotspot": original[iid]["hotspot"],
+                        "layer": {**layer, **old_layer["rect"], "rect": old_layer["rect"]}}
+                assets.add(path)
+        items.append(item)
+    return {**catalog, "items": items}, assets
+
+
 def detail_diff(ctx):
     # The room migration is a reviewed feature diff. Future mixed detail edits
     # compare against that immutable tree, including staged and untracked files.
@@ -476,11 +517,11 @@ def detail_diff(ctx):
                     if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
     after_shelf = {item["id"]: item["layer"]["left"] for item in ctx.catalog["items"]
                    if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
-    compare_catalog = ctx.catalog
+    compare_catalog, phase_two_assets = normalize_phase_two_recuts(ctx.catalog)
     scale_covers = set()
     if git("merge-base", ctx.base, OBJECTS_SCALE_BASE).decode().strip() == ctx.base:
-        compare_catalog, scale_covers = reviewed_objects_scale(base_catalog, ctx.catalog)
-    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets | scale_covers
+        compare_catalog, scale_covers = reviewed_objects_scale(base_catalog, compare_catalog)
+    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets | scale_covers | phase_two_assets
     if before_shelf.keys() == after_shelf.keys() and before_shelf != after_shelf:
         companion_assets.add(f"assets/zones/{CANDLEHOLDER_ZONE}-cover-640.webp")
     if gallery_reviewed:
@@ -501,7 +542,7 @@ def detail_diff(ctx):
         original = next(item for item in base_catalog["items"] if item["id"] == RECUT_ITEM)
         original["layer"].update(RECUT_RECT, rect=RECUT_RECT)
         original["hotspot"] = RECUT_RECT
-    audit_artifacts = RECUT_REPORTS | {"screens/before/home.jpg"} | {
+    audit_artifacts = RECUT_REPORTS | PHASE_TWO_ARTIFACTS | {"screens/before/home.jpg"} | {
         f"screens/before/{zone['id']}.jpg" for zone in base_catalog["zones"]
     } | {f"screens/audit/sheet-{index:02d}.jpg" for index in range(1, 29)}
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])

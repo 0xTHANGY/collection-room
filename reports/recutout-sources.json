@@ -3,6 +3,112 @@
     "id": "toys-092",
     "url": "https://media.vogue.fr/photos/5fc67162ecc0839dfd6635ce/master/w_1600,c_limit/Space%2520Rage%2520EDP.jpg",
     "method": "Pillow and SciPy source-image matting using a luminance and chroma mask, connected-component cleanup, a softened alpha edge, and foreground color extension",
-    "note": "Vogue France credits the 100 ml Eau de Parfum packshot to Byredo. A simple white-background threshold was compared on dark and magenta. The chroma-gated mask was selected because it removed the neutral shadow below the glass base while preserving the bottle outline. https://www.vogue.fr/beaute/article/travis-scott-bougie-parfum-byredo"
+    "note": "Vogue France credits the 100 ml Eau de Parfum packshot to Byredo. A simple white-background threshold was compared on dark and magenta. The chroma-gated mask was selected because it removed the neutral shadow below the glass base while preserving the bottle outline. https://www.vogue.fr/beaute/article/travis-scott-bougie-parfum-byredo",
+    "which": "both"
+  },
+  {
+    "id": "poster-026",
+    "url": "https://images.stockx.com/images/Virgil-Abloh-x-IKEA-MARKERAD-WET-GRASS-Rug-Green.jpg",
+    "method": "Chroma key and enclosed-hole fill",
+    "which": "detail",
+    "note": "StockX packshot matches the green 195 × 133 cm MARKERAD rug and preserves its white lettering."
+  },
+  {
+    "id": "toys-030",
+    "url": "https://onlyny.com/cdn/shop/files/Only_NY_DSNY_Trash_Can_Pen_Holder_2026_Champions_Edition_Blue_Orange_01.jpg?v=1783869001",
+    "method": "Chroma key with interior color extension",
+    "which": "room",
+    "note": "Only NY packshot for the 2026 Champions Edition pen holder. The rim graphics and open mesh are preserved."
+  },
+  {
+    "id": "toys-080",
+    "url": "https://prcdn.freetls.fastly.net/release_image/82978/601/82978-601-deaca6cb836ee0dbfc5e7ba0b2ada768-2633x2633.jpg",
+    "method": "Antialiased traced silhouette",
+    "which": "both",
+    "note": "JR East Cross Station’s release shows the green tin with the penguins in a blue hot spring and the gold lid."
+  },
+  {
+    "id": "toys-029",
+    "url": "https://onlyny.com/cdn/shop/files/Only_NY_DSNY_Home_Waste_Basket_2026_Champions_Edition_Blue_Orange_01.jpg?v=1783868978",
+    "method": "Chroma key with interior color extension",
+    "which": "room",
+    "note": "Only NY packshot for the full-size 2026 Champions Edition basket."
+  },
+  {
+    "id": "toys-075",
+    "url": "https://shrigshop.com/cdn/shop/files/Shrigley-Shakers-1-fn_2048x.jpg?v=1760537182",
+    "method": "Two antialiased traced silhouettes",
+    "which": "detail",
+    "note": "Shrig Shop photograph shows both of the white ceramic David Shrigley shakers with matching inscriptions."
+  },
+  {
+    "id": "toys-081",
+    "url": "https://cdn.shopify.com/s/files/1/0659/1168/5316/files/kkdz4lufkknxr40ngk3z7efkt1q3.png?v=1726878386",
+    "method": "Trimmed source alpha",
+    "which": "detail",
+    "note": "Product image matches the natural Supreme × Kojima Shōten paper table lamp and retains its cord."
+  },
+  {
+    "id": "toys-087",
+    "url": "https://img08.shop-pro.jp/PA01202/301/product/164595559.jpg?cmsp_timestamp=20211105182523",
+    "method": "Antialiased traced silhouette and handle opening",
+    "which": "detail",
+    "note": "Gangsta Market packshot matches the white pedestal mug with STRMCWBY text and green duck head."
+  },
+  {
+    "id": "toys-101",
+    "url": "https://shrigshop.com/cdn/shop/files/David-Shrigley-limited-edition-teapot-front-web_1200x1200.jpg?v=1758807690",
+    "method": "Antialiased traced silhouette with both handle openings cut out",
+    "which": "detail",
+    "note": "Official Shrig Shop packshot matches the text, spout and both handles."
+  },
+  {
+    "id": "poster-017",
+    "url": "https://www.book-komiyama.co.jp/i_item/2023/08/186035.jpeg",
+    "method": "Paper-edge crop",
+    "which": "both",
+    "note": "Komiyama Tokyo photograph shows the matching 2021 Rocket Factory print, including the same rocket grid, lower logos and credit. The artwork fills the room layer without the reflective glass."
+  },
+  {
+    "id": "toys-091",
+    "url": "https://www.copclub.com.br/cdn/shop/files/supreme-r-steiff-r-et-multicolor-0.webp?v=1740405637",
+    "method": "Luminance matte with enclosed-hole fill",
+    "which": "both",
+    "note": "Cop Club product photograph shows the Supreme × Steiff E.T. plush with the hood raised."
+  },
+  {
+    "id": "toys-093",
+    "url": "https://image.celine.com/56278bf0c8cb51c6/original/6PC1H0905-37TT_1_100ML_REPTILE.jpg?V2=&im=Resize%3D%282000%29",
+    "method": "Antialiased traced bottle silhouette",
+    "which": "detail",
+    "note": "Celine’s Reptile packshot matches the label, cap and square glass bottle."
+  },
+  {
+    "id": "shoes-n001",
+    "url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/101/336/736/original/705370_01.jpg.jpeg?action=crop&width=3000",
+    "method": "Antialiased traced silhouette",
+    "which": "room",
+    "note": "GOAT packshot matches the Sesame/Blue Void VaporWaffle, with the original lateral view."
+  },
+  {
+    "id": "shoes-n037",
+    "url": "https://images.stockx.com/images/Converse-Chuck-Taylor-All-Star-70s-Hi-Golf-Le-Fleur-TTC-Quilted-Velvet-Product.jpg",
+    "method": "Antialiased traced silhouette",
+    "which": "room",
+    "note": "StockX photograph of the matching 165600C quilted purple velvet Chuck 70."
+  },
+  {
+    "id": "toys-068",
+    "url": "https://us.seletti.it/cdn/shop/files/Seletti-Lighting-Monkey-Lamp-Sitting-Lamp-Indoor-14882-3-1.jpg?v=1731524199",
+    "method": "Antialiased traced silhouette",
+    "which": "both",
+    "note": "Seletti’s sitting indoor white lamp matches the seated pose, feet, tail and bulb holder. The visible length of the power cord was cropped."
+  },
+  {
+    "id": "toys-085",
+    "url": "https://www.perfumesloewe.com/dw/image/v2/BDWF_PRD/on/demandware.static/-/Sites-loewe-master-catalog/default/dwe22438a8/LW67584_4.jpg?sh=1874&sw=1242",
+    "method": "Antialiased traced silhouette",
+    "which": "detail",
+    "note": "LOEWE’s product photo shows the matching 170 g Scent of Marihuana candle, dark green vessel and leafy carton."
   }
 ]
