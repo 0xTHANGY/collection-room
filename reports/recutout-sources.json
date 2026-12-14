@@ -1,0 +1,8 @@
+[
+  {
+    "id": "toys-092",
+    "url": "https://media.vogue.fr/photos/5fc67162ecc0839dfd6635ce/master/w_1600,c_limit/Space%2520Rage%2520EDP.jpg",
+    "method": "Pillow and SciPy source-image matting using a luminance and chroma mask, connected-component cleanup, a softened alpha edge, and foreground color extension",
+    "note": "Vogue France credits the 100 ml Eau de Parfum packshot to Byredo. A simple white-background threshold was compared on dark and magenta. The chroma-gated mask was selected because it removed the neutral shadow below the glass base while preserving the bottle outline. https://www.vogue.fr/beaute/article/travis-scott-bougie-parfum-byredo"
+  }
+]

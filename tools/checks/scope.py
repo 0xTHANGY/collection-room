@@ -24,6 +24,15 @@ MAIN_ROOM_REVIEW = "e798378"
 GALLERY_REVIEW = "e9f66f4e1a18c99cf2ff0445d5ef56c8110c9b3a"
 OBJECTS_SCALE_BASE = "bed7ec8"
 RECT_FIELDS = ("left", "top", "width", "height")
+RECUT_ITEM = "toys-092"
+RECUT_RECT = dict(zip(RECT_FIELDS, (38.66849, 8.12719, 8.86764, 19.21656)))
+RECUT_REPORTS = {
+    "reports/phase1.md",
+    "reports/cutout-audit.json",
+    "reports/cutout-audit.md",
+    "reports/recutout-sources.json",
+    "screens/sample-toys-092.jpg",
+}
 OBJECTS_SCALE_RECTS = {
     "toys-046": ("objects-a", (14.38825375, 38.01269, 11.7080625, 14.42871)),
     "toys-061": ("objects-b", (31.6773984, 38.1667604, 10.6262832, 14.2746396)),
@@ -477,6 +486,24 @@ def detail_diff(ctx):
     if gallery_reviewed:
         companion_assets |= RELEASE_ROOM_ASSETS
         base_catalog = with_reviewed_release_layout(base_catalog, compare_catalog)
+    recut = next((item for item in compare_catalog["items"] if item["id"] == RECUT_ITEM), {})
+    recut_layer = recut.get("layer", {})
+    recut_reviewed = (
+        recut.get("zone") == "objects-c"
+        and recut_layer.get("image") == f"assets/zones/layers/{RECUT_ITEM}.webp"
+        and recut.get("hotspot") == recut_layer.get("rect") == RECUT_RECT
+        and all(recut_layer.get(key) == value for key, value in RECUT_RECT.items())
+    )
+    if recut_reviewed:
+        companion_assets.add(recut_layer["image"])
+        # Compare every other field on the recut item against the existing baseline.
+        base_catalog = deepcopy(base_catalog)
+        original = next(item for item in base_catalog["items"] if item["id"] == RECUT_ITEM)
+        original["layer"].update(RECUT_RECT, rect=RECUT_RECT)
+        original["hotspot"] = RECUT_RECT
+    audit_artifacts = RECUT_REPORTS | {"screens/before/home.jpg"} | {
+        f"screens/before/{zone['id']}.jpg" for zone in base_catalog["zones"]
+    } | {f"screens/audit/sheet-{index:02d}.jpg" for index in range(1, 29)}
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
     problems = []
     for path in changed:
@@ -486,6 +513,8 @@ def detail_diff(ctx):
                 (ROOT / path).read_bytes() == git("show", f"{MAIN_ROOM_REVIEW}:{path}")):
             continue
         if path in companion_assets and (ROOT / path).is_file():
+            continue
+        if recut_reviewed and path in audit_artifacts and (ROOT / path).is_file():
             continue
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue

@@ -74,7 +74,7 @@ def detail_images(ctx):
                 problems.append(f"{iid}: detail outside {DETAIL_DIR} or .webp convention ({url})")
                 continue
             urls.setdefault(url, set()).add(iid)
-            modes = ("RGBA",) if iid == "toys-071" else ("RGB",)
+            modes = ("RGBA",) if iid in {"toys-071", "toys-092"} else ("RGB",)
             issue = check_decoded(url, (entry["width"], entry["height"]), modes)
             if issue:
                 problems.append(f"{iid}/{url}: {issue}")

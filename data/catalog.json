@@ -438812,15 +438812,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-092.webp",
-        "left": 38.67349,
-        "top": 8.10547,
-        "width": 8.85763,
-        "height": 19.23828,
+        "left": 38.66849,
+        "top": 8.12719,
+        "width": 8.86764,
+        "height": 19.21656,
         "rect": {
-          "left": 38.67349,
-          "top": 8.10547,
-          "width": 8.85763,
-          "height": 19.23828
+          "left": 38.66849,
+          "top": 8.12719,
+          "width": 8.86764,
+          "height": 19.21656
         },
         "pivot": {
           "x": 50,
@@ -438833,10 +438833,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 38.67349,
-        "top": 8.10547,
-        "width": 8.85763,
-        "height": 19.23828
+        "left": 38.66849,
+        "top": 8.12719,
+        "width": 8.86764,
+        "height": 19.21656
       },
       "detail_images": [
         {
