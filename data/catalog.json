@@ -15003,7 +15003,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "series": "The North Face × SKIMS"
     },
     {
       "id": "batch2-078",
@@ -28153,7 +28154,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "officialName": "NAHMIAS × Marty Supreme A24 Classic Warm Up Jacket (Red)",
+      "series": "NAHMIAS × Marty Supreme / A24",
+      "year": 2025
     },
     {
       "id": "batch2-198",
@@ -29143,7 +29147,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 11
-      }
+      },
+      "series": "The North Face × CDG"
     },
     {
       "id": "batch2-199",
@@ -33881,7 +33886,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "series": "The North Face × SKIMS"
     },
     {
       "id": "batch2-330",
@@ -35389,7 +35395,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "officialName": "GORE-TEX M65 Jacket (Hot Pink)"
     },
     {
       "id": "batch2-334",
@@ -48799,7 +48806,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 3
-      }
+      },
+      "officialName": "New York Special T-Shirt"
     },
     {
       "id": "batch2-151",
@@ -49349,7 +49357,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "officialName": "Shaquille O’Neal Orlando Magic No. 32 Jersey"
     },
     {
       "id": "batch2-152",
@@ -55295,7 +55304,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "officialName": "Buju Banton Wake The World Tee",
+      "series": "Supreme × Buju Banton",
+      "year": 2019
     },
     {
       "id": "batch2-173",
@@ -56265,7 +56277,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "series": "Loewe × Paula’s Ibiza"
     },
     {
       "id": "batch2-174",
@@ -63025,7 +63038,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "year": 2017
     },
     {
       "id": "batch2-182",
@@ -68061,7 +68075,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 8
-      }
+      },
+      "officialName": "Dragon Football Top",
+      "year": 2014
     },
     {
       "id": "batch2-188",
@@ -207413,7 +207429,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "officialName": "School of Music Polo",
+      "series": "Bode and Yale School of Music",
+      "year": 2026
     },
     {
       "id": "batch2-056",
@@ -208297,7 +208316,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "series": "ApeFest Lisbon 2024",
+      "year": 2024
     },
     {
       "id": "batch2-321",
@@ -209397,7 +209418,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 9
-      }
+      },
+      "series": "Beijing Institute of Fashion Technology 60th Anniversary"
     },
     {
       "id": "batch2-360",
@@ -209503,7 +209525,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 8
-      }
+      },
+      "series": "70th Anniversary of the People’s Republic of China"
     },
     {
       "id": "batch2-362",
@@ -210205,7 +210228,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 11
-      }
+      },
+      "officialName": "John Waters Quote Canvas Tote Bag"
     },
     {
       "id": "batch2-366",
@@ -211273,7 +211297,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 13
-      }
+      },
+      "series": "Acne Paper No. 16 – Age of Aquarius"
     },
     {
       "id": "batch2-372",
@@ -211387,7 +211412,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "officialName": "David Shrigley Frog Tote Bag",
+      "series": "Noma Projects × David Shrigley"
     },
     {
       "id": "batch2-373",
@@ -211761,7 +211788,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 14
-      }
+      },
+      "officialName": "EFTERTRÄDA Bag (Pink)",
+      "series": "EFTERTRÄDA",
+      "size": "40 × 40 cm"
     },
     {
       "id": "batch2-376",
@@ -212525,7 +212555,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 8
-      }
+      },
+      "officialName": "EFTERTRÄDA Bag (White)",
+      "series": "EFTERTRÄDA",
+      "size": "40 × 40 cm"
     },
     {
       "id": "batch2-382",
@@ -212765,7 +212798,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 14
-      }
+      },
+      "officialName": "Sac Organza Fleuriste Pisselit",
+      "size": "27 × 45 × 13 cm"
     },
     {
       "id": "batch2-384",
@@ -212943,7 +212978,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "officialName": "Organza Baguette Fine",
+      "size": "66 × 12 × 2 cm"
     },
     {
       "id": "batch2-385",
@@ -213329,7 +213366,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 15
-      }
+      },
+      "officialName": "Hrid WP Accessory Bag 1.5L",
+      "size": "1.5 L"
     },
     {
       "id": "batch2-386",
@@ -213999,7 +214038,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 14
-      }
+      },
+      "officialName": "Phone Sacoche",
+      "size": "11 × 19 × 2 cm"
     },
     {
       "id": "batch2-387",
@@ -216271,7 +216312,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 8
-      }
+      },
+      "series": "The North Face × SKIMS"
     },
     {
       "id": "batch2-115",
@@ -218157,7 +218199,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "officialName": "Classic Skull Scarf",
+      "series": "Classic Skull"
     },
     {
       "id": "batch2-121",
@@ -220551,7 +220595,9 @@
         "motion": "lift",
         "fallback": false,
         "zIndex": 9
-      }
+      },
+      "officialName": "Space Derby scarf 90",
+      "size": "88.5 × 88.5 cm"
     },
     {
       "id": "batch2-363",
@@ -221439,7 +221485,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Nike × sacai",
+      "year": 2021
     },
     {
       "id": "shoes-n002",
@@ -221631,7 +221679,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Aimé Leon Dore × New Balance",
+      "year": 2024
     },
     {
       "id": "shoes-n005",
@@ -221759,7 +221809,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Boston Soft Footbed Suede Leather – Light Rose",
+      "series": "Boston"
     },
     {
       "id": "shoes-n007",
@@ -221823,7 +221875,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Speedcat"
     },
     {
       "id": "shoes-n008",
@@ -222216,7 +222269,7 @@
       "number": "401",
       "name": "Nike Fresh Foam X 1080v13 Running Shoes",
       "display_name": "Nike Fresh Foam X 1080v13 Running Shoes",
-      "brand": "Nike",
+      "brand": "New Balance",
       "type": "sneakers",
       "story": "故事待补充",
       "image": "assets/items/v2/shoes-n014-600.webp",
@@ -222271,7 +222324,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Fresh Foam X 1080v13",
+      "series": "Fresh Foam X",
+      "year": 2023
     },
     {
       "id": "shoes-n015",
@@ -222335,7 +222391,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Air Jordan 1",
+      "year": 2019
     },
     {
       "id": "shoes-n016",
@@ -222463,7 +222521,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Tassels Shoes – Brown Suede"
     },
     {
       "id": "shoes-n018",
@@ -222527,7 +222586,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "adidas × Song for the Mute"
     },
     {
       "id": "shoes-n019",
@@ -222719,7 +222779,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "SKIMS × The North Face ThermoBall Traction Mule V (Onyx)",
+      "series": "The North Face × SKIMS"
     },
     {
       "id": "shoes-n022",
@@ -222911,7 +222973,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Crete Ruched Leather Slides"
     },
     {
       "id": "shoes-n025",
@@ -223039,7 +223102,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Aimé Leon Dore × New Balance 991 Made in UK ‘Green’",
+      "series": "Aimé Leon Dore × New Balance Made in UK"
     },
     {
       "id": "shoes-n027",
@@ -223103,7 +223168,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Kith Classics for adidas Originals"
     },
     {
       "id": "shoes-n028",
@@ -223167,7 +223233,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "adidas × Hello Kitty",
+      "year": 2024
     },
     {
       "id": "shoes-n029",
@@ -223295,7 +223363,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "LOEWE × On"
     },
     {
       "id": "shoes-n031",
@@ -223743,7 +223812,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "GOLF le FLEUR* × Converse Chuck 70 Hi ‘Quilted Velvet Tillandsia Purple’",
+      "series": "Converse × GOLF le FLEUR*"
     },
     {
       "id": "shoes-n038",
@@ -223935,7 +224006,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Challenger ATR 7 (Black/Black)",
+      "series": "Challenger ATR"
     },
     {
       "id": "shoes-n041",
@@ -224191,7 +224264,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Kith for Salomon",
+      "year": 2022,
+      "officialName": "Kith for Salomon XT-6 GORE-TEX"
     },
     {
       "id": "shoes-n045",
@@ -224319,7 +224395,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "New Balance 990v3 Kith Daytona",
+      "series": "Kith × New Balance 990 Anniversary Collection",
+      "year": 2022
     },
     {
       "id": "shoes-n047",
@@ -224383,7 +224462,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Air Rift",
+      "year": 2025
     },
     {
       "id": "shoes-n048",
@@ -224392,7 +224473,7 @@
       "number": "435",
       "name": "New Balance x Kith 990v3 Steel Blue/Purple Pink",
       "display_name": "New Balance x Kith 990v3 Steel Blue/Purple Pink",
-      "brand": "New Balance x Kith",
+      "brand": "Kith × United Arrows & Sons × New Balance",
       "type": "sneakers",
       "story": "故事待补充",
       "image": "assets/items/v2/shoes-n048-600.webp",
@@ -224447,7 +224528,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Kith 15th Anniversary",
+      "year": 2026
     },
     {
       "id": "shoes-n049",
@@ -224520,7 +224603,7 @@
       "number": "437",
       "name": "Nike x Stussy Air Zoom Spiridon CG 2",
       "display_name": "Nike x Stussy Air Zoom Spiridon CG 2",
-      "brand": "Nike x Stussy",
+      "brand": "Nike",
       "type": "sneakers",
       "story": "故事待补充",
       "image": "assets/items/v2/shoes-n050-600.webp",
@@ -224575,7 +224658,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Nike Air Zoom Spiridon Cage 2 (Pale Pink)",
+      "series": "Air Zoom Spiridon Cage 2",
+      "year": 2024
     },
     {
       "id": "shoes-n051",
@@ -224639,7 +224725,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Bubba Sneakers (Dark Purple/Black)"
     },
     {
       "id": "shoes-n052",
@@ -224895,7 +224982,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Chuck Taylor All Star"
     },
     {
       "id": "shoes-n056",
@@ -224959,7 +225047,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Woody"
     },
     {
       "id": "shoes-n057",
@@ -225607,7 +225696,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 10
-      }
+      },
+      "series": "US Open 2026 Collection",
+      "year": 2026
     },
     {
       "id": "batch2-021",
@@ -227916,7 +228007,7 @@
       "number": "105",
       "name": "Judd Foundation “Chinati” beige cap",
       "display_name": "Judd Foundation “Chinati” beige cap",
-      "brand": "Judd Foundation",
+      "brand": "The Chinati Foundation",
       "type": "cap",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-105-600.webp",
@@ -228009,7 +228100,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 3
-      }
+      },
+      "officialName": "Chinati Cap"
     },
     {
       "id": "batch2-106",
@@ -229019,7 +229111,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 15
-      }
+      },
+      "series": "ITERATION-03",
+      "year": 2023
     },
     {
       "id": "batch2-214",
@@ -229334,7 +229428,7 @@
       "number": "217",
       "name": "MoMA × Yankees navy NY cap",
       "display_name": "MoMA × Yankees navy NY cap",
-      "brand": "MoMA × Yankees",
+      "brand": "New Era",
       "type": "cap",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-217-600.webp",
@@ -229427,7 +229521,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 9
-      }
+      },
+      "officialName": "MoMA NY Yankees Adjustable Baseball Cap – Navy",
+      "series": "MoMA × New York Yankees",
+      "year": 2017
     },
     {
       "id": "batch2-218",
@@ -229533,7 +229630,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "officialName": "Sustainable Society Cap – Khaki"
     },
     {
       "id": "batch2-219",
@@ -229937,7 +230035,10 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 15
-      }
+      },
+      "officialName": "Dustin Cap (Beige)",
+      "series": "Stranger Things × Jun Oson × Filter017",
+      "year": 2025
     },
     {
       "id": "batch2-313",
@@ -230079,7 +230180,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "officialName": "Wordmark Cap (Black)"
     },
     {
       "id": "batch2-327",
@@ -230515,7 +230617,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "officialName": "Peace & Quiet Wordmark Cap (Natural)"
     },
     {
       "id": "cr-002",
@@ -231519,7 +231622,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 11
-      }
+      },
+      "series": "Supreme × White Castle",
+      "year": 2015
     },
     {
       "id": "batch2-064",
@@ -231869,7 +231974,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 16
-      }
+      },
+      "officialName": "Damier Heritage Beanie (Black)",
+      "series": "Damier Heritage"
     },
     {
       "id": "batch2-070",
@@ -234899,7 +235006,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 14
-      }
+      },
+      "officialName": "Alpaca Knit Polka Dot Ear Flap Beanie – Olive"
     },
     {
       "id": "batch2-041",
@@ -236413,7 +236521,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 11
-      }
+      },
+      "officialName": "Chain-Embellished Boater Hat"
     },
     {
       "id": "batch2-144",
@@ -236535,7 +236644,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 10
-      }
+      },
+      "officialName": "Premium Leather Hat with Faux Shearling Fold-Over Lining (Black/Cream)"
     },
     {
       "id": "today-073",
@@ -277477,7 +277587,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Los Angeles Lakers 2020 NBA Finals Champions Mickey Trophy T-Shirt",
+      "year": 2020
     },
     {
       "id": "today-110",
@@ -285537,7 +285649,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Loewe × Disney Dumbo Capsule Collection",
+      "year": 2019
     },
     {
       "id": "today-118",
@@ -289209,7 +289323,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Kabuki Print Aloha Shirt"
     },
     {
       "id": "today-122",
@@ -303243,7 +303358,7 @@
       "zone": "tshirts-c",
       "number": "509",
       "name": "The North Face Purple Label | Spring/Summer | 7oz H/S Pocket Tee",
-      "brand": "Unknown",
+      "brand": "The North Face",
       "type": "tee",
       "display_name": "The North Face Purple Label | Spring/Summer | 7oz H/S Pocket Tee",
       "story": "故事待补充",
@@ -304121,7 +304236,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Purple Label"
     },
     {
       "id": "today-137",
@@ -305773,7 +305889,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "RWB Pocket Trim T-Shirt"
     },
     {
       "id": "today-139",
@@ -306695,7 +306812,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "FIFA World Cup 2026™ Stars and Stripes (Navy)",
+      "series": "Tombolo × FIFA World Cup 2026"
     },
     {
       "id": "today-140",
@@ -332655,7 +332774,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Alpha"
     },
     {
       "id": "today-237",
@@ -333737,7 +333857,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Kyanite"
     },
     {
       "id": "today-238",
@@ -334999,7 +335120,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Nodin Jacket"
     },
     {
       "id": "today-239",
@@ -345619,7 +345741,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Le Coup de Soleil",
+      "year": 2020
     },
     {
       "id": "today-249",
@@ -354443,7 +354567,7 @@
       "zone": "jackets-d",
       "number": "559",
       "name": "SAINTLAURENT | TeddyJacket",
-      "brand": "Unknown",
+      "brand": "Saint Laurent",
       "type": "jacket",
       "display_name": "SAINTLAURENT | TeddyJacket",
       "story": "故事待补充",
@@ -355633,7 +355757,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Teddy Jacket"
     },
     {
       "id": "today-258",
@@ -358143,7 +358268,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Demi Jacket"
     },
     {
       "id": "today-261",
@@ -362403,7 +362529,7 @@
       "zone": "jackets-d",
       "number": "567",
       "name": "The North Face X CDG | All Season | Top (Jacket)",
-      "brand": "Unknown",
+      "brand": "The North Face",
       "type": "jacket",
       "display_name": "The North Face X CDG | All Season | Top (Jacket)",
       "story": "故事待补充",
@@ -363589,7 +363715,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "The North Face × CDG"
     },
     {
       "id": "today-267",
@@ -374369,7 +374496,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Accolade Short – Black",
+      "series": "Accolade"
     },
     {
       "id": "today-314",
@@ -377355,7 +377484,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Regular Fit Jeans – 2021F – Mid Blue",
+      "series": "2021F"
     },
     {
       "id": "today-317",
@@ -379011,7 +379142,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Tineborow"
     },
     {
       "id": "today-319",
@@ -379019,7 +379151,7 @@
       "zone": "bottoms-c",
       "number": "583",
       "name": "American Vintage | Spring/Summer | IzubirdyPants",
-      "brand": "Unknown",
+      "brand": "American Vintage",
       "type": "pants",
       "display_name": "American Vintage | Spring/Summer | IzubirdyPants",
       "story": "故事待补充",
@@ -379977,7 +380109,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Izubird"
     },
     {
       "id": "today-320",
@@ -382105,7 +382238,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Tiny Zoo Shorts"
     },
     {
       "id": "today-322",
@@ -410041,7 +410175,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Classic City"
     },
     {
       "id": "today-390",
@@ -410167,7 +410302,7 @@
       "zone": "bags-b",
       "number": "615",
       "name": "Bottega Veneta navy padded woven bag",
-      "brand": "Unknown",
+      "brand": "Bottega Veneta",
       "type": "bag",
       "display_name": "Bottega Veneta navy padded woven bag",
       "story": "故事待补充",
@@ -410445,7 +410580,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Padded Cassette Bag",
+      "series": "Cassette",
+      "size": "24 × 19 × 7 cm"
     },
     {
       "id": "today-392",
@@ -410815,7 +410953,7 @@
       "zone": "bags-a",
       "number": "617",
       "name": "Celine Classic Box Bag",
-      "brand": "Unknown",
+      "brand": "Celine",
       "type": "bag",
       "display_name": "Celine Classic Box Bag",
       "story": "故事待补充",
@@ -411145,7 +411283,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Classic Box"
     },
     {
       "id": "today-394",
@@ -411459,7 +411598,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "FRAME"
     },
     {
       "id": "today-395",
@@ -412049,7 +412189,7 @@
       "zone": "bags-a",
       "number": "620",
       "name": "Chanel Classic Double Flap Bag",
-      "brand": "Unknown",
+      "brand": "Chanel",
       "type": "bag",
       "display_name": "Chanel Classic Double Flap Bag",
       "story": "故事待补充",
@@ -412435,7 +412575,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Classic Handbags"
     },
     {
       "id": "today-397",
@@ -416547,7 +416688,7 @@
       "zone": "bags-a",
       "number": "631",
       "name": "Chanel Classic Flap Bag",
-      "brand": "Unknown",
+      "brand": "Chanel",
       "type": "bag",
       "display_name": "Chanel Classic Flap Bag",
       "story": "故事待补充",
@@ -416941,7 +417082,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Classic Handbags"
     },
     {
       "id": "today-408",
@@ -417203,7 +417345,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "CHANEL 22",
+      "year": 2022
     },
     {
       "id": "today-409",
@@ -417951,7 +418095,7 @@
       "zone": "bags-c",
       "number": "635",
       "name": "Loewe tan leather and canvas bucket bag",
-      "brand": "Unknown",
+      "brand": "Loewe",
       "type": "bag",
       "display_name": "Loewe tan leather and canvas bucket bag",
       "story": "故事待补充",
@@ -418605,7 +418749,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Cylinder Pocket (Natural/Tan)"
     },
     {
       "id": "today-412",
@@ -418915,7 +419060,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Petite Malle Bag (Monogram Canvas)",
+      "series": "Petite Malle",
+      "size": "20 × 12.5 × 6 cm"
     },
     {
       "id": "today-413",
@@ -419501,7 +419649,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Bumbag (Shearling Monogram)",
+      "size": "37 × 14 × 13 cm"
     },
     {
       "id": "today-414",
@@ -419509,7 +419659,7 @@
       "zone": "bags-b",
       "number": "638",
       "name": "Lemaire tan crescent shoulder bag",
-      "brand": "Unknown",
+      "brand": "Lemaire",
       "type": "bag",
       "display_name": "Lemaire tan crescent shoulder bag",
       "story": "故事待补充",
@@ -420159,7 +420309,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Croissant"
     },
     {
       "id": "today-415",
@@ -420725,7 +420876,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Soft Game"
     },
     {
       "id": "today-416",
@@ -422163,7 +422315,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Small Basket Bag in Palm Leaf and Calfskin"
     },
     {
       "id": "today-419",
@@ -430595,7 +430748,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Double Card Holder x The Darjeeling Limited",
+      "series": "The Darjeeling Limited",
+      "size": "11 × 7 × 1.5 cm"
     },
     {
       "id": "today-496",
@@ -430851,7 +431007,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Passport Cover x The Darjeeling Limited",
+      "series": "The Darjeeling Limited",
+      "size": "10 × 14 × 2.5 cm"
     },
     {
       "id": "today-498",
@@ -430949,7 +431108,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Louis Vuitton by Tyler, the Creator Card Holder – Chocolate Craggy Monogram",
+      "series": "Louis Vuitton × Tyler, the Creator",
+      "year": 2024
     },
     {
       "id": "today-499",
@@ -431047,7 +431209,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Pebble Grain Leather Single Card Holder"
     },
     {
       "id": "shoes-n060",
@@ -431111,7 +431274,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Kith for On K-Tech 1 – Shark / Ox",
+      "series": "Kith for On",
+      "year": 2026
     },
     {
       "id": "toys-001",
@@ -431175,7 +431341,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Companion Blush (Flayed)",
+      "series": "Companion Open Edition",
+      "year": 2016
     },
     {
       "id": "toys-002",
@@ -431239,7 +431408,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Companion (Brown/Flayed)",
+      "series": "Companion Open Edition",
+      "year": 2016
     },
     {
       "id": "toys-003",
@@ -431303,7 +431475,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "KAWS Companion Flayed Open Edition Vinyl Figure (Black)",
+      "series": "Companion Open Edition",
+      "year": 2016
     },
     {
       "id": "toys-004",
@@ -431367,7 +431542,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "COMPANION (FLAYED) Open Edition (Gray)",
+      "series": "Companion Open Edition",
+      "year": 2016
     },
     {
       "id": "toys-005",
@@ -431431,7 +431609,11 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme SIGG Traveller 0.6L Water Bottle",
+      "series": "Supreme Spring/Summer 2018",
+      "year": 2018,
+      "size": "0.6 L"
     },
     {
       "id": "toys-006",
@@ -431495,7 +431677,11 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme®/Thermos® Stainless King Food Jar + Spoon",
+      "series": "Supreme Fall/Winter 2018",
+      "year": 2018,
+      "size": "16 oz"
     },
     {
       "id": "toys-007",
@@ -431559,7 +431745,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "16oz Stainless King™ Insulated Food Jar",
+      "series": "Stainless King",
+      "size": "16 oz"
     },
     {
       "id": "toys-008",
@@ -431623,7 +431812,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Travis Scott × McDonald’s Cactus Pack"
     },
     {
       "id": "toys-009",
@@ -431815,7 +432005,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Travis Scott x McDonald’s Chicken Nugget Body Pillow",
+      "series": "Travis Scott × McDonald’s",
+      "year": 2020
     },
     {
       "id": "toys-012",
@@ -431943,7 +432136,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme KAWS Chalk Logo Skateboard Deck",
+      "series": "Supreme Spring/Summer 2021",
+      "year": 2021
     },
     {
       "id": "toys-014",
@@ -432007,7 +432203,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Santa Cruz Rob Roskopp Homer Simpson",
+      "series": "Santa Cruz × The Simpsons",
+      "year": 2012
     },
     {
       "id": "toys-015",
@@ -432071,7 +432270,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "The Homer Cruzer",
+      "series": "Santa Cruz × The Simpsons"
     },
     {
       "id": "toys-016",
@@ -432135,7 +432336,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Pills Skateboard",
+      "series": "Supreme Fall/Winter 2020",
+      "year": 2020
     },
     {
       "id": "toys-017",
@@ -432263,7 +432467,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Bored Ape Yacht Club × Round21"
     },
     {
       "id": "toys-019",
@@ -432327,7 +432532,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Bored Ape Yacht Club × Round21"
     },
     {
       "id": "toys-020",
@@ -432391,7 +432597,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "242 × 140 × 140 mm"
     },
     {
       "id": "toys-021",
@@ -432455,7 +432662,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Supreme Spring/Summer 2019",
+      "year": 2019,
+      "size": "3 espresso cups"
     },
     {
       "id": "toys-022",
@@ -432519,7 +432729,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme Lucano Step Ladder",
+      "series": "Supreme Fall/Winter 2018",
+      "year": 2018
     },
     {
       "id": "toys-023",
@@ -432583,7 +432796,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Mutant Ape Yacht Club merchandise"
     },
     {
       "id": "toys-025",
@@ -432865,7 +433079,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Aimé Leon Dore × New Balance",
+      "year": 2024
     },
     {
       "id": "poster-001",
@@ -432993,7 +433209,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "poster-003",
@@ -433057,7 +433275,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "poster-004",
@@ -433121,7 +433341,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "poster-005",
@@ -433185,7 +433407,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "poster-006",
@@ -433377,7 +433601,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Official Coachella screenprint series",
+      "year": 2016,
+      "size": "18 × 24 in"
     },
     {
       "id": "poster-009",
@@ -433386,7 +433613,7 @@
       "number": "009",
       "name": "Coachella 2017 bowl bear print",
       "display_name": "Coachella 2017 bowl bear print",
-      "brand": "Coachella",
+      "brand": "Coachella (Tim Doyle)",
       "type": "poster",
       "story": "April 14–16 | April 21–23, 2017.",
       "image": "assets/items/v2/poster-009-600.webp",
@@ -433441,7 +433668,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Official Coachella screenprint series",
+      "year": 2017,
+      "size": "18 × 24 in"
     },
     {
       "id": "poster-010",
@@ -433450,7 +433680,7 @@
       "number": "010",
       "name": "Coachella 2018 truck bear print",
       "display_name": "Coachella 2018 truck bear print",
-      "brand": "Coachella",
+      "brand": "Coachella (Tim Doyle)",
       "type": "poster",
       "story": "April 13–15 | April 20–22, 2018.",
       "image": "assets/items/v2/poster-010-600.webp",
@@ -433505,7 +433735,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Official Coachella screenprint series",
+      "year": 2018,
+      "size": "18 × 24 in"
     },
     {
       "id": "poster-011",
@@ -433633,7 +433866,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest Lisbon 2024",
+      "year": 2024
     },
     {
       "id": "poster-013",
@@ -434186,7 +434421,7 @@
       "number": "029",
       "name": "DSNY Home Waste Basket 2026 Champions Edition",
       "display_name": "DSNY Home Waste Basket 2026 Champions Edition",
-      "brand": "DSNY",
+      "brand": "Only NY × DSNY",
       "type": "waste basket",
       "story": "Limited-edition cobalt and orange colorway. Officially licensed interpretation of New York City's iconic wire mesh trash cans. Inspired by the custom-painted DSNY trash cans created for the city's championship parade. Heavy duty stainless steel. Durable diamond wire mesh. Powder-coated finish. Heat transfer decals. Measures 15\" H x 11.5\" W.",
       "image": "assets/items/v2/toys-029-600.webp",
@@ -434241,7 +434476,9 @@
         "top": 32.7764917,
         "width": 9.63725,
         "height": 19.72656
-      }
+      },
+      "year": 2026,
+      "series": "2026 Champions Collection"
     },
     {
       "id": "toys-030",
@@ -434250,7 +434487,7 @@
       "number": "030",
       "name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
       "display_name": "DSNY Trash Can Pen Holder 2026 Champions Edition",
-      "brand": "DSNY",
+      "brand": "Only NY × DSNY",
       "type": "pen holder",
       "story": "Limited-edition cobalt and orange colorway. Officially licensed replica of New York City's iconic wire mesh trash cans. Functional desktop accessory. Inspired by the custom-painted DSNY trash cans created for the city's championship parade. Solid metal construction. Powder coated finish. Heat transfer decals. Measures 3.5\" W x 4.25\" H. Officially Licensed by the DSNY.",
       "image": "assets/items/v2/toys-030-600.webp",
@@ -434305,7 +434542,9 @@
         "top": 46.8437189,
         "width": 2.83686,
         "height": 5.615235
-      }
+      },
+      "year": 2026,
+      "series": "2026 Champions Collection"
     },
     {
       "id": "toys-031",
@@ -434369,7 +434608,10 @@
         "top": 35.64453,
         "width": 9.03378,
         "height": 16.79688
-      }
+      },
+      "series": "STAR WARS™ | Kith The Sith Collection",
+      "size": "1:12 scale",
+      "year": 2026
     },
     {
       "id": "toys-032",
@@ -434433,7 +434675,9 @@
         "top": 38.5505848,
         "width": 7.86242,
         "height": 13.96484
-      }
+      },
+      "year": 2026,
+      "size": "240 × 300 mm"
     },
     {
       "id": "toys-033",
@@ -434497,7 +434741,9 @@
         "top": 37.55298,
         "width": 7.64732,
         "height": 14.94141
-      }
+      },
+      "size": "8.25 × 11.5 in",
+      "year": 2026
     },
     {
       "id": "toys-034",
@@ -434561,7 +434807,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "マクドナルドのおみせ",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-035",
@@ -434625,7 +434874,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "マックフライポテト",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-036",
@@ -434689,7 +434941,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "チキンマックナゲット",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-037",
@@ -434753,7 +435008,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "マクドナルドトラック",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-038",
@@ -434817,7 +435075,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "ハンバーガー",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-039",
@@ -434881,7 +435142,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "ハッピーセットボックス",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-040",
@@ -434945,7 +435209,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "オーダーカウンター",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-041",
@@ -435009,7 +435276,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "ドライブスルー",
+      "series": "Happy Set – McDonald’s Blocks (マクドナルドブロック)",
+      "year": 2026
     },
     {
       "id": "toys-042",
@@ -435073,7 +435343,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "GODZILLA × SANRIO CHARACTERS",
+      "year": 2026,
+      "size": "Approx. 100 × 125 × 70 mm (W × H × D)"
     },
     {
       "id": "toys-043",
@@ -435137,7 +435410,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "GODZILLA × SANRIO CHARACTERS",
+      "officialName": "GODZILLA・SANRIO CHARACTERS ランダムミニソフビ — Hello Kitty",
+      "year": 2026
     },
     {
       "id": "toys-044",
@@ -435201,7 +435477,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Robert Pattinson Nesting Dolls",
+      "year": 2026
     },
     {
       "id": "toys-045",
@@ -435329,7 +435607,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "125 × 105 × 55 mm"
     },
     {
       "id": "toys-047",
@@ -435457,7 +435736,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "140 × 140 × 255 mm",
+      "series": "Astier de Villatte × John Derian"
     },
     {
       "id": "toys-049",
@@ -435585,7 +435866,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Simple"
     },
     {
       "id": "toys-051",
@@ -435777,7 +436059,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "City Exclusive Collection",
+      "year": 2026,
+      "size": "50 mL"
     },
     {
       "id": "toys-054",
@@ -435969,7 +436254,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Prada Touch Cream-to-Powder Blush"
     },
     {
       "id": "toys-057",
@@ -436097,7 +436383,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "200 × 140 cm (H × W)"
     },
     {
       "id": "toys-059",
@@ -436106,7 +436393,7 @@
       "number": "059",
       "name": "Daruma 2go, black",
       "display_name": "Daruma 2go, black",
-      "brand": "Unknown",
+      "brand": "Hender Scheme",
       "type": "figurine",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-059-600.webp",
@@ -436161,7 +436448,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "17 cm H"
     },
     {
       "id": "toys-060",
@@ -436225,7 +436513,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Yoshitomo Nara × N’s YARD"
     },
     {
       "id": "toys-061",
@@ -436289,7 +436578,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "year": 2002,
+      "size": "250 × 250 × 35 mm"
     },
     {
       "id": "poster-014",
@@ -436298,7 +436589,7 @@
       "number": "014",
       "name": "Framed portrait with a blue YN shirt",
       "display_name": "Framed portrait with a blue YN shirt",
-      "brand": "Unknown",
+      "brand": "Yoshitomo Nara",
       "type": "print",
       "story": "故事待补充",
       "image": "assets/items/v2/poster-014-600.webp",
@@ -436353,7 +436644,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Y.N. (Self-Portrait)"
     },
     {
       "id": "toys-062",
@@ -436490,7 +436782,7 @@
       "number": "064",
       "name": "Numbered party-hat figures",
       "display_name": "Numbered party-hat figures",
-      "brand": "Unknown",
+      "brand": "Yoshitomo Nara × How2Work",
       "type": "figurine set",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-064-600.webp",
@@ -436545,7 +436837,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "123 Drumming Girls",
+      "year": 2020,
+      "size": "Approx. 14 × 7.6 × 7.6 cm each (H × W × D)"
     },
     {
       "id": "poster-015",
@@ -436554,7 +436849,7 @@
       "number": "015",
       "name": "Hello Kitty storefront canvas",
       "display_name": "Hello Kitty storefront canvas",
-      "brand": "Sanrio",
+      "brand": "Hiroshi Nagai × Sanrio",
       "type": "canvas print",
       "story": "故事待补充",
       "image": "assets/items/v2/poster-015-600.webp",
@@ -436609,7 +436904,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "HIROSHI NAGAI × HELLO KITTY CANVAS PRINT / KTHN-CP Untitled 1",
+      "series": "Hiroshi Nagai × Hello Kitty",
+      "size": "455 × 380 × 18 mm"
     },
     {
       "id": "poster-016",
@@ -436673,7 +436971,11 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "HIROSHI NAGAI × HELLO KITTY PRINT CANVAS / KTHN-CP Untitled 2",
+      "series": "Hiroshi Nagai × Hello Kitty",
+      "size": "455 × 380 × 18 mm",
+      "year": 2026
     },
     {
       "id": "toys-065",
@@ -436682,7 +436984,7 @@
       "number": "065",
       "name": "Hamburger table lamp",
       "display_name": "Hamburger table lamp",
-      "brand": "Unknown",
+      "brand": "UNDERCOVER",
       "type": "table lamp",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-065-600.webp",
@@ -436737,7 +437039,11 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Chaos Garage",
+      "officialName": "Chaos Garage Ceramic Hamburger Table Lamp",
+      "size": "Approx. 45 cm H × 30 cm across",
+      "year": 2002
     },
     {
       "id": "toys-066",
@@ -436874,7 +437180,7 @@
       "number": "068",
       "name": "White monkey lamp",
       "display_name": "White monkey lamp",
-      "brand": "Unknown",
+      "brand": "Seletti",
       "type": "table lamp",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-068-600.webp",
@@ -436929,7 +437235,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "The Monkey Lamp Sitting Version",
+      "series": "The Monkey Lamp",
+      "size": "34 × 30 × 32 cm"
     },
     {
       "id": "poster-017",
@@ -436993,7 +437302,11 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Rocket Factory Poster",
+      "series": "Tom Sachs Rocket Factory",
+      "year": 2021,
+      "size": "36 × 24 in (H × W)"
     },
     {
       "id": "poster-018",
@@ -437002,7 +437315,7 @@
       "number": "018",
       "name": "Mobile with colored curved shapes",
       "display_name": "Mobile with colored curved shapes",
-      "brand": "Unknown",
+      "brand": "Flensted Mobiles",
       "type": "hanging mobile",
       "story": "故事待补充",
       "image": "assets/items/v2/poster-018-600.webp",
@@ -437057,7 +437370,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Life & Thread",
+      "size": "70 × 125 cm"
     },
     {
       "id": "poster-019",
@@ -437066,7 +437381,7 @@
       "number": "019",
       "name": "Gold-tone pendant light",
       "display_name": "Gold-tone pendant light",
-      "brand": "Unknown",
+      "brand": "Tom Dixon",
       "type": "pendant light",
       "story": "故事待补充",
       "image": "assets/items/v2/poster-019-600.webp",
@@ -437121,7 +437436,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Melt Pendant (Gold)",
+      "series": "Melt",
+      "year": 2015
     },
     {
       "id": "toys-069",
@@ -437313,7 +437631,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Organza caviar pouch",
+      "size": "9 × 6 cm"
     },
     {
       "id": "toys-071",
@@ -437377,7 +437697,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Astier de Villatte × sacai Patchwork"
     },
     {
       "id": "poster-020",
@@ -437505,7 +437826,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Jupiter × D.S. & Durga",
+      "size": "7 oz"
     },
     {
       "id": "toys-073",
@@ -437697,7 +438020,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "HUMAN MADE × Cup Noodle",
+      "year": 2026
     },
     {
       "id": "toys-075",
@@ -437706,7 +438031,7 @@
       "number": "075",
       "name": "Cocaine and Heroin ceramic shaker pair",
       "display_name": "Cocaine and Heroin ceramic shaker pair",
-      "brand": "Unknown",
+      "brand": "David Shrigley / Yvon Lambert",
       "type": "ceramic set",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-075-600.webp",
@@ -437761,7 +438086,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Heroin/Cocaine Salt and Pepper Shakers"
     },
     {
       "id": "toys-076",
@@ -437825,7 +438151,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "MoMA Yoshitomo Nara Coasters (Set of 4)",
+      "size": "9 × 9 cm per coaster"
     },
     {
       "id": "toys-077",
@@ -437889,7 +438217,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Walk On Yoshitomo Nara — Onnanoko (Girl) Plush",
+      "series": "WALK ON YOSHITOMO NARA",
+      "size": "Approx. 20 cm H"
     },
     {
       "id": "toys-078",
@@ -437953,7 +438284,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme®/Yawataya Isogoro Spices (Set of 3)",
+      "series": "Supreme Spring/Summer 2024",
+      "year": 2024
     },
     {
       "id": "toys-079",
@@ -438017,7 +438351,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Yawataya Isogoro Hello Kitty Shichimi Chili Pepper",
+      "size": "50 g"
     },
     {
       "id": "toys-080",
@@ -438081,7 +438417,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Suicaのペンギン七味缶 (Suica Penguin Shichimi Tin)",
+      "year": 2024,
+      "size": "14 g"
     },
     {
       "id": "toys-081",
@@ -438090,7 +438429,7 @@
       "number": "081",
       "name": "Supreme paper lantern table lamp",
       "display_name": "Supreme paper lantern table lamp",
-      "brand": "Supreme",
+      "brand": "Supreme × Kojima Shōten",
       "type": "table lamp",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-081-600.webp",
@@ -438145,7 +438484,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Shōten Lamp",
+      "year": 2022,
+      "size": "37.5 × 26.7 × 26.7 cm"
     },
     {
       "id": "toys-082",
@@ -438529,7 +438871,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Duck Mug"
     },
     {
       "id": "toys-088",
@@ -438730,7 +439073,7 @@
       "number": "091",
       "name": "E.T. figure wearing a Supreme hoodie",
       "display_name": "E.T. figure wearing a Supreme hoodie",
-      "brand": "Supreme",
+      "brand": "Supreme × Steiff",
       "type": "figurine",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-091-600.webp",
@@ -438785,7 +439128,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme®/Steiff® ET",
+      "series": "Supreme Spring/Summer 2025",
+      "year": 2025
     },
     {
       "id": "toys-092",
@@ -438849,7 +439195,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Byredo × Travis Scott",
+      "year": 2020,
+      "size": "100 mL"
     },
     {
       "id": "toys-093",
@@ -438913,7 +439262,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Celine Haute Parfumerie"
     },
     {
       "id": "toys-094",
@@ -439233,7 +439583,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Simple",
+      "size": "120 × 75 × 85 mm"
     },
     {
       "id": "toys-097",
@@ -439425,7 +439777,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Regence Tea Cup without Handle",
+      "series": "Régence",
+      "size": "100 × 100 × 90 mm"
     },
     {
       "id": "toys-100",
@@ -439553,7 +439908,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "13 cm H × 15 cm W"
     },
     {
       "id": "toys-102",
@@ -439681,7 +440037,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "160 × 160 × 45 mm"
     },
     {
       "id": "toys-104",
@@ -439937,7 +440294,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "LOEWE Home Scents"
     },
     {
       "id": "toys-108",
@@ -440001,7 +440359,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Peanuts Snoopy & Woodstock Baseball Figure Set"
     },
     {
       "id": "toys-109",
@@ -440138,7 +440497,7 @@
       "number": "111",
       "name": "Red Supreme-logo rolling drawer unit",
       "display_name": "Red Supreme-logo rolling drawer unit",
-      "brand": "Supreme",
+      "brand": "Supreme × Magis",
       "type": "rolling drawer unit",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-111-600.webp",
@@ -440193,7 +440552,11 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Supreme®/Magis 5 Drawer 360 Container",
+      "series": "Supreme Fall/Winter 2021",
+      "year": 2021,
+      "size": "13.8 × 28.3 × 18.1 in"
     },
     {
       "id": "toys-112",
@@ -440385,7 +440748,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Akari 1AV Print – Green Bowtie",
+      "series": "Akari",
+      "size": "19 × 24 in (W × H)"
     },
     {
       "id": "poster-026",
@@ -440449,7 +440815,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "MARKERAD",
+      "year": 2019,
+      "size": "133 × 195 cm (W × L)"
     }
   ],
   "redirects": {

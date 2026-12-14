@@ -178,6 +178,22 @@ function openItem(item, trigger) {
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
   $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
+  for (const [label, value] of [
+    [isMainRoom ? 'Official name' : '正式名称', item.officialName],
+    [isMainRoom ? 'Series' : '系列', item.series],
+    [isMainRoom ? 'Year' : '年份', isRecord ? null : item.year],
+    [isMainRoom ? 'Size' : '尺寸', item.size],
+  ]) {
+    if (!value) continue;
+    const detail = document.createElement('span');
+    detail.lang = hasCJK(String(value)) ? 'zh-CN' : 'en';
+    detail.textContent = value;
+    const caption = document.createElement('span');
+    caption.lang = dialog.lang;
+    caption.textContent = `${label} · `;
+    $('detail-brand').append(document.createElement('br'), caption, detail);
+    $('detail-brand').hidden = false;
+  }
   const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
   const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
   $('detail-id').textContent = `${item.id} / ${detailNumber}`;
