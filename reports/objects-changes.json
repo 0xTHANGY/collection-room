@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "toys-045",
+    "before": {
+      "left": 11.15451,
+      "top": 13.30723,
+      "width": 15.77849,
+      "height": 14.03652,
+      "image": "assets/zones/layers/toys-045.webp"
+    },
+    "after": {
+      "left": 11.0969243,
+      "top": 13.3936086,
+      "width": 15.77849,
+      "height": 14.03652,
+      "image": "assets/zones/layers/toys-045.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-047",
+    "before": {
+      "left": 28.77762,
+      "top": 13.22164,
+      "width": 15.74629,
+      "height": 14.12211,
+      "image": "assets/zones/layers/toys-047.webp"
+    },
+    "after": {
+      "left": 28.7150712,
+      "top": 13.3042254,
+      "width": 15.74629,
+      "height": 14.12211,
+      "image": "assets/zones/layers/toys-047.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-050",
+    "before": {
+      "left": 46.36853,
+      "top": 14.16311,
+      "width": 15.70771,
+      "height": 13.18064,
+      "image": "assets/zones/layers/toys-050.webp"
+    },
+    "after": {
+      "left": 46.3166608,
+      "top": 14.2260247,
+      "width": 15.70771,
+      "height": 13.18064,
+      "image": "assets/zones/layers/toys-050.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-095",
+    "before": {
+      "left": 63.92087,
+      "top": 16.55959,
+      "width": 12.24867,
+      "height": 10.78416,
+      "image": "assets/zones/layers/toys-095.webp"
+    },
+    "after": {
+      "left": 63.9034008,
+      "top": 16.6065798,
+      "width": 12.24867,
+      "height": 10.78416,
+      "image": "assets/zones/layers/toys-095.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-098",
+    "before": {
+      "left": 78.01416,
+      "top": 16.98753,
+      "width": 11.48237,
+      "height": 10.35622,
+      "image": "assets/zones/layers/toys-098.webp"
+    },
+    "after": {
+      "left": 78.043602,
+      "top": 17.031693,
+      "width": 11.48237,
+      "height": 10.35622,
+      "image": "assets/zones/layers/toys-098.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-046",
+    "before": {
+      "left": 14.38825375,
+      "top": 38.01269,
+      "width": 11.7080625,
+      "height": 14.42871,
+      "image": "assets/zones/layers/toys-046.webp"
+    },
+    "after": {
+      "left": 14.3545615,
+      "top": 38.0632346,
+      "width": 11.7080625,
+      "height": 14.42871,
+      "image": "assets/zones/layers/toys-046.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-051",
+    "before": {
+      "left": 30.07467,
+      "top": 33.20312,
+      "width": 15.77799,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-051.webp"
+    },
+    "after": {
+      "left": 28.9846002,
+      "top": 33.2739855,
+      "width": 15.77799,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-051.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-071",
+    "before": {
+      "left": 48.42967,
+      "top": 35.38976,
+      "width": 16.21094,
+      "height": 17.05164,
+      "image": "assets/zones/layers/toys-071.webp"
+    },
+    "after": {
+      "left": 47.6999826,
+      "top": 35.4171805,
+      "width": 16.21094,
+      "height": 17.05164,
+      "image": "assets/zones/layers/toys-071.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-096",
+    "before": {
+      "left": 67.21762,
+      "top": 41.40625,
+      "width": 11.2629,
+      "height": 11.03516,
+      "image": "assets/zones/layers/toys-096.webp"
+    },
+    "after": {
+      "left": 66.8679492,
+      "top": 41.447654,
+      "width": 11.2629,
+      "height": 11.03516,
+      "image": "assets/zones/layers/toys-096.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-099",
+    "before": {
+      "left": 81.05753,
+      "top": 40.91797,
+      "width": 7.7066,
+      "height": 11.52344,
+      "image": "assets/zones/layers/toys-099.webp"
+    },
+    "after": {
+      "left": 81.081841,
+      "top": 40.9544328,
+      "width": 7.7066,
+      "height": 11.52344,
+      "image": "assets/zones/layers/toys-099.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-049",
+    "before": {
+      "left": 11.15451,
+      "top": 62.37255,
+      "width": 16.63597,
+      "height": 15.36183,
+      "image": "assets/zones/layers/toys-049.webp"
+    },
+    "after": {
+      "left": 11.1064292,
+      "top": 62.4446663,
+      "width": 16.63597,
+      "height": 15.36183,
+      "image": "assets/zones/layers/toys-049.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-052",
+    "before": {
+      "left": 29.6351,
+      "top": 61.10746,
+      "width": 16.61198,
+      "height": 16.62692,
+      "image": "assets/zones/layers/toys-052.webp"
+    },
+    "after": {
+      "left": 29.586281,
+      "top": 61.197088,
+      "width": 16.61198,
+      "height": 16.62692,
+      "image": "assets/zones/layers/toys-052.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-101",
+    "before": {
+      "left": 48.0917,
+      "top": 65.17382,
+      "width": 13.26885,
+      "height": 12.56055,
+      "image": "assets/zones/layers/toys-101.webp"
+    },
+    "after": {
+      "left": 48.0587436,
+      "top": 65.2210451,
+      "width": 13.26885,
+      "height": 12.56055,
+      "image": "assets/zones/layers/toys-101.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-102",
+    "before": {
+      "left": 63.20517,
+      "top": 67.88473,
+      "width": 12.65817,
+      "height": 9.84964,
+      "image": "assets/zones/layers/toys-102.webp"
+    },
+    "after": {
+      "left": 63.2161861,
+      "top": 67.9322031,
+      "width": 12.65817,
+      "height": 9.84964,
+      "image": "assets/zones/layers/toys-102.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-103",
+    "before": {
+      "left": 77.70796,
+      "top": 67.70401,
+      "width": 11.78857,
+      "height": 10.03037,
+      "image": "assets/zones/layers/toys-103.webp"
+    },
+    "after": {
+      "left": 77.7511944,
+      "top": 67.7688565,
+      "width": 11.78857,
+      "height": 10.03037,
+      "image": "assets/zones/layers/toys-103.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-048",
+    "before": {
+      "left": 14.57501,
+      "top": 8.10547,
+      "width": 6.84999,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-048.webp"
+    },
+    "after": {
+      "left": 14.5426223,
+      "top": 8.1540515,
+      "width": 6.84999,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-048.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-086",
+    "before": {
+      "left": 36.56352,
+      "top": 8.10547,
+      "width": 7.48155,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-086.webp"
+    },
+    "after": {
+      "left": 36.538892,
+      "top": 8.2056694,
+      "width": 7.48155,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-086.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-097",
+    "before": {
+      "left": 59.1836,
+      "top": 8.30078,
+      "width": 5.40194,
+      "height": 19.04297,
+      "image": "assets/zones/layers/toys-097.webp"
+    },
+    "after": {
+      "left": 59.1688463,
+      "top": 8.3461744,
+      "width": 5.40194,
+      "height": 19.04297,
+      "image": "assets/zones/layers/toys-097.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-100",
+    "before": {
+      "left": 79.72406,
+      "top": 7.8125,
+      "width": 4.55187,
+      "height": 19.53125,
+      "image": "assets/zones/layers/toys-100.webp"
+    },
+    "after": {
+      "left": 79.7550251,
+      "top": 7.8589477,
+      "width": 4.55187,
+      "height": 19.53125,
+      "image": "assets/zones/layers/toys-100.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-060",
+    "before": {
+      "left": 11.15451,
+      "top": 44.08062,
+      "width": 17.17969,
+      "height": 8.36078,
+      "image": "assets/zones/layers/toys-060.webp"
+    },
+    "after": {
+      "left": 11.1354215,
+      "top": 44.1092591,
+      "width": 17.17969,
+      "height": 8.36078,
+      "image": "assets/zones/layers/toys-060.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-061",
+    "before": {
+      "left": 31.6773984,
+      "top": 38.1667604,
+      "width": 10.6262832,
+      "height": 14.2746396,
+      "image": "assets/zones/layers/toys-061.webp"
+    },
+    "after": {
+      "left": 32.6146222,
+      "top": 38.2376085,
+      "width": 10.6262832,
+      "height": 14.2746396,
+      "image": "assets/zones/layers/toys-061.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-073",
+    "before": {
+      "left": 45.64688,
+      "top": 34.14058,
+      "width": 12.25502,
+      "height": 18.30082,
+      "image": "assets/zones/layers/toys-073.webp"
+    },
+    "after": {
+      "left": 47.4778046,
+      "top": 34.2631364,
+      "width": 12.25502,
+      "height": 18.30082,
+      "image": "assets/zones/layers/toys-073.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-075",
+    "before": {
+      "left": 62.7226776,
+      "top": 41.0948916,
+      "width": 9.7117048,
+      "height": 11.3465084,
+      "image": "assets/zones/layers/toys-075.webp"
+    },
+    "after": {
+      "left": 63.9591557,
+      "top": 41.1434564,
+      "width": 9.7117048,
+      "height": 11.3465084,
+      "image": "assets/zones/layers/toys-075.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-076",
+    "before": {
+      "left": 77.91533875,
+      "top": 38.715785,
+      "width": 9.1810125,
+      "height": 13.725615,
+      "image": "assets/zones/layers/toys-076.webp"
+    },
+    "after": {
+      "left": 77.96388,
+      "top": 38.7587509,
+      "width": 9.1610997,
+      "height": 13.725615,
+      "image": "assets/zones/layers/toys-076.webp"
+    },
+    "reason": "Rectified the existing box face for both views. Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-074",
+    "before": {
+      "left": 20.2853692,
+      "top": 63.1132772,
+      "width": 6.6753916,
+      "height": 14.6210928,
+      "image": "assets/zones/layers/toys-074.webp"
+    },
+    "after": {
+      "left": 20.2355528,
+      "top": 63.1880067,
+      "width": 6.6753916,
+      "height": 14.6210928,
+      "image": "assets/zones/layers/toys-074.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-087",
+    "before": {
+      "left": 38.1785502,
+      "top": 63.8828084,
+      "width": 7.6747896,
+      "height": 13.8515616,
+      "image": "assets/zones/layers/toys-087.webp"
+    },
+    "after": {
+      "left": 37.1075127,
+      "top": 63.9135946,
+      "width": 7.6747896,
+      "height": 13.8515616,
+      "image": "assets/zones/layers/toys-087.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-088",
+    "before": {
+      "left": 56.11713,
+      "top": 58.49609,
+      "width": 10.91594,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-088.webp"
+    },
+    "after": {
+      "left": 55.0001857,
+      "top": 58.5388467,
+      "width": 10.91594,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-088.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-021",
+    "before": {
+      "left": 76.15453,
+      "top": 66.89453,
+      "width": 6.06515,
+      "height": 10.83984,
+      "image": "assets/zones/layers/toys-021.webp"
+    },
+    "after": {
+      "left": 76.15453,
+      "top": 66.894535,
+      "width": 6.06515,
+      "height": 10.83984,
+      "image": "assets/zones/layers/toys-021.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-053",
+    "before": {
+      "left": 13.12539,
+      "top": 8.10547,
+      "width": 5.47222,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-053.webp"
+    },
+    "after": {
+      "left": 13.0968889,
+      "top": 8.1482217,
+      "width": 5.47222,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-053.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-056",
+    "before": {
+      "left": 24.09317015,
+      "top": 13.2998056,
+      "width": 9.0847697,
+      "height": 14.0439444,
+      "image": "assets/zones/layers/toys-056.webp"
+    },
+    "after": {
+      "left": 23.1829236,
+      "top": 13.336048,
+      "width": 9.0847697,
+      "height": 14.0439444,
+      "image": "assets/zones/layers/toys-056.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-092",
+    "before": {
+      "left": 38.66849,
+      "top": 8.12719,
+      "width": 8.86764,
+      "height": 19.21656,
+      "image": "assets/zones/layers/toys-092.webp"
+    },
+    "after": {
+      "left": 36.8842253,
+      "top": 8.1872417,
+      "width": 8.86764,
+      "height": 19.21656,
+      "image": "assets/zones/layers/toys-092.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-093",
+    "before": {
+      "left": 51.34661,
+      "top": 8.10547,
+      "width": 6.17328,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-093.webp"
+    },
+    "after": {
+      "left": 50.3524475,
+      "top": 8.1655896,
+      "width": 5.6155937,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-093.webp"
+    },
+    "reason": "Reused the matching straight-on Reptile detail packshot and removed its rectangular residue in both views. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-094",
+    "before": {
+      "left": 61.33539,
+      "top": 8.10547,
+      "width": 5.85938,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-094.webp"
+    },
+    "after": {
+      "left": 60.5761058,
+      "top": 8.1542981,
+      "width": 5.85938,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-094.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-105",
+    "before": {
+      "left": 71.01026,
+      "top": 16.11328,
+      "width": 16.5154,
+      "height": 11.23047,
+      "image": "assets/zones/layers/toys-105.webp"
+    },
+    "after": {
+      "left": 71.0469609,
+      "top": 16.1683313,
+      "width": 16.5154,
+      "height": 11.23047,
+      "image": "assets/zones/layers/toys-105.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-072",
+    "before": {
+      "left": 16.58823,
+      "top": 33.20312,
+      "width": 8.82111,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-072.webp"
+    },
+    "after": {
+      "left": 16.5597288,
+      "top": 33.245878,
+      "width": 8.82111,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-072.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-084",
+    "before": {
+      "left": 32.68768,
+      "top": 33.20312,
+      "width": 7.78784,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-084.webp"
+    },
+    "after": {
+      "left": 32.7079686,
+      "top": 33.2802336,
+      "width": 7.78784,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-084.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-085",
+    "before": {
+      "left": 47.75386,
+      "top": 33.20312,
+      "width": 8.40293,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-085.webp"
+    },
+    "after": {
+      "left": 47.8048859,
+      "top": 33.2729567,
+      "width": 8.40293,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-085.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-104",
+    "before": {
+      "left": 63.43513,
+      "top": 40.13672,
+      "width": 6.51024,
+      "height": 12.30469,
+      "image": "assets/zones/layers/toys-104.webp"
+    },
+    "after": {
+      "left": 63.5455747,
+      "top": 40.1708013,
+      "width": 6.51024,
+      "height": 12.30469,
+      "image": "assets/zones/layers/toys-104.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-107",
+    "before": {
+      "left": 77.2237,
+      "top": 40.42969,
+      "width": 6.8391,
+      "height": 12.01172,
+      "image": "assets/zones/layers/toys-107.webp"
+    },
+    "after": {
+      "left": 77.3391278,
+      "top": 40.6677564,
+      "width": 6.8391,
+      "height": 12.01172,
+      "image": "assets/zones/layers/toys-107.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-054",
+    "before": {
+      "left": 15.57623,
+      "top": 58.49609,
+      "width": 6.65502,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-054.webp"
+    },
+    "after": {
+      "left": 15.5385178,
+      "top": 59.7069042,
+      "width": 6.8636211,
+      "height": 18.0839832,
+      "image": "assets/zones/layers/toys-054.webp"
+    },
+    "reason": "Used the maker’s upright pistachio tin packshot for both views. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-078",
+    "before": {
+      "left": 28.49759,
+      "top": 58.49609,
+      "width": 11.46674,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-078.webp"
+    },
+    "after": {
+      "left": 30.9970467,
+      "top": 58.6016066,
+      "width": 9.0036557,
+      "height": 19.23828,
+      "image": "assets/zones/layers/toys-078.webp"
+    },
+    "reason": "Used the matching straight-on open three-tin packshot for both views. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-079",
+    "before": {
+      "left": 48.47851625,
+      "top": 65.229488,
+      "width": 5.9348575,
+      "height": 12.504882,
+      "image": "assets/zones/layers/toys-079.webp"
+    },
+    "after": {
+      "left": 48.6134733,
+      "top": 65.2592665,
+      "width": 5.9348575,
+      "height": 12.504882,
+      "image": "assets/zones/layers/toys-079.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-080",
+    "before": {
+      "left": 62.91766,
+      "top": 65.229488,
+      "width": 4.83262,
+      "height": 12.504882,
+      "image": "assets/zones/layers/toys-080.webp"
+    },
+    "after": {
+      "left": 63.1954664,
+      "top": 65.2685708,
+      "width": 4.83262,
+      "height": 12.504882,
+      "image": "assets/zones/layers/toys-080.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-106",
+    "before": {
+      "left": 76.60672,
+      "top": 66.11328,
+      "width": 8.46808,
+      "height": 11.62109,
+      "image": "assets/zones/layers/toys-106.webp"
+    },
+    "after": {
+      "left": 76.6558578,
+      "top": 66.1869917,
+      "width": 8.46808,
+      "height": 11.62109,
+      "image": "assets/zones/layers/toys-106.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-006",
+    "before": {
+      "left": 25.31816,
+      "top": 16.99219,
+      "width": 3.94345,
+      "height": 10.35156,
+      "image": "assets/zones/layers/toys-006.webp"
+    },
+    "after": {
+      "left": 25.3342035,
+      "top": 16.99219,
+      "width": 3.94345,
+      "height": 10.35156,
+      "image": "assets/zones/layers/toys-006.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-007",
+    "before": {
+      "left": 35.71212,
+      "top": 16.99219,
+      "width": 3.94345,
+      "height": 10.35156,
+      "image": "assets/zones/layers/toys-007.webp"
+    },
+    "after": {
+      "left": 35.7442071,
+      "top": 16.99219,
+      "width": 3.94345,
+      "height": 10.35156,
+      "image": "assets/zones/layers/toys-007.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-008",
+    "before": {
+      "left": 46.10609,
+      "top": 13.67188,
+      "width": 4.94792,
+      "height": 13.67188,
+      "image": "assets/zones/layers/toys-008.webp"
+    },
+    "after": {
+      "left": 46.1542106,
+      "top": 13.67187,
+      "width": 4.94792,
+      "height": 13.67188,
+      "image": "assets/zones/layers/toys-008.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-009",
+    "before": {
+      "left": 57.50452,
+      "top": 19.04297,
+      "width": 3.64731,
+      "height": 8.30078,
+      "image": "assets/zones/layers/toys-009.webp"
+    },
+    "after": {
+      "left": 57.5686842,
+      "top": 19.04297,
+      "width": 3.64731,
+      "height": 8.30078,
+      "image": "assets/zones/layers/toys-009.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-010",
+    "before": {
+      "left": 67.60234,
+      "top": 21.875,
+      "width": 5.32853,
+      "height": 5.46875,
+      "image": "assets/zones/layers/toys-010.webp"
+    },
+    "after": {
+      "left": 67.6575702,
+      "top": 22.7237989,
+      "width": 5.32853,
+      "height": 4.6574101,
+      "image": "assets/zones/layers/toys-010.webp"
+    },
+    "reason": "Straightened and rematted the existing high-resolution detail for both views. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-089",
+    "before": {
+      "left": 79.38138,
+      "top": 11.71875,
+      "width": 5.50926,
+      "height": 15.625,
+      "image": "assets/zones/layers/toys-089.webp"
+    },
+    "after": {
+      "left": 79.4045282,
+      "top": 11.7534722,
+      "width": 5.50926,
+      "height": 15.625,
+      "image": "assets/zones/layers/toys-089.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-011",
+    "before": {
+      "left": 9.8,
+      "top": 44.531247,
+      "width": 12.304683,
+      "height": 7.910163,
+      "image": "assets/zones/layers/toys-011.webp"
+    },
+    "after": {
+      "left": 9.8,
+      "top": 44.5312433,
+      "width": 12.304683,
+      "height": 7.910163,
+      "image": "assets/zones/layers/toys-011.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-020",
+    "before": {
+      "left": 23.354683,
+      "top": 44.1162105,
+      "width": 8.4765625,
+      "height": 8.3251895,
+      "image": "assets/zones/layers/toys-020.webp"
+    },
+    "after": {
+      "left": 24.7784479,
+      "top": 39.1564981,
+      "width": 9.0275391,
+      "height": 13.3272168,
+      "image": "assets/zones/layers/toys-020.webp"
+    },
+    "reason": "Used the straight-on cream Kilburn packshot for both views. Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-029",
+    "before": {
+      "left": 32.38981,
+      "top": 32.71484,
+      "width": 9.63725,
+      "height": 19.72656,
+      "image": "assets/zones/layers/toys-029.webp"
+    },
+    "after": {
+      "left": 36.4386549,
+      "top": 32.7764917,
+      "width": 9.63725,
+      "height": 19.72656,
+      "image": "assets/zones/layers/toys-029.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-030",
+    "before": {
+      "left": 44.87796,
+      "top": 46.826175,
+      "width": 2.83686,
+      "height": 5.615235,
+      "image": "assets/zones/layers/toys-030.webp"
+    },
+    "after": {
+      "left": 48.7045369,
+      "top": 46.8437189,
+      "width": 2.83686,
+      "height": 5.615235,
+      "image": "assets/zones/layers/toys-030.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-032",
+    "before": {
+      "left": 51.71855,
+      "top": 38.47656,
+      "width": 7.86242,
+      "height": 13.96484,
+      "image": "assets/zones/layers/toys-032.webp"
+    },
+    "after": {
+      "left": 54.1823288,
+      "top": 38.5505848,
+      "width": 7.86242,
+      "height": 13.96484,
+      "image": "assets/zones/layers/toys-032.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-033",
+    "before": {
+      "left": 62.73284688,
+      "top": 37.5,
+      "width": 7.64732,
+      "height": 14.94141,
+      "image": "assets/zones/layers/toys-033.webp"
+    },
+    "after": {
+      "left": 64.6620565,
+      "top": 37.55298,
+      "width": 7.64732,
+      "height": 14.94141,
+      "image": "assets/zones/layers/toys-033.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-069",
+    "before": {
+      "left": 74.88016688,
+      "top": 38.3974556,
+      "width": 11.2319625,
+      "height": 14.0439444,
+      "image": "assets/zones/layers/toys-069.webp"
+    },
+    "after": {
+      "left": 74.9280984,
+      "top": 38.4693592,
+      "width": 11.2319625,
+      "height": 14.0439444,
+      "image": "assets/zones/layers/toys-069.webp"
+    },
+    "reason": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-022",
+    "before": {
+      "left": 11.10026,
+      "top": 62.3932335,
+      "width": 14.416451,
+      "height": 24.4231765,
+      "image": "assets/zones/layers/toys-022.webp"
+    },
+    "after": {
+      "left": 11.10026,
+      "top": 62.4568318,
+      "width": 14.416451,
+      "height": 24.4231765,
+      "image": "assets/zones/layers/toys-022.webp"
+    },
+    "reason": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-057",
+    "before": {
+      "left": 28.9408102,
+      "top": 64.6707805,
+      "width": 17.369127,
+      "height": 22.1456295,
+      "image": "assets/zones/layers/toys-057.webp"
+    },
+    "after": {
+      "left": 28.4513764,
+      "top": 64.6997253,
+      "width": 17.369127,
+      "height": 22.1456295,
+      "image": "assets/zones/layers/toys-057.webp"
+    },
+    "reason": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-065",
+    "before": {
+      "left": 49.7340364,
+      "top": 72.38952,
+      "width": 6.5295,
+      "height": 14.42688,
+      "image": "assets/zones/layers/toys-065.webp"
+    },
+    "after": {
+      "left": 48.7355249,
+      "top": 72.4536457,
+      "width": 6.5295,
+      "height": 14.42688,
+      "image": "assets/zones/layers/toys-065.webp"
+    },
+    "reason": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-068",
+    "before": {
+      "left": 58.41917,
+      "top": 72.38952,
+      "width": 10.59461,
+      "height": 14.42688,
+      "image": "assets/zones/layers/toys-068.webp"
+    },
+    "after": {
+      "left": 58.1855362,
+      "top": 72.4391885,
+      "width": 10.59461,
+      "height": 14.42688,
+      "image": "assets/zones/layers/toys-068.webp"
+    },
+    "reason": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-081",
+    "before": {
+      "left": 71.1694148,
+      "top": 73.34155,
+      "width": 6.34815,
+      "height": 13.47485,
+      "image": "assets/zones/layers/toys-081.webp"
+    },
+    "after": {
+      "left": 71.7234411,
+      "top": 73.3715004,
+      "width": 6.34815,
+      "height": 13.47485,
+      "image": "assets/zones/layers/toys-081.webp"
+    },
+    "reason": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-111",
+    "before": {
+      "left": 80.941664,
+      "top": 63.5832645,
+      "width": 11.058336,
+      "height": 23.2331355,
+      "image": "assets/zones/layers/toys-111.webp"
+    },
+    "after": {
+      "left": 80.9948291,
+      "top": 63.6630184,
+      "width": 11.058336,
+      "height": 23.2331355,
+      "image": "assets/zones/layers/toys-111.webp"
+    },
+    "reason": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  }
+]

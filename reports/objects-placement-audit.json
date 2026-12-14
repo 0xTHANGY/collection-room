@@ -1,0 +1,492 @@
+[
+  {
+    "id": "toys-045",
+    "zone": "objects-a",
+    "problems": [
+      "Fluted bowl has a steep view into the interior."
+    ],
+    "action": "Retained angle. Fluted Astier bowls with similar profiles surfaced, but a lower-angle photo of this exact bowl could not be verified. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-047",
+    "zone": "objects-a",
+    "problems": [
+      "Scalloped bowl has a steep view into the interior."
+    ],
+    "action": "Retained angle. Similar Astier scalloped bowls could not be matched to this exact rim and depth in a lower-angle packshot. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-050",
+    "zone": "objects-a",
+    "problems": [
+      "Soup plate is seen steeply from above."
+    ],
+    "action": "Retained angle. The Astier Simple Soup Plate listings include several sizes and elevated photos. No verified lower-angle match for this size was found. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-095",
+    "zone": "objects-a",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-098",
+    "zone": "objects-a",
+    "problems": [
+      "Flower plate is seen steeply from above."
+    ],
+    "action": "Retained angle. The Marguerite range has several similar profiles. An exact photo match at a shallower angle could not be verified. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-046",
+    "zone": "objects-a",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 40–61 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-051",
+    "zone": "objects-a",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 40–61 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-071",
+    "zone": "objects-a",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 40–61 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-096",
+    "zone": "objects-a",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 40–61 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-099",
+    "zone": "objects-a",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 40–61 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-049",
+    "zone": "objects-a",
+    "problems": [
+      "Platter is photographed from a steep oblique angle."
+    ],
+    "action": "Retained angle. The existing retail-style detail shares the same elevated angle, and the search did not confirm a lower view of this rim profile. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-052",
+    "zone": "objects-a",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-101",
+    "zone": "objects-a",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-102",
+    "zone": "objects-a",
+    "problems": [
+      "Oval dish is seen from an oblique elevated angle."
+    ],
+    "action": "Retained angle. A lower-angle photo with the same oval base and interior relief mark could not be verified. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-103",
+    "zone": "objects-a",
+    "problems": [
+      "Goblet dish is seen steeply from above."
+    ],
+    "action": "Retained angle. The search did not confirm a lower-angle packshot with both the yellow goblet and the same scalloped rim. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-048",
+    "zone": "objects-b",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-086",
+    "zone": "objects-b",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-097",
+    "zone": "objects-b",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-100",
+    "zone": "objects-b",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-060",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 51–84 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-061",
+    "zone": "objects-b",
+    "problems": [
+      "The ashtray is photographed from above and its rim is foreshortened.",
+      "Uneven adjacent gaps on the row (row range 51–84 px)."
+    ],
+    "action": "Retained angle. Matching auction listings show the design, but no clearer lower-angle isolated view was verified. Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-073",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 51–84 px).",
+      "The visible alpha edge floats more than one artwork pixel above the support."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-075",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 51–84 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-076",
+    "zone": "objects-b",
+    "problems": [
+      "MoMA box leans and its face is trapezoidal.",
+      "Uneven adjacent gaps on the row (row range 51–84 px)."
+    ],
+    "action": "Rectified the existing box face for both views. Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-074",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 140–172 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-087",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 140–172 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-088",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 140–172 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-021",
+    "zone": "objects-b",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 140–172 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-053",
+    "zone": "objects-c",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 59–84 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-056",
+    "zone": "objects-c",
+    "problems": [
+      "Compact and box are photographed from a skewed overhead angle.",
+      "Uneven adjacent gaps on the row (row range 59–84 px)."
+    ],
+    "action": "Retained angle. Official Prada Touch material shows several shades and configurations. The exact pale compact and carton pairing was not confirmed in an upright photograph. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-092",
+    "zone": "objects-c",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 59–84 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-093",
+    "zone": "objects-c",
+    "problems": [
+      "Perfume bottle has a pronounced top and side view.",
+      "Uneven adjacent gaps on the row (row range 59–84 px).",
+      "The visible alpha edge floats more than one artwork pixel above the support."
+    ],
+    "action": "Reused the matching straight-on Reptile detail packshot and removed its rectangular residue in both views. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-094",
+    "zone": "objects-c",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 59–84 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-105",
+    "zone": "objects-c",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 59–84 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-072",
+    "zone": "objects-c",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-084",
+    "zone": "objects-c",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-085",
+    "zone": "objects-c",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-104",
+    "zone": "objects-c",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-107",
+    "zone": "objects-c",
+    "problems": [
+      "The visible alpha edge floats more than one artwork pixel above the support."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-054",
+    "zone": "objects-c",
+    "problems": [
+      "Tin is tilted and photographed from underneath.",
+      "Uneven adjacent gaps on the row (row range 96–136 px)."
+    ],
+    "action": "Used the maker’s upright pistachio tin packshot for both views. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-078",
+    "zone": "objects-c",
+    "problems": [
+      "Open spice box is photographed from above with a skewed lid and base.",
+      "Uneven adjacent gaps on the row (row range 96–136 px)."
+    ],
+    "action": "Used the matching straight-on open three-tin packshot for both views. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-079",
+    "zone": "objects-c",
+    "problems": [
+      "The spice tin presents its lid with the body receding below it.",
+      "Uneven adjacent gaps on the row (row range 96–136 px)."
+    ],
+    "action": "Retained angle. A matching Hello Kitty listing surfaced, but an upright view that clearly matched the red lid and body could not be verified. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-080",
+    "zone": "objects-c",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 96–136 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-106",
+    "zone": "objects-c",
+    "problems": [
+      "The teal tin is lying flat and the insert is seen overhead.",
+      "Uneven adjacent gaps on the row (row range 96–136 px)."
+    ],
+    "action": "Retained angle. Searches for the printed wording did not identify this exact tin. Rotation would still leave a top-down view. Aligned visible base to the shelf at y=796 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-005",
+    "zone": "objects-d",
+    "problems": [],
+    "action": "Reviewed. No adjustment needed."
+  },
+  {
+    "id": "toys-006",
+    "zone": "objects-d",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-007",
+    "zone": "objects-d",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-008",
+    "zone": "objects-d",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-009",
+    "zone": "objects-d",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-010",
+    "zone": "objects-d",
+    "problems": [
+      "Sleeved lighter is rolled roughly 17° counterclockwise."
+    ],
+    "action": "Straightened and rematted the existing high-resolution detail for both views. Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-089",
+    "zone": "objects-d",
+    "problems": [],
+    "action": "Aligned visible base to the shelf at y=280 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-011",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-020",
+    "zone": "objects-d",
+    "problems": [
+      "Speaker grille and top are strongly foreshortened.",
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Used the straight-on cream Kilburn packshot for both views. Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-029",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-030",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-032",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-033",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-069",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 9–69 px)."
+    ],
+    "action": "Aligned visible base to the shelf at y=537 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-022",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 33–53 px)."
+    ],
+    "action": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-057",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 33–53 px)."
+    ],
+    "action": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-065",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 33–53 px)."
+    ],
+    "action": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-068",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 33–53 px)."
+    ],
+    "action": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-081",
+    "zone": "objects-d",
+    "problems": [
+      "Uneven adjacent gaps on the row (row range 33–53 px)."
+    ],
+    "action": "Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  },
+  {
+    "id": "toys-111",
+    "zone": "objects-d",
+    "problems": [
+      "The drawer unit is skewed in three-quarter view.",
+      "Uneven adjacent gaps on the row (row range 33–53 px)."
+    ],
+    "action": "Retained angle. The matching Supreme/Magis product photos inspected show a similar or steeper three-quarter view. Keeping the existing angle preserves the drawer faces and wheels. Aligned visible base to the floor at y=889 px and equalized silhouette gaps."
+  }
+]
