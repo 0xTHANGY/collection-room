@@ -27,6 +27,9 @@ RECT_FIELDS = ("left", "top", "width", "height")
 RECUT_ITEM = "toys-092"
 RECUT_RECT = dict(zip(RECT_FIELDS, (38.66849, 8.12719, 8.86764, 19.21656)))
 PHASE_ONE_RECUT = "84a5eab"
+ITEM_INFO_REVIEW = "76232bf"
+FINAL_CAPTURE_BASE = "70e3a24"
+FINAL_RECUT_REVIEW = "481fd6d"
 PHASE_TWO_ROOM_RECTS = {
     "poster-017": ("posters-b", (77.13056, 12.90465, 12.52557, 27.70633)),
     "shoes-n001": ("shoes-a", (53.41402, 49.21875, 16.41414, 11.42578125)),
@@ -568,6 +571,52 @@ def normalize_phase_two_recuts(catalog):
     return {**catalog, "items": items}, assets
 
 
+def without_reviewed_item_info(catalog):
+    """Reverse exact sourced values while checking earlier catalog boundaries."""
+    path = "data/catalog.json"
+    prior = {item["id"]: item for item in json_from_git(ITEM_INFO_REVIEW + "^", path)["items"]}
+    approved = {}
+    for row in json_from_git(ITEM_INFO_REVIEW, "reports/item-info-sources.json"):
+        approved.setdefault(row["id"], {})[row["field"]] = row["value"]
+    items = []
+    for item in catalog["items"]:
+        iid = item["id"]
+        if iid in approved:
+            item = item.copy()
+            for field, value in approved[iid].items():
+                if item.get(field) == value:
+                    if field in prior[iid]:
+                        item[field] = prior[iid][field]
+                    else:
+                        del item[field]
+        items.append(item)
+    return {**catalog, "items": items}
+
+
+def without_reviewed_release_frontend(path, current):
+    if path == "index.html":
+        return current.replace("COLLECTION ROOM · V3.1.0</span></footer>",
+                               "COLLECTION ROOM · V3.0.0</span></footer>", 1)
+    reviewed = git("show", f"{ITEM_INFO_REVIEW}:app.js").decode()
+    start = reviewed.index("  for (const [label, value] of [")
+    end = reviewed.index("  const toysRoom = ", start)
+    return current.replace(reviewed[start:end], "", 1)
+
+
+def final_capture_artifacts():
+    zones = json_from_git(FINAL_CAPTURE_BASE, "data/catalog.json")["zones"]
+    recuts = json_from_git(FINAL_RECUT_REVIEW, "reports/recutout-sources.json")
+    return {
+        "reports/final-checks.txt", "reports/playwright-final.json",
+        "screens/after/home.jpg", "screens/sheets/toys-092-before-after.jpg",
+        *(f"screens/after/{zone['id']}.jpg" for zone in zones),
+        *(f"screens/{side}-detail/{row['id']}.jpg"
+          for side in ("before", "after") for row in recuts),
+        *(f"screens/sheets/rooms-before-after-{index:02d}.jpg" for index in range(1, 4)),
+        *(f"screens/sheets/details-before-after-{index:02d}.jpg" for index in range(1, 8)),
+    }
+
+
 def detail_diff(ctx):
     # The room migration is a reviewed feature diff. Future mixed detail edits
     # compare against that immutable tree, including staged and untracked files.
@@ -630,6 +679,10 @@ def detail_diff(ctx):
     audit_artifacts = RECUT_REPORTS | PHASE_TWO_ARTIFACTS | {"screens/before/home.jpg"} | {
         f"screens/before/{zone['id']}.jpg" for zone in base_catalog["zones"]
     } | {f"screens/audit/sheet-{index:02d}.jpg" for index in range(1, 29)}
+    if git("merge-base", ctx.base, ITEM_INFO_REVIEW).decode().strip() != ITEM_INFO_REVIEW:
+        compare_catalog = without_reviewed_item_info(compare_catalog)
+    final_artifacts = final_capture_artifacts()
+    info_artifacts = {"reports/item-info-sources.json", "reports/item-info-summary.md"}
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
     problems = []
     object_details = {
@@ -653,22 +706,35 @@ def detail_diff(ctx):
             continue
         if recut_reviewed and path in audit_artifacts and (ROOT / path).is_file():
             continue
+        if path in final_artifacts and (ROOT / path).is_file():
+            continue
+        if path in info_artifacts and (ROOT / path).is_file() and (
+                (ROOT / path).read_bytes() == git("show", f"{ITEM_INFO_REVIEW}:{path}")):
+            continue
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
+        if path == "data/source/site.json" and (ROOT / path).is_file():
+            original = git("show", f"{FINAL_CAPTURE_BASE}:{path}")
+            if (ROOT / path).read_bytes() == original.replace(b'"V3.0.0"', b'"V3.1.0"'):
+                continue
         if path == "data/catalog.json":
             if not catalog_change_allowed(base_catalog, compare_catalog, cards.keys()):
                 problems.append(f"{path}: edits outside detail photos and reviewed catalog additions")
         elif path in CACHE_FILES:
             before = git("show", f"{ctx.base}:{path}").decode()
             current = (ROOT / path).read_text() if (ROOT / path).is_file() else ""
-            if predates_main_room:
-                current = prior_frontend_if_reviewed(path, current)
+            accepted_current = {only_cache_tokens(current)}
+            reviewed = without_reviewed_release_frontend(path, current)
+            for version in (current, reviewed):
+                if predates_main_room:
+                    version = prior_frontend_if_reviewed(path, version)
+                accepted_current.add(only_cache_tokens(version))
             if path == "app.js" and "toys-044" in cards and DETAIL_NUMBER in before:
                 before = before.replace(DETAIL_NUMBER, TOYS_ROOM_TOTAL, 1)
             accepted = {only_cache_tokens(before)}
             if path == "app.js" and gallery_reviewed:
                 accepted.add(only_cache_tokens(with_reviewed_main_room_title(before)))
-            if only_cache_tokens(current) not in accepted:
+            if not accepted_current & accepted:
                 problems.append(f"{path}: edits outside cache tokens and the reviewed frontend changes")
         elif path in {"styles.css", OWNER_SOURCE}:
             reviewed_ref = BASE
