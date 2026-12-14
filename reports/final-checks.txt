@@ -1,0 +1,22 @@
+PASS detail_images — 698 items with details; 1396 URLs fetched and decoded
+PASS detail-diff — detail WebPs and reviewed companion changes
+PASS id_stability — 831 baseline IDs; 831 current IDs; 24 fixed records IDs
+PASS missing_files — 4914 static and catalog references checked
+PASS cache_version — ASSET_V=20261214-batch; 628 served file(s) changed vs base
+PASS shoe_supports — legacy verifier exit 0; 63 pairs tested
+PASS no_ai_metadata — detail: 1396 file(s), 0 flagged, 0 unreadable
+PASS card_metadata — card: 1624 file(s), 0 flagged, 0 unreadable
+PASS layer_metadata — layer: 817 file(s), 0 flagged, 0 unreadable
+PASS stories — 841 story-like fields compared with owner-approved snapshots; 802 explicit placeholders
+PASS catalog_schema — required catalog sections, fields and descriptor types
+PASS zone_references — 67 zones, 18 categories and 831 item memberships
+PASS placement_geometry — finite percentage geometry, hotspot clips and layer pivots
+PASS hotspot_overlap — 1412 hotspot pairs compared, including clipped neighbors of the reviewed additions
+PASS card_images — 1614 decoded card and Records WebP variants
+PASS layer_images — 817 decoded layer WebPs; alpha required for moving and reviewed cutouts
+PASS zone_images — 264 zone and cover WebPs decoded and checked for metadata
+PASS orphan_details — 1396 files under assets/items/detail/
+PASS csp — same-origin CSP and no inline script/style
+PASS private_source — GET and HEAD /data/source/owner-items-20261207b.json checked for HTTP 404
+PASS record_spines — Records shelf endpoints checked at 320, 390, 768, 1024, 1440, 1920px
+PASS modals — 831/831 modals checked across 67 zones; 807 photos loaded and 24 Records photo placeholders displayed

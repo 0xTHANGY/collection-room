@@ -1,0 +1,783 @@
+{
+  "baseCommit": "70e3a24",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "captures": [
+    {
+      "snapshot": "after",
+      "route": "/",
+      "screenshot": "screens/after/home.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/main-room/a",
+      "screenshot": "screens/after/main-room-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/a",
+      "screenshot": "screens/after/jackets-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/b",
+      "screenshot": "screens/after/jackets-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/c",
+      "screenshot": "screens/after/jackets-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/d",
+      "screenshot": "screens/after/jackets-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/e",
+      "screenshot": "screens/after/jackets-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/f",
+      "screenshot": "screens/after/jackets-f.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/jackets/g",
+      "screenshot": "screens/after/jackets-g.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shirts/a",
+      "screenshot": "screens/after/shirts-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shirts/b",
+      "screenshot": "screens/after/shirts-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shirts/c",
+      "screenshot": "screens/after/shirts-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shirts/d",
+      "screenshot": "screens/after/shirts-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shirts/e",
+      "screenshot": "screens/after/shirts-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/tshirts/a",
+      "screenshot": "screens/after/tshirts-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/tshirts/b",
+      "screenshot": "screens/after/tshirts-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/tshirts/c",
+      "screenshot": "screens/after/tshirts-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/tshirts/d",
+      "screenshot": "screens/after/tshirts-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/tshirts/e",
+      "screenshot": "screens/after/tshirts-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bottoms/a",
+      "screenshot": "screens/after/bottoms-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bottoms/b",
+      "screenshot": "screens/after/bottoms-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bottoms/c",
+      "screenshot": "screens/after/bottoms-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bottoms/d",
+      "screenshot": "screens/after/bottoms-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bottoms/e",
+      "screenshot": "screens/after/bottoms-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bottoms/f",
+      "screenshot": "screens/after/bottoms-f.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/dresses/a",
+      "screenshot": "screens/after/dresses-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/dresses/b",
+      "screenshot": "screens/after/dresses-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/dresses/c",
+      "screenshot": "screens/after/dresses-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/dresses/d",
+      "screenshot": "screens/after/dresses-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/dresses/e",
+      "screenshot": "screens/after/dresses-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/sweaters/a",
+      "screenshot": "screens/after/sweaters-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/sweaters/b",
+      "screenshot": "screens/after/sweaters-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/sweaters/c",
+      "screenshot": "screens/after/sweaters-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hoodies/a",
+      "screenshot": "screens/after/hoodies-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hoodies/b",
+      "screenshot": "screens/after/hoodies-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hoodies/c",
+      "screenshot": "screens/after/hoodies-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bags/a",
+      "screenshot": "screens/after/bags-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bags/b",
+      "screenshot": "screens/after/bags-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bags/c",
+      "screenshot": "screens/after/bags-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/bags/d",
+      "screenshot": "screens/after/bags-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/totes/a",
+      "screenshot": "screens/after/totes-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/totes/b",
+      "screenshot": "screens/after/totes-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/totes/c",
+      "screenshot": "screens/after/totes-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/accessories/a",
+      "screenshot": "screens/after/accessories-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/accessories/b",
+      "screenshot": "screens/after/accessories-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/accessories/c",
+      "screenshot": "screens/after/accessories-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shoes/a",
+      "screenshot": "screens/after/shoes-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shoes/b",
+      "screenshot": "screens/after/shoes-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shoes/c",
+      "screenshot": "screens/after/shoes-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shoes/d",
+      "screenshot": "screens/after/shoes-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shoes/e",
+      "screenshot": "screens/after/shoes-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/shoes/f",
+      "screenshot": "screens/after/shoes-f.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hats/a",
+      "screenshot": "screens/after/hats-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hats/b",
+      "screenshot": "screens/after/hats-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hats/c",
+      "screenshot": "screens/after/hats-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hats/d",
+      "screenshot": "screens/after/hats-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hats/e",
+      "screenshot": "screens/after/hats-e.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/hats/f",
+      "screenshot": "screens/after/hats-f.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/toys/a",
+      "screenshot": "screens/after/toys-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/posters/a",
+      "screenshot": "screens/after/posters-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/records/a",
+      "screenshot": "screens/after/records-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/toys/b",
+      "screenshot": "screens/after/toys-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/posters/b",
+      "screenshot": "screens/after/posters-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/objects/a",
+      "screenshot": "screens/after/objects-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/objects/b",
+      "screenshot": "screens/after/objects-b.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/objects/c",
+      "screenshot": "screens/after/objects-c.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/objects/d",
+      "screenshot": "screens/after/objects-d.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/rugs/a",
+      "screenshot": "screens/after/rugs-a.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/poster-017",
+      "screenshot": "screens/after-detail/poster-017.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/poster-026",
+      "screenshot": "screens/after-detail/poster-026.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/shoes-n001",
+      "screenshot": "screens/after-detail/shoes-n001.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/shoes-n037",
+      "screenshot": "screens/after-detail/shoes-n037.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-010",
+      "screenshot": "screens/after-detail/toys-010.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-020",
+      "screenshot": "screens/after-detail/toys-020.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-029",
+      "screenshot": "screens/after-detail/toys-029.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-030",
+      "screenshot": "screens/after-detail/toys-030.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-054",
+      "screenshot": "screens/after-detail/toys-054.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-068",
+      "screenshot": "screens/after-detail/toys-068.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-075",
+      "screenshot": "screens/after-detail/toys-075.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-076",
+      "screenshot": "screens/after-detail/toys-076.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-078",
+      "screenshot": "screens/after-detail/toys-078.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-080",
+      "screenshot": "screens/after-detail/toys-080.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-081",
+      "screenshot": "screens/after-detail/toys-081.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-085",
+      "screenshot": "screens/after-detail/toys-085.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-087",
+      "screenshot": "screens/after-detail/toys-087.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-091",
+      "screenshot": "screens/after-detail/toys-091.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-092",
+      "screenshot": "screens/after-detail/toys-092.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-093",
+      "screenshot": "screens/after-detail/toys-093.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "after",
+      "route": "#/item/toys-101",
+      "screenshot": "screens/after-detail/toys-101.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/poster-017",
+      "screenshot": "screens/before-detail/poster-017.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/poster-026",
+      "screenshot": "screens/before-detail/poster-026.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/shoes-n001",
+      "screenshot": "screens/before-detail/shoes-n001.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/shoes-n037",
+      "screenshot": "screens/before-detail/shoes-n037.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-010",
+      "screenshot": "screens/before-detail/toys-010.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-020",
+      "screenshot": "screens/before-detail/toys-020.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-029",
+      "screenshot": "screens/before-detail/toys-029.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-030",
+      "screenshot": "screens/before-detail/toys-030.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-054",
+      "screenshot": "screens/before-detail/toys-054.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-068",
+      "screenshot": "screens/before-detail/toys-068.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-075",
+      "screenshot": "screens/before-detail/toys-075.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-076",
+      "screenshot": "screens/before-detail/toys-076.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-078",
+      "screenshot": "screens/before-detail/toys-078.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-080",
+      "screenshot": "screens/before-detail/toys-080.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-081",
+      "screenshot": "screens/before-detail/toys-081.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-085",
+      "screenshot": "screens/before-detail/toys-085.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-087",
+      "screenshot": "screens/before-detail/toys-087.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-091",
+      "screenshot": "screens/before-detail/toys-091.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-092",
+      "screenshot": "screens/before-detail/toys-092.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-093",
+      "screenshot": "screens/before-detail/toys-093.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    },
+    {
+      "snapshot": "before",
+      "route": "#/item/toys-101",
+      "screenshot": "screens/before-detail/toys-101.jpg",
+      "consoleErrors": [],
+      "brokenImages": []
+    }
+  ],
+  "consoleErrors": 0,
+  "brokenImages": 0,
+  "afterRoomAndHomeCount": 68,
+  "detailCountPerSnapshot": 21
+}
