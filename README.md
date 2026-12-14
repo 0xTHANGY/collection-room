@@ -8,6 +8,8 @@ A static website for browsing a personal collection. Run `python3 -m tools.check
 
 Run `python3 tools/check_all.py` before committing. Add `--slow` to open every item modal in Chromium.
 
+The image for `toys-071` is an AI-regenerated image of the owner’s bowl.
+
 ## Magazine refresh
 
 Open `#/featured` for the owner-photo album and `#/overview` for room previews.

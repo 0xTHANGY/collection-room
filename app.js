@@ -342,7 +342,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261213i';
+const ASSET_V = '20261213-merged';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -531,7 +531,7 @@ let routing = false;
 let catalog = null;
 let activeZone = null;
 const srcset = (images) => [...new Map(images.map(i => [i.width, i])).values()].map(i => `${withV(i.src)} ${i.width}w`).join(', ');
-const isBilingualRoom = id => id === 'objects' || id === 'rugs';
+const isBilingualRoom = id => id === 'main-room' || id === 'objects' || id === 'rugs';
 const bilingualLabel = category => category.label === category.label_en
   ? category.label_en : `${category.label} / ${category.label_en}`;
 const categoryLabel = id => {
@@ -760,7 +760,7 @@ function renderZone(zone) {
   view.dataset.category = zone.category;
   view.dataset.zoneId = zone.id;
   const isMainRoom = zone.category === 'main-room';
-  view.lang = isMainRoom ? 'en' : document.documentElement.lang;
+  view.lang = document.documentElement.lang;
   const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', isMainRoom ? 'Room navigation' : '分室导航');
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
   const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = '←';
@@ -941,12 +941,11 @@ async function initCatalog() {
       }
       const count = document.createElement('small');
       if (isMainRoom) {
-        a.lang = 'en';
         count.textContent = `${c.count} objects`;
         const copy = document.createElement('div');
         copy.className = 'featured-room-copy';
         const title = document.createElement('h2');
-        title.textContent = c.label_en;
+        title.textContent = bilingualLabel(c);
         const action = document.createElement('span');
         action.className = 'featured-room-action';
         action.textContent = 'Enter room →';

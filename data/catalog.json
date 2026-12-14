@@ -3,7 +3,7 @@
   "categories": [
     {
       "id": "main-room",
-      "label": "Main Room",
+      "label": "主房间",
       "label_en": "Main Room",
       "order": -1,
       "cover_zone": "main-room-a",
@@ -135,7 +135,7 @@
       "label_en": "Objects",
       "order": 15,
       "cover_zone": "objects-a",
-      "count": 65
+      "count": 64
     },
     {
       "id": "rugs",
@@ -143,7 +143,7 @@
       "label_en": "Rugs",
       "order": 16,
       "cover_zone": "rugs-a",
-      "count": 1
+      "count": 2
     }
   ],
   "zones": [
@@ -3258,7 +3258,6 @@
         "toys-069",
         "toys-022",
         "toys-057",
-        "toys-058",
         "toys-065",
         "toys-068",
         "toys-081",
@@ -3298,7 +3297,8 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
-        "poster-026"
+        "poster-026",
+        "toys-058"
       ]
     }
   ],
@@ -432482,12 +432482,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-022.webp",
-        "left": 7.5,
+        "left": 11.10026,
         "top": 62.3932335,
         "width": 14.416451,
         "height": 24.4231765,
         "rect": {
-          "left": 7.5,
+          "left": 11.10026,
           "top": 62.3932335,
           "width": 14.416451,
           "height": 24.4231765
@@ -432503,7 +432503,7 @@
         "zIndex": 8
       },
       "hotspot": {
-        "left": 7.5,
+        "left": 11.10026,
         "top": 62.3932335,
         "width": 14.416451,
         "height": 24.4231765
@@ -435996,12 +435996,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-057.webp",
-        "left": 22.43948767,
+        "left": 28.9408102,
         "top": 64.6707805,
         "width": 17.369127,
         "height": 22.1456295,
         "rect": {
-          "left": 22.43948767,
+          "left": 28.9408102,
           "top": 64.6707805,
           "width": 17.369127,
           "height": 22.1456295
@@ -436017,7 +436017,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 22.43948767,
+        "left": 28.9408102,
         "top": 64.6707805,
         "width": 17.369127,
         "height": 22.1456295
@@ -436037,8 +436037,8 @@
     },
     {
       "id": "toys-058",
-      "category": "objects",
-      "zone": "objects-d",
+      "category": "rugs",
+      "zone": "rugs-a",
       "number": "058",
       "name": "I’m Special rug",
       "display_name": "I’m Special rug",
@@ -436060,15 +436060,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-058.webp",
-        "left": 40.33165133,
-        "top": 79.63958,
-        "width": 22.082536,
-        "height": 7.17682,
+        "left": 36.5,
+        "top": 89.3,
+        "width": 27,
+        "height": 8.77499,
         "rect": {
-          "left": 40.33165133,
-          "top": 79.63958,
-          "width": 22.082536,
-          "height": 7.17682
+          "left": 36.5,
+          "top": 89.3,
+          "width": 27,
+          "height": 8.77499
         },
         "pivot": {
           "x": 50,
@@ -436081,10 +436081,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 40.33165133,
-        "top": 79.63958,
-        "width": 22.082536,
-        "height": 7.17682
+        "left": 36.5,
+        "top": 89.3,
+        "width": 27,
+        "height": 8.77499
       },
       "detail_images": [
         {
@@ -436700,12 +436700,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-065.webp",
-        "left": 62.937224,
+        "left": 49.7340364,
         "top": 72.38952,
         "width": 6.5295,
         "height": 14.42688,
         "rect": {
-          "left": 62.937224,
+          "left": 49.7340364,
           "top": 72.38952,
           "width": 6.5295,
           "height": 14.42688
@@ -436721,7 +436721,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 62.937224,
+        "left": 49.7340364,
         "top": 72.38952,
         "width": 6.5295,
         "height": 14.42688
@@ -436892,12 +436892,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-068.webp",
-        "left": 69.98976067,
+        "left": 59.6876356,
         "top": 72.38952,
         "width": 8.05768,
         "height": 14.42688,
         "rect": {
-          "left": 69.98976067,
+          "left": 59.6876356,
           "top": 72.38952,
           "width": 8.05768,
           "height": 14.42688
@@ -436913,7 +436913,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 69.98976067,
+        "left": 59.6876356,
         "top": 72.38952,
         "width": 8.05768,
         "height": 14.42688
@@ -437330,25 +437330,25 @@
         {
           "src": "assets/items/v2/toys-071-600.webp",
           "width": 600,
-          "height": 394
+          "height": 421
         },
         {
           "src": "assets/items/v2/toys-071-400.webp",
           "width": 400,
-          "height": 263
+          "height": 280
         }
       ],
       "layer": {
         "image": "assets/zones/layers/toys-071.webp",
         "left": 48.42967,
-        "top": 36.45517,
+        "top": 35.38976,
         "width": 16.21094,
-        "height": 15.98623,
+        "height": 17.05164,
         "rect": {
           "left": 48.42967,
-          "top": 36.45517,
+          "top": 35.38976,
           "width": 16.21094,
-          "height": 15.98623
+          "height": 17.05164
         },
         "pivot": {
           "x": 50,
@@ -437362,9 +437362,9 @@
       },
       "hotspot": {
         "left": 48.42967,
-        "top": 36.45517,
+        "top": 35.38976,
         "width": 16.21094,
-        "height": 15.98623
+        "height": 17.05164
       },
       "detail_images": [
         {
@@ -438108,12 +438108,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-081.webp",
-        "left": 78.57047733,
+        "left": 71.1694148,
         "top": 73.34155,
         "width": 6.34815,
         "height": 13.47485,
         "rect": {
-          "left": 78.57047733,
+          "left": 71.1694148,
           "top": 73.34155,
           "width": 6.34815,
           "height": 13.47485
@@ -438129,7 +438129,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 78.57047733,
+        "left": 71.1694148,
         "top": 73.34155,
         "width": 6.34815,
         "height": 13.47485
@@ -440156,12 +440156,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-111.webp",
-        "left": 85.441664,
+        "left": 80.941664,
         "top": 63.5832645,
         "width": 11.058336,
         "height": 23.2331355,
         "rect": {
-          "left": 85.441664,
+          "left": 80.941664,
           "top": 63.5832645,
           "width": 11.058336,
           "height": 23.2331355
@@ -440177,7 +440177,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 85.441664,
+        "left": 80.941664,
         "top": 63.5832645,
         "width": 11.058336,
         "height": 23.2331355
@@ -440704,6 +440704,8 @@
     "posters/c/poster-025": "#/item/poster-025",
     "posters/posters-c/poster-025": "#/item/poster-025",
     "posters/c/poster-026": "#/item/poster-026",
-    "posters/posters-c/poster-026": "#/item/poster-026"
+    "posters/posters-c/poster-026": "#/item/poster-026",
+    "objects/d/toys-058": "#/item/toys-058",
+    "objects/objects-d/toys-058": "#/item/toys-058"
   }
 }
