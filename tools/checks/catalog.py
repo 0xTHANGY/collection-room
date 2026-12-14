@@ -25,7 +25,7 @@ BATCH_DISPLAY = {
     "accessories-c": frozenset({"accessory-001"}),
 }
 BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())
-CANDLEHOLDER_ID = "toys-113"
+CANDLEHOLDER_ID = "toys-097"
 CANDLEHOLDER_ZONE = "objects-b"
 REVIEWED_CUTOUTS = BATCH_ITEMS | {CANDLEHOLDER_ID}
 MAIN_ROOM_ITEMS = frozenset({"poster-018", "poster-019"})
@@ -38,7 +38,7 @@ GALLERY_ZONES = {
                         77, 82, 83, 90, 91, 108, 109, 110, 112)),
     "posters-b": ("poster", (14, 15, 16, 17, 20, 21, 22, 23, 24, 25)),
     "objects-a": ("toys", (45, 46, 47, 49, 50, 51, 52, 71, 95, 96, 98, 99, 101, 102, 103)),
-    "objects-b": ("toys", (21, 48, 60, 61, 73, 74, 75, 76, 86, 87, 88, 97, 100, 113)),
+    "objects-b": ("toys", (21, 48, 60, 61, 73, 74, 75, 76, 86, 87, 88, 97, 100)),
     "objects-c": ("toys", (53, 54, 56, 72, 78, 79, 80, 84, 85, 92, 93, 94, 104, 105, 106, 107)),
     "objects-d": ("toys", (5, 6, 7, 8, 9, 10, 11, 20, 22, 29, 30, 32, 33, 57, 58, 65,
                            68, 69, 81, 89, 111)),

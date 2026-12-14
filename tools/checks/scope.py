@@ -4,7 +4,7 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
-from .catalog import (BATCH_DISPLAY, BATCH_ITEMS, CANDLEHOLDER_ID, CANDLEHOLDER_ZONE,
+from .catalog import (BATCH_DISPLAY, BATCH_ITEMS, CANDLEHOLDER_ZONE,
                       GALLERY_DISPLAY, MAIN_ROOM_ITEMS,
                       NEW_TOYS, SHELF_TOYS, variants)
 from .common import (
@@ -23,7 +23,7 @@ MAIN_ROOM_REVIEW = "e798378"
 GALLERY_REVIEW = "e9f66f4e1a18c99cf2ff0445d5ef56c8110c9b3a"
 MAIN_ROOM_ASSETS = {f"assets/zones/main-room-a-{size}.webp"
                     for size in ("640", "1024", "1600", "cover-960")}
-CANDLEHOLDER_SHELF_NEIGHBORS = {"toys-048", "toys-086", "toys-097", "toys-100"}
+CANDLEHOLDER_SHELF_ITEMS = {"toys-048", "toys-086", "toys-097", "toys-100"}
 TOYS_COVER = "assets/zones/toys-a-cover-640.webp"
 BATCH_EXISTING_ZONE = "accessories-c"
 BATCH_COVER_ZONES = {"toys": "toys-f", "posters": "posters-c", "accessories": BATCH_EXISTING_ZONE}
@@ -152,10 +152,7 @@ def is_rectified_poster(item):
 def reviewed_card_paths(item, gallery_reviewed):
     iid = item["id"]
     zone = item.get("zone")
-    if iid == CANDLEHOLDER_ID:
-        if zone != CANDLEHOLDER_ZONE or item.get("category") != "objects":
-            return set()
-    elif iid in BATCH_ITEMS:
+    if iid in BATCH_ITEMS:
         assigned = iid in BATCH_DISPLAY.get(zone, ()) or (zone == "main-room-a" and iid in MAIN_ROOM_ITEMS)
         if gallery_reviewed and iid in GALLERY_DISPLAY:
             assigned = zone == GALLERY_DISPLAY[iid]
@@ -246,26 +243,21 @@ def catalog_change_allowed(before, after, card_ids):
         after = without_batch_additions(before, after, batch_ids, existing)
         if after is None:
             return False
-    if CANDLEHOLDER_ID in card_ids and CANDLEHOLDER_ID not in existing:
-        old_items = {item["id"]: item for item in before["items"]}
-        normalized = []
-        for item in after["items"]:
-            iid = item["id"]
-            if iid == CANDLEHOLDER_ID:
-                continue
-            if iid in CANDLEHOLDER_SHELF_NEIGHBORS and item.get("zone") == CANDLEHOLDER_ZONE:
-                old = old_items[iid]
-                layer = item["layer"]
-                item = {**item,
-                        "layer": {**layer, "left": old["layer"]["left"],
-                                  "rect": {**layer["rect"], "left": old["layer"]["rect"]["left"]}},
-                        "hotspot": {**item["hotspot"], "left": old["hotspot"]["left"]}}
-            normalized.append(item)
-        after = {**after, "items": normalized,
-                 "zones": [{**zone, "items": [iid for iid in zone["items"] if iid != CANDLEHOLDER_ID]}
-                           if zone["id"] == CANDLEHOLDER_ZONE else zone for zone in after["zones"]],
-                 "categories": [{**row, "count": row["count"] - 1}
-                                if row["id"] == "objects" else row for row in after["categories"]]}
+    # The reviewed Objects B merge changes only the horizontal shelf positions
+    # relative to the gallery baseline.
+    old_items = {item["id"]: item for item in before["items"]}
+    normalized = []
+    for item in after["items"]:
+        iid = item["id"]
+        if iid in CANDLEHOLDER_SHELF_ITEMS and item.get("zone") == CANDLEHOLDER_ZONE and iid in existing:
+            old = old_items[iid]
+            layer = item["layer"]
+            item = {**item,
+                    "layer": {**layer, "left": old["layer"]["left"],
+                              "rect": {**layer["rect"], "left": old["layer"]["rect"]["left"]}},
+                    "hotspot": {**item["hotspot"], "left": old["hotspot"]["left"]}}
+        normalized.append(item)
+    after = {**after, "items": normalized}
     added = [item for item in after["items"] if item["id"] not in existing]
     added_ids = {item["id"] for item in added}
     if added:
@@ -346,10 +338,14 @@ def detail_diff(ctx):
         batch_assets.update(f"assets/zones/{zid}-cover-640.webp" for zid in BATCH_DISPLAY)
         batch_assets.update(f"assets/zones/{zid}-{width}.webp"
                             for zid in BATCH_DISPLAY if zid != BATCH_EXISTING_ZONE for width in (640, 1024, 1600))
-    candleholder_assets = {f"assets/zones/layers/{CANDLEHOLDER_ID}.webp",
-                           f"assets/zones/{CANDLEHOLDER_ZONE}-cover-640.webp"} if CANDLEHOLDER_ID in cards else set()
-    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets | candleholder_assets
     base_catalog = json_from_git(ctx.base, "data/catalog.json")
+    before_shelf = {item["id"]: item["layer"]["left"] for item in base_catalog["items"]
+                    if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
+    after_shelf = {item["id"]: item["layer"]["left"] for item in ctx.catalog["items"]
+                   if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
+    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets
+    if before_shelf.keys() == after_shelf.keys() and before_shelf != after_shelf:
+        companion_assets.add(f"assets/zones/{CANDLEHOLDER_ZONE}-cover-640.webp")
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
     problems = []
     for path in changed:
