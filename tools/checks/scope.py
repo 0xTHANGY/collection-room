@@ -21,6 +21,32 @@ OWNER_SOURCE = "data/source/owner-items-20261207b.json"
 RECORDS_SPINE_FIX = "349c4ce"
 MAIN_ROOM_REVIEW = "e798378"
 GALLERY_REVIEW = "e9f66f4e1a18c99cf2ff0445d5ef56c8110c9b3a"
+OBJECTS_SCALE_BASE = "bed7ec8"
+RECT_FIELDS = ("left", "top", "width", "height")
+OBJECTS_SCALE_RECTS = {
+    "toys-046": ("objects-a", (14.38825375, 38.01269, 11.7080625, 14.42871)),
+    "toys-061": ("objects-b", (31.6773984, 38.1667604, 10.6262832, 14.2746396)),
+    "toys-074": ("objects-b", (20.2853692, 63.1132772, 6.6753916, 14.6210928)),
+    "toys-075": ("objects-b", (62.7226776, 41.0948916, 9.7117048, 11.3465084)),
+    "toys-076": ("objects-b", (77.91533875, 38.715785, 9.1810125, 13.725615)),
+    "toys-087": ("objects-b", (38.1785502, 63.8828084, 7.6747896, 13.8515616)),
+    "toys-056": ("objects-c", (24.09317015, 13.2998056, 9.0847697, 14.0439444)),
+    "toys-079": ("objects-c", (48.47851625, 65.229488, 5.9348575, 12.504882)),
+    "toys-080": ("objects-c", (62.5023035, 65.229488, 5.663333, 12.504882)),
+    "toys-011": ("objects-d", (9.8, 44.531247, 12.304683, 7.910163)),
+    "toys-020": ("objects-d", (23.354683, 44.1162105, 8.4765625, 8.3251895)),
+    "toys-022": ("objects-d", (7.5, 62.3932335, 14.416451, 24.4231765)),
+    "toys-029": ("objects-d", (33.0812455, 32.71484, 8.25438, 19.72656)),
+    "toys-030": ("objects-d", (45.0397375, 46.826175, 2.513295, 5.615235)),
+    "toys-033": ("objects-d", (62.73284688, 37.5, 7.64732, 14.94141)),
+    "toys-057": ("objects-d", (22.43948767, 64.6707805, 17.369127, 22.1456295)),
+    "toys-058": ("objects-d", (40.33165133, 79.63958, 22.082536, 7.17682)),
+    "toys-065": ("objects-d", (62.937224, 72.38952, 6.5295, 14.42688)),
+    "toys-068": ("objects-d", (69.98976067, 72.38952, 8.05768, 14.42688)),
+    "toys-069": ("objects-d", (74.88016688, 38.3974556, 11.2319625, 14.0439444)),
+    "toys-081": ("objects-d", (78.57047733, 73.34155, 6.34815, 13.47485)),
+    "toys-111": ("objects-d", (85.441664, 63.5832645, 11.058336, 23.2331355)),
+}
 MAIN_ROOM_ASSETS = {f"assets/zones/main-room-a-{size}.webp"
                     for size in ("640", "1024", "1600", "cover-960")}
 CANDLEHOLDER_SHELF_ITEMS = {"toys-048", "toys-086", "toys-097", "toys-100"}
@@ -315,6 +341,36 @@ def without_batch_additions(before, after, added_ids, existing_ids):
             "items": [item for item in after["items"] if item["id"] not in added_ids]}
 
 
+def reviewed_objects_scale(before, after):
+    """Restore the exact reviewed rectangles when comparing with older catalog trees."""
+    base_items = {item["id"]: item for item in before["items"]}
+    original = {item["id"]: item for item in json_from_git(OBJECTS_SCALE_BASE, "data/catalog.json")["items"]}
+    normalized = []
+    matched = set()
+    for item in after["items"]:
+        iid = item["id"]
+        if iid in OBJECTS_SCALE_RECTS and iid in base_items:
+            zone, coords = OBJECTS_SCALE_RECTS[iid]
+            old = original[iid]
+            rect = dict(zip(RECT_FIELDS, coords))
+            layer = item["layer"]
+            if (item.get("zone") == old["zone"] == zone and
+                    item.get("category") == old["category"] == "objects" and
+                    item.get("hotspot") == layer.get("rect") == rect and
+                    all(layer.get(key) == value for key, value in rect.items())):
+                matched.add(iid)
+                item = {**item, "hotspot": old["hotspot"],
+                        "layer": {**layer, **{key: old["layer"][key] for key in RECT_FIELDS},
+                                  "rect": old["layer"]["rect"]}}
+        normalized.append(item)
+    covers = {
+        f"assets/zones/{zone}-cover-640.webp"
+        for zone in {zone for zone, _ in OBJECTS_SCALE_RECTS.values()}
+        if all(iid in matched for iid, (zid, _) in OBJECTS_SCALE_RECTS.items() if zid == zone)
+    }
+    return {**after, "items": normalized}, covers
+
+
 def detail_diff(ctx):
     # The room migration is a reviewed feature diff. Future mixed detail edits
     # compare against that immutable tree, including staged and untracked files.
@@ -343,7 +399,11 @@ def detail_diff(ctx):
                     if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
     after_shelf = {item["id"]: item["layer"]["left"] for item in ctx.catalog["items"]
                    if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
-    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets
+    compare_catalog = ctx.catalog
+    scale_covers = set()
+    if git("merge-base", ctx.base, OBJECTS_SCALE_BASE).decode().strip() == ctx.base:
+        compare_catalog, scale_covers = reviewed_objects_scale(base_catalog, ctx.catalog)
+    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets | scale_covers
     if before_shelf.keys() == after_shelf.keys() and before_shelf != after_shelf:
         companion_assets.add(f"assets/zones/{CANDLEHOLDER_ZONE}-cover-640.webp")
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
@@ -359,7 +419,7 @@ def detail_diff(ctx):
         if path in {".surgeignore", "README.md", "tools/check_all.py"} or path.startswith("tools/checks/"):
             continue
         if path == "data/catalog.json":
-            if not catalog_change_allowed(base_catalog, ctx.catalog, cards.keys()):
+            if not catalog_change_allowed(base_catalog, compare_catalog, cards.keys()):
                 problems.append(f"{path}: edits outside detail photos and reviewed catalog additions")
         elif path in CACHE_FILES:
             before = git("show", f"{ctx.base}:{path}").decode()
