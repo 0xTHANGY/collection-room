@@ -72,6 +72,80 @@ OBJECTS_SCALE_RECTS = {
     "toys-081": ("objects-d", (71.1694148, 73.34155, 6.34815, 13.47485)),
     "toys-111": ("objects-d", (80.941664, 63.5832645, 11.058336, 23.2331355)),
 }
+OBJECTS_PLACEMENT_BASE = "3b02c74"
+OBJECTS_PLACEMENT_RECUTS = {"toys-010", "toys-020", "toys-054", "toys-076", "toys-078", "toys-093"}
+OBJECTS_PLACEMENT_ARTIFACTS = {
+    "reports/placement-conventions.md", "reports/objects-placement-audit.json",
+    "reports/objects-skipped.json", "reports/objects-changes.json",
+    "screens/sample-objects-b-middle.jpg",
+    *(f"screens/after/objects-{letter}.jpg" for letter in "abcd"),
+    *(f"screens/objects-{letter}-before-after.jpg" for letter in "abcd"),
+}
+OBJECTS_PLACEMENT_RECTS = {
+    "toys-006": ("objects-d", (25.3342035, 16.99219, 3.94345, 10.35156)),
+    "toys-007": ("objects-d", (35.7442071, 16.99219, 3.94345, 10.35156)),
+    "toys-008": ("objects-d", (46.1542106, 13.67187, 4.94792, 13.67188)),
+    "toys-009": ("objects-d", (57.5686842, 19.04297, 3.64731, 8.30078)),
+    "toys-010": ("objects-d", (67.6575702, 22.7237989, 5.32853, 4.6574101)),
+    "toys-011": ("objects-d", (9.8, 44.5312433, 12.304683, 7.910163)),
+    "toys-020": ("objects-d", (24.7784479, 39.1564981, 9.0275391, 13.3272168)),
+    "toys-021": ("objects-b", (76.15453, 66.894535, 6.06515, 10.83984)),
+    "toys-022": ("objects-d", (11.10026, 62.4568318, 14.416451, 24.4231765)),
+    "toys-029": ("objects-d", (36.4386549, 32.7764917, 9.63725, 19.72656)),
+    "toys-030": ("objects-d", (48.7045369, 46.8437189, 2.83686, 5.615235)),
+    "toys-032": ("objects-d", (54.1823288, 38.5505848, 7.86242, 13.96484)),
+    "toys-033": ("objects-d", (64.6620565, 37.55298, 7.64732, 14.94141)),
+    "toys-045": ("objects-a", (11.0969243, 13.3936086, 15.77849, 14.03652)),
+    "toys-046": ("objects-a", (14.3545615, 38.0632346, 11.7080625, 14.42871)),
+    "toys-047": ("objects-a", (28.7150712, 13.3042254, 15.74629, 14.12211)),
+    "toys-048": ("objects-b", (14.5426223, 8.1540515, 6.84999, 19.23828)),
+    "toys-049": ("objects-a", (11.1064292, 62.4446663, 16.63597, 15.36183)),
+    "toys-050": ("objects-a", (46.3166608, 14.2260247, 15.70771, 13.18064)),
+    "toys-051": ("objects-a", (28.9846002, 33.2739855, 15.77799, 19.23828)),
+    "toys-052": ("objects-a", (29.586281, 61.197088, 16.61198, 16.62692)),
+    "toys-053": ("objects-c", (13.0968889, 8.1482217, 5.47222, 19.23828)),
+    "toys-054": ("objects-c", (15.5385178, 59.7069042, 6.8636211, 18.0839832)),
+    "toys-056": ("objects-c", (23.1829236, 13.336048, 9.0847697, 14.0439444)),
+    "toys-057": ("objects-d", (28.4513764, 64.6997253, 17.369127, 22.1456295)),
+    "toys-060": ("objects-b", (11.1354215, 44.1092591, 17.17969, 8.36078)),
+    "toys-061": ("objects-b", (32.6146222, 38.2376085, 10.6262832, 14.2746396)),
+    "toys-065": ("objects-d", (48.7355249, 72.4536457, 6.5295, 14.42688)),
+    "toys-068": ("objects-d", (58.1855362, 72.4391885, 10.59461, 14.42688)),
+    "toys-069": ("objects-d", (74.9280984, 38.4693592, 11.2319625, 14.0439444)),
+    "toys-071": ("objects-a", (47.6999826, 35.4171805, 16.21094, 17.05164)),
+    "toys-072": ("objects-c", (16.5597288, 33.245878, 8.82111, 19.23828)),
+    "toys-073": ("objects-b", (47.4778046, 34.2631364, 12.25502, 18.30082)),
+    "toys-074": ("objects-b", (20.2355528, 63.1880067, 6.6753916, 14.6210928)),
+    "toys-075": ("objects-b", (63.9591557, 41.1434564, 9.7117048, 11.3465084)),
+    "toys-076": ("objects-b", (77.96388, 38.7587509, 9.1610997, 13.725615)),
+    "toys-078": ("objects-c", (30.9970467, 58.6016066, 9.0036557, 19.23828)),
+    "toys-079": ("objects-c", (48.6134733, 65.2592665, 5.9348575, 12.504882)),
+    "toys-080": ("objects-c", (63.1954664, 65.2685708, 4.83262, 12.504882)),
+    "toys-081": ("objects-d", (71.7234411, 73.3715004, 6.34815, 13.47485)),
+    "toys-084": ("objects-c", (32.7079686, 33.2802336, 7.78784, 19.23828)),
+    "toys-085": ("objects-c", (47.8048859, 33.2729567, 8.40293, 19.23828)),
+    "toys-086": ("objects-b", (36.538892, 8.2056694, 7.48155, 19.23828)),
+    "toys-087": ("objects-b", (37.1075127, 63.9135946, 7.6747896, 13.8515616)),
+    "toys-088": ("objects-b", (55.0001857, 58.5388467, 10.91594, 19.23828)),
+    "toys-089": ("objects-d", (79.4045282, 11.7534722, 5.50926, 15.625)),
+    "toys-092": ("objects-c", (36.8842253, 8.1872417, 8.86764, 19.21656)),
+    "toys-093": ("objects-c", (50.3524475, 8.1655896, 5.6155937, 19.23828)),
+    "toys-094": ("objects-c", (60.5761058, 8.1542981, 5.85938, 19.23828)),
+    "toys-095": ("objects-a", (63.9034008, 16.6065798, 12.24867, 10.78416)),
+    "toys-096": ("objects-a", (66.8679492, 41.447654, 11.2629, 11.03516)),
+    "toys-097": ("objects-b", (59.1688463, 8.3461744, 5.40194, 19.04297)),
+    "toys-098": ("objects-a", (78.043602, 17.031693, 11.48237, 10.35622)),
+    "toys-099": ("objects-a", (81.081841, 40.9544328, 7.7066, 11.52344)),
+    "toys-100": ("objects-b", (79.7550251, 7.8589477, 4.55187, 19.53125)),
+    "toys-101": ("objects-a", (48.0587436, 65.2210451, 13.26885, 12.56055)),
+    "toys-102": ("objects-a", (63.2161861, 67.9322031, 12.65817, 9.84964)),
+    "toys-103": ("objects-a", (77.7511944, 67.7688565, 11.78857, 10.03037)),
+    "toys-104": ("objects-c", (63.5455747, 40.1708013, 6.51024, 12.30469)),
+    "toys-105": ("objects-c", (71.0469609, 16.1683313, 16.5154, 11.23047)),
+    "toys-106": ("objects-c", (76.6558578, 66.1869917, 8.46808, 11.62109)),
+    "toys-107": ("objects-c", (77.3391278, 40.6677564, 6.8391, 12.01172)),
+    "toys-111": ("objects-d", (80.9948291, 63.6630184, 11.058336, 23.2331355)),
+}
 MAIN_ROOM_ASSETS = {f"assets/zones/main-room-a-{size}.webp"
                     for size in ("640", "1024", "1600", "cover-960")}
 CANDLEHOLDER_SHELF_ITEMS = {"toys-048", "toys-086", "toys-097", "toys-100"}
@@ -366,34 +440,39 @@ def without_batch_additions(before, after, added_ids, existing_ids):
             "items": [item for item in after["items"] if item["id"] not in added_ids]}
 
 
-def reviewed_objects_scale(before, after):
+def normalize_objects_rects(before, after, review_base, reviewed_rects, recuts=()):
     """Restore the exact reviewed rectangles when comparing with older catalog trees."""
     base_items = {item["id"]: item for item in before["items"]}
-    original = {item["id"]: item for item in json_from_git(OBJECTS_SCALE_BASE, "data/catalog.json")["items"]}
+    original = {item["id"]: item for item in json_from_git(review_base, "data/catalog.json")["items"]}
     normalized = []
     matched = set()
+    assets = set()
     for item in after["items"]:
         iid = item["id"]
-        if iid in OBJECTS_SCALE_RECTS and iid in base_items:
-            zone, coords = OBJECTS_SCALE_RECTS[iid]
+        if iid in reviewed_rects and iid in base_items:
+            zone, coords = reviewed_rects[iid]
             old = original[iid]
             rect = dict(zip(RECT_FIELDS, coords))
             layer = item["layer"]
-            if (item.get("zone") == old["zone"] == zone and
+            if (layer.get("image") == old["layer"]["image"] and
+                    item.get("zone") == old["zone"] == zone and
                     item.get("category") == old["category"] == "objects" and
                     item.get("hotspot") == layer.get("rect") == rect and
                     all(layer.get(key) == value for key, value in rect.items())):
                 matched.add(iid)
+                if iid in recuts:
+                    assets.add(layer["image"])
+                    assets.update(entry["src"] for entry in old["detail_images"])
                 item = {**item, "hotspot": old["hotspot"],
                         "layer": {**layer, **{key: old["layer"][key] for key in RECT_FIELDS},
                                   "rect": old["layer"]["rect"]}}
         normalized.append(item)
     covers = {
         f"assets/zones/{zone}-cover-640.webp"
-        for zone in {zone for zone, _ in OBJECTS_SCALE_RECTS.values()}
-        if all(iid in matched for iid, (zid, _) in OBJECTS_SCALE_RECTS.items() if zid == zone)
+        for zone in {zone for zone, _ in reviewed_rects.values()}
+        if all(iid in matched for iid, (zid, _) in reviewed_rects.items() if zid == zone)
     }
-    return {**after, "items": normalized}, covers
+    return {**after, "items": normalized}, covers | assets
 
 RELEASE_ROOM_ASSETS = {"assets/zones/layers/toys-058.webp"} | {
     f"assets/zones/{zone}-cover-640.webp" for zone in ("objects-a", "objects-d", "rugs-a")
@@ -517,11 +596,17 @@ def detail_diff(ctx):
                     if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
     after_shelf = {item["id"]: item["layer"]["left"] for item in ctx.catalog["items"]
                    if item["id"] in CANDLEHOLDER_SHELF_ITEMS and item["zone"] == CANDLEHOLDER_ZONE}
-    compare_catalog, phase_two_assets = normalize_phase_two_recuts(ctx.catalog)
+    compare_catalog, placement_assets = normalize_objects_rects(
+        base_catalog, ctx.catalog, OBJECTS_PLACEMENT_BASE, OBJECTS_PLACEMENT_RECTS,
+        OBJECTS_PLACEMENT_RECUTS,
+    )
+    compare_catalog, phase_two_assets = normalize_phase_two_recuts(compare_catalog)
     scale_covers = set()
     if git("merge-base", ctx.base, OBJECTS_SCALE_BASE).decode().strip() == ctx.base:
-        compare_catalog, scale_covers = reviewed_objects_scale(base_catalog, compare_catalog)
-    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets | scale_covers | phase_two_assets
+        compare_catalog, scale_covers = normalize_objects_rects(
+            base_catalog, compare_catalog, OBJECTS_SCALE_BASE, OBJECTS_SCALE_RECTS,
+        )
+    companion_assets = card_paths | shelf_assets | batch_assets | poster_assets | scale_covers | phase_two_assets | placement_assets
     if before_shelf.keys() == after_shelf.keys() and before_shelf != after_shelf:
         companion_assets.add(f"assets/zones/{CANDLEHOLDER_ZONE}-cover-640.webp")
     if gallery_reviewed:
@@ -547,13 +632,24 @@ def detail_diff(ctx):
     } | {f"screens/audit/sheet-{index:02d}.jpg" for index in range(1, 29)}
     predates_main_room = not any(zone["id"] == "main-room-a" for zone in base_catalog["zones"])
     problems = []
+    object_details = {
+        entry["src"] for item in ctx.catalog["items"] if item.get("category") == "objects"
+        for entry in item.get("detail_images", [])
+    }
+    placement_changes = Context(OBJECTS_PLACEMENT_BASE, ctx.origin).changes
     for path in changed:
+        if path in object_details and path in placement_changes:
+            if path not in placement_assets or not (ROOT / path).is_file():
+                problems.append(f"{path}: outside the reviewed Objects recuts")
+            continue
         if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
             continue
         if path in MAIN_ROOM_ASSETS and (ROOT / path).is_file() and (
                 (ROOT / path).read_bytes() == git("show", f"{MAIN_ROOM_REVIEW}:{path}")):
             continue
         if path in companion_assets and (ROOT / path).is_file():
+            continue
+        if placement_assets and path in OBJECTS_PLACEMENT_ARTIFACTS and (ROOT / path).is_file():
             continue
         if recut_reviewed and path in audit_artifacts and (ROOT / path).is_file():
             continue

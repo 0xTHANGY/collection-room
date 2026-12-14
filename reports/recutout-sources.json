@@ -110,5 +110,47 @@
     "method": "Antialiased traced silhouette",
     "which": "detail",
     "note": "LOEWE’s product photo shows the matching 170 g Scent of Marihuana candle, dark green vessel and leafy carton."
+  },
+  {
+    "id": "toys-010",
+    "url": "git:3b02c74:assets/items/detail/toys-010-800.webp",
+    "method": "Background color segmentation, edge color extension and 17° clockwise rotation",
+    "which": "both",
+    "note": "angle — Straightened and rematted the existing high-resolution detail for both views. Exact existing detail; no matching straight product photo of this sleeve was verified."
+  },
+  {
+    "id": "toys-020",
+    "url": "https://cdn.shopify.com/s/files/1/0794/0613/7589/files/white_1_2_1.jpg?v=1776019619",
+    "method": "Luminance mask with strap opening, interior color extension and soft alpha",
+    "which": "both",
+    "note": "angle — Used the straight-on cream Kilburn packshot for both views. The cream first-generation Kilburn has the same gold script, three knobs and burgundy strap. https://www.samma3a.com/en-sa/products/marshall-kilburn-wireless-stereo-speaker-cream?variant=47979012849909"
+  },
+  {
+    "id": "toys-054",
+    "url": "https://baseec-img-mng.akamaized.net/images/item/origin/708dc8374e1b993b271ea9a794bd1402.jpg?im=Resize%2Cwidth%3D1280%2Ctype%3Dnormal&imformat=generic&q=90",
+    "method": "Chroma segmentation, silhouette isolation and edge color extension",
+    "which": "both",
+    "note": "angle — Used the maker’s upright pistachio tin packshot for both views. The pistachio color, embossed side lettering, and lid match the original tin. https://www.35mm.store/items/97509980"
+  },
+  {
+    "id": "toys-076",
+    "url": "git:3b02c74:assets/zones/layers/toys-076.webp",
+    "method": "Four-point perspective rectification and alpha trim",
+    "which": "both",
+    "note": "angle — Rectified the existing box face for both views. Exact existing MoMA package; alternate product material shows loose coasters rather than this box face."
+  },
+  {
+    "id": "toys-078",
+    "url": "https://images.stockx.com/images/Supreme-Yawataya-Isogoro-Spices-Set-of-3-Multicolor.jpg",
+    "method": "Luminance matte, interior color extension and soft alpha",
+    "which": "both",
+    "note": "angle — Used the matching straight-on open three-tin packshot for both views. The lid artwork, three patterned tins and gold caps match the existing boxed set. https://stockx.com/supreme-yawataya-isogoro-spices-set-of-3-multicolor"
+  },
+  {
+    "id": "toys-093",
+    "url": "git:3b02c74:assets/items/detail/toys-093-800.webp",
+    "method": "Antialiased traced bottle silhouette applied to the existing detail alpha",
+    "which": "both",
+    "note": "angle — Reused the matching straight-on Reptile detail packshot and removed its rectangular residue in both views. Exact existing image with legible REPTILE label and the same cap and glass profile. Manufacturer variant confirmation: https://www.celine.com/en-ee/haute-parfumerie/fragrances/reptile-eau-de-parfum-100ml-6PC1H0905.37TT.html"
   }
 ]
