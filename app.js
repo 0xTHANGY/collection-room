@@ -878,6 +878,7 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
       openItem(item, link);
     });
   }
+  return link;
 }
 let keyboardRoomLink = null;
 document.addEventListener('click', (event) => {
@@ -971,7 +972,8 @@ async function initCatalog() {
       } else {
         const label = document.createElement('span');
         label.textContent = bilingualLabel(c);
-        count.textContent = `${c.count} 件`;
+        const rooms = catalog.zones.filter(z => z.category === c.id).length;
+        count.textContent = `${c.count} 件 · ${rooms} 间`;
         a.append(label, count);
         $('room-tiles').append(a);
       }
@@ -979,7 +981,13 @@ async function initCatalog() {
     for (const c of catalog.categories) {
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
-      appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
+      const link = appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
+      if (!images.length && zone?.layout === 'record-wall') {
+        const preview = document.createElement('span');
+        preview.className = 'records-preview';
+        preview.setAttribute('aria-hidden', 'true');
+        link.prepend(preview);
+      }
     }
     try {
       const featuredResponse = await fetch(withV('data/featured.json'));

@@ -820,3 +820,12 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 
 /* Item 1: Bilingual browse links */
 .browse-nav a span{font-style:italic;color:var(--muted)}
+
+/* Item 3: Records cover in the overview */
+#overview-grid .records-preview { display: grid; width: 100%; margin-top: 0; }
+#overview-grid a:has(.records-preview) { border-top: 0; }
+
+/* Item 5: Room tile counts */
+@media (max-width: 650px) {
+  #room-tiles .room-tile { grid-template-columns: minmax(0, 1fr); }
+}
