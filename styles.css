@@ -829,3 +829,25 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 @media (max-width: 650px) {
   #room-tiles .room-tile { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Item 4: Room cards fade in on scroll */
+#room-tiles .room-tile.tile-reveal {
+  opacity: 0;
+  transform: translateY(16px);
+}
+#room-tiles .room-tile.tile-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  transition-property: opacity, transform;
+  transition-duration: 600ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+@media (prefers-reduced-motion: reduce) {
+  #room-tiles .room-tile.tile-reveal,
+  #room-tiles .room-tile.tile-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

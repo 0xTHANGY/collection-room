@@ -978,6 +978,21 @@ async function initCatalog() {
         $('room-tiles').append(a);
       }
     }
+    if (!reduceMotion.matches && window.IntersectionObserver) {
+      const observer = new IntersectionObserver(entries => {
+        let index = 0;
+        for (const entry of entries) {
+          if (!entry.isIntersecting || entry.intersectionRatio < 0.12) continue;
+          entry.target.style.setProperty('--reveal-delay', `${index++ * 60}ms`);
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      }, { threshold: 0.12 });
+      for (const tile of document.querySelectorAll('#room-tiles .room-tile')) {
+        tile.classList.add('tile-reveal');
+        observer.observe(tile);
+      }
+    }
     for (const c of catalog.categories) {
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
