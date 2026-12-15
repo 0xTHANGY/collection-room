@@ -167,6 +167,25 @@ function openItem(item, trigger) {
   currentItem = item;
   originSnapshot = originRectFor(trigger, item);
   dialog.dataset.itemId = item.id;
+  fillDetail(item);
+  flipState = 'opening';
+  closeQueued = false;
+  const copy = dialog.querySelector('.detail-copy');
+  dialog.showModal();
+  copy.scrollTop = 0;
+  document.body.classList.add('modal-open');
+  updateBackToTop();
+  dialog.classList.add('is-open');
+  const origin = originSnapshot;
+  if (!origin || origin.width < 2 || origin.height < 2) {
+    clearFlipStyles();
+    finishOpen();
+    return;
+  }
+  ++flipGen;
+  openFlip(origin);
+}
+function fillDetail(item) {
   const isRecord = item.category === 'records';
   const isMainRoom = item.category === 'main-room';
   dialog.lang = isMainRoom ? 'en' : document.documentElement.lang;
@@ -255,22 +274,48 @@ function openItem(item, trigger) {
   } else {
     syncGhostPhoto();
   }
-  flipState = 'opening';
-  closeQueued = false;
-  const copy = dialog.querySelector('.detail-copy');
-  dialog.showModal();
-  copy.scrollTop = 0;
-  document.body.classList.add('modal-open');
-  updateBackToTop();
-  dialog.classList.add('is-open');
-  const origin = originSnapshot;
-  if (!origin || origin.width < 2 || origin.height < 2) {
-    clearFlipStyles();
-    finishOpen();
-    return;
+  renderRelated(item);
+}
+function renderRelated(item) {
+  const brandKey = value => typeof value === 'string' ? value.trim().toLowerCase() : '';
+  const brand = brandKey(item.brand);
+  const start = catalog.items.findIndex(entry => entry.id === item.id) + 1;
+  const candidates = catalog.items.slice(start).concat(catalog.items.slice(0, start))
+    .filter(entry => entry.id !== item.id && (entry.detail_images?.length || entry.card_images?.length));
+  const picks = brand && brand !== 'unknown'
+    ? candidates.filter(entry => brandKey(entry.brand) === brand).slice(0, 4) : [];
+  if (picks.length < 3) {
+    for (const entry of candidates) {
+      if (entry.category === item.category && !picks.includes(entry)) picks.push(entry);
+      if (picks.length === 4) break;
+    }
   }
-  ++flipGen;
-  openFlip(origin);
+  const list = $('detail-related-list');
+  list.replaceChildren();
+  $('detail-related').hidden = !picks.length;
+  for (const entry of picks) {
+    const li = document.createElement('li');
+    const button = makeButton('', () => {
+      currentItem = entry;
+      dialog.dataset.itemId = entry.id;
+      fillDetail(entry);
+      dialog.querySelector('.detail-copy').scrollTop = 0;
+      dialog.scrollTop = 0;
+      if (location.hash === `#/item/${item.id}`) history.replaceState(history.state, '', `#/item/${entry.id}`);
+      $('detail-name').focus({preventScroll:true});
+    }, 'related-item');
+    button.dataset.itemId = entry.id;
+    button.setAttribute('aria-label', cleanDisplayName(entry.name || entry.display_name || entry.id));
+    const image = document.createElement('img');
+    image.alt = '';
+    image.loading = 'lazy';
+    const source = entry.detail_images?.find(photo => photo.width === 400)
+      || entry.card_images?.find(photo => photo.width === 400) || entry.card_images?.[0] || entry.detail_images[0];
+    image.src = withV(source.src);
+    button.append(image);
+    li.append(button);
+    list.append(li);
+  }
 }
 function requestClose() {
   if (flipState === 'idle' || flipState === 'closing') return;

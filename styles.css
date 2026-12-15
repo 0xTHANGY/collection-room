@@ -939,3 +939,32 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 @media (max-width: 650px) {
   #back-to-top { bottom: 16px; }
 }
+
+/* Item 12: Related items in the detail dialog */
+.detail-related {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding-top: 18px;
+}
+.detail-related ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+.detail-related li { min-width: 0; }
+.related-item {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #e9e6df;
+  overflow: hidden;
+  cursor: pointer;
+}
+.related-item img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.related-item:hover { border-color: var(--accent); }
