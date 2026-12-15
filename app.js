@@ -48,8 +48,8 @@ const I18N = {
   photoPending: { zh: '照片待补充', en: 'Photo pending' },
   navigation: { zh: '分室导航', en: 'Room navigation' },
   zones: { zh: '区域', en: 'Zones' },
-  prevZone: { zh: '← 上一区', en: '← Previous zone' },
-  nextZone: { zh: '下一区 →', en: 'Next zone →' },
+  prevZone: { zh: '← 上一区', en: '← Prev' },
+  nextZone: { zh: '下一区 →', en: 'Next →' },
   hint: { zh: '点击物件，或从清单打开收藏卡片。', en: 'Click an object or select it from the list to open its details.' },
   listHint: { zh: '物件位置待补充，请从清单打开收藏卡片。', en: 'Object positions are pending. Select an object from the list to open its details.' },
 };
@@ -944,10 +944,12 @@ function renderZone(zone, selected) {
     tabs.setAttribute('aria-label', isBilingualRoom(zone.category) ? categoryLabel(zone.category) : t('zones'));
     const index = siblings.indexOf(zone);
     const prev = makeButton(t('prevZone'), () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
+    if (lang === 'en') prev.setAttribute('aria-label', 'Previous zone');
     const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
     for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
     tabs.append(letters);
     const next = makeButton(t('nextZone'), () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
+    if (lang === 'en') next.setAttribute('aria-label', 'Next zone');
     const currentLetter = letters.querySelector('[aria-current]');
     if (currentLetter) requestAnimationFrame(() => {
       letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
