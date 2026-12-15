@@ -1,0 +1,1001 @@
+'use strict';
+const $ = (id) => document.getElementById(id);
+const dialog = $('item-dialog');
+let opener = null;
+let imageRequest = 0;
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const HANG = { spring: 8, damping: 1.1, max: 10, push: 0.2 };
+const SKEW = { spring: 40, damping: 7, lag: 0.22, max: 2 };
+const FLIP_MS = 650;
+const FLIP_EASE = 'cubic-bezier(0.22, 1, 0.36, 1)';
+const layersById = new Map();
+let flipState = 'idle';
+let closeQueued = false;  // kept for diagnostics only: a close during opening now interrupts instead of queueing
+let flipAnim = null;      // the one running card flight (Web Animations)
+let flipTimer = 0;        // wall-clock fallback that ends that flight
+let ghost = null;         // visual stand-in that flies; the real dialog never moves
+let veil = null;          // stand-in for the dialog backdrop while a closed card flies home
+let originSnapshot = null;
+let currentItem = null;
+function invertTransform(from, to) {
+  const sx = to.width ? from.width / to.width : 1;
+  const sy = to.height ? from.height / to.height : 1;
+  return `translate(${(from.left - to.left).toFixed(2)}px, ${(from.top - to.top).toFixed(2)}px) scale(${sx.toFixed(4)}, ${sy.toFixed(4)})`;
+}
+function originRectFor(trigger, item) {
+  if (trigger?.classList.contains('list-item')) return trigger.getBoundingClientRect();
+  if (trigger?.closest('#featured-grid')) return trigger.getBoundingClientRect();
+  const scope = trigger?.closest('#zone-view') || $('hub-view');
+  const layer = item?.id ? scope.querySelector(`[data-layer-item-id="${item.id}"] .layer`) || layersById.get(item.id) : null;
+  if (layer) return layer.getBoundingClientRect();
+  return trigger?.getBoundingClientRect() ?? null;
+}
+function clearFlipStyles() {
+  stopFlip();
+  dialog.style.transition = 'none';
+  dialog.style.transform = '';
+  dialog.style.opacity = '';
+  dialog.style.willChange = '';
+}
+// v2.3.2 close fix. Before, the dialog itself flew (CSS transitions) and closing was a chain of deferred steps:
+// a close asked for while the card was opening only set closeQueued and waited for the opening flight to end
+// (transitionend or a 730 ms timer), then the closing flight ran and dialog.close() came from another
+// transitionend/timer. When the page is starved (heavy parallel load) frames and timers are delayed by seconds
+// while input still arrives, so after Esc / ✕ the dialog stayed open for seconds. Stray transitionend events
+// of one flight could also end the next one, and the opening transition started in an unguarded rAF.
+// Now the real dialog never moves: Esc / ✕ close it synchronously inside the input handler, and a ghost
+// copy in the top layer plays the same flight (same keyframes, 650 ms, same easing). The ghost never takes
+// pointer events, so the ✕ is clickable and stable from the first frame.
+function removeGhost() {
+  for (const el of [ghost, veil]) {
+    if (!el) continue;
+    try { el.hidePopover(); } catch (e) { /* not shown as popover */ }
+    el.remove();
+  }
+  ghost = veil = null;
+}
+function stopFlip() {
+  if (flipTimer) { window.clearTimeout(flipTimer); flipTimer = 0; }
+  const anim = flipAnim;
+  flipAnim = null;
+  anim?.cancel();
+  removeGhost();
+}
+function showOnTop(el) {
+  el.setAttribute('aria-hidden', 'true');
+  el.inert = true;
+  el.popover = 'manual';
+  document.body.append(el);
+  try { el.showPopover(); } catch (e) { /* falls back to the fixed z-index layer */ }
+}
+function makeGhost(rect) {
+  const g = document.createElement('div');
+  g.className = 'card-ghost';
+  const cs = getComputedStyle(dialog);
+  for (const p of ['display', 'gridTemplateColumns', 'boxSizing', 'padding', 'borderTop', 'borderRight', 'borderBottom', 'borderLeft', 'borderRadius', 'background', 'color', 'boxShadow', 'font', 'lineHeight', 'letterSpacing']) g.style[p] = cs[p];
+  Object.assign(g.style, {
+    position: 'fixed', inset: 'auto', left: `${rect.left}px`, top: `${rect.top}px`, width: `${rect.width}px`, height: `${rect.height}px`,
+    margin: '0', maxWidth: 'none', maxHeight: 'none', overflow: 'hidden', pointerEvents: 'none', transformOrigin: 'top left', zIndex: '2147483647'
+  });
+  for (const child of dialog.children) g.append(child.cloneNode(true));
+  const brand = $('detail-brand');
+  g.querySelectorAll('[id]').forEach((el) => {
+    if (el.id === 'detail-brand') { el.style.fontSize = getComputedStyle(brand).fontSize; el.style.color = getComputedStyle(brand).color; }
+    el.removeAttribute('id');
+  });
+  const closeButton = $('close-dialog');
+  const ghostClose = g.querySelector('.close');
+  if (ghostClose && closeButton.matches(':focus-visible')) {
+    const fc = getComputedStyle(closeButton);
+    Object.assign(ghostClose.style, { outline: fc.outline, outlineOffset: fc.outlineOffset });
+  }
+  g.querySelectorAll('[autofocus]').forEach((el) => el.removeAttribute('autofocus'));
+  g.querySelectorAll('img').forEach((img) => { img.loading = 'eager'; });
+  g.scrollTop = dialog.scrollTop;
+  showOnTop(g);
+  g.querySelector('.detail-copy').scrollTop = dialog.querySelector('.detail-copy').scrollTop;
+  return g;
+}
+function fitGhost() {
+  // Keep the flying copy aligned if the real card resizes.
+  if (!ghost || flipState !== 'opening') return;
+  const r = dialog.getBoundingClientRect();
+  Object.assign(ghost.style, { left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px`, height: `${r.height}px` });
+}
+$('detail-image').addEventListener('load', fitGhost);
+function syncGhostPhoto() {
+  if (!ghost) return;
+  const photo = $('detail-image');
+  const img = ghost.querySelector('.detail-photo img');
+  const status = ghost.querySelector('.detail-photo p');
+  if (img) { img.sizes = photo.sizes; img.srcset = photo.srcset; img.src = photo.src; img.hidden = photo.hidden; }
+  if (status) { status.hidden = $('photo-status').hidden; status.textContent = $('photo-status').textContent; }
+  fitGhost();
+}
+function runFlip(target, keyframes, duration, done) {
+  if (flipTimer) { window.clearTimeout(flipTimer); flipTimer = 0; }
+  flipAnim?.cancel();
+  const anim = target.animate(keyframes, { duration, easing: FLIP_EASE, fill: 'forwards' });
+  flipAnim = anim;
+  let finished = false;
+  const finish = () => {
+    if (finished || flipAnim !== anim) return;
+    finished = true;
+    if (flipTimer) { window.clearTimeout(flipTimer); flipTimer = 0; }
+    done();
+  };
+  anim.finished.then(finish, () => {});  // a cancelled flight was superseded: nothing to do
+  flipTimer = window.setTimeout(finish, duration + 80);
+}
+function openFlip(from) {
+  const last = dialog.getBoundingClientRect();
+  ghost = makeGhost(last);
+  // v2.3.2 1px fix: until v2.3.1 the real dialog itself was animated, so it was rasterised as its own compositor
+  // layer from its first frame (reduced motion: a filled opacity animation that stays on it; normal motion: the
+  // transform/opacity transition, dropped when it ends). Text at fractional y (tag, brand, rule, story) snaps to
+  // pixels differently with and without that layer, which moved the right column 1px. Keep the same layer state.
+  dialog.style.willChange = reduceMotion.matches ? 'opacity' : 'transform, opacity';
+  dialog.style.opacity = '0';  // the real card waits, in place and clickable, under its flying copy
+  const frames = reduceMotion.matches
+    ? [{ opacity: 0 }, { opacity: 1 }]
+    : [{ transform: invertTransform(from, last), opacity: 0.4 }, { transform: 'none', opacity: 1 }];
+  runFlip(ghost, frames, FLIP_MS, finishOpen);
+}
+function finishOpen() {
+  if (!dialog.open || flipState !== 'opening') return;
+  flipState = 'open';
+  closeQueued = false;
+  dialog.style.opacity = '';
+  stopFlip();
+  if (!reduceMotion.matches) dialog.style.willChange = '';  // as the old transition did when it ended
+}
+function openItem(item, trigger) {
+  // v2.3 keyboard fix: dialog.close() dispatches 'close' asynchronously. A key press that lands
+  // between the two used to see flipState === 'closing' and was ignored. Settle the close first.
+  if (flipState !== 'idle' && !dialog.open) settleClose(false);  // closed elsewhere; its 'close' event is still queued
+  if (flipState !== 'idle') return;
+  stopFlip();  // a previous card may still be flying home
+  opener = trigger;
+  // Keep room cards on the existing history entry. Featured links push their own entry.
+  cardReturnHash = null;
+  if (item.zone && !$('zone-view').hidden) {
+    const z = catalog.zones.find(z => z.id === item.zone);
+    cardReturnHash = location.hash && location.hash !== `#/item/${item.id}` ? location.hash : zoneHash(z);
+    // The entry is tagged so a later Forward onto it shows the zone only (v2.3.1).
+    history.replaceState({ collectionCard: true }, '', `#/item/${item.id}`);
+  }
+  currentItem = item;
+  originSnapshot = originRectFor(trigger, item);
+  dialog.dataset.itemId = item.id;
+  const isRecord = item.category === 'records';
+  const isMainRoom = item.category === 'main-room';
+  dialog.lang = isMainRoom ? 'en' : document.documentElement.lang;
+  $('close-dialog').setAttribute('aria-label', isMainRoom ? 'Close item details' : '关闭收藏卡片');
+  $('story-label-translation').hidden = isMainRoom;
+  const brandText = isRecord
+    ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
+    : (!item.brand || item.brand === 'Unknown') ? (isMainRoom ? 'Brand unknown' : '品牌待补充') : item.brand;
+  $('detail-brand').textContent = brandText;
+  $('detail-brand').hidden = !brandText;
+  $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
+  for (const [label, value] of [
+    [isMainRoom ? 'Official name' : '正式名称', item.officialName],
+    [isMainRoom ? 'Series' : '系列', item.series],
+    [isMainRoom ? 'Year' : '年份', isRecord ? null : item.year],
+    [isMainRoom ? 'Size' : '尺寸', item.size],
+  ]) {
+    if (!value) continue;
+    const detail = document.createElement('span');
+    detail.lang = hasCJK(String(value)) ? 'zh-CN' : 'en';
+    detail.textContent = value;
+    const caption = document.createElement('span');
+    caption.lang = dialog.lang;
+    caption.textContent = `${label} · `;
+    $('detail-brand').append(document.createElement('br'), caption, detail);
+    $('detail-brand').hidden = false;
+  }
+  const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
+  const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
+  $('detail-id').textContent = `${item.id} / ${detailNumber}`;
+  const detailName = item.display_name || item.name || item.id;
+  $('detail-name').textContent = detailName;
+  $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
+  $('detail-category').textContent = categoryLabel(item.category);
+  const story = typeof item.story === 'string' ? item.story : '故事待补充';
+  $('detail-story').textContent = isMainRoom && story === '故事待补充' ? 'Story pending.' : story;
+  const photo = $('detail-image');
+  const status = $('photo-status');
+  const request = ++imageRequest;
+  for (const figure of $('detail-photo').querySelectorAll('.record-photo-link')) figure.remove();
+  if (isRecord) {
+    for (const [images, label, className] of [
+      [item.disc_images, '唱片盘面照片', 'disc'],
+      [item.back_images, '封套背面照片', 'back'],
+    ]) {
+      const path = images?.at(-1)?.src;
+      if (!isSafePath(path)) continue;
+      const link = document.createElement('a');
+      link.className = `record-photo-link record-photo-${className}`;
+      link.href = withV(path);
+      link.textContent = label;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      $('detail-photo').append(link);
+    }
+  }
+  photo.hidden = true;
+  photo.alt = item.display_name || item.id;
+  status.hidden = false;
+  const details = item.detail_images;
+  const cards = item.card_images;
+  const sources = details?.length ? details : cards;
+  const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
+  const unavailable = isMainRoom ? 'Photo unavailable.' : `照片暂时无法显示 · ${item.display_name || item.id}`;
+  status.textContent = isRecord && !source ? '照片待补充 · Photo coming' : unavailable;
+  if (source) {
+    status.textContent = isMainRoom ? 'Loading photo…' : '照片加载中…';
+    const loader = new Image();
+    loader.onload = () => {
+      if (request !== imageRequest) return;
+      photo.sizes = loader.sizes;
+      photo.srcset = loader.srcset;
+      photo.src = withV(source);
+      photo.hidden = false;
+      status.hidden = true;
+      syncGhostPhoto();
+    };
+    loader.onerror = () => {
+      if (request !== imageRequest) return;
+      status.textContent = unavailable;
+      syncGhostPhoto();
+    };
+    loader.sizes = '(max-width: 650px) 96vw, (max-width: 1250px) 55vw, 690px';
+    loader.srcset = sources?.length ? srcset(sources) : `${withV(source)} 800w`;
+    loader.src = withV(source);
+  } else {
+    syncGhostPhoto();
+  }
+  flipState = 'opening';
+  closeQueued = false;
+  const copy = dialog.querySelector('.detail-copy');
+  dialog.showModal();
+  copy.scrollTop = 0;
+  document.body.classList.add('modal-open');
+  dialog.classList.add('is-open');
+  const origin = originSnapshot;
+  if (!origin || origin.width < 2 || origin.height < 2) {
+    clearFlipStyles();
+    finishOpen();
+    return;
+  }
+  ++flipGen;
+  openFlip(origin);
+}
+function requestClose() {
+  if (flipState === 'idle' || flipState === 'closing') return;
+  if (!dialog.open) { settleClose(true); return; }
+  if (history.state?.featuredCard && location.hash === `#/item/${currentItem.id}`) {
+    flipState = 'closing';
+    history.back();
+    return;
+  }
+  const last = dialog.getBoundingClientRect();  // the real dialog is never transformed
+  const origin = originRectFor(opener, currentItem) || originSnapshot;
+  const backdrop = Number(getComputedStyle(dialog, '::backdrop').opacity);
+  // Build the flight first (it needs the open dialog's layout), then close for real, synchronously.
+  let from = { transform: 'none', opacity: 1 };
+  let duration = FLIP_MS;
+  let g = null;
+  if (flipState === 'opening' && ghost && flipAnim) {
+    // Opening is interrupted, not waited for: fly back from where the copy is now, as fast as it came.
+    const cs = getComputedStyle(ghost);
+    from = { transform: cs.transform, opacity: Number(cs.opacity) };
+    duration = Math.max(0, Math.min(FLIP_MS, Number(flipAnim.currentTime) || 0));
+    flipAnim.cancel();
+    flipAnim = null;
+    g = ghost;
+    ghost = null;
+  } else {
+    stopFlip();
+    g = makeGhost(last);
+  }
+  flipState = 'closing';
+  closeQueued = false;
+  dialog.classList.remove('is-open');
+  dialog.close();
+  settleClose(true);  // URL, focus and state are restored now; the queued 'close' event finds nothing to do
+  const animate = duration >= 17 && (reduceMotion.matches || (origin && origin.width >= 2 && origin.height >= 2));
+  if (!animate) {
+    try { g.hidePopover(); } catch (e) { /* not shown as popover */ }
+    g.remove();
+    return;
+  }
+  if (!reduceMotion.matches && backdrop > 0) {
+    veil = document.createElement('div');
+    veil.className = 'card-veil';
+    Object.assign(veil.style, { position: 'fixed', inset: '0', width: 'auto', height: 'auto', margin: '0', padding: '0', border: '0', background: '#25271f99', pointerEvents: 'none', zIndex: '2147483646' });
+    showOnTop(veil);
+    veil.animate([{ opacity: backdrop }, { opacity: 0 }], { duration, easing: FLIP_EASE, fill: 'forwards' });
+    if (g.matches(':popover-open')) { g.hidePopover(); g.showPopover(); }  // keep the card above its veil
+  }
+  ghost = g;
+  const frames = reduceMotion.matches
+    ? [{ opacity: from.opacity }, { opacity: 0 }]
+    : [from, { transform: invertTransform(origin, last), opacity: 0.4 }];
+  runFlip(g, frames, duration, removeGhost);
+}
+$('close-dialog').addEventListener('click', (event) => {
+  event.preventDefault();
+  requestClose();
+});
+dialog.addEventListener('click', (event) => { if (event.target === dialog) {
+  const rect = dialog.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) requestClose();
+}});
+dialog.addEventListener('cancel', (event) => {
+  event.preventDefault();
+  requestClose();
+});
+let cardReturnHash = null, flipGen = 0;
+function settleClose(restoreFocus = true) {
+  if (flipState === 'idle' && !currentItem) return;  // already settled (idempotent)
+  flipGen++;  // invalidate any pending open/close animation callbacks
+  // Synchronous URL restore (no history.back()): the zone URL comes back before any later click runs.
+  if (!routing && cardReturnHash && currentItem && location.hash === `#/item/${currentItem.id}`) history.replaceState(null, '', cardReturnHash);
+  cardReturnHash = null;
+  routing = false;
+  imageRequest++;
+  document.body.classList.remove('modal-open');
+  dialog.classList.remove('is-open');
+  clearFlipStyles();
+  flipState = 'idle';
+  closeQueued = false;
+  originSnapshot = null;
+  currentItem = null;
+  // Only return focus when it is not already somewhere the user chose (never steal a re-focus).
+  const active = document.activeElement;
+  if (restoreFocus && (!active || active === document.body || dialog.contains(active))) opener?.focus({preventScroll:true});
+}
+// A 'close' event that arrives after the card was already settled and a new card opened is stale.
+dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
+const ASSET_V = '20261214-batch';
+function withV(url) {
+  if (typeof url !== 'string' || !url) return url;
+  if (/[?&]v=/.test(url)) return url;
+  return url + (url.includes('?') ? '&' : '?') + 'v=' + ASSET_V;
+}
+function isSafePath(value) {
+  return typeof value === 'string' && value && !/^(?:[/\\]|[a-z][a-z\d+.-]*:)/i.test(value) && !value.includes(':') && !value.includes('\\') && !value.split('/').includes('..');
+}
+function validateRect(rect, label) {
+  for (const key of ['left', 'top', 'width', 'height']) {
+    const value = rect?.[key];
+    if (!Number.isFinite(value) || value < 0 || value > 100 || (['width', 'height'].includes(key) && value === 0)) {
+      throw new Error(`Invalid ${label} ${key}`);
+    }
+  }
+}
+function validateItem(item) {
+  if (!isSafePath(item.image)) throw new Error('Image must be a same-site relative path');
+  validateRect(item.hotspot, 'hotspot');
+  if (item.hotspot.clip !== undefined && !(Array.isArray(item.hotspot.clip) && item.hotspot.clip.length >= 3 && item.hotspot.clip.every((p) => Array.isArray(p) && p.length === 2 && p.every((v) => Number.isFinite(v) && v >= 0 && v <= 100)))) throw new Error('Invalid hotspot clip');
+  if (typeof item.number !== 'string' || !/^\d{3}$/.test(item.number)) throw new Error('Invalid item number');
+  if (item.layer) {
+    if (!isSafePath(item.layer.image)) throw new Error('Layer image must be a same-site relative path');
+    validateRect(item.layer, 'layer');
+    if (!Number.isFinite(item.layer.pivotX) || !Number.isFinite(item.layer.pivotY)) throw new Error('Invalid layer pivot');
+    if (item.layer.motion !== 'hang' && item.layer.motion !== 'rest') throw new Error('Invalid layer motion');
+  }
+}
+function createLayer(item, container = $('layers')) {
+  const wrap = document.createElement('div');
+  wrap.className = 'layer-wrap';
+  wrap.dataset.layerItemId = item.id;
+  if (Number.isFinite(item.layer.zIndex)) wrap.style.zIndex = item.layer.zIndex;
+  for (const key of ['left', 'top', 'width', 'height']) wrap.style[key] = `${item.layer[key]}%`;
+  const layer = document.createElement('img');
+  layer.className = 'layer';
+  layer.src = withV(item.layer.image);
+  layer.alt = '';
+  layer.draggable = false;
+  layer.style.transformOrigin = `${item.layer.pivotX}% ${item.layer.pivotY}%`;
+  if (item.layer.motion !== 'hang') layer.classList.add('layer-rest');
+  wrap.append(layer);
+  container.append(wrap);
+  if (item.layer.fallback) wrap.classList.add('layer-fallback');
+  layer.srcset = `${withV(item.layer.image)} 1x`;
+  layer.sizes = '(max-width: 700px) 100vw, 92vw';
+  layer._wrap = wrap;
+  layersById.set(item.id, layer);
+  return layer;
+}
+function setLayerGlow(layer, glowing) {
+  const wrap = layer?._wrap;
+  if (!wrap) return;
+  wrap.classList.toggle('is-glow', glowing);
+}
+function segmentHitsRect(x0, y0, x1, y1, rect, pad) {
+  const left = rect.left - pad, right = rect.right + pad, top = rect.top - pad, bottom = rect.bottom + pad;
+  const dx = x1 - x0, dy = y1 - y0;
+  let tMin = 0, tMax = 1;
+  const clips = [[-dx, x0 - left], [dx, right - x0], [-dy, y0 - top], [dy, bottom - y0]];
+  for (const [p, q] of clips) {
+    if (p === 0) {
+      if (q < 0) return false;
+      continue;
+    }
+    const t = q / p;
+    if (p < 0) {
+      if (t > tMax) return false;
+      tMin = Math.max(tMin, t);
+    } else {
+      if (t < tMin) return false;
+      tMax = Math.min(tMax, t);
+    }
+  }
+  return tMin <= tMax;
+}
+function attachHang(layer) {
+  const state = { angle: 0, vel: 0, skew: 0, skewVel: 0, raf: 0, time: 0, pressed: false };
+  const apply = () => {
+    if (reduceMotion.matches) {
+      layer.style.transform = '';
+      return;
+    }
+    const settled = Math.abs(state.angle) < 0.02 && Math.abs(state.vel) < 0.05 && Math.abs(state.skew) < 0.02 && !state.pressed;
+    if (settled) {
+      layer.style.transform = '';
+      state.angle = state.vel = state.skew = state.skewVel = 0;
+      return false;
+    }
+    const scale = state.pressed ? 0.98 : 1;
+    const skew = Math.max(-SKEW.max, Math.min(SKEW.max, state.skew));
+    layer.style.transform = `rotate(${state.angle.toFixed(3)}deg) skewX(${skew.toFixed(3)}deg)${scale === 1 ? '' : ` scale(${scale})`}`;
+    return true;
+  };
+  const step = (now) => {
+    const dt = Math.min((now - state.time) / 1000, 1 / 30);
+    state.time = now;
+    state.vel += (-HANG.spring * state.angle - HANG.damping * state.vel) * dt;
+    state.angle += state.vel * dt;
+    state.angle = Math.max(-HANG.max, Math.min(HANG.max, state.angle));
+    const target = Math.max(-SKEW.max, Math.min(SKEW.max, state.vel * SKEW.lag));
+    state.skewVel += (SKEW.spring * (target - state.skew) - SKEW.damping * state.skewVel) * dt;
+    state.skew += state.skewVel * dt;
+    if (apply()) state.raf = requestAnimationFrame(step);
+    else state.raf = 0;
+  };
+  const kick = () => {
+    if (reduceMotion.matches) return;
+    if (!state.raf) {
+      state.time = performance.now();
+      state.raf = requestAnimationFrame(step);
+    }
+  };
+  const impulse = (dx, dtMs) => {
+    if (reduceMotion.matches) return;
+    const speed = Math.abs(dx) / Math.max(dtMs / 1000, 0.001);
+    state.vel -= dx * (layer._wrap?.classList.contains('layer-fallback') ? 0.25 : 1) * HANG.push * Math.min(1, 0.3 + speed / 900);
+    state.vel = Math.max(-HANG.max, Math.min(HANG.max, state.vel));
+    kick();
+  };
+  const setPressed = (pressed) => {
+    state.pressed = pressed;
+    if (!apply()) return;
+    kick();
+  };
+  return { layer, state, impulse, setPressed };
+}
+function setupMotion(entries, surface) {
+  const hang = [];
+  const rest = [];
+  for (const entry of entries) {
+    if (!entry.layer || !entry.item.layer) continue;
+    if (entry.item.layer.motion === 'hang') hang.push({ ...entry, spring: attachHang(entry.layer) });
+    else rest.push(entry);
+  }
+  const setRest = (entry, className, on) => {
+    if (reduceMotion.matches) return;
+    entry.layer.classList.toggle(className, on);
+  };
+  const syncGlow = (entry) => {
+    const focused = entry.hotspot.matches(':focus-visible');
+    const hovered = entry.hotspot.matches(':hover');
+    setLayerGlow(entry.layer, hovered || focused);
+  };
+  for (const entry of entries) {
+    if (!entry.layer) continue;
+    entry.hotspot.addEventListener('pointerenter', () => syncGlow(entry));
+    entry.hotspot.addEventListener('pointerleave', () => syncGlow(entry));
+    entry.hotspot.addEventListener('focus', () => syncGlow(entry));
+    entry.hotspot.addEventListener('blur', () => syncGlow(entry));
+  }
+  for (const entry of rest) {
+    entry.hotspot.addEventListener('pointerenter', () => setRest(entry, 'is-hover', true));
+    entry.hotspot.addEventListener('pointerleave', () => {
+      setRest(entry, 'is-hover', false);
+      setRest(entry, 'is-press', false);
+    });
+    entry.hotspot.addEventListener('pointerdown', () => setRest(entry, 'is-press', true));
+    entry.hotspot.addEventListener('pointerup', () => setRest(entry, 'is-press', false));
+    entry.hotspot.addEventListener('pointercancel', () => setRest(entry, 'is-press', false));
+  }
+  for (const entry of hang) {
+    entry.hotspot.addEventListener('pointerdown', () => entry.spring.setPressed(true));
+    entry.hotspot.addEventListener('pointerup', () => entry.spring.setPressed(false));
+    entry.hotspot.addEventListener('pointerleave', () => entry.spring.setPressed(false));
+    entry.hotspot.addEventListener('pointercancel', () => entry.spring.setPressed(false));
+  }
+  let last = null;
+  surface.addEventListener('pointermove', (event) => {
+    if (event.pointerType === 'touch' || reduceMotion.matches) {
+      last = { x: event.clientX, y: event.clientY, t: event.timeStamp };
+      return;
+    }
+    const prev = last;
+    last = { x: event.clientX, y: event.clientY, t: event.timeStamp };
+    if (!prev || event.timeStamp - prev.t > 150) return;
+    for (const entry of hang) {
+      const rect = entry.layer.getBoundingClientRect();
+      if (!segmentHitsRect(prev.x, prev.y, last.x, last.y, rect, 6)) continue;
+      entry.spring.impulse(last.x - prev.x, event.timeStamp - prev.t);
+    }
+  }, { passive: true });
+  surface.addEventListener('pointerleave', () => { last = null; });
+}
+let routing = false;
+let catalog = null;
+let activeZone = null;
+const srcset = (images) => [...new Map(images.map(i => [i.width, i])).values()].map(i => `${withV(i.src)} ${i.width}w`).join(', ');
+const isBilingualRoom = id => id === 'main-room' || id === 'objects' || id === 'rugs';
+const bilingualLabel = category => category.label === category.label_en
+  ? category.label_en : `${category.label} / ${category.label_en}`;
+const categoryLabel = id => {
+  const category = catalog?.categories.find(c => c.id === id);
+  if (!category) return id;
+  return isBilingualRoom(id) ? bilingualLabel(category) : category.label;
+};
+function hasCJK(text) {
+  return typeof text === 'string' && /[\u3400-\u9FFF\u3040-\u30FF\uAC00-\uD7AF]/.test(text);
+}
+function itemCategoryLabel(item) {
+  if (catalog) {
+    const fromCat = catalog.items.find(i => i.id === item.id);
+    const id = (fromCat || item).category;
+    return categoryLabel(id);
+  }
+  return item.category || '';
+}
+const mobileNames = window.matchMedia('(max-width: 650px)');
+// Phones: names use at most two lines. Shrink the font one pixel at a time (not below minPx);
+// only if that is still not enough, clamp to two lines with an ellipsis. The full name stays in
+// the DOM (and in a title) so nothing is rewritten.
+function fitName(el, minPx, maxLines = 2) {
+  if (!el) return;
+  el.style.fontSize = ''; el.classList.remove('name-clamped'); el.removeAttribute('title');
+  if (!mobileNames.matches || !el.textContent) return;
+  const lines = () => { const cs = getComputedStyle(el); const lh = parseFloat(cs.lineHeight) || parseFloat(cs.fontSize) * 1.25; return Math.round(el.offsetHeight / lh); };
+  let fs = parseFloat(getComputedStyle(el).fontSize);
+  while (lines() > maxLines && fs > minPx) { fs = Math.max(minPx, fs - 1); el.style.fontSize = `${fs}px`; }
+  if (lines() > maxLines) { el.classList.add('name-clamped'); el.title = el.textContent; }
+}
+function fitListNames(root) { for (const el of root.querySelectorAll('.list-item .item-name')) fitName(el, 12); }
+let fitTimer = 0;
+function refitNames() {
+  clearTimeout(fitTimer);
+  fitTimer = setTimeout(() => { const v = $('zone-view'); if (v && !v.hidden) fitListNames(v); }, 120);
+}
+window.addEventListener('resize', refitNames);
+mobileNames.addEventListener?.('change', refitNames);
+function fillListButton(button, item) {
+  button.replaceChildren();
+  button.type = 'button';
+  button.className = 'list-item';
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.dataset.itemId = item.id;
+  const name = item.display_name || item.name || item.id;
+  const rows = [
+    ['number', item.number, null],
+    ['item-name', name, hasCJK(name) ? 'zh-CN' : 'en'],
+  ];
+  if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), 'zh-CN']);
+  for (const [className, text, lang] of rows) {
+    const span = document.createElement('span');
+    span.className = className;
+    if (lang) span.lang = lang;
+    span.textContent = text;
+    button.append(span);
+  }
+}
+function makeButton(text, action, className = '') {
+  const b = document.createElement('button'); b.type = 'button'; b.textContent = text; b.className = className; b.addEventListener('click', action); return b;
+}
+function zoneHash(z) { return `#/${z.category}/${z.letter}`; }
+
+function inflateRect(rect, minSize) {
+  const w = Math.max(rect.width, minSize);
+  const h = Math.max(rect.height, minSize);
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+  return { left: cx - w / 2, top: cy - h / 2, right: cx + w / 2, bottom: cy + h / 2 };
+}
+function pickHotspotAt(clientX, clientY, hotspotEls, minSize = 44) {
+  const top = document.elementFromPoint(clientX, clientY);
+  const direct = top && top.closest ? top.closest('.hotspot') : null;
+  if (direct && hotspotEls.includes(direct)) return direct;
+  let best = null, bestD = Infinity;
+  for (const el of hotspotEls) {
+    const r = el.getBoundingClientRect();
+    const box = inflateRect(r, minSize);
+    if (clientX < box.left || clientX >= box.right || clientY < box.top || clientY >= box.bottom) continue;
+    const dx = clientX < r.left ? r.left - clientX : clientX >= r.right ? clientX - r.right : 0;
+    const dy = clientY < r.top ? r.top - clientY : clientY >= r.bottom ? clientY - r.bottom : 0;
+    const d = Math.hypot(dx, dy);
+    if (d < bestD) { bestD = d; best = el; }
+  }
+  return best;
+}
+let openShelfItem;
+function renderRecordShelf(view, zone) {
+  const itemsById = new Map(catalog.items.map(item => [item.id, item]));
+  const items = zone.items.map(id => itemsById.get(id));
+  const room = document.createElement('div');
+  room.className = 'record-room';
+  room.innerHTML = `
+    <div class="record-display"></div>
+    <div class="record-shelf"><ul class="record-spines" aria-label="唱片架 / Record shelf"></ul></div>
+    <div class="record-turntable" aria-hidden="true">
+      <div class="record-platter"></div>
+      <div class="record-tonearm"><span></span></div>
+    </div>
+    <section class="record-info" aria-labelledby="record-now-playing">
+      <h2 id="record-now-playing">正在播放 <span lang="en">Now playing</span></h2>
+      <p class="record-id" role="status"></p>
+      <dl></dl>
+    </section>`;
+
+  const row = room.querySelector('.record-spines');
+  const info = room.querySelector('.record-info');
+  const recordId = info.querySelector('.record-id');
+  const metadata = info.querySelector('dl');
+  const fields = [
+    ['title', '标题'], ['artist', '艺人'], ['year', '年份'], ['label', '厂牌'], ['format', '格式'],
+  ].map(([key, label]) => {
+    const name = document.createElement('dt');
+    name.textContent = label;
+    const value = document.createElement('dd');
+    metadata.append(name, value);
+    return [key, label, value];
+  });
+  let featured;
+  let selectedSpine;
+  let tabbableSpine;
+  const sleeve = makeButton('', () => openItem(featured, sleeve), 'record-sleeve');
+  const details = makeButton('查看详情 / Details', () => openItem(featured, details), 'record-details');
+  for (const button of [sleeve, details]) button.setAttribute('aria-haspopup', 'dialog');
+  room.querySelector('.record-display').append(sleeve);
+  info.append(details);
+
+  const spines = items.map((item, index) => {
+    const slot = document.createElement('li');
+    const button = makeButton(item.number, () => select(index), 'record-spine');
+    button.dataset.itemId = item.id;
+    button.setAttribute('aria-label', item.title ? `${item.number} · ${item.title}` : `唱片 ${item.number}`);
+    button.setAttribute('aria-pressed', 'false');
+    button.tabIndex = -1;
+    button.style.setProperty('--record-number', Number(item.number));
+    slot.append(button);
+    row.append(slot);
+    return button;
+  });
+
+  function moveTabStop(button) {
+    if (tabbableSpine) tabbableSpine.tabIndex = -1;
+    tabbableSpine = button;
+    button.tabIndex = 0;
+    const shelf = row.getBoundingClientRect();
+    const spine = button.getBoundingClientRect();
+    const inset = 8;
+    const left = Math.min(0, spine.left - shelf.left - inset);
+    const right = Math.max(0, spine.right - shelf.right + inset);
+    if (left || right) row.scrollBy({ left: left || right, behavior: 'instant' });
+  }
+
+  function addPhoto(surface, photos) {
+    if (!photos?.length) return;
+    const image = document.createElement('img');
+    image.alt = '';
+    image.sizes = '(max-width: 650px) 57vw, 328px';
+    image.srcset = srcset(photos);
+    image.src = withV(photos[0].src);
+    surface.append(image);
+  }
+
+  function select(index) {
+    const item = items[index];
+    const button = spines[index];
+    moveTabStop(button);
+    if (featured === item) return;
+    selectedSpine?.setAttribute('aria-pressed', 'false');
+    selectedSpine = button;
+    button.setAttribute('aria-pressed', 'true');
+    featured = item;
+    sleeve.dataset.itemId = item.id;
+    sleeve.setAttribute('aria-label', `查看详情 / Details · ${item.title || item.id}`);
+    recordId.textContent = item.id;
+    for (const [key, label, value] of fields) {
+      value.textContent = item[key] || `${label}待补充`;
+      value.classList.toggle('record-pending', !item[key]);
+      value.lang = hasCJK(value.textContent) ? 'zh-CN' : 'en';
+    }
+
+    const disc = document.createElement('span');
+    disc.className = 'record-disc';
+    disc.setAttribute('aria-hidden', 'true');
+    addPhoto(disc, item.disc_images);
+    const cover = document.createElement('span');
+    cover.className = 'record-cover';
+    if (item.card_images?.length) {
+      addPhoto(cover, item.card_images);
+    } else {
+      const number = document.createElement('span');
+      number.className = 'record-cover-number';
+      number.textContent = item.number;
+      const pending = document.createElement('span');
+      pending.className = 'record-cover-pending';
+      pending.innerHTML = '照片待补充 <span lang="en">/ Photo pending</span>';
+      cover.append(number, pending);
+    }
+    sleeve.replaceChildren(cover);
+    sleeve.previousElementSibling?.remove();
+    sleeve.before(disc);
+  }
+
+  row.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    const index = spines.indexOf(event.target);
+    if (index === -1) return;
+    event.preventDefault();
+    const next = index + (event.key === 'ArrowRight' ? 1 : -1);
+    const button = spines[Math.max(0, Math.min(spines.length - 1, next))];
+    moveTabStop(button);
+    button.focus({ preventScroll: true });
+  });
+
+  view.append(room);
+  select(Math.max(0, zone.items.indexOf('records-001')));
+  return item => {
+    select(items.indexOf(item));
+    openItem(item, sleeve);
+  };
+}
+
+function renderZone(zone) {
+  activeZone = zone.id;
+  const view = $('zone-view'); view.replaceChildren();
+  view.dataset.category = zone.category;
+  view.dataset.zoneId = zone.id;
+  const isMainRoom = zone.category === 'main-room';
+  view.lang = document.documentElement.lang;
+  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', isMainRoom ? 'Room navigation' : '分室导航');
+  const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
+  const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = '←';
+  home.append(backMark, document.createTextNode(isMainRoom ? 'Collection Room' : '收藏房间')); nav.append(home);
+  const title = document.createElement('h1');
+  title.tabIndex = -1;
+  const siblings = catalog.zones.filter(z => z.category === zone.category);
+  const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
+  title.append(document.createTextNode(roomTitle));
+  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = isMainRoom ? `${zone.items.length} objects` : `${zone.items.length} 件`;
+  title.append(count); nav.append(title); view.append(nav);
+  if (zone.layout === 'record-wall') {
+    openShelfItem = renderRecordShelf(view, zone);
+    return;
+  }
+  if (!isMainRoom && (!isBilingualRoom(zone.category) || siblings.length > 1)) {
+    const tabs = document.createElement('nav'); tabs.className = 'zone-tabs';
+    tabs.setAttribute('aria-label', isBilingualRoom(zone.category) ? categoryLabel(zone.category) : '区域');
+    const index = siblings.indexOf(zone);
+    const prev = makeButton('← 上一区', () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
+    const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
+    for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
+    tabs.append(letters);
+    const next = makeButton('下一区 →', () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
+    const currentLetter = letters.querySelector('[aria-current]');
+    if (currentLetter) requestAnimationFrame(() => {
+      letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
+    });
+  }
+  const painting = zone.images?.[1] || zone.images?.[0];
+  const hasLayout = painting && zone.has_layout;
+  const note = document.createElement('p'); note.className = 'list-note'; note.textContent = hasLayout ? '点击物件，或从清单打开收藏卡片。' : '物件位置待补充，请从清单打开收藏卡片。';
+  if (!isMainRoom) view.append(note);
+  let room, layers, hotspots;
+  if (painting) {
+    room = document.createElement('div'); room.className = 'room zone-room'; room.style.setProperty('--room-aspect', zone.aspect);
+    const stage = document.createElement('div'); stage.className = 'room-stage';
+    const image = document.createElement('img'); image.src = withV(painting.src); image.srcset = srcset(zone.images); image.sizes = '(max-width: 1043px) 92vw, 960px'; image.width = zone.natural_size[0]; image.height = zone.natural_size[1]; image.alt = roomTitle; stage.append(image);
+    layers = document.createElement('div'); layers.className = 'zone-layers'; layers.setAttribute('aria-hidden','true'); stage.append(layers);
+    hotspots = document.createElement('div'); hotspots.className = 'zone-hotspots'; stage.append(hotspots);
+    room.append(stage); view.append(room);
+    room.addEventListener('click', (event) => {
+      if (event.target.closest('.hotspot')) return;
+      const pick = pickHotspotAt(event.clientX, event.clientY, [...hotspots.querySelectorAll('.hotspot')]);
+      if (pick) pick.click();
+    });
+  }
+  const list = document.createElement('ul'); list.className = 'zone-item-list'; view.append(list);
+  const entries = [];
+  for (const id of zone.items) {
+    const item = catalog.items.find(i => i.id === id); let hotspot = null;
+    const layer = layers && item.layer ? createLayer(item, layers) : null;
+    if (hotspots && item.hotspot) {
+      hotspot = makeButton('', () => openItem(item, hotspot), 'hotspot'); hotspot.dataset.itemId = id; hotspot.setAttribute('aria-label', item.name); hotspot.setAttribute('aria-haspopup','dialog');
+      for (const key of ['left','top','width','height']) hotspot.style[key] = `${item.hotspot[key]}%`;
+      if (item.hotspot.clip) Object.assign(hotspot.style, { borderRadius: '0', clipPath: `polygon(${item.hotspot.clip.map(([x, y]) => `${x}% ${y}%`).join(', ')})` });
+      if (Number.isFinite(item.layer?.zIndex)) hotspot.style.zIndex = item.layer.zIndex;
+      hotspots.append(hotspot);
+      const indicator = document.createElement('span');
+      indicator.className = 'hotspot-indicator';
+      indicator.setAttribute('aria-hidden', 'true');
+      for (const key of ['left','top','width','height']) indicator.style[key] = hotspot.style[key];
+      hotspots.append(indicator);
+    }
+    const li = document.createElement('li'); const b = document.createElement('button'); fillListButton(b, item); b.addEventListener('click', () => openItem(item, b)); li.append(b); list.append(li);
+    if (layer && hotspot) entries.push({item,layer,hotspot});
+  }
+  if (room) setupMotion(entries, room);
+  requestAnimationFrame(() => fitListNames(view));
+}
+function appendGalleryEntry(grid, href, label, images, sizes, item) {
+  const entry = document.createElement('li');
+  const link = document.createElement('a');
+  link.href = href;
+  if (images.length) {
+    const source = images.find(image => image.width === 400) || images[0];
+    const image = document.createElement('img');
+    image.alt = '';
+    image.loading = 'lazy';
+    image.width = source.width;
+    image.height = source.height;
+    image.sizes = sizes;
+    image.srcset = srcset(images);
+    image.src = withV(source.src);
+    link.append(image);
+  }
+  const caption = document.createElement('span');
+  caption.textContent = label;
+  caption.lang = hasCJK(label) ? 'zh-CN' : 'en';
+  link.append(caption);
+  entry.append(link);
+  grid.append(entry);
+  if (item) {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      history.pushState({ featuredCard: true }, '', href);
+      openItem(item, link);
+    });
+  }
+}
+let keyboardRoomLink = null;
+document.addEventListener('click', (event) => {
+  const link = event.target.closest('a');
+  keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .wordmark, .browse-nav a, .browse-view a') ? link : null;
+});
+function route(event) {
+  if (!catalog) return;
+  // A card opened right after our own back-navigation already owns this URL: nothing to route.
+  if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
+  const returningToFeatured = dialog.open && location.hash === '#/featured' && !$('featured-view').hidden;
+  // Any real navigation (Back/Forward, zone tabs, links) closes an open or closing card immediately.
+  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToFeatured); }
+  if (ghost || veil) stopFlip();  // a card still flying home does not follow us to another page
+  const rawHash = location.hash.replace(/^#\/?/, '');
+  const redirectTo = catalog.redirects?.[rawHash] || catalog.redirects?.[rawHash.replace(/\/+$/, '')];
+  if (redirectTo && redirectTo !== location.hash) {
+    history.replaceState(history.state, '', redirectTo.startsWith('#') ? redirectTo : `#/${redirectTo}`);
+  }
+  const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
+  let item = parts[0] === 'item' ? catalog.items.find(i => i.id === parts[1]) : null;
+  // Back/Forward onto an entry whose card was opened in-page (tagged state) returns to the zone only:
+  // the card is not reopened and the entry is rewritten to the zone URL. Typed/shared #/item links
+  // and a reload still open the card (no tag, or not a navigation event).
+  const featuredCard = item && history.state?.featuredCard &&
+    $('featured-grid').querySelector(`[href="#/item/${item.id}"]`);
+  const gallery = featuredCard || parts[0] === 'featured' ? 'featured' : parts[0] === 'overview' ? 'overview' : null;
+  const zone = gallery ? null : item ? catalog.zones.find(z => z.id === item.zone) : catalog.zones.find(z => z.category === parts[0] && (!parts[1] || z.letter === parts[1] || z.id === parts[1]));
+  if (item && zone && event && history.state?.collectionCard) {
+    history.replaceState(null, '', zoneHash(zone));
+    item = null;
+  }
+  const fromHub = !$('hub-view').hidden;
+  const keyboardLink = keyboardRoomLink;
+  keyboardRoomLink = null;
+  const previousCategory = $('zone-view').dataset.category;
+  $('hub-view').hidden = !!(zone || gallery);
+  $('zone-view').hidden = !zone;
+  $('featured-view').hidden = gallery !== 'featured';
+  $('overview-view').hidden = gallery !== 'overview';
+  if (gallery) {
+    if (!returningToFeatured && !featuredCard) window.scrollTo(0, 0);
+    if (keyboardLink) $(`${gallery}-title`).focus({ preventScroll: true });
+    if (featuredCard) openItem(item, featuredCard);
+    return;
+  }
+  if (zone) {
+    if (activeZone !== zone.id) { renderZone(zone); window.scrollTo(0, 0); }
+    if (fromHub) window.scrollTo(0, 0);
+    if (keyboardLink) $('zone-view').querySelector('h1').focus({ preventScroll: true });
+    if (item) {
+      if (zone.layout === 'record-wall') requestAnimationFrame(() => openShelfItem(item));
+      else requestAnimationFrame(() => openItem(item, $('zone-view').querySelector(`button[data-item-id="${item.id}"]`)));
+    }
+  } else {
+    window.scrollTo(0, 0);
+    if (!fromHub && keyboardLink) $('hub-view').querySelector(`[href="#/${previousCategory}"]`)?.focus();
+  }
+}
+async function initCatalog() {
+  try {
+    const response = await fetch(withV('data/catalog.json')); if (!response.ok) throw new Error('Catalog unavailable'); catalog = await response.json();
+    for (const c of catalog.categories) {
+      const isMainRoom = c.id === 'main-room';
+      const z = catalog.zones.find(z => z.id === c.cover_zone); const a = document.createElement('a'); a.className = 'room-tile'; a.href = `#/${c.id}`;
+      const cover = z?.cover || z?.images?.at(-1);
+      if (cover) {
+        const img = document.createElement('img'); img.loading = isMainRoom ? 'eager' : 'lazy'; img.src = withV(cover.src); img.srcset = `${withV(cover.src)} ${cover.width}w`; img.sizes = isMainRoom ? '(max-width: 650px) 92vw, 660px' : '(max-width: 650px) 45vw, 300px'; img.width = cover.width; img.height = cover.height; img.alt = '';
+        a.append(img);
+      } else if (z?.layout === 'record-wall') {
+        const preview = document.createElement('span');
+        preview.className = 'records-preview';
+        preview.setAttribute('aria-hidden', 'true');
+        a.append(preview);
+      } else {
+        a.classList.add('room-tile-text');
+      }
+      const count = document.createElement('small');
+      if (isMainRoom) {
+        count.textContent = `${c.count} objects`;
+        const copy = document.createElement('div');
+        copy.className = 'featured-room-copy';
+        const title = document.createElement('h2');
+        title.textContent = bilingualLabel(c);
+        const action = document.createElement('span');
+        action.className = 'featured-room-action';
+        action.textContent = 'Enter room →';
+        copy.append(count, title, action);
+        a.append(copy);
+        $('featured-room').append(a);
+      } else {
+        const label = document.createElement('span');
+        label.textContent = bilingualLabel(c);
+        count.textContent = `${c.count} 件`;
+        a.append(label, count);
+        $('room-tiles').append(a);
+      }
+    }
+    for (const c of catalog.categories) {
+      const zone = catalog.zones.find(z => z.id === c.cover_zone);
+      const images = zone?.cover ? [zone.cover] : zone?.images || [];
+      appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
+    }
+    try {
+      const featuredResponse = await fetch(withV('data/featured.json'));
+      if (!featuredResponse.ok) throw new Error('Featured photos unavailable');
+      const ids = await featuredResponse.json();
+      for (const id of ids) {
+        const item = catalog.items.find(entry => entry.id === id);
+        if (!item?.detail_images?.length) continue;
+        appendGalleryEntry($('featured-grid'), `#/item/${id}`, item.display_name || item.name || id,
+          item.detail_images, '(max-width: 650px) 46vw, 31vw', item);
+      }
+    } catch (error) {
+      console.error(error);
+    }
+    route();
+  } catch (error) { $('data-status').textContent = '分室清单加载失败，请刷新重试。'; console.error(error); }
+}
+window.addEventListener('hashchange', route);
+initCatalog();
