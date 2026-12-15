@@ -24,7 +24,7 @@ function invertTransform(from, to) {
 }
 function originRectFor(trigger, item) {
   if (trigger?.classList.contains('list-item')) return trigger.getBoundingClientRect();
-  if (trigger?.closest('#featured-grid')) return trigger.getBoundingClientRect();
+  if (trigger?.closest('#featured-grid, #featured-track')) return trigger.getBoundingClientRect();
   const scope = trigger?.closest('#zone-view') || $('hub-view');
   const layer = item?.id ? scope.querySelector(`[data-layer-item-id="${item.id}"] .layer`) || layersById.get(item.id) : null;
   if (layer) return layer.getBoundingClientRect();
@@ -847,6 +847,35 @@ function renderZone(zone) {
   if (room) setupMotion(entries, room);
   requestAnimationFrame(() => fitListNames(view));
 }
+function cleanDisplayName(raw) {
+  if (!raw.includes('|')) return raw;
+  return raw.replace(/^\s*\([^)]*\)\s*\|\s*/, '').split('|')
+    .map(part => part.trim()
+      .replace(/([A-Z])(?=[A-Z][a-z])/g, '$1 ')
+      .replace(/([a-z0-9])(?=[A-Z])/g, (char, _, index, text) =>
+        /\d{4}$/.test(text.slice(0, index + 1)) && /^F\b/.test(text.slice(index + 1)) ? char : char + ' '))
+    .filter(Boolean).join(' · ');
+}
+
+function setupFeaturedStrip(track) {
+  const prev = $('featured-prev');
+  const next = $('featured-next');
+  const update = () => {
+    prev.disabled = track.scrollLeft <= 1;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+  };
+  const move = direction => track.scrollBy({
+    left: direction * track.clientWidth * 0.9,
+    behavior: reduceMotion.matches ? 'instant' : 'smooth'
+  });
+  prev.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  track.addEventListener('scroll', update);
+  new ResizeObserver(update).observe(track);
+  track.closest('.featured-strip').hidden = false;
+  update();
+}
+
 function appendGalleryEntry(grid, href, label, images, sizes, item) {
   const entry = document.createElement('li');
   const link = document.createElement('a');
@@ -863,10 +892,15 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
     image.src = withV(source.src);
     link.append(image);
   }
-  const caption = document.createElement('span');
-  caption.textContent = label;
-  caption.lang = hasCJK(label) ? 'zh-CN' : 'en';
-  link.append(caption);
+  const homeStrip = grid.id === 'featured-track';
+  if (homeStrip) {
+    link.setAttribute('aria-label', label);
+  } else {
+    const caption = document.createElement('span');
+    caption.textContent = label;
+    caption.lang = hasCJK(label) ? 'zh-CN' : 'en';
+    link.append(caption);
+  }
   entry.append(link);
   grid.append(entry);
   if (item) {
@@ -874,7 +908,7 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      history.pushState({ featuredCard: true }, '', href);
+      history.pushState(homeStrip ? { featuredCard: true, homeStrip: true } : { featuredCard: true }, '', href);
       openItem(item, link);
     });
   }
@@ -889,9 +923,10 @@ function route(event) {
   if (!catalog) return;
   // A card opened right after our own back-navigation already owns this URL: nothing to route.
   if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
+  const returningToStrip = dialog.open && opener?.closest('#featured-track') && !location.hash.replace(/^#\/?/, '');
   const returningToFeatured = dialog.open && location.hash === '#/featured' && !$('featured-view').hidden;
   // Any real navigation (Back/Forward, zone tabs, links) closes an open or closing card immediately.
-  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToFeatured); }
+  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToFeatured || !!returningToStrip); }
   if (ghost || veil) stopFlip();  // a card still flying home does not follow us to another page
   const rawHash = location.hash.replace(/^#\/?/, '');
   const redirectTo = catalog.redirects?.[rawHash] || catalog.redirects?.[rawHash.replace(/\/+$/, '')];
@@ -904,7 +939,13 @@ function route(event) {
   // the card is not reopened and the entry is rewritten to the zone URL. Typed/shared #/item links
   // and a reload still open the card (no tag, or not a navigation event).
   const featuredCard = item && history.state?.featuredCard &&
-    $('featured-grid').querySelector(`[href="#/item/${item.id}"]`);
+    $(history.state.homeStrip ? 'featured-track' : 'featured-grid').querySelector(`[href="#/item/${item.id}"]`);
+  if (featuredCard && history.state.homeStrip) {
+    $('hub-view').hidden = false;
+    $('zone-view').hidden = $('featured-view').hidden = $('overview-view').hidden = true;
+    openItem(item, featuredCard);
+    return;
+  }
   const gallery = featuredCard || parts[0] === 'featured' ? 'featured' : parts[0] === 'overview' ? 'overview' : null;
   const zone = gallery ? null : item ? catalog.zones.find(z => z.id === item.zone) : catalog.zones.find(z => z.category === parts[0] && (!parts[1] || z.letter === parts[1] || z.id === parts[1]));
   if (item && zone && event && history.state?.collectionCard) {
@@ -934,7 +975,7 @@ function route(event) {
       else requestAnimationFrame(() => openItem(item, $('zone-view').querySelector(`button[data-item-id="${item.id}"]`)));
     }
   } else {
-    window.scrollTo(0, 0);
+    if (!returningToStrip) window.scrollTo(0, 0);
     if (!fromHub && keyboardLink) $('hub-view').querySelector(`[href="#/${previousCategory}"]`)?.focus();
   }
 }
@@ -1011,9 +1052,13 @@ async function initCatalog() {
       for (const id of ids) {
         const item = catalog.items.find(entry => entry.id === id);
         if (!item?.detail_images?.length) continue;
-        appendGalleryEntry($('featured-grid'), `#/item/${id}`, item.display_name || item.name || id,
+        const label = cleanDisplayName(item.display_name || item.name || id);
+        appendGalleryEntry($('featured-track'), `#/item/${id}`, label,
+          item.detail_images, '(max-width: 650px) 60vw, 220px', item);
+        appendGalleryEntry($('featured-grid'), `#/item/${id}`, label,
           item.detail_images, '(max-width: 650px) 46vw, 31vw', item);
       }
+      if ($('featured-track').childElementCount) setupFeaturedStrip($('featured-track'));
     } catch (error) {
       console.error(error);
     }
