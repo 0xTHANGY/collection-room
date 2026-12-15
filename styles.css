@@ -968,3 +968,34 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 }
 .related-item img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .related-item:hover { border-color: var(--accent); }
+
+/* Item 9: Grouped overview directory */
+.overview-group { margin-top: 40px; }
+.overview-group h2 { font-family: Georgia, "Songti SC", serif; }
+.overview-group small { color: var(--muted); font: 400 12px/1.6 var(--sans); }
+.overview-group h2 small { margin-left: 10px; }
+.overview-room-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 24px;
+}
+.overview-room-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 0;
+  min-height: 44px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.overview-room-list span { min-width: 0; overflow-wrap: anywhere; }
+.overview-room-list small { white-space: nowrap; }
+.overview-room-list a:hover { background: var(--hover-pink); }
+@media (max-width: 650px) {
+  .overview-room-list { grid-template-columns: minmax(0, 1fr); }
+}

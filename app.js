@@ -1091,6 +1091,12 @@ function route(event) {
     if (!fromHub && keyboardLink) $('hub-view').querySelector(`[href="#/${previousCategory}"]`)?.focus();
   }
 }
+const OVERVIEW_GROUPS = [
+  { label: '服装', ids: ['jackets','shirts','tshirts','bottoms','dresses','sweaters','hoodies','hats','shoes'] },
+  { label: '包袋配饰', ids: ['bags','totes','accessories'] },
+  { label: '家居物件', ids: ['objects','toys','posters','records','rugs'] },
+];
+
 async function initCatalog() {
   try {
     const response = await fetch(withV('data/catalog.json')); if (!response.ok) throw new Error('Catalog unavailable'); catalog = await response.json();
@@ -1147,15 +1153,35 @@ async function initCatalog() {
       }
     }
     for (const c of catalog.categories) {
+      if (c.id !== 'main-room') continue;
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
-      const link = appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
-      if (!images.length && zone?.layout === 'record-wall') {
-        const preview = document.createElement('span');
-        preview.className = 'records-preview';
-        preview.setAttribute('aria-hidden', 'true');
-        link.prepend(preview);
+      appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
+    }
+    for (const group of OVERVIEW_GROUPS) {
+      const rooms = catalog.categories.filter(c => group.ids.includes(c.id));
+      const section = document.createElement('section');
+      section.className = 'overview-group';
+      const heading = document.createElement('h2');
+      const total = document.createElement('small');
+      total.textContent = rooms.reduce((sum, c) => sum + c.count, 0) + ' 件';
+      heading.append(group.label + ' ', total);
+      const list = document.createElement('ul');
+      list.className = 'overview-room-list';
+      for (const c of rooms) {
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = '#/' + c.id;
+        const label = document.createElement('span');
+        label.textContent = bilingualLabel(c);
+        const count = document.createElement('small');
+        count.textContent = c.count + ' 件';
+        link.append(label, count);
+        row.append(link);
+        list.append(row);
       }
+      section.append(heading, list);
+      $('overview-groups').append(section);
     }
     try {
       const featuredResponse = await fetch(withV('data/featured.json'));
