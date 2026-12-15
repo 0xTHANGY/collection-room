@@ -957,14 +957,14 @@ async function initCatalog() {
       }
       const count = document.createElement('small');
       if (isMainRoom) {
-        count.textContent = `${c.count} objects`;
+        count.textContent = `${c.count} 件`;
         const copy = document.createElement('div');
         copy.className = 'featured-room-copy';
         const title = document.createElement('h2');
         title.textContent = bilingualLabel(c);
         const action = document.createElement('span');
         action.className = 'featured-room-action';
-        action.textContent = 'Enter room →';
+        action.textContent = '进入房间 →';
         copy.append(count, title, action);
         a.append(copy);
         $('featured-room').append(a);
