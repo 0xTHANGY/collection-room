@@ -13,6 +13,11 @@
 <header class="masthead"><a lang="en" class="wordmark" href="#/" aria-label="收藏房间首页"><span class="mark" aria-hidden="true">⌑</span> COLLECTION ROOM <span class="edition">/ 001</span></a><span lang="en" class="header-note">A personal collection</span></header>
 <main>
 <div id="hub-view"><section class="intro" aria-labelledby="page-title"><div><p lang="en" class="eyebrow">OBJECTS, KEPT CLOSE</p><h1 id="page-title">收藏房间<span lang="en">Collection Room</span></h1></div><p class="invitation">每件收藏，都有一个位置。<br><span>点点房间里的物件，慢慢看。</span></p></section>
+<form class="site-search" role="search">
+<label for="home-query">搜索藏品</label>
+<input id="home-query" type="search" name="q" placeholder="搜索名称、品牌或分类" autocomplete="off" enterkeyhint="search">
+<button type="submit">搜索</button>
+</form>
 <div id="featured-room"></div>
 <nav class="browse-nav" aria-label="收藏房间"><a href="#/featured" lang="zh-CN">精选<span lang="en"> / Featured</span></a><a href="#/overview" lang="zh-CN">分室总览<span lang="en"> / Room overview</span></a></nav>
 <section class="featured-strip" aria-labelledby="featured-strip-title" hidden>
@@ -34,6 +39,18 @@
 <a class="zone-back" href="#/">← 收藏房间</a>
 <h1 id="overview-title" lang="zh-CN" tabindex="-1">分室总览<span lang="en">Room overview</span></h1>
 <ul id="overview-grid" class="browse-grid"></ul>
+</section>
+<section id="search-view" class="browse-view" aria-labelledby="search-title" hidden>
+<a class="zone-back" href="#/">← 收藏房间</a>
+<h1 id="search-title" lang="zh-CN" tabindex="-1">搜索<span lang="en">Search</span></h1>
+<form class="site-search" role="search">
+<label for="search-query">搜索藏品</label>
+<input id="search-query" type="search" name="q" placeholder="搜索名称、品牌或分类" autocomplete="off" enterkeyhint="search">
+<button type="submit">搜索</button>
+</form>
+<p id="search-status" class="search-status"></p>
+<ul id="search-grid" class="browse-grid"></ul>
+<div id="search-empty" hidden></div>
 </section>
 <p id="data-status" role="status"></p>
 <noscript><p>请启用 JavaScript 以浏览互动收藏及清单。</p></noscript>

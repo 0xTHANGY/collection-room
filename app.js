@@ -908,12 +908,59 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      history.pushState(homeStrip ? { featuredCard: true, homeStrip: true } : { featuredCard: true }, '', href);
+      const state = { featuredCard: true };
+      if (homeStrip) state.homeStrip = true;
+      if (grid.id === 'search-grid') state.searchCard = location.hash;
+      history.pushState(state, '', href);
       openItem(item, link);
     });
   }
   return link;
 }
+document.querySelectorAll('.site-search').forEach(form => {
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const q = form.elements.q.value.trim();
+    if (q) location.hash = '#/search?q=' + encodeURIComponent(q);
+  });
+});
+
+function renderSearch(q) {
+  const grid = $('search-grid');
+  const empty = $('search-empty');
+  grid.replaceChildren();
+  empty.replaceChildren();
+  grid.hidden = empty.hidden = true;
+  $('search-status').textContent = '';
+  if (!q) return;
+
+  const needle = q.toLowerCase();
+  for (const item of catalog.items) {
+    const category = catalog.categories.find(c => c.id === item.category);
+    const fields = [item.display_name, item.name, item.brand === 'Unknown' ? '' : item.brand,
+      category?.label, category?.label_en, category?.id];
+    if (!fields.some(field => field?.toLowerCase().includes(needle))) continue;
+    const images = item.detail_images?.length ? item.detail_images : (item.card_images || []);
+    const label = cleanDisplayName(item.display_name || item.name || item.id);
+    appendGalleryEntry(grid, '#/item/' + item.id, label, images, '(max-width: 650px) 46vw, 31vw', item);
+  }
+  if (grid.childElementCount) {
+    grid.hidden = false;
+    $('search-status').textContent = `“${q}” · ${grid.childElementCount} 件`;
+    return;
+  }
+  empty.hidden = false;
+  empty.append('没有找到相关藏品');
+  const links = document.createElement('div');
+  for (const category of catalog.categories.filter(c => c.id !== 'main-room').slice(0, 6)) {
+    const link = document.createElement('a');
+    link.href = '#/' + category.id;
+    link.textContent = bilingualLabel(category);
+    links.append(link);
+  }
+  empty.append(links);
+}
+
 let keyboardRoomLink = null;
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
@@ -923,10 +970,11 @@ function route(event) {
   if (!catalog) return;
   // A card opened right after our own back-navigation already owns this URL: nothing to route.
   if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
+  const returningToSearch = dialog.open && opener?.closest('#search-grid') && location.hash === $('search-view').dataset.hash;
   const returningToStrip = dialog.open && opener?.closest('#featured-track') && !location.hash.replace(/^#\/?/, '');
   const returningToFeatured = dialog.open && location.hash === '#/featured' && !$('featured-view').hidden;
   // Any real navigation (Back/Forward, zone tabs, links) closes an open or closing card immediately.
-  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToFeatured || !!returningToStrip); }
+  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToSearch || returningToFeatured || !!returningToStrip); }
   if (ghost || veil) stopFlip();  // a card still flying home does not follow us to another page
   const rawHash = location.hash.replace(/^#\/?/, '');
   const redirectTo = catalog.redirects?.[rawHash] || catalog.redirects?.[rawHash.replace(/\/+$/, '')];
@@ -935,6 +983,22 @@ function route(event) {
   }
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   let item = parts[0] === 'item' ? catalog.items.find(i => i.id === parts[1]) : null;
+  const searchHash = parts[0]?.startsWith('search') ? location.hash : item && history.state?.searchCard;
+  $('search-view').hidden = !searchHash;
+  if (searchHash) {
+    keyboardRoomLink = null;
+    $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden = $('overview-view').hidden = true;
+    const q = new URLSearchParams(searchHash.slice(searchHash.indexOf('?') + 1)).get('q') || '';
+    $('search-query').value = q;
+    if (returningToSearch) return;
+    if (!item || $('search-view').dataset.hash !== searchHash) {
+      $('search-view').dataset.hash = searchHash;
+      renderSearch(q);
+    }
+    if (item) openItem(item, $('search-grid').querySelector(`[href="#/item/${item.id}"]`));
+    else window.scrollTo(0, 0);
+    return;
+  }
   // Back/Forward onto an entry whose card was opened in-page (tagged state) returns to the zone only:
   // the card is not reopened and the entry is rewritten to the zone URL. Typed/shared #/item links
   // and a reload still open the card (no tag, or not a navigation event).

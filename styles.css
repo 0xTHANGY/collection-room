@@ -891,3 +891,26 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
   #featured-track { gap: 12px; }
   #featured-track li { flex-basis: 60vw; }
 }
+
+/* Item 8. Site search */
+.site-search { display: flex; gap: 8px; max-width: 420px; margin-bottom: 24px; }
+.site-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.site-search input { flex: 1; min-width: 0; }
+.site-search input,
+.site-search button {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--ink);
+}
+.site-search :is(input, button):focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site-search button:hover { background: var(--hover-pink); }
+.search-status { font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.search-status:empty { display: none; }
+#search-empty div { display: flex; flex-wrap: wrap; gap: 0 24px; }
+#search-empty a { font-size: 12px; color: var(--accent); line-height: 44px; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 650px) {
+  .site-search { max-width: 100%; }
+}
