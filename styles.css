@@ -817,3 +817,6 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 #zone-view[data-category="rugs"] [data-layer-item-id="toys-058"]:not(.is-glow) {
   filter: drop-shadow(1px 1px 2px #32271a42);
 }
+
+/* Item 1: Bilingual browse links */
+.browse-nav a span{font-style:italic;color:var(--muted)}
