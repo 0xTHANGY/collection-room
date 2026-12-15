@@ -261,6 +261,7 @@ function openItem(item, trigger) {
   dialog.showModal();
   copy.scrollTop = 0;
   document.body.classList.add('modal-open');
+  updateBackToTop();
   dialog.classList.add('is-open');
   const origin = originSnapshot;
   if (!origin || origin.width < 2 || origin.height < 2) {
@@ -346,6 +347,7 @@ function settleClose(restoreFocus = true) {
   routing = false;
   imageRequest++;
   document.body.classList.remove('modal-open');
+  updateBackToTop();
   dialog.classList.remove('is-open');
   clearFlipStyles();
   flipState = 'idle';
@@ -967,6 +969,7 @@ document.addEventListener('click', (event) => {
   keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
 function route(event) {
+  queueMicrotask(updateBackToTop);
   if (!catalog) return;
   // A card opened right after our own back-navigation already owns this URL: nothing to route.
   if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
@@ -1129,5 +1132,16 @@ async function initCatalog() {
     route();
   } catch (error) { $('data-status').textContent = '分室清单加载失败，请刷新重试。'; console.error(error); }
 }
+const backToTop = $('back-to-top');
+function updateBackToTop() {
+  backToTop.hidden = ($('hub-view').hidden && $('featured-view').hidden) ||
+    window.scrollY <= window.innerHeight || document.body.classList.contains('modal-open');
+}
+window.addEventListener('scroll', updateBackToTop, { passive: true });
+window.addEventListener('resize', updateBackToTop);
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
+  $($('hub-view').hidden ? 'featured-title' : 'page-title').focus({ preventScroll: true });
+});
 window.addEventListener('hashchange', route);
 initCatalog();
