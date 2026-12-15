@@ -1,5 +1,102 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
+const I18N = {
+  title: { zh: '收藏房间 · Collection Room', en: 'Collection Room' },
+  home: { zh: '收藏房间', en: 'Collection Room' },
+  homeLink: { zh: '收藏房间首页', en: 'Collection Room home' },
+  toggle: { zh: '切换到英文 / Switch to English', en: 'Switch to Chinese / 切换到中文' },
+  invite: { zh: '每件收藏，都有一个位置。', en: 'Every object in the collection has a place.' },
+  explore: { zh: '点点房间里的物件，慢慢看。', en: 'Tap the objects in the room and take your time looking around.' },
+  featured: { zh: '精选', en: 'Featured' },
+  overview: { zh: '分室总览', en: 'Room overview' },
+  search: { zh: '搜索', en: 'Search' },
+  searchLabel: { zh: '搜索藏品', en: 'Search the collection' },
+  placeholder: { zh: '搜索名称、品牌或分类', en: 'Search by name, brand or category' },
+  all: { zh: '查看全部 →', en: 'View all →' },
+  prev: { zh: '上一组', en: 'Previous' },
+  next: { zh: '下一组', en: 'Next' },
+  rooms: { zh: '收藏分室', en: 'Collection rooms' },
+  back: { zh: '← 收藏房间', en: '← Collection Room' },
+  top: { zh: '回到顶部', en: 'Back to top' },
+  motto: { zh: '收藏，是日常留下的痕迹。', en: 'A collection is the trace left by everyday life.' },
+  close: { zh: '关闭收藏卡片', en: 'Close item details' },
+  loading: { zh: '照片加载中…', en: 'Loading photo…' },
+  enter: { zh: '进入房间 →', en: 'Enter room →' },
+  empty: { zh: '没有找到相关藏品', en: 'No matching objects found' },
+  clothing: { zh: '服装', en: 'Clothing' },
+  bags: { zh: '包袋配饰', en: 'Bags & Accessories' },
+  objects: { zh: '家居物件', en: 'Home & Objects' },
+  error: { zh: '分室清单加载失败，请刷新重试。', en: 'The room list failed to load. Please refresh and try again.' },
+  brand: { zh: '品牌待补充', en: 'Brand unknown' },
+  official: { zh: '正式名称', en: 'Official name' },
+  series: { zh: '系列', en: 'Series' },
+  year: { zh: '年份', en: 'Year' },
+  size: { zh: '尺寸', en: 'Size' },
+  disc: { zh: '唱片盘面照片', en: 'Record disc photo' },
+  backPhoto: { zh: '封套背面照片', en: 'Back cover photo' },
+  unavailable: { zh: '照片暂时无法显示', en: 'Photo unavailable.' },
+  coming: { zh: '照片待补充 · Photo coming', en: 'Photo coming' },
+  shelf: { zh: '唱片架', en: 'Record shelf' },
+  playing: { zh: '正在播放', en: 'Now playing' },
+  details: { zh: '查看详情', en: 'Details' },
+  recordTitle: { zh: '标题', en: 'Title' },
+  artist: { zh: '艺人', en: 'Artist' },
+  label: { zh: '厂牌', en: 'Label' },
+  format: { zh: '格式', en: 'Format' },
+  record: { zh: '唱片', en: 'Record' },
+  pending: { zh: '待补充', en: ' pending' },
+  photoPending: { zh: '照片待补充', en: 'Photo pending' },
+  navigation: { zh: '分室导航', en: 'Room navigation' },
+  zones: { zh: '区域', en: 'Zones' },
+  prevZone: { zh: '← 上一区', en: '← Previous zone' },
+  nextZone: { zh: '下一区 →', en: 'Next zone →' },
+  hint: { zh: '点击物件，或从清单打开收藏卡片。', en: 'Click an object or select it from the list to open its details.' },
+  listHint: { zh: '物件位置待补充，请从清单打开收藏卡片。', en: 'Object positions are pending. Select an object from the list to open its details.' },
+};
+const root = document.documentElement;
+let lang = root.dataset.lang || 'zh';
+const t = (key, english = false) => I18N[key][english ? 'en' : lang];
+const objectCount = (n, english = false) => english || lang === 'en' ? n + (n === 1 ? ' object' : ' objects') : n + ' 件';
+const roomCount = n => lang === 'en' ? n + (n === 1 ? ' room' : ' rooms') : n + ' 间';
+const catalogLabels = [];
+function bindLabel(node, getText) {
+  const update = () => { node.textContent = getText(); };
+  catalogLabels.push(update);
+  update();
+}
+function applyLang() {
+  root.dataset.lang = lang;
+  root.lang = lang === 'en' ? 'en' : 'zh-CN';
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+  for (const el of document.querySelectorAll('[data-i18n-aria]')) el.setAttribute('aria-label', t(el.dataset.i18nAria));
+  for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.placeholder = t(el.dataset.i18nPlaceholder);
+  $('related-translation').hidden = lang === 'en';
+  for (const update of catalogLabels) update();
+  root.classList.remove('i18n-pending');
+}
+applyLang();
+for (const toggle of document.querySelectorAll('.lang-toggle')) {
+  toggle.addEventListener('click', () => {
+    lang = lang === 'zh' ? 'en' : 'zh';
+    try { localStorage.setItem('collection-room-lang', lang); } catch {}
+    applyLang();
+    if (!catalog) return;
+    const zoneView = $('zone-view');
+    if (zoneView.hidden) activeZone = null;
+    else if (activeZone) {
+      const selected = zoneView.querySelector('.record-sleeve')?.dataset.itemId;
+      renderZone(catalog.zones.find(zone => zone.id === activeZone), selected);
+      if (opener?.dataset.itemId) opener = zoneView.querySelector(`.${opener.classList[0]}[data-item-id="${opener.dataset.itemId}"]`);
+    }
+    if (!$('search-view').hidden) {
+      const hash = $('search-view').dataset.hash || '';
+      const href = opener?.getAttribute('href');
+      renderSearch(new URLSearchParams(hash.slice(hash.indexOf('?') + 1)).get('q') || '');
+      if (href) opener = $('search-grid').querySelector(`[href="${href}"]`);
+    }
+    if (dialog.open && currentItem) fillDetail(currentItem);
+  });
+}
 const dialog = $('item-dialog');
 let opener = null;
 let imageRequest = 0;
@@ -189,19 +286,19 @@ function fillDetail(item) {
   const isRecord = item.category === 'records';
   const isMainRoom = item.category === 'main-room';
   dialog.lang = isMainRoom ? 'en' : document.documentElement.lang;
-  $('close-dialog').setAttribute('aria-label', isMainRoom ? 'Close item details' : '关闭收藏卡片');
-  $('story-label-translation').hidden = isMainRoom;
+  $('close-dialog').setAttribute('aria-label', t('close', isMainRoom));
+  $('story-label-translation').hidden = isMainRoom || lang === 'en';
   const brandText = isRecord
     ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
-    : (!item.brand || item.brand === 'Unknown') ? (isMainRoom ? 'Brand unknown' : '品牌待补充') : item.brand;
+    : (!item.brand || item.brand === 'Unknown') ? (t('brand', isMainRoom)) : item.brand;
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
   $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
   for (const [label, value] of [
-    [isMainRoom ? 'Official name' : '正式名称', item.officialName],
-    [isMainRoom ? 'Series' : '系列', item.series],
-    [isMainRoom ? 'Year' : '年份', isRecord ? null : item.year],
-    [isMainRoom ? 'Size' : '尺寸', item.size],
+    [t('official', isMainRoom), item.officialName],
+    [t('series', isMainRoom), item.series],
+    [t('year', isMainRoom), isRecord ? null : item.year],
+    [t('size', isMainRoom), item.size],
   ]) {
     if (!value) continue;
     const detail = document.createElement('span');
@@ -220,16 +317,18 @@ function fillDetail(item) {
   $('detail-name').textContent = detailName;
   $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
   $('detail-category').textContent = categoryLabel(item.category);
+  $('detail-category').lang = root.lang;
   const story = typeof item.story === 'string' ? item.story : '故事待补充';
   $('detail-story').textContent = isMainRoom && story === '故事待补充' ? 'Story pending.' : story;
+  $('detail-story').lang = hasCJK($('detail-story').textContent) ? 'zh-CN' : 'en';
   const photo = $('detail-image');
   const status = $('photo-status');
   const request = ++imageRequest;
   for (const figure of $('detail-photo').querySelectorAll('.record-photo-link')) figure.remove();
   if (isRecord) {
     for (const [images, label, className] of [
-      [item.disc_images, '唱片盘面照片', 'disc'],
-      [item.back_images, '封套背面照片', 'back'],
+      [item.disc_images, t('disc'), 'disc'],
+      [item.back_images, t('backPhoto'), 'back'],
     ]) {
       const path = images?.at(-1)?.src;
       if (!isSafePath(path)) continue;
@@ -249,10 +348,10 @@ function fillDetail(item) {
   const cards = item.card_images;
   const sources = details?.length ? details : cards;
   const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
-  const unavailable = isMainRoom ? 'Photo unavailable.' : `照片暂时无法显示 · ${item.display_name || item.id}`;
-  status.textContent = isRecord && !source ? '照片待补充 · Photo coming' : unavailable;
+  const unavailable = isMainRoom || lang === 'en' ? t('unavailable', true) : `${t('unavailable')} · ${item.display_name || item.id}`;
+  status.textContent = isRecord && !source ? t('coming') : unavailable;
   if (source) {
-    status.textContent = isMainRoom ? 'Loading photo…' : '照片加载中…';
+    status.textContent = t('loading', isMainRoom);
     const loader = new Image();
     loader.onload = () => {
       if (request !== imageRequest) return;
@@ -595,12 +694,11 @@ let catalog = null;
 let activeZone = null;
 const srcset = (images) => [...new Map(images.map(i => [i.width, i])).values()].map(i => `${withV(i.src)} ${i.width}w`).join(', ');
 const isBilingualRoom = id => id === 'main-room' || id === 'objects' || id === 'rugs';
-const bilingualLabel = category => category.label === category.label_en
-  ? category.label_en : `${category.label} / ${category.label_en}`;
+const bilingualLabel = category => lang === 'en' ? category.label_en : category.label;
 const categoryLabel = id => {
   const category = catalog?.categories.find(c => c.id === id);
   if (!category) return id;
-  return isBilingualRoom(id) ? bilingualLabel(category) : category.label;
+  return bilingualLabel(category);
 };
 function hasCJK(text) {
   return typeof text === 'string' && /[\u3400-\u9FFF\u3040-\u30FF\uAC00-\uD7AF]/.test(text);
@@ -645,7 +743,7 @@ function fillListButton(button, item) {
     ['number', item.number, null],
     ['item-name', name, hasCJK(name) ? 'zh-CN' : 'en'],
   ];
-  if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), 'zh-CN']);
+  if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), root.lang]);
   for (const [className, text, lang] of rows) {
     const span = document.createElement('span');
     span.className = className;
@@ -683,20 +781,20 @@ function pickHotspotAt(clientX, clientY, hotspotEls, minSize = 44) {
   return best;
 }
 let openShelfItem;
-function renderRecordShelf(view, zone) {
+function renderRecordShelf(view, zone, selected) {
   const itemsById = new Map(catalog.items.map(item => [item.id, item]));
   const items = zone.items.map(id => itemsById.get(id));
   const room = document.createElement('div');
   room.className = 'record-room';
   room.innerHTML = `
     <div class="record-display"></div>
-    <div class="record-shelf"><ul class="record-spines" aria-label="唱片架 / Record shelf"></ul></div>
+    <div class="record-shelf"><ul class="record-spines" aria-label="${t('shelf')}"></ul></div>
     <div class="record-turntable" aria-hidden="true">
       <div class="record-platter"></div>
       <div class="record-tonearm"><span></span></div>
     </div>
     <section class="record-info" aria-labelledby="record-now-playing">
-      <h2 id="record-now-playing">正在播放 <span lang="en">Now playing</span></h2>
+      <h2 id="record-now-playing">${t('playing')}</h2>
       <p class="record-id" role="status"></p>
       <dl></dl>
     </section>`;
@@ -706,7 +804,7 @@ function renderRecordShelf(view, zone) {
   const recordId = info.querySelector('.record-id');
   const metadata = info.querySelector('dl');
   const fields = [
-    ['title', '标题'], ['artist', '艺人'], ['year', '年份'], ['label', '厂牌'], ['format', '格式'],
+    ['title', t('recordTitle')], ['artist', t('artist')], ['year', t('year')], ['label', t('label')], ['format', t('format')],
   ].map(([key, label]) => {
     const name = document.createElement('dt');
     name.textContent = label;
@@ -718,7 +816,7 @@ function renderRecordShelf(view, zone) {
   let selectedSpine;
   let tabbableSpine;
   const sleeve = makeButton('', () => openItem(featured, sleeve), 'record-sleeve');
-  const details = makeButton('查看详情 / Details', () => openItem(featured, details), 'record-details');
+  const details = makeButton(t('details'), () => openItem(featured, details), 'record-details');
   for (const button of [sleeve, details]) button.setAttribute('aria-haspopup', 'dialog');
   room.querySelector('.record-display').append(sleeve);
   info.append(details);
@@ -727,7 +825,7 @@ function renderRecordShelf(view, zone) {
     const slot = document.createElement('li');
     const button = makeButton(item.number, () => select(index), 'record-spine');
     button.dataset.itemId = item.id;
-    button.setAttribute('aria-label', item.title ? `${item.number} · ${item.title}` : `唱片 ${item.number}`);
+    button.setAttribute('aria-label', item.title ? `${item.number} · ${item.title}` : `${t('record')} ${item.number}`);
     button.setAttribute('aria-pressed', 'false');
     button.tabIndex = -1;
     button.style.setProperty('--record-number', Number(item.number));
@@ -768,10 +866,10 @@ function renderRecordShelf(view, zone) {
     button.setAttribute('aria-pressed', 'true');
     featured = item;
     sleeve.dataset.itemId = item.id;
-    sleeve.setAttribute('aria-label', `查看详情 / Details · ${item.title || item.id}`);
+    sleeve.setAttribute('aria-label', `${t('details')} · ${item.title || item.id}`);
     recordId.textContent = item.id;
     for (const [key, label, value] of fields) {
-      value.textContent = item[key] || `${label}待补充`;
+      value.textContent = item[key] || `${label}${t('pending')}`;
       value.classList.toggle('record-pending', !item[key]);
       value.lang = hasCJK(value.textContent) ? 'zh-CN' : 'en';
     }
@@ -790,7 +888,7 @@ function renderRecordShelf(view, zone) {
       number.textContent = item.number;
       const pending = document.createElement('span');
       pending.className = 'record-cover-pending';
-      pending.innerHTML = '照片待补充 <span lang="en">/ Photo pending</span>';
+      pending.textContent = t('photoPending');
       cover.append(number, pending);
     }
     sleeve.replaceChildren(cover);
@@ -810,44 +908,46 @@ function renderRecordShelf(view, zone) {
   });
 
   view.append(room);
-  select(Math.max(0, zone.items.indexOf('records-001')));
+  select(Math.max(0, zone.items.indexOf(selected || 'records-001')));
   return item => {
     select(items.indexOf(item));
     openItem(item, sleeve);
   };
 }
 
-function renderZone(zone) {
+function renderZone(zone, selected) {
   activeZone = zone.id;
   const view = $('zone-view'); view.replaceChildren();
   view.dataset.category = zone.category;
   view.dataset.zoneId = zone.id;
   const isMainRoom = zone.category === 'main-room';
-  view.lang = document.documentElement.lang;
-  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', isMainRoom ? 'Room navigation' : '分室导航');
+  view.lang = isMainRoom ? 'en' : document.documentElement.lang;
+  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', t('navigation', isMainRoom));
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
   const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = '←';
-  home.append(backMark, document.createTextNode(isMainRoom ? 'Collection Room' : '收藏房间')); nav.append(home);
+  home.append(backMark, document.createTextNode(t('home', isMainRoom))); nav.append(home);
   const title = document.createElement('h1');
   title.tabIndex = -1;
   const siblings = catalog.zones.filter(z => z.category === zone.category);
   const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
+  title.lang = root.lang;
   title.append(document.createTextNode(roomTitle));
-  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = isMainRoom ? `${zone.items.length} objects` : `${zone.items.length} 件`;
+  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = objectCount(zone.items.length, isMainRoom);
+  count.lang = view.lang;
   title.append(count); nav.append(title); view.append(nav);
   if (zone.layout === 'record-wall') {
-    openShelfItem = renderRecordShelf(view, zone);
+    openShelfItem = renderRecordShelf(view, zone, selected);
     return;
   }
   if (!isMainRoom && (!isBilingualRoom(zone.category) || siblings.length > 1)) {
     const tabs = document.createElement('nav'); tabs.className = 'zone-tabs';
-    tabs.setAttribute('aria-label', isBilingualRoom(zone.category) ? categoryLabel(zone.category) : '区域');
+    tabs.setAttribute('aria-label', isBilingualRoom(zone.category) ? categoryLabel(zone.category) : t('zones'));
     const index = siblings.indexOf(zone);
-    const prev = makeButton('← 上一区', () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
+    const prev = makeButton(t('prevZone'), () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
     const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
     for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
     tabs.append(letters);
-    const next = makeButton('下一区 →', () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
+    const next = makeButton(t('nextZone'), () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
     const currentLetter = letters.querySelector('[aria-current]');
     if (currentLetter) requestAnimationFrame(() => {
       letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
@@ -855,7 +955,7 @@ function renderZone(zone) {
   }
   const painting = zone.images?.[1] || zone.images?.[0];
   const hasLayout = painting && zone.has_layout;
-  const note = document.createElement('p'); note.className = 'list-note'; note.textContent = hasLayout ? '点击物件，或从清单打开收藏卡片。' : '物件位置待补充，请从清单打开收藏卡片。';
+  const note = document.createElement('p'); note.className = 'list-note'; note.textContent = hasLayout ? t('hint') : t('listHint');
   if (!isMainRoom) view.append(note);
   let room, layers, hotspots;
   if (painting) {
@@ -993,11 +1093,11 @@ function renderSearch(q) {
   }
   if (grid.childElementCount) {
     grid.hidden = false;
-    $('search-status').textContent = `“${q}” · ${grid.childElementCount} 件`;
+    $('search-status').textContent = `“${q}” · ${objectCount(grid.childElementCount)}`;
     return;
   }
   empty.hidden = false;
-  empty.append('没有找到相关藏品');
+  empty.append(t('empty'));
   const links = document.createElement('div');
   for (const category of catalog.categories.filter(c => c.id !== 'main-room').slice(0, 6)) {
     const link = document.createElement('a');
@@ -1092,9 +1192,9 @@ function route(event) {
   }
 }
 const OVERVIEW_GROUPS = [
-  { label: '服装', ids: ['jackets','shirts','tshirts','bottoms','dresses','sweaters','hoodies','hats','shoes'] },
-  { label: '包袋配饰', ids: ['bags','totes','accessories'] },
-  { label: '家居物件', ids: ['objects','toys','posters','records','rugs'] },
+  { label: 'clothing', ids: ['jackets','shirts','tshirts','bottoms','dresses','sweaters','hoodies','hats','shoes'] },
+  { label: 'bags', ids: ['bags','totes','accessories'] },
+  { label: 'objects', ids: ['objects','toys','posters','records','rugs'] },
 ];
 
 async function initCatalog() {
@@ -1117,22 +1217,22 @@ async function initCatalog() {
       }
       const count = document.createElement('small');
       if (isMainRoom) {
-        count.textContent = `${c.count} 件`;
+        bindLabel(count, () => objectCount(c.count));
         const copy = document.createElement('div');
         copy.className = 'featured-room-copy';
         const title = document.createElement('h2');
-        title.textContent = bilingualLabel(c);
+        bindLabel(title, () => bilingualLabel(c));
         const action = document.createElement('span');
         action.className = 'featured-room-action';
-        action.textContent = '进入房间 →';
+        bindLabel(action, () => t('enter'));
         copy.append(count, title, action);
         a.append(copy);
         $('featured-room').append(a);
       } else {
         const label = document.createElement('span');
-        label.textContent = bilingualLabel(c);
+        bindLabel(label, () => bilingualLabel(c));
         const rooms = catalog.zones.filter(z => z.category === c.id).length;
-        count.textContent = `${c.count} 件 · ${rooms} 间`;
+        bindLabel(count, () => `${objectCount(c.count)} · ${roomCount(rooms)}`);
         a.append(label, count);
         $('room-tiles').append(a);
       }
@@ -1157,6 +1257,11 @@ async function initCatalog() {
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
       appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
+      const caption = $('overview-grid').querySelector('span');
+      bindLabel(caption, () => {
+        caption.lang = root.lang;
+        return bilingualLabel(c);
+      });
     }
     for (const group of OVERVIEW_GROUPS) {
       const rooms = catalog.categories.filter(c => group.ids.includes(c.id));
@@ -1164,8 +1269,10 @@ async function initCatalog() {
       section.className = 'overview-group';
       const heading = document.createElement('h2');
       const total = document.createElement('small');
-      total.textContent = rooms.reduce((sum, c) => sum + c.count, 0) + ' 件';
-      heading.append(group.label + ' ', total);
+      bindLabel(total, () => objectCount(rooms.reduce((sum, c) => sum + c.count, 0)));
+      const name = document.createTextNode('');
+      bindLabel(name, () => t(group.label) + ' ');
+      heading.append(name, total);
       const list = document.createElement('ul');
       list.className = 'overview-room-list';
       for (const c of rooms) {
@@ -1173,9 +1280,9 @@ async function initCatalog() {
         const link = document.createElement('a');
         link.href = '#/' + c.id;
         const label = document.createElement('span');
-        label.textContent = bilingualLabel(c);
+        bindLabel(label, () => bilingualLabel(c));
         const count = document.createElement('small');
-        count.textContent = c.count + ' 件';
+        bindLabel(count, () => objectCount(c.count));
         link.append(label, count);
         row.append(link);
         list.append(row);
@@ -1201,7 +1308,7 @@ async function initCatalog() {
       console.error(error);
     }
     route();
-  } catch (error) { $('data-status').textContent = '分室清单加载失败，请刷新重试。'; console.error(error); }
+  } catch (error) { bindLabel($('data-status'), () => t('error')); console.error(error); }
 }
 const backToTop = $('back-to-top');
 function updateBackToTop() {
