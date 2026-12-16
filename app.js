@@ -1,6 +1,32 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 const I18N = {
+  wordmark: { zh: 'COLLECTION ROOM', en: 'COLLECTION ROOM' },
+  mark: { zh: '⌑', en: '⌑' },
+  edition: { zh: '/ 001', en: '/ 001' },
+  headerNote: { zh: 'A personal collection', en: 'A personal collection' },
+  chineseOption: { zh: '中文', en: '中文' },
+  englishOption: { zh: 'EN', en: 'EN' },
+  introEyebrow: { zh: 'OBJECTS, KEPT CLOSE', en: 'OBJECTS, KEPT CLOSE' },
+  roomsEyebrow: { zh: 'COLLECTION / ROOMS', en: 'COLLECTION / ROOMS' },
+  version: { zh: 'COLLECTION ROOM · V3.1.0', en: 'COLLECTION ROOM · V3.1.0' },
+  noscript: { zh: '请启用 JavaScript 以浏览互动收藏及清单。', en: 'Enable JavaScript to browse the interactive collection and lists.' },
+  storyHeading: { zh: 'STORY', en: 'STORY' },
+  storyTranslation: { zh: ' / 故事', en: '' },
+  relatedHeading: { zh: 'RELATED', en: 'RELATED' },
+  relatedTranslation: { zh: ' / 相关藏品', en: '' },
+  storyPending: { zh: '故事待补充', en: 'Story pending.' },
+  prevChevron: { zh: '‹', en: '‹' },
+  nextChevron: { zh: '›', en: '›' },
+  upArrow: { zh: '↑', en: '↑' },
+  backArrow: { zh: '←', en: '←' },
+  closeMark: { zh: '✕', en: '✕' },
+  prevZoneLabel: { zh: '上一区', en: 'Previous zone' },
+  nextZoneLabel: { zh: '下一区', en: 'Next zone' },
+  objectCount: { zh: n => `${n} 件`, en: n => `${n} ${n === 1 ? 'object' : 'objects'}` },
+  roomCount: { zh: n => `${n} 间`, en: n => `${n} ${n === 1 ? 'room' : 'rooms'}` },
+  searchResultCount: { zh: (q, count) => `“${q}” · ${count}`, en: (q, count) => `“${q}” · ${count}` },
+  unavailableForItem: { zh: (message, name) => `${message} · ${name}`, en: message => message },
   title: { zh: '收藏房间 · Collection Room', en: 'Collection Room' },
   home: { zh: '收藏房间', en: 'Collection Room' },
   homeLink: { zh: '收藏房间首页', en: 'Collection Room home' },
@@ -55,9 +81,10 @@ const I18N = {
 };
 const root = document.documentElement;
 let lang = root.dataset.lang || 'zh';
-const t = (key, english = false) => I18N[key][english ? 'en' : lang];
-const objectCount = (n, english = false) => english || lang === 'en' ? n + (n === 1 ? ' object' : ' objects') : n + ' 件';
-const roomCount = n => lang === 'en' ? n + (n === 1 ? ' room' : ' rooms') : n + ' 间';
+const t = (key, ...args) => {
+  const value = I18N[key][lang];
+  return typeof value === 'function' ? value(...args) : value;
+};
 const catalogLabels = [];
 function bindLabel(node, getText) {
   const update = () => { node.textContent = getText(); };
@@ -70,6 +97,7 @@ function applyLang() {
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
   for (const el of document.querySelectorAll('[data-i18n-aria]')) el.setAttribute('aria-label', t(el.dataset.i18nAria));
   for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.placeholder = t(el.dataset.i18nPlaceholder);
+  $('story-label-translation').hidden = lang === 'en';
   $('related-translation').hidden = lang === 'en';
   for (const update of catalogLabels) update();
   root.classList.remove('i18n-pending');
@@ -86,7 +114,8 @@ for (const toggle of document.querySelectorAll('.lang-toggle')) {
     else if (activeZone) {
       const selected = zoneView.querySelector('.record-sleeve')?.dataset.itemId;
       renderZone(catalog.zones.find(zone => zone.id === activeZone), selected);
-      if (opener?.dataset.itemId) opener = zoneView.querySelector(`.${opener.classList[0]}[data-item-id="${opener.dataset.itemId}"]`);
+      if (opener?.matches('.record-details')) opener = zoneView.querySelector('.record-details');
+      else if (opener?.dataset.itemId) opener = zoneView.querySelector(`.${opener.classList[0]}[data-item-id="${opener.dataset.itemId}"]`);
     }
     if (!$('search-view').hidden) {
       const hash = $('search-view').dataset.hash || '';
@@ -284,21 +313,18 @@ function openItem(item, trigger) {
 }
 function fillDetail(item) {
   const isRecord = item.category === 'records';
-  const isMainRoom = item.category === 'main-room';
-  dialog.lang = isMainRoom ? 'en' : document.documentElement.lang;
-  $('close-dialog').setAttribute('aria-label', t('close', isMainRoom));
-  $('story-label-translation').hidden = isMainRoom || lang === 'en';
+  dialog.lang = root.lang;
   const brandText = isRecord
     ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
-    : (!item.brand || item.brand === 'Unknown') ? (t('brand', isMainRoom)) : item.brand;
+    : (!item.brand || item.brand === 'Unknown') ? t('brand') : item.brand;
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
   $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
   for (const [label, value] of [
-    [t('official', isMainRoom), item.officialName],
-    [t('series', isMainRoom), item.series],
-    [t('year', isMainRoom), isRecord ? null : item.year],
-    [t('size', isMainRoom), item.size],
+    [t('official'), item.officialName],
+    [t('series'), item.series],
+    [t('year'), isRecord ? null : item.year],
+    [t('size'), item.size],
   ]) {
     if (!value) continue;
     const detail = document.createElement('span');
@@ -318,8 +344,9 @@ function fillDetail(item) {
   $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
   $('detail-category').textContent = categoryLabel(item.category);
   $('detail-category').lang = root.lang;
-  const story = typeof item.story === 'string' ? item.story : '故事待补充';
-  $('detail-story').textContent = isMainRoom && story === '故事待补充' ? 'Story pending.' : story;
+  const story = typeof item.story === 'string' ? item.story : t('storyPending');
+  $('detail-story').textContent = item.category === 'main-room' && story === I18N.storyPending.zh
+    ? I18N.storyPending.en : story;
   $('detail-story').lang = hasCJK($('detail-story').textContent) ? 'zh-CN' : 'en';
   const photo = $('detail-image');
   const status = $('photo-status');
@@ -348,10 +375,10 @@ function fillDetail(item) {
   const cards = item.card_images;
   const sources = details?.length ? details : cards;
   const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
-  const unavailable = isMainRoom || lang === 'en' ? t('unavailable', true) : `${t('unavailable')} · ${item.display_name || item.id}`;
+  const unavailable = t('unavailableForItem', t('unavailable'), item.display_name || item.id);
   status.textContent = isRecord && !source ? t('coming') : unavailable;
   if (source) {
-    status.textContent = t('loading', isMainRoom);
+    status.textContent = t('loading');
     const loader = new Image();
     loader.onload = () => {
       if (request !== imageRequest) return;
@@ -921,18 +948,18 @@ function renderZone(zone, selected) {
   view.dataset.category = zone.category;
   view.dataset.zoneId = zone.id;
   const isMainRoom = zone.category === 'main-room';
-  view.lang = isMainRoom ? 'en' : document.documentElement.lang;
-  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', t('navigation', isMainRoom));
+  view.lang = root.lang;
+  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', t('navigation'));
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
-  const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = '←';
-  home.append(backMark, document.createTextNode(t('home', isMainRoom))); nav.append(home);
+  const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = t('backArrow');
+  home.append(backMark, document.createTextNode(t('home'))); nav.append(home);
   const title = document.createElement('h1');
   title.tabIndex = -1;
   const siblings = catalog.zones.filter(z => z.category === zone.category);
   const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
   title.lang = root.lang;
   title.append(document.createTextNode(roomTitle));
-  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = objectCount(zone.items.length, isMainRoom);
+  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = t('objectCount', zone.items.length);
   count.lang = view.lang;
   title.append(count); nav.append(title); view.append(nav);
   if (zone.layout === 'record-wall') {
@@ -944,12 +971,12 @@ function renderZone(zone, selected) {
     tabs.setAttribute('aria-label', isBilingualRoom(zone.category) ? categoryLabel(zone.category) : t('zones'));
     const index = siblings.indexOf(zone);
     const prev = makeButton(t('prevZone'), () => { location.hash = zoneHash(siblings[index - 1]); }, 'zone-tab-prev'); prev.disabled = index === 0; tabs.append(prev);
-    if (lang === 'en') prev.setAttribute('aria-label', 'Previous zone');
+    prev.setAttribute('aria-label', t('prevZoneLabel'));
     const letters = document.createElement('div'); letters.className = 'zone-tab-letters';
     for (const z of siblings) { const a = document.createElement('a'); a.href = zoneHash(z); a.textContent = z.letter.toUpperCase(); if (z === zone) a.setAttribute('aria-current', 'page'); letters.append(a); }
     tabs.append(letters);
     const next = makeButton(t('nextZone'), () => { location.hash = zoneHash(siblings[index + 1]); }, 'zone-tab-next'); next.disabled = index === siblings.length - 1; tabs.append(next); view.append(tabs);
-    if (lang === 'en') next.setAttribute('aria-label', 'Next zone');
+    next.setAttribute('aria-label', t('nextZoneLabel'));
     const currentLetter = letters.querySelector('[aria-current]');
     if (currentLetter) requestAnimationFrame(() => {
       letters.scrollLeft = currentLetter.offsetLeft - (letters.clientWidth - currentLetter.offsetWidth) / 2;
@@ -1095,7 +1122,7 @@ function renderSearch(q) {
   }
   if (grid.childElementCount) {
     grid.hidden = false;
-    $('search-status').textContent = `“${q}” · ${objectCount(grid.childElementCount)}`;
+    $('search-status').textContent = t('searchResultCount', q, t('objectCount', grid.childElementCount));
     return;
   }
   empty.hidden = false;
@@ -1219,7 +1246,7 @@ async function initCatalog() {
       }
       const count = document.createElement('small');
       if (isMainRoom) {
-        bindLabel(count, () => objectCount(c.count));
+        bindLabel(count, () => t('objectCount', c.count));
         const copy = document.createElement('div');
         copy.className = 'featured-room-copy';
         const title = document.createElement('h2');
@@ -1234,7 +1261,7 @@ async function initCatalog() {
         const label = document.createElement('span');
         bindLabel(label, () => bilingualLabel(c));
         const rooms = catalog.zones.filter(z => z.category === c.id).length;
-        bindLabel(count, () => `${objectCount(c.count)} · ${roomCount(rooms)}`);
+        bindLabel(count, () => `${t('objectCount', c.count)} · ${t('roomCount', rooms)}`);
         a.append(label, count);
         $('room-tiles').append(a);
       }
@@ -1271,7 +1298,7 @@ async function initCatalog() {
       section.className = 'overview-group';
       const heading = document.createElement('h2');
       const total = document.createElement('small');
-      bindLabel(total, () => objectCount(rooms.reduce((sum, c) => sum + c.count, 0)));
+      bindLabel(total, () => t('objectCount', rooms.reduce((sum, c) => sum + c.count, 0)));
       const name = document.createTextNode('');
       bindLabel(name, () => t(group.label) + ' ');
       heading.append(name, total);
@@ -1284,7 +1311,7 @@ async function initCatalog() {
         const label = document.createElement('span');
         bindLabel(label, () => bilingualLabel(c));
         const count = document.createElement('small');
-        bindLabel(count, () => objectCount(c.count));
+        bindLabel(count, () => t('objectCount', c.count));
         link.append(label, count);
         row.append(link);
         list.append(row);
