@@ -2,31 +2,23 @@
 const $ = (id) => document.getElementById(id);
 const I18N = {
   wardrobe: { ja: 'ワードローブ', en: 'Wardrobe', ko: '옷장', 'zh-Hans': '衣柜', 'zh-Hant': '衣櫃' },
-  outfitTitle: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '穿搭推荐', 'zh-Hant': '穿搭推薦' },
+  outfitTitle: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '推荐穿搭', 'zh-Hant': '穿搭推薦' },
   outfitNote: { ja: '選択肢とコーディネートはサンプルです。', en: 'The options and outfits are samples.', ko: '선택 항목과 옷차림은 예시입니다.', 'zh-Hans': '以下选项与搭配仅作示例。', 'zh-Hant': '以下選項與搭配僅作示例。' },
   outfitWeather: { ja: '天気', en: 'Weather', ko: '날씨', 'zh-Hans': '天气', 'zh-Hant': '天氣' },
   outfitOccasion: { ja: 'シーン', en: 'Occasion', ko: '상황', 'zh-Hans': '场合', 'zh-Hant': '場合' },
-  outfitSunny: { ja: '晴れ', en: 'Sunny', ko: '맑음', 'zh-Hans': '晴天', 'zh-Hant': '晴天' },
-  outfitRainy: { ja: '雨', en: 'Rainy', ko: '비', 'zh-Hans': '雨天', 'zh-Hant': '雨天' },
-  outfitCold: { ja: '寒い', en: 'Cold', ko: '추움', 'zh-Hans': '寒冷', 'zh-Hant': '寒冷' },
-  outfitHot: { ja: '暑い', en: 'Hot', ko: '더움', 'zh-Hans': '炎热', 'zh-Hant': '炎熱' },
-  outfitCasual: { ja: '普段着', en: 'Casual', ko: '일상', 'zh-Hans': '日常休闲', 'zh-Hant': '日常休閒' },
-  outfitWork: { ja: '仕事', en: 'Work', ko: '출근', 'zh-Hans': '上班', 'zh-Hant': '上班' },
-  outfitFormal: { ja: 'フォーマル', en: 'Formal', ko: '격식 있는 자리', 'zh-Hans': '正式场合', 'zh-Hant': '正式場合' },
+  outfitSunny: { ja: '晴れ', en: 'Sunny', ko: '맑음', 'zh-Hans': '晴', 'zh-Hant': '晴' },
+  outfitRainy: { ja: '雨', en: 'Rainy', ko: '비', 'zh-Hans': '雨', 'zh-Hant': '雨' },
+  outfitCold: { ja: '寒い', en: 'Cold', ko: '추움', 'zh-Hans': '冷', 'zh-Hant': '冷' },
+  outfitHot: { ja: '暑い', en: 'Hot', ko: '더움', 'zh-Hans': '热', 'zh-Hant': '熱' },
+  outfitCasual: { ja: '普段着', en: 'Casual', ko: '캐주얼', 'zh-Hans': '休闲', 'zh-Hant': '休閒' },
+  outfitFormal: { ja: 'フォーマル', en: 'Formal', ko: '격식 있는 자리', 'zh-Hans': '正装', 'zh-Hant': '正裝' },
   outfitSport: { ja: 'スポーツ', en: 'Sport', ko: '운동', 'zh-Hans': '运动', 'zh-Hant': '運動' },
+  outfitStepWeather: { ja: '天気で絞り込む', en: 'Filter by weather', ko: '날씨로 거르기', 'zh-Hans': '按天气筛选', 'zh-Hant': '按天氣篩選' },
+  outfitStepOccasion: { ja: 'シーンで雰囲気を決める', en: 'Set the tone by occasion', ko: '상황에 맞춰 분위기 정하기', 'zh-Hans': '按场合定调', 'zh-Hant': '按場合定調' },
+  outfitStepScore: { ja: '色とフィット感で評価する', en: 'Score by color and fit', ko: '색상과 핏으로 점수 매기기', 'zh-Hans': '按颜色与版型评分', 'zh-Hant': '按顏色與版型評分' },
   outfitSample: { ja: 'コーディネート例', en: 'Sample outfit', ko: '옷차림 예시', 'zh-Hans': '示例穿搭', 'zh-Hant': '示例穿搭' },
-  outfitTee: { ja: 'コットンTシャツ', en: 'Cotton T-shirt', ko: '면 티셔츠', 'zh-Hans': '棉质 T 恤', 'zh-Hant': '棉質 T 恤' },
-  outfitJeans: { ja: 'ストレートジーンズ', en: 'Straight-leg jeans', ko: '일자 청바지', 'zh-Hans': '直筒牛仔裤', 'zh-Hant': '直筒牛仔褲' },
-  outfitShirt: { ja: 'ボタンシャツ', en: 'Button-front shirt', ko: '버튼 셔츠', 'zh-Hans': '纽扣衬衫', 'zh-Hant': '鈕扣襯衫' },
-  outfitTrousers: { ja: 'スラックス', en: 'Tailored trousers', ko: '슬랙스', 'zh-Hans': '西装长裤', 'zh-Hant': '西裝長褲' },
-  outfitSuit: { ja: 'スーツ上下', en: 'Matching suit jacket and trousers', ko: '같은 원단의 재킷과 바지', 'zh-Hans': '成套西装外套与长裤', 'zh-Hant': '成套西裝外套與長褲' },
-  outfitDressShirt: { ja: 'ドレスシャツ', en: 'Dress shirt', ko: '드레스 셔츠', 'zh-Hans': '正装衬衫', 'zh-Hant': '正裝襯衫' },
-  outfitTrainingTop: { ja: '速乾トップス', en: 'Quick-dry top', ko: '속건성 상의', 'zh-Hans': '速干上衣', 'zh-Hant': '快乾上衣' },
-  outfitJoggers: { ja: 'ジョガーパンツ', en: 'Joggers', ko: '조거 팬츠', 'zh-Hans': '束脚运动裤', 'zh-Hant': '束口運動褲' },
-  outfitSunglasses: { ja: 'サングラス', en: 'Sunglasses', ko: '선글라스', 'zh-Hans': '太阳镜', 'zh-Hant': '太陽眼鏡' },
-  outfitRaincoat: { ja: 'レインコート', en: 'Raincoat', ko: '우비', 'zh-Hans': '雨衣', 'zh-Hant': '雨衣' },
-  outfitCoat: { ja: '防寒コート', en: 'Warm coat', ko: '방한 코트', 'zh-Hans': '保暖外套', 'zh-Hant': '保暖外套' },
-  outfitHat: { ja: 'つば広の帽子', en: 'Wide-brimmed hat', ko: '챙이 넓은 모자', 'zh-Hans': '宽檐帽', 'zh-Hant': '寬簷帽' },
+  outfitPlaceholder: { ja: 'コーディネート画像はありません', en: 'No outfit image available', ko: '착장 이미지가 없습니다', 'zh-Hans': '暂无搭配图片', 'zh-Hant': '暫無搭配圖片' },
+  outfitClose: { ja: 'コーディネート画像を閉じる', en: 'Close outfit image', ko: '착장 이미지 닫기', 'zh-Hans': '关闭搭配图片', 'zh-Hant': '關閉搭配圖片' },
   enterMainRoom: { ja: 'メインルームへ →', en: 'Visit the Main Room →', ko: '메인 룸 들어가기 →', 'zh-Hans': '走进主房间 →', 'zh-Hant': '走進主房間 →' },
   pendant: { ja: 'ホームのダークモード（ペンダントライト）', en: 'Homepage dark mode (pendant light)', ko: '홈 화면 다크 모드(펜던트 조명)', 'zh-Hans': '首页深色模式（吊灯）', 'zh-Hant': '首頁深色模式（吊燈）' },
   pendantDetail: { ja: 'ペンダントライトの詳細を開く', en: 'Open pendant light details', ko: '펜던트 조명 상세 정보 열기', 'zh-Hans': '打开吊灯详情', 'zh-Hant': '開啟吊燈詳情' },
@@ -125,29 +117,22 @@ function bindLabel(node, getText) {
   catalogLabels.push(update);
   update();
 }
+const outfitDialog = $('outfit-dialog');
+const outfitCard = $('outfit-card');
+outfitCard.addEventListener('click', () => outfitDialog.showModal());
+$('close-outfit-dialog').addEventListener('click', () => outfitDialog.close());
+outfitDialog.addEventListener('click', event => {
+  if (isBackdropClick(event, outfitDialog)) outfitDialog.close();
+});
+outfitDialog.addEventListener('close', () => {
+  if (!$('outfit-view').hidden) outfitCard.focus({ preventScroll: true });
+});
+
 const outfitWeather = $('outfit-weather');
 const outfitOccasion = $('outfit-occasion');
-const outfitExtras = {
-  sunny: 'outfitSunglasses',
-  rainy: 'outfitRaincoat',
-  cold: 'outfitCoat',
-  hot: 'outfitHat',
-};
-const outfitBasics = {
-  casual: ['outfitTee', 'outfitJeans'],
-  work: ['outfitShirt', 'outfitTrousers'],
-  formal: ['outfitDressShirt', 'outfitSuit'],
-  sport: ['outfitTrainingTop', 'outfitJoggers'],
-};
 function renderOutfit() {
   $('outfit-combination').textContent =
     `${outfitWeather.selectedOptions[0].textContent} · ${outfitOccasion.selectedOptions[0].textContent}`;
-  const pieces = [...outfitBasics[outfitOccasion.value], outfitExtras[outfitWeather.value]];
-  $('outfit-pieces').replaceChildren(...pieces.map(key => {
-    const piece = document.createElement('li');
-    piece.textContent = t(key);
-    return piece;
-  }));
 }
 
 function applyLang() {
@@ -626,10 +611,14 @@ $('close-dialog').addEventListener('click', (event) => {
   event.preventDefault();
   requestClose();
 });
-dialog.addEventListener('click', (event) => { if (event.target === dialog) {
-  const rect = dialog.getBoundingClientRect();
-  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) requestClose();
-}});
+function isBackdropClick(event, modal) {
+  if (event.target !== modal) return false;
+  const { left, right, top, bottom } = modal.getBoundingClientRect();
+  return event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom;
+}
+dialog.addEventListener('click', event => {
+  if (isBackdropClick(event, dialog)) requestClose();
+});
 dialog.addEventListener('cancel', (event) => {
   event.preventDefault();
   requestClose();
@@ -923,7 +912,7 @@ function fitName(el, minPx, maxLines = 2) {
   while (lines() > maxLines && fs > minPx) { fs = Math.max(minPx, fs - 1); el.style.fontSize = `${fs}px`; }
   if (lines() > maxLines) { el.classList.add('name-clamped'); el.title = el.textContent; }
 }
-function fitListNames(root) { for (const el of root.querySelectorAll('.list-item .item-name')) fitName(el, 12); }
+function fitListNames(root) { for (const el of root.querySelectorAll('.list-item .item-name')) fitName(el, 13); }
 let fitTimer = 0;
 function refitNames() {
   clearTimeout(fitTimer);
@@ -1361,6 +1350,7 @@ function route(event) {
   const fromOutfit = !outfitView.hidden;
   const isOutfit = /^#\/outfit\/?$/.test(location.hash);
   outfitView.hidden = !isOutfit;
+  if (!isOutfit && outfitDialog.open) outfitDialog.close();
   if (isOutfit) {
     $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden =
       $('overview-view').hidden = $('search-view').hidden = true;

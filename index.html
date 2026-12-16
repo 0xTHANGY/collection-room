@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.ico?v=20261216-home-dark" sizes="any">
 <title data-i18n="title">收藏房间 · Collection Room</title>
 <script src="lang-init.js?v=20261216-integrate"></script>
-<link rel="stylesheet" href="styles.css?v=20261216-font"><script src="app.js?v=20261216-font" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261216-outfit-cards"><script src="app.js?v=20261216-outfit-cards" defer></script>
 </head>
 <body>
 <header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true" data-i18n="mark">⌑</span> <span data-i18n="wordmark">COLLECTION ROOM</span> <span class="edition" data-i18n="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note" data-i18n="headerNote">A personal collection</span><select id="lang-toggle" class="lang-toggle" data-i18n-aria="language" aria-label="语言">
@@ -151,32 +151,36 @@
 </section>
 <section id="outfit-view" class="browse-view" aria-labelledby="outfit-title" hidden>
 <a class="zone-back" href="#/" data-i18n="back">← 收藏房间</a>
-<h1 id="outfit-title" tabindex="-1" data-i18n="outfitTitle">穿搭推荐</h1>
+<h1 id="outfit-title" tabindex="-1" data-i18n="outfitTitle">推荐穿搭</h1>
 <p class="outfit-note" data-i18n="outfitNote">以下选项与搭配仅作示例。</p>
 <div class="outfit-controls">
   <label for="outfit-weather"><span data-i18n="outfitWeather">天气</span>
     <select id="outfit-weather">
-      <option value="sunny" data-i18n="outfitSunny">晴天</option>
-      <option value="rainy" data-i18n="outfitRainy">雨天</option>
-      <option value="cold" data-i18n="outfitCold">寒冷</option>
-      <option value="hot" data-i18n="outfitHot">炎热</option>
+      <option value="sunny" data-i18n="outfitSunny">晴</option>
+      <option value="rainy" data-i18n="outfitRainy">雨</option>
+      <option value="cold" data-i18n="outfitCold">冷</option>
+      <option value="hot" data-i18n="outfitHot">热</option>
     </select>
   </label>
   <label for="outfit-occasion"><span data-i18n="outfitOccasion">场合</span>
     <select id="outfit-occasion">
-      <option value="casual" data-i18n="outfitCasual">日常休闲</option>
-      <option value="work" data-i18n="outfitWork">上班</option>
-      <option value="formal" data-i18n="outfitFormal">正式场合</option>
       <option value="sport" data-i18n="outfitSport">运动</option>
+      <option value="casual" data-i18n="outfitCasual">休闲</option>
+      <option value="formal" data-i18n="outfitFormal">正装</option>
     </select>
   </label>
 </div>
+<ol class="outfit-steps">
+  <li data-i18n="outfitStepWeather">按天气筛选</li>
+  <li data-i18n="outfitStepOccasion">按场合定调</li>
+  <li data-i18n="outfitStepScore">按颜色与版型评分</li>
+</ol>
 <section class="outfit-result" aria-labelledby="outfit-result-title">
   <h2 id="outfit-result-title" data-i18n="outfitSample">示例穿搭</h2>
-  <div aria-live="polite" aria-atomic="true">
-    <p id="outfit-combination"></p>
-    <ul id="outfit-pieces"></ul>
-  </div>
+  <p id="outfit-combination" aria-live="polite" aria-atomic="true"></p>
+  <button type="button" id="outfit-card" class="outfit-card" aria-haspopup="dialog">
+    <span class="outfit-placeholder" data-i18n="outfitPlaceholder">暂无搭配图片</span>
+  </button>
 </section>
 </section>
 <p id="data-status" role="status"></p>
@@ -185,4 +189,10 @@
 </main>
 <footer><span class="collection-motto" data-i18n="motto">收藏，是日常留下的痕迹。</span><span lang="en" id="site-version" data-i18n="version">COLLECTION ROOM · V3.1.0</span></footer>
 <dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" data-i18n-aria="close" aria-label="关闭收藏卡片" data-i18n="closeMark" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status" data-i18n="loading">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name" tabindex="-1"></h2><p class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en" data-i18n="storyHeading">STORY</span><span lang="zh-CN" id="story-label-translation" data-i18n="storyTranslation"> / 故事</span></span><p id="detail-story" class="story-text"></p></div><div class="detail-related" id="detail-related" hidden><span class="eyebrow"><span id="related-heading" data-i18n="relatedHeading">RELATED</span></span><ul id="detail-related-list"></ul></div><span lang="en" class="detail-foot" data-i18n="wordmark">COLLECTION ROOM</span></div></dialog>
+<dialog id="outfit-dialog" aria-labelledby="outfit-dialog-image">
+  <div class="detail-header">
+    <button type="button" class="close" id="close-outfit-dialog" data-i18n-aria="outfitClose" aria-label="关闭搭配图片" data-i18n="closeMark" autofocus>✕</button>
+  </div>
+  <p id="outfit-dialog-image" class="outfit-placeholder" data-i18n="outfitPlaceholder">暂无搭配图片</p>
+</dialog>
 </body></html>
