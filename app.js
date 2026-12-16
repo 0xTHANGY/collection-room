@@ -1,6 +1,14 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 const I18N = {
+  enterMainRoom: { ja: 'メインルームへ →', en: 'Visit the Main Room →', ko: '메인 룸 들어가기 →', 'zh-Hans': '走进主房间 →', 'zh-Hant': '走進主房間 →' },
+  pendant: { ja: 'ホームのダークモード（ペンダントライト）', en: 'Homepage dark mode (pendant light)', ko: '홈 화면 다크 모드(펜던트 조명)', 'zh-Hans': '首页深色模式（吊灯）', 'zh-Hant': '首頁深色模式（吊燈）' },
+  pendantDetail: { ja: 'ペンダントライトの詳細を開く', en: 'Open pendant light details', ko: '펜던트 조명 상세 정보 열기', 'zh-Hans': '打开吊灯详情', 'zh-Hant': '開啟吊燈詳情' },
+  newYorkTime: { ja: 'ニューヨーク時刻', en: 'New York time', ko: '뉴욕 시간', 'zh-Hans': '纽约时间', 'zh-Hant': '紐約時間' },
+  newYorkDate: { ja: 'ニューヨークの日付', en: 'New York date', ko: '뉴욕 날짜', 'zh-Hans': '纽约日期', 'zh-Hant': '紐約日期' },
+  switchRoom: { ja: '部屋を切り替える', en: 'Switch room', ko: '방 전환', 'zh-Hans': '切换房间', 'zh-Hant': '切換房間' },
+  prevRoom: { ja: '前の部屋', en: 'Previous room', ko: '이전 방', 'zh-Hans': '上一间', 'zh-Hant': '上一間' },
+  nextRoom: { ja: '次の部屋', en: 'Next room', ko: '다음 방', 'zh-Hans': '下一间', 'zh-Hant': '下一間' },
   wordmark: { ja: 'COLLECTION ROOM', en: 'COLLECTION ROOM', ko: 'COLLECTION ROOM', 'zh-Hans': 'COLLECTION ROOM', 'zh-Hant': 'COLLECTION ROOM' },
   mark: { ja: '⌑', en: '⌑', ko: '⌑', 'zh-Hans': '⌑', 'zh-Hant': '⌑' },
   edition: { ja: '/ 001', en: '/ 001', ko: '/ 001', 'zh-Hans': '/ 001', 'zh-Hant': '/ 001' },
@@ -11,8 +19,7 @@ const I18N = {
   noscript: { ja: 'コレクションや一覧を見るには、JavaScriptを有効にしてください。', en: 'Enable JavaScript to browse the interactive collection and lists.', ko: '컬렉션과 목록을 둘러보려면 JavaScript를 활성화해 주세요.', 'zh-Hans': '请启用 JavaScript 以浏览互动收藏及清单。', 'zh-Hant': '請啟用 JavaScript 以瀏覽互動收藏及清單。' },
   storyHeading: { ja: 'STORY', en: 'STORY', ko: 'STORY', 'zh-Hans': 'STORY', 'zh-Hant': 'STORY' },
   storyTranslation: { ja: '', en: '', ko: '', 'zh-Hans': ' / 故事', 'zh-Hant': ' / 故事' },
-  relatedHeading: { ja: 'RELATED', en: 'RELATED', ko: 'RELATED', 'zh-Hans': 'RELATED', 'zh-Hant': 'RELATED' },
-  relatedTranslation: { ja: '', en: '', ko: '', 'zh-Hans': ' / 相关藏品', 'zh-Hant': ' / 相關藏品' },
+  relatedHeading: { ja: '関連アイテム', en: 'RELATED', ko: '관련 소장품', 'zh-Hans': '相关藏品', 'zh-Hant': '相關藏品' },
   storyPending: { ja: 'エピソードは準備中です。', en: 'Story pending.', ko: '이야기는 준비 중입니다.', 'zh-Hans': '故事待补充', 'zh-Hant': '故事待補充' },
   prevChevron: { ja: '‹', en: '‹', ko: '‹', 'zh-Hans': '‹', 'zh-Hant': '‹' },
   nextChevron: { ja: '›', en: '›', ko: '›', 'zh-Hans': '›', 'zh-Hant': '›' },
@@ -99,10 +106,10 @@ function applyLang() {
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
   for (const el of document.querySelectorAll('[data-i18n-aria]')) el.setAttribute('aria-label', t(el.dataset.i18nAria));
   for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.placeholder = t(el.dataset.i18nPlaceholder);
-  for (const id of ['story-label-translation', 'related-translation']) {
-    $(id).lang = root.lang;
-    $(id).hidden = !isChinese();
-  }
+  const storyTranslation = $('story-label-translation');
+  storyTranslation.lang = root.lang;
+  storyTranslation.hidden = !isChinese();
+  $('related-heading').lang = root.lang;
   for (const update of catalogLabels) update();
   root.classList.remove('i18n-pending');
 }
@@ -135,6 +142,51 @@ for (const select of languageSelects) {
     if (dialog.open && currentItem) fillDetail(currentItem);
   });
 }
+const newYork = { timeZone: 'America/New_York' };
+const newYorkClock = new Intl.DateTimeFormat('en-GB', {
+  ...newYork, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23',
+});
+const homeDateFormats = Object.fromEntries(Object.entries(languageTags).map(([locale, tag]) => [
+  locale, new Intl.DateTimeFormat(tag, {
+    ...newYork, year: 'numeric', month: 'short', day: 'numeric', weekday: 'short',
+  }),
+]));
+function updateHomeClock(now = new Date()) {
+  const time = newYorkClock.format(now);
+  const [hour, minute, second] = time.split(':').map(Number);
+  $('home-hour').setAttribute('transform', `rotate(${(hour % 12) * 30 + minute / 2} 50 50)`);
+  $('home-minute').setAttribute('transform', `rotate(${minute * 6 + second / 10} 50 50)`);
+  $('home-second').setAttribute('transform', `rotate(${second * 6} 50 50)`);
+  $('home-clock-label').textContent = `${t('newYorkTime')} · ${time}`;
+}
+function updateHomeCalendar(now = new Date()) {
+  const formatter = homeDateFormats[lang];
+  for (const { type, value } of formatter.formatToParts(now)) {
+    if (type === 'month' || type === 'day' || type === 'weekday') $(`home-${type}`).textContent = value;
+  }
+  $('home-calendar-label').textContent = `${t('newYorkDate')} · ${formatter.format(now)}`;
+}
+const refreshHomeTime = () => {
+  const now = new Date();
+  updateHomeClock(now);
+  updateHomeCalendar(now);
+};
+catalogLabels.push(refreshHomeTime);
+refreshHomeTime();
+setInterval(updateHomeClock, 1000);
+setInterval(updateHomeCalendar, 60000);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) refreshHomeTime();
+});
+const homePendant = $('home-pendant');
+function setHomeDark(dark) {
+  document.body.classList.toggle('home-dark', dark);
+  homePendant.setAttribute('aria-pressed', String(dark));
+}
+homePendant.addEventListener('click', () => {
+  setHomeDark(!document.body.classList.contains('home-dark'));
+});
+
 const dialog = $('item-dialog');
 let opener = null;
 let imageRequest = 0;
@@ -326,7 +378,7 @@ function fillDetail(item) {
   const detailText = isMainRoom ? translate.bind(null, 'en') : t;
   dialog.lang = isMainRoom ? 'en' : root.lang;
   $('close-dialog').setAttribute('aria-label', detailText('close'));
-  for (const id of ['story-label-translation', 'related-translation']) {
+  for (const id of ['story-label-translation']) {
     $(id).hidden = isMainRoom || !isChinese();
   }
   const unknownBrand = !isRecord && (!item.brand || item.brand === 'Unknown');
@@ -551,7 +603,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261214-batch';
+const ASSET_V = '20261216-home-dark';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -741,7 +793,29 @@ let catalog = null;
 let activeZone = null;
 const srcset = (images) => [...new Map(images.map(i => [i.width, i])).values()].map(i => `${withV(i.src)} ${i.width}w`).join(', ');
 const isBilingualRoom = id => id === 'main-room' || id === 'objects' || id === 'rugs';
+const roomLabels = {
+  'main-room': { ja: 'メインルーム', ko: '메인 룸' },
+  'jackets': { ja: 'ジャケット', ko: '재킷' },
+  'shirts': { ja: 'シャツ', ko: '셔츠' },
+  'tshirts': { ja: 'Tシャツ', ko: '티셔츠' },
+  'bottoms': { ja: 'ボトムス', ko: '하의' },
+  'dresses': { ja: 'ワンピース', ko: '원피스' },
+  'sweaters': { ja: 'セーター', ko: '스웨터' },
+  'hoodies': { ja: 'パーカー', ko: '후드티' },
+  'bags': { ja: 'バッグ', ko: '가방' },
+  'totes': { ja: 'トートバッグ', ko: '토트백' },
+  'accessories': { ja: 'アクセサリー', ko: '액세서리' },
+  'shoes': { ja: '靴', ko: '신발' },
+  'hats': { ja: '帽子', ko: '모자' },
+  'toys': { ja: 'おもちゃ', ko: '장난감' },
+  'posters': { ja: 'ポスター', ko: '포스터' },
+  'records': { ja: 'レコード', ko: '음반' },
+  'objects': { ja: 'インテリア小物', ko: '인테리어 소품' },
+  'rugs': { ja: 'ラグ', ko: '러그' },
+};
 const traditionalCategoryLabels = {
+  bottoms: '下裝',
+  rugs: '地毯',
   'main-room': '主房間',
   shirts: '襯衫',
   dresses: '連身裙',
@@ -751,11 +825,11 @@ const traditionalCategoryLabels = {
   posters: '海報',
   objects: '擺件',
 };
-const categoryLanguage = () => isChinese() ? root.lang : 'en';
+const categoryLanguage = () => root.lang;
 function localizedCategoryLabel(category) {
   if (lang === 'zh-Hans') return category.label;
   if (lang === 'zh-Hant') return traditionalCategoryLabels[category.id] || category.label;
-  return category.label_en;
+  return roomLabels[category.id]?.[lang] || category.label_en;
 }
 function bindCategoryLabel(node, category) {
   bindLabel(node, () => {
@@ -986,27 +1060,58 @@ function renderRecordShelf(view, zone, selected) {
   };
 }
 
+function renderRoomSwitcher(category) {
+  const rooms = catalog.categories;
+  const index = rooms.findIndex(room => room.id === category);
+  const nav = document.createElement('nav');
+  nav.className = 'room-switcher';
+  nav.lang = root.lang;
+  nav.setAttribute('aria-label', t('navigation'));
+  const select = document.createElement('select');
+  select.setAttribute('aria-label', t('switchRoom'));
+  for (const room of rooms) select.add(new Option(localizedCategoryLabel(room), room.id));
+  select.value = category;
+  select.addEventListener('change', () => {
+    keyboardRoomLink = select;
+    location.hash = `#/${select.value}`;
+  });
+  for (const [step, key, arrow, relation] of [[-1, 'prevRoom', '←', 'prev'], [1, 'nextRoom', '→', 'next']]) {
+    const room = rooms[(index + step + rooms.length) % rooms.length];
+    const link = document.createElement('a');
+    link.href = `#/${room.id}`;
+    link.rel = relation;
+    link.setAttribute('aria-label', `${t(key)} · ${localizedCategoryLabel(room)}`);
+    link.textContent = arrow;
+    nav.append(link);
+    if (step < 0) nav.append(select);
+  }
+  const overview = document.createElement('a');
+  overview.href = '#/overview';
+  overview.textContent = t('overview');
+  nav.append(overview);
+  return nav;
+}
+
 function renderZone(zone, selected) {
   activeZone = zone.id;
   const view = $('zone-view'); view.replaceChildren();
   view.dataset.category = zone.category;
   view.dataset.zoneId = zone.id;
   const isMainRoom = zone.category === 'main-room';
-  const zoneText = isMainRoom ? translate.bind(null, 'en') : t;
-  view.lang = isMainRoom ? 'en' : root.lang;
-  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', zoneText('navigation'));
+  view.lang = root.lang;
+  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', t('navigation'));
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
   const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = t('backArrow');
-  home.append(backMark, document.createTextNode(zoneText('home'))); nav.append(home);
+  home.append(backMark, document.createTextNode(t('home'))); nav.append(home);
   const title = document.createElement('h1');
   title.tabIndex = -1;
   const siblings = catalog.zones.filter(z => z.category === zone.category);
   const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
   title.lang = categoryLanguage();
   title.append(document.createTextNode(roomTitle));
-  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = zoneText('objectCount', zone.items.length);
+  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = t('objectCount', zone.items.length);
   count.lang = view.lang;
-  title.append(count); nav.append(title); view.append(nav);
+  title.append(count); nav.append(title); view.append(nav, renderRoomSwitcher(zone.category));
   if (zone.layout === 'record-wall') {
     openShelfItem = renderRecordShelf(view, zone, selected);
     return;
@@ -1051,7 +1156,7 @@ function renderZone(zone, selected) {
     const item = catalog.items.find(i => i.id === id); let hotspot = null;
     const layer = layers && item.layer ? createLayer(item, layers) : null;
     if (hotspots && item.hotspot) {
-      hotspot = makeButton('', () => openItem(item, hotspot), 'hotspot'); hotspot.dataset.itemId = id; hotspot.setAttribute('aria-label', item.name); hotspot.setAttribute('aria-haspopup','dialog');
+      hotspot = makeButton('', () => openItem(item, hotspot), 'hotspot'); hotspot.dataset.itemId = id; hotspot.setAttribute('aria-label', isMainRoom && id === 'poster-019' ? t('pendantDetail') : item.name); hotspot.setAttribute('aria-haspopup','dialog');
       for (const key of ['left','top','width','height']) hotspot.style[key] = `${item.hotspot[key]}%`;
       if (item.hotspot.clip) Object.assign(hotspot.style, { borderRadius: '0', clipPath: `polygon(${item.hotspot.clip.map(([x, y]) => `${x}% ${y}%`).join(', ')})` });
       if (Number.isFinite(item.layer?.zIndex)) hotspot.style.zIndex = item.layer.zIndex;
@@ -1186,7 +1291,7 @@ function renderSearch(q) {
 let keyboardRoomLink = null;
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
-  keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .wordmark, .browse-nav a, .browse-view a') ? link : null;
+  keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .room-switcher a, .home-room-link, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
 function route(event) {
   queueMicrotask(updateBackToTop);
@@ -1211,6 +1316,7 @@ function route(event) {
   if (searchHash) {
     keyboardRoomLink = null;
     $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden = $('overview-view').hidden = true;
+    setHomeDark(false);
     const q = new URLSearchParams(searchHash.slice(searchHash.indexOf('?') + 1)).get('q') || '';
     $('search-query').value = q;
     if (returningToSearch) return;
@@ -1244,6 +1350,7 @@ function route(event) {
   keyboardRoomLink = null;
   const previousCategory = $('zone-view').dataset.category;
   $('hub-view').hidden = !!(zone || gallery);
+  if ($('hub-view').hidden) setHomeDark(false);
   $('zone-view').hidden = !zone;
   $('featured-view').hidden = gallery !== 'featured';
   $('overview-view').hidden = gallery !== 'overview';
@@ -1269,18 +1376,17 @@ function route(event) {
 const OVERVIEW_GROUPS = [
   { label: 'clothing', ids: ['jackets','shirts','tshirts','bottoms','dresses','sweaters','hoodies','hats','shoes'] },
   { label: 'bags', ids: ['bags','totes','accessories'] },
-  { label: 'objects', ids: ['objects','toys','posters','records','rugs'] },
+  { label: 'objects', ids: ['main-room','objects','toys','posters','records','rugs'] },
 ];
 
 async function initCatalog() {
   try {
     const response = await fetch(withV('data/catalog.json')); if (!response.ok) throw new Error('Catalog unavailable'); catalog = await response.json();
     for (const c of catalog.categories) {
-      const isMainRoom = c.id === 'main-room';
       const z = catalog.zones.find(z => z.id === c.cover_zone); const a = document.createElement('a'); a.className = 'room-tile'; a.href = `#/${c.id}`;
       const cover = z?.cover || z?.images?.at(-1);
       if (cover) {
-        const img = document.createElement('img'); img.loading = isMainRoom ? 'eager' : 'lazy'; img.src = withV(cover.src); img.srcset = `${withV(cover.src)} ${cover.width}w`; img.sizes = isMainRoom ? '(max-width: 650px) 92vw, 660px' : '(max-width: 650px) 45vw, 300px'; img.width = cover.width; img.height = cover.height; img.alt = '';
+        const img = document.createElement('img'); img.loading = 'lazy'; img.src = withV(cover.src); img.srcset = `${withV(cover.src)} ${cover.width}w`; img.sizes = '(max-width: 650px) 45vw, 300px'; img.width = cover.width; img.height = cover.height; img.alt = '';
         a.append(img);
       } else if (z?.layout === 'record-wall') {
         const preview = document.createElement('span');
@@ -1291,26 +1397,12 @@ async function initCatalog() {
         a.classList.add('room-tile-text');
       }
       const count = document.createElement('small');
-      if (isMainRoom) {
-        bindLabel(count, () => t('objectCount', c.count));
-        const copy = document.createElement('div');
-        copy.className = 'featured-room-copy';
-        const title = document.createElement('h2');
-        bindCategoryLabel(title, c);
-        const action = document.createElement('span');
-        action.className = 'featured-room-action';
-        bindLabel(action, () => t('enter'));
-        copy.append(count, title, action);
-        a.append(copy);
-        $('featured-room').append(a);
-      } else {
-        const label = document.createElement('span');
-        bindCategoryLabel(label, c);
-        const rooms = catalog.zones.filter(z => z.category === c.id).length;
-        bindLabel(count, () => `${t('objectCount', c.count)} · ${t('roomCount', rooms)}`);
-        a.append(label, count);
-        $('room-tiles').append(a);
-      }
+      const label = document.createElement('span');
+      bindCategoryLabel(label, c);
+      const rooms = catalog.zones.filter(z => z.category === c.id).length;
+      bindLabel(count, () => `${t('objectCount', c.count)} · ${t('roomCount', rooms)}`);
+      a.append(label, count);
+      $('room-tiles').append(a);
     }
     if (!reduceMotion.matches && window.IntersectionObserver) {
       const observer = new IntersectionObserver(entries => {
@@ -1326,14 +1418,6 @@ async function initCatalog() {
         tile.classList.add('tile-reveal');
         observer.observe(tile);
       }
-    }
-    for (const c of catalog.categories) {
-      if (c.id !== 'main-room') continue;
-      const zone = catalog.zones.find(z => z.id === c.cover_zone);
-      const images = zone?.cover ? [zone.cover] : zone?.images || [];
-      appendGalleryEntry($('overview-grid'), `#/${c.id}`, localizedCategoryLabel(c), images, '(max-width: 650px) 46vw, 30vw');
-      const caption = $('overview-grid').querySelector('span');
-      bindCategoryLabel(caption, c);
     }
     for (const group of OVERVIEW_GROUPS) {
       const rooms = catalog.categories.filter(c => group.ids.includes(c.id));

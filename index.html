@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
 <meta name="theme-color" content="#f5f1e9">
-<link rel="icon" href="favicon.svg?v=20261214-batch" type="image/svg+xml">
-<link rel="icon" href="favicon.ico?v=20261214-batch" sizes="any">
+<link rel="icon" href="favicon.svg?v=20261216-home-dark" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=20261216-home-dark" sizes="any">
 <title data-i18n="title">收藏房间 · Collection Room</title>
-<script src="lang-init.js?v=20261216-i18n"></script>
-<link rel="stylesheet" href="styles.css?v=20261216-i18n"><script src="app.js?v=20261216-i18n" defer></script>
+<script src="lang-init.js?v=20261216-integrate"></script>
+<link rel="stylesheet" href="styles.css?v=20261216-integrate"><script src="app.js?v=20261216-integrate" defer></script>
 </head>
 <body>
 <header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true" data-i18n="mark">⌑</span> <span data-i18n="wordmark">COLLECTION ROOM</span> <span class="edition" data-i18n="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note" data-i18n="headerNote">A personal collection</span><select id="lang-toggle" class="lang-toggle" data-i18n-aria="language" aria-label="语言">
@@ -19,13 +19,88 @@
 <option value="zh-Hant" lang="zh-TW">繁體中文</option>
 </select></div></header>
 <main>
-<div id="hub-view"><section class="intro" aria-labelledby="page-title"><div><p lang="en" class="eyebrow" data-i18n="introEyebrow">OBJECTS, KEPT CLOSE</p><h1 id="page-title" tabindex="-1" data-i18n="home">收藏房间</h1></div><p class="invitation"><span data-i18n="invite">每件收藏，都有一个位置。</span><br><span data-i18n="explore">点点房间里的物件，慢慢看。</span></p></section>
+<div id="hub-view">
+<section class="home-gallery" aria-labelledby="page-title">
+  <div class="home-gallery-copy">
+    <h1 id="page-title" tabindex="-1" data-i18n="home">收藏房间</h1>
+    <p data-i18n="invite">每件收藏，都有一个位置。</p>
+    <a class="home-room-link" href="#/main-room" data-i18n="enterMainRoom">走进主房间 →</a>
+  </div>
+  <div class="home-scene">
+    <img class="home-backdrop" src="assets/zones/main-room-a-cover-960.webp" width="960" height="640" alt="">
+    <svg class="home-light" viewBox="0 0 960 640" aria-hidden="true">
+      <defs>
+        <radialGradient id="home-halo-falloff">
+          <stop stop-color="#ff9e42" stop-opacity=".64"/>
+          <stop offset=".45" stop-color="#ed842e" stop-opacity=".36"/>
+          <stop offset="1" stop-color="#ed842e" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="home-near-falloff">
+          <stop stop-color="#ffbc65" stop-opacity=".78"/>
+          <stop offset=".48" stop-color="#ff9b3d" stop-opacity=".47"/>
+          <stop offset="1" stop-color="#ff9b3d" stop-opacity="0"/>
+        </radialGradient>
+        <clipPath id="home-glass-outline">
+          <path d="M653 157 C672 157 688 172 695 185 C700 194 703 202 703 212
+            C703 225 695 234 685 241 C675 249 668 253 655 253
+            C641 253 630 250 621 242 C610 234 603 221 603 211
+            C603 198 609 186 617 177 C626 166 637 157 653 157Z"/>
+        </clipPath>
+        <radialGradient id="home-glass-amber" gradientUnits="userSpaceOnUse"
+          cx="653" cy="206" r="57" fx="642" fy="218">
+          <stop stop-color="#ffbe56" stop-opacity=".76"/>
+          <stop offset=".51" stop-color="#ff8d22" stop-opacity=".62"/>
+          <stop offset="1" stop-color="#a4380e" stop-opacity=".28"/>
+        </radialGradient>
+        <radialGradient id="home-glass-reflection">
+          <stop stop-color="#fff5c5"/>
+          <stop offset=".24" stop-color="#ffdc7a" stop-opacity=".92"/>
+          <stop offset=".63" stop-color="#ff9a35" stop-opacity=".62"/>
+          <stop offset="1" stop-color="#ff841e" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse class="home-glow home-glow-halo" cx="653" cy="205" rx="223" ry="214" fill="url(#home-halo-falloff)"/>
+      <ellipse class="home-glow home-glow-near" cx="653" cy="205" rx="105" ry="97" fill="url(#home-near-falloff)"/>
+      <g class="home-glow home-glow-glass" clip-path="url(#home-glass-outline)">
+        <rect x="603" y="157" width="100" height="96" fill="url(#home-glass-amber)"/>
+        <g fill="url(#home-glass-reflection)">
+          <ellipse cx="625" cy="220" rx="12" ry="28" transform="rotate(-16 625 220)"/>
+          <ellipse cx="676" cy="207" rx="27" ry="9" transform="rotate(-21 676 207)"/>
+          <ellipse cx="687" cy="220" rx="6" ry="21" transform="rotate(13 687 220)"/>
+          <ellipse cx="654" cy="236" rx="28" ry="6" transform="rotate(-15 654 236)" opacity=".68"/>
+        </g>
+      </g>
+    </svg>
+    <button type="button" id="home-pendant" data-i18n-aria="pendant" aria-label="首页深色模式（吊灯）" aria-pressed="false"></button>
+    <svg class="home-clock" viewBox="0 0 100 100" role="img" aria-labelledby="home-clock-label">
+      <title id="home-clock-label"></title>
+      <circle cx="50" cy="50" r="47" fill="#66523d"/>
+      <circle cx="50" cy="50" r="42" fill="#f6eed9"/>
+      <circle cx="50" cy="50" r="35" pathLength="60" fill="none" stroke="#66523d" stroke-width="3" stroke-dasharray=".4 4.6"/>
+      <g stroke-linecap="round">
+        <path id="home-hour" d="M50 50V30" stroke="#252d28" stroke-width="4"/>
+        <path id="home-minute" d="M50 50V21" stroke="#252d28" stroke-width="2.6"/>
+        <path id="home-second" d="M50 57V17" stroke="#9d4739" stroke-width="1.4"/>
+      </g>
+      <circle cx="50" cy="50" r="2.4" fill="#9d4739"/>
+    </svg>
+    <svg class="home-calendar" viewBox="0 0 108 115" role="img" aria-labelledby="home-calendar-label">
+      <title id="home-calendar-label"></title>
+      <rect x="4" y="9" width="104" height="106" rx="3" fill="#231f26" opacity=".24"/>
+      <rect x="2" y="6" width="104" height="107" rx="3" fill="#f6eed9"/>
+      <path d="M2 10Q2 6 6 6H102Q106 6 106 10V38H2Z" fill="#843e35"/>
+      <path d="M26 3V13M82 3V13" stroke="#514235" stroke-width="3" stroke-linecap="round"/>
+      <text id="home-month" x="54" y="29" fill="#fff5df"></text>
+      <text id="home-day" x="54" y="83" fill="#252d28"></text>
+      <text id="home-weekday" x="54" y="103" fill="#514235"></text>
+    </svg>
+  </div>
+</section>
 <form class="site-search" role="search">
 <label for="home-query" data-i18n="searchLabel">搜索藏品</label>
 <input id="home-query" type="search" name="q" data-i18n-placeholder="placeholder" placeholder="搜索名称、品牌或分类" autocomplete="off" enterkeyhint="search">
 <button type="submit" data-i18n="search">搜索</button>
 </form>
-<div id="featured-room"></div>
 <nav class="browse-nav" data-i18n-aria="home" aria-label="收藏房间"><a href="#/featured" data-i18n="featured">精选</a><a href="#/overview" data-i18n="overview">分室总览</a></nav>
 <section class="featured-strip" aria-labelledby="featured-strip-title" hidden>
   <div class="featured-strip-header">
@@ -45,7 +120,6 @@
 <section id="overview-view" class="browse-view" aria-labelledby="overview-title" hidden>
 <a class="zone-back" href="#/" data-i18n="back">← 收藏房间</a>
 <h1 id="overview-title" tabindex="-1" data-i18n="overview">分室总览</h1>
-<ul id="overview-grid" class="browse-grid"></ul>
 <div id="overview-groups" class="overview-groups"></div>
 </section>
 <section id="search-view" class="browse-view" aria-labelledby="search-title" hidden>
@@ -65,5 +139,5 @@
 <button type="button" id="back-to-top" data-i18n-aria="top" aria-label="回到顶部" data-i18n="upArrow" hidden>↑</button>
 </main>
 <footer><span class="collection-motto" data-i18n="motto">收藏，是日常留下的痕迹。</span><span lang="en" id="site-version" data-i18n="version">COLLECTION ROOM · V3.1.0</span></footer>
-<dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" data-i18n-aria="close" aria-label="关闭收藏卡片" data-i18n="closeMark" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status" data-i18n="loading">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name" tabindex="-1"></h2><p class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en" data-i18n="storyHeading">STORY</span><span lang="zh-CN" id="story-label-translation" data-i18n="storyTranslation"> / 故事</span></span><p id="detail-story" class="story-text"></p></div><div class="detail-related" id="detail-related" hidden><span class="eyebrow"><span lang="en" data-i18n="relatedHeading">RELATED</span><span lang="zh-CN" id="related-translation" data-i18n="relatedTranslation"> / 相关藏品</span></span><ul id="detail-related-list"></ul></div><span lang="en" class="detail-foot" data-i18n="wordmark">COLLECTION ROOM</span></div></dialog>
+<dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" data-i18n-aria="close" aria-label="关闭收藏卡片" data-i18n="closeMark" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status" data-i18n="loading">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name" tabindex="-1"></h2><p class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en" data-i18n="storyHeading">STORY</span><span lang="zh-CN" id="story-label-translation" data-i18n="storyTranslation"> / 故事</span></span><p id="detail-story" class="story-text"></p></div><div class="detail-related" id="detail-related" hidden><span class="eyebrow"><span id="related-heading" data-i18n="relatedHeading">RELATED</span></span><ul id="detail-related-list"></ul></div><span lang="en" class="detail-foot" data-i18n="wordmark">COLLECTION ROOM</span></div></dialog>
 </body></html>
