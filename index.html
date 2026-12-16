@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.ico?v=20261216-home-dark" sizes="any">
 <title data-i18n="title">收藏房间 · Collection Room</title>
 <script src="lang-init.js?v=20261216-integrate"></script>
-<link rel="stylesheet" href="styles.css?v=20261216-outfit-cards"><script src="app.js?v=20261216-outfit-cards" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261216-svg-mobile"><script src="app.js?v=20261216-outfit-cards" defer></script>
 </head>
 <body>
 <header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true" data-i18n="mark">⌑</span> <span data-i18n="wordmark">COLLECTION ROOM</span> <span class="edition" data-i18n="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note" data-i18n="headerNote">A personal collection</span><select id="lang-toggle" class="lang-toggle" data-i18n-aria="language" aria-label="语言">
@@ -27,7 +27,60 @@
     <a class="home-room-link" href="#/main-room" data-i18n="enterMainRoom">走进主房间 →</a>
   </div>
   <div class="home-scene">
-    <img class="home-backdrop" src="assets/zones/main-room-a-cover-960.webp" width="960" height="640" alt="">
+    <img class="home-backdrop" src="assets/zones/home-backdrop.webp" width="960" height="640" alt="">
+    <svg class="home-mobile" width="208" height="208" viewBox="0 0 208 208" aria-hidden="true">
+      <defs>
+        <path id="home-mobile-blue" d="M0 0 C-6 13 -18 25 -31 33 C-11 41 9 20 0 0Z"/>
+        <path id="home-mobile-red" d="M0 0 C-6 20 -17 38 -30 52 C-13 57 15 30 0 0Z"/>
+        <path id="home-mobile-black" d="M0 0 C10 23 22 43 34 60 C10 66 -17 49 0 0Z"/>
+        <path id="home-mobile-yellow" d="M0 0 C-4 6 -8 12 -12 16 C-4 20 9 15 0 0Z"/>
+        <radialGradient id="home-mobile-bead" cx="32%" cy="27%" r="73%">
+          <stop stop-color="#d9ed9b"/>
+          <stop offset=".42" stop-color="#8da74b"/>
+          <stop offset="1" stop-color="#43551d"/>
+        </radialGradient>
+      </defs>
+      <path class="home-mobile-wire" d="M122 19 V22"/>
+      <g transform="translate(122 22)">
+        <g class="home-mobile-sway">
+          <path class="home-mobile-wire" d="M-41 32 Q-20 3 0 0 Q36 -3 69 -10 V-13"/>
+          <g transform="translate(69 -13)" class="home-mobile-piece home-mobile-blue">
+            <use class="home-mobile-rim" href="#home-mobile-blue" fill="#133650"/>
+            <use class="home-mobile-face" href="#home-mobile-blue" fill="#256195"/>
+          </g>
+          <g transform="translate(-41 32)">
+            <path class="home-mobile-wire" d="M0 0 V7"/>
+            <g transform="translate(0 7)">
+              <g class="home-mobile-arm home-mobile-middle">
+                <path class="home-mobile-wire" d="M-15 51 Q-10 17 0 0 Q25 -25 66 -12 V-15"/>
+                <g transform="translate(66 -15)" class="home-mobile-piece home-mobile-red">
+                  <use class="home-mobile-rim" href="#home-mobile-red" fill="#861f1b"/>
+                  <use class="home-mobile-face" href="#home-mobile-red" fill="#b6392e"/>
+                </g>
+                <g transform="translate(-15 51)">
+                  <path class="home-mobile-wire" d="M0 0 V15"/>
+                  <g transform="translate(0 15)">
+                    <g class="home-mobile-arm home-mobile-low">
+                      <path class="home-mobile-wire" d="M-45 10 Q-24 -15 0 0 Q21 7 42 39"/>
+                      <path class="home-mobile-wire" d="M0 0 V22"/>
+                      <circle cx="0" cy="26" r="3.9" fill="url(#home-mobile-bead)"/>
+                      <g transform="translate(-45 10)" class="home-mobile-piece home-mobile-black">
+                        <use class="home-mobile-rim" href="#home-mobile-black" fill="#0d0c0a"/>
+                        <use class="home-mobile-face" href="#home-mobile-black" fill="#302e2a"/>
+                      </g>
+                      <g transform="translate(42 39)" class="home-mobile-piece home-mobile-yellow">
+                        <use class="home-mobile-rim" href="#home-mobile-yellow" fill="#a57b21"/>
+                        <use class="home-mobile-face" href="#home-mobile-yellow" fill="#e5bc4c"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </svg>
     <svg class="home-light" viewBox="0 0 960 640" aria-hidden="true">
       <defs>
         <radialGradient id="home-halo-falloff">
@@ -95,19 +148,62 @@
       <text id="home-weekday" x="54" y="103" fill="#514235"></text>
     </svg>
     <a class="home-wardrobe" href="#/outfit" data-i18n-aria="wardrobe">
-      <svg viewBox="0 0 150 172" aria-hidden="true">
-        <ellipse cx="76" cy="161" rx="71" ry="7" fill="#28251f" opacity=".21"/>
-        <path class="wardrobe-side" d="M110 18 139 9V147L110 161Z"/>
-        <path class="wardrobe-top" d="M9 18 34 9H139L110 18Z"/>
-        <path class="wardrobe-side" d="M17 143H28V161H17ZM97 143H110V161H97Z"/>
-        <rect class="wardrobe-frame" x="9" y="18" width="106" height="134" rx="2"/>
-        <path class="wardrobe-panel" d="M16 25H108V125H16Z M16 131H108V146H16Z"/>
-        <path class="wardrobe-inlay" d="M22 117V37Q38 26 55 37V117ZM69 117V37Q86 26 102 37V117Z"/>
-        <path class="wardrobe-seam" d="M62 25V125"/>
-        <path class="wardrobe-grain" d="M28 44Q25 66 29 83T29 109M46 41Q50 57 46 71M76 46Q73 69 78 90M94 68Q97 86 94 109M122 26V139M130 20V134"/>
-        <path class="wardrobe-brass" d="M56 77V85M68 77V85M55 137H69"/>
+      <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" stroke-linejoin="round" stroke-linecap="round">
+        <g opacity=".22">
+          <ellipse cx="130" cy="224" rx="110" ry="8" fill="#473526" stroke="none"/>
+        </g>
+        <path d="M29 218L55 207M139 218L165 207M43 211V60Q43 54 49 54H146Q152 54 152 60V211" fill="none" stroke="#694c38" stroke-width="5"/>
+        <path d="M43 210V60Q43 54 49 54H146Q152 54 152 60V210" fill="none" stroke="#cfab74" stroke-width="2"/>
+        <path d="M31 202L52 193H166L145 202Z" fill="#bea07a" stroke="#664c39" stroke-width="1"/>
+        <rect x="31" y="202" width="114" height="5" rx="0" fill="#aa845e" stroke="#664c39"/>
+        <rect x="49" y="194" width="36" height="7" rx="3" fill="#82999b" stroke="#664c39"/>
+        <path d="M54 198h25" fill="none" stroke="#715642" stroke-width="0.55"/>
+        <rect x="51" y="187" width="35" height="7" rx="3" fill="#f2e4c9" stroke="#664c39"/>
+        <path d="M54 191h25" fill="none" stroke="#715642" stroke-width="0.55"/>
+        <rect x="49" y="180" width="34" height="7" rx="3" fill="#ce9474" stroke="#664c39"/>
+        <path d="M54 184h25" fill="none" stroke="#715642" stroke-width="0.55"/>
+        <g transform="translate(63 55) scale(1.46 1.46)">
+          <path d="M-3 1C-4 -5 5 -5 3 1L0 5V8L-15 16H15L0 8" fill="none" stroke="#d9b675" stroke-width="1.6"/>
+          <path d="M-7 11Q0 21 7 11L12 13L10 36Q16 54 20 80Q4 85 -19 80L-10 36L-12 13Z" fill="#ad6250" stroke="#664c39" stroke-width="1"/>
+          <path d="M-10 36Q0 38 10 36M-4 41L-9 74M6 49L9 78" fill="none" stroke="#715545" stroke-width="0.8"/>
+        </g>
+        <g transform="translate(79 55) scale(1.29 1.29)">
+          <path d="M-3 1C-4 -5 5 -5 3 1L0 5V8L-15 16H15L0 8" fill="none" stroke="#d9b675" stroke-width="1.6"/>
+          <path d="M-6 10L-16 15L-24 42L-15 45L-11 32L-13 61Q0 64 14 61L12 31L16 45L24 42L16 15L6 10Z" fill="#f2e4c9" stroke="#664c39" stroke-width="1"/>
+          <path d="M-6 10L0 17L6 10M0 17V60M-11 32L-12 22M12 31L13 22M-6 40L-7 55" fill="none" stroke="#705448" stroke-width="0.85"/>
+          <ellipse cx="3" cy="23" rx="1" ry="1" fill="#f0d397" stroke="none"/>
+          <ellipse cx="3" cy="32" rx="1" ry="1" fill="#f0d397" stroke="none"/>
+          <ellipse cx="3" cy="41" rx="1" ry="1" fill="#f0d397" stroke="none"/>
+        </g>
+        <g transform="translate(96 55) scale(1.46 1.46)">
+          <path d="M-3 1C-4 -5 5 -5 3 1L0 5V8L-15 16H15L0 8" fill="none" stroke="#d9b675" stroke-width="1.6"/>
+          <path d="M-7 11Q0 21 7 11L12 13L10 36Q16 54 20 80Q4 85 -19 80L-10 36L-12 13Z" fill="#858968" stroke="#664c39" stroke-width="1"/>
+          <path d="M-10 36Q0 38 10 36M-4 41L-9 74M6 49L9 78" fill="none" stroke="#715545" stroke-width="0.8"/>
+        </g>
+        <g transform="translate(115 55) scale(1.29 1.29)">
+          <path d="M-3 1C-4 -5 5 -5 3 1L0 5V8L-15 16H15L0 8" fill="none" stroke="#d9b675" stroke-width="1.6"/>
+          <path d="M-6 10L-16 15L-24 42L-15 45L-11 32L-13 61Q0 64 14 61L12 31L16 45L24 42L16 15L6 10Z" fill="#d8ac6c" stroke="#664c39" stroke-width="1"/>
+          <path d="M-6 10L0 17L6 10M0 17V60M-11 32L-12 22M12 31L13 22M-6 40L-7 55" fill="none" stroke="#705448" stroke-width="0.85"/>
+          <ellipse cx="3" cy="23" rx="1" ry="1" fill="#f0d397" stroke="none"/>
+          <ellipse cx="3" cy="32" rx="1" ry="1" fill="#f0d397" stroke="none"/>
+          <ellipse cx="3" cy="41" rx="1" ry="1" fill="#f0d397" stroke="none"/>
+        </g>
+        <g transform="translate(132 55) scale(1.46 1.46)">
+          <path d="M-3 1C-4 -5 5 -5 3 1L0 5V8L-15 16H15L0 8" fill="none" stroke="#d9b675" stroke-width="1.6"/>
+          <path d="M-7 11Q0 21 7 11L12 13L10 36Q16 54 20 80Q4 85 -19 80L-10 36L-12 13Z" fill="#82999b" stroke="#664c39" stroke-width="1"/>
+          <path d="M-10 36Q0 38 10 36M-4 41L-9 74M6 49L9 78" fill="none" stroke="#715545" stroke-width="0.8"/>
+        </g>
+        <path d="M176 128L164 216H170L183 148M218 132L235 216H229L212 144" fill="#aa845e" stroke="#664c39" stroke-width="1"/>
+        <path d="M164 223L174 68C176 25 244 25 240 68L230 223Z" fill="#aa845e" stroke="#664c39" stroke-width="1"/>
+        <path d="M171 215L181 69C184 34 236 34 233 69L223 215Z" fill="#bccac7" stroke="#664c39" stroke-width="1"/>
+        <path d="M181 91L232 60L231 83L179 115ZM178 123L230 91L230 98L177 131ZM175 178L225 147L224 159L174 190Z" fill="#e1e5d9" stroke="none" stroke-width="1"/>
+        <g transform="translate(155 226) scale(1.16 1.16)">
+          <path d="M-19 -25L-22 0H-18L-13 -25M19 -25L22 0H18L13 -25M-2 -25V-6H2V-25" fill="#aa845e" stroke="#664c39" stroke-width="1"/>
+          <path d="M-25 -32V-21C-24 -11 24 -11 25 -21V-32Z" fill="#b97960" stroke="#664c39" stroke-width="1"/>
+          <ellipse cx="0" cy="-32" rx="25" ry="8" fill="#b97960" stroke="#664c39"/>
+          <path d="M-20 -30Q0 -23 20 -30" fill="none" stroke="#f2e4c9" stroke-width="0.8"/>
+        </g>
       </svg>
-      <span data-i18n="wardrobe">衣柜</span>
     </a>
   </div>
 </section>

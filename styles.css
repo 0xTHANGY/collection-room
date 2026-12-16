@@ -1057,6 +1057,58 @@ body:has(#hub-view:not([hidden])) :is(.masthead, footer, .edition, .header-note,
 .home-room-link:focus-visible, #home-pendant:focus-visible { outline-color: currentColor; }
 .home-scene { position: relative; isolation: isolate; }
 .home-backdrop { display: block; width: 100%; height: auto; }
+.home-mobile {
+  position: absolute;
+  /* Crop at (280, 120) in the 960 × 640 backdrop, with its pivot on the wire. */
+  left: calc(100% * 280 / 960);
+  top: calc(100% * 120 / 640);
+  width: calc(100% * 208 / 960);
+  height: auto;
+  pointer-events: none;
+  overflow: visible;
+}
+.home-mobile-wire {
+  fill: none;
+  stroke: #625e53;
+  stroke-opacity: .48;
+  stroke-width: .75;
+  stroke-linecap: round;
+}
+/* Each animated group sits inside a translated parent, with its joint at (0, 0). */
+.home-mobile-sway, .home-mobile-arm, .home-mobile-face, .home-mobile-rim {
+  transform-box: view-box;
+  transform-origin: 0 0;
+}
+.home-mobile-rim { transform: translateY(1px) scaleX(1.06); }
+.home-mobile-middle { --swing: 3deg; --period: 23s; --phase: -6s; }
+.home-mobile-low { --swing: -4deg; --period: 19s; --phase: -13s; }
+.home-mobile-blue { --period: 26s; --phase: -3s; }
+.home-mobile-red { --period: 31s; --phase: -7s; }
+.home-mobile-black { --period: 23s; --phase: -2s; }
+.home-mobile-yellow { --period: 19s; --phase: -11s; }
+@media (prefers-reduced-motion: no-preference) {
+  .home-mobile-sway { animation: home-mobile-sway 32s ease-in-out infinite; }
+  .home-mobile-arm { animation: home-mobile-arm var(--period) ease-in-out var(--phase) infinite; }
+  .home-mobile-face { animation: home-mobile-face-turn var(--period) ease-in-out var(--phase) infinite; }
+  .home-mobile-rim { animation: home-mobile-rim-turn var(--period) ease-in-out var(--phase) infinite; }
+
+  @keyframes home-mobile-sway {
+    25% { transform: rotate(2.5deg); }
+    75% { transform: rotate(-2.5deg); }
+  }
+  @keyframes home-mobile-arm {
+    0%, 100% { transform: rotate(var(--swing)); }
+    50% { transform: rotate(calc(-1 * var(--swing))); }
+  }
+  @keyframes home-mobile-face-turn {
+    0%, 100% { transform: scaleX(1); }
+    50% { transform: scaleX(.38); }
+  }
+  @keyframes home-mobile-rim-turn {
+    0%, 100% { transform: translateY(1px) scaleX(1.06); }
+    50% { transform: translateY(1px) scaleX(.58); }
+  }
+}
 .home-scene::after {
   content: '';
   position: absolute;
@@ -1107,54 +1159,17 @@ body:has(#hub-view:not([hidden])) :is(.masthead, footer, .edition, .header-note,
 }
 
 .home-wardrobe {
-  --wardrobe-top: #a8845e;
-  --wardrobe-side: #694c38;
-  --wardrobe-frame: #97714f;
-  --wardrobe-panel: #aa845e;
-  --wardrobe-inlay: #bea07a;
-  --wardrobe-grain: #735238;
-  --wardrobe-brass: #f0d397;
-  --wardrobe-label: #f6eed9;
-  --wardrobe-label-ink: #373529;
   position: absolute;
   z-index: 2;
-  left: 43%;
-  bottom: 2%;
-  width: 17%;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
-  gap: 2px;
-  color: var(--wardrobe-label-ink);
-}
-.home-dark .home-wardrobe {
-  --wardrobe-top: #6e7586;
-  --wardrobe-side: #252d40;
-  --wardrobe-frame: #454d61;
-  --wardrobe-panel: #545c70;
-  --wardrobe-inlay: #676f82;
-  --wardrobe-grain: #353e53;
-  --wardrobe-label: #18243a;
-  --wardrobe-label-ink: #fff2d6;
+  left: 33.33%;
+  bottom: 6%;
+  width: 31.18%;
+  color: #373529;
 }
 .home-wardrobe svg { display: block; width: 100%; }
-.home-wardrobe span {
-  border-radius: 2px;
-  background: var(--wardrobe-label);
-  padding: 2px clamp(3px, 1vw, 12px);
-  font-size: clamp(var(--type-small), 1.35vw, var(--type-body));
-  line-height: var(--leading-compact);
-  white-space: nowrap;
-}
 .home-wardrobe:focus-visible { outline-color: currentColor; }
-.wardrobe-top { fill: var(--wardrobe-top); }
-.wardrobe-side { fill: var(--wardrobe-side); }
-.wardrobe-frame { fill: var(--wardrobe-frame); stroke: var(--wardrobe-side); }
-.wardrobe-panel { fill: var(--wardrobe-panel); stroke: var(--wardrobe-side); }
-.wardrobe-inlay { fill: var(--wardrobe-inlay); stroke: var(--wardrobe-frame); }
-.wardrobe-seam { stroke: var(--wardrobe-side); }
-.wardrobe-grain { fill: none; stroke: var(--wardrobe-grain); opacity: .36; }
-.wardrobe-brass { fill: none; stroke: var(--wardrobe-brass); stroke-width: 2.5; stroke-linecap: round; }
+.home-dark .home-wardrobe { color: #fff2d6; }
+.home-dark .home-wardrobe svg { opacity: .65; }
 
 #outfit-view h1 { margin-bottom: 12px; }
 .outfit-note { margin: 0 0 28px; color: var(--muted); }
