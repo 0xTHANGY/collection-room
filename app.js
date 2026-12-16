@@ -523,7 +523,8 @@ function renderRelated(item) {
       score: attributes.reduce((total, { field, weight, value }) =>
         total + (key(entry[field]) === value ? weight : 0), 0),
     }))
-    .filter(({ score }) => score > 0)
+    // A score of 1 means only the year matches.
+    .filter(({ score }) => score > 1)
     .sort((a, b) => b.score - a.score || a.order - b.order)
     .slice(0, 4)
     .map(({ entry }) => entry);

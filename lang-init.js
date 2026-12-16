@@ -18,7 +18,7 @@ const languageTags = { ja: 'ja', en: 'en', ko: 'ko', 'zh-Hans': 'zh-CN', 'zh-Han
   try {
     lang ||= resolveLanguage(localStorage.getItem('collection-room-lang'));
   } catch {}
-  lang ||= [...(navigator.languages || []), navigator.language].map(resolveLanguage).find(Boolean) || 'en';
+  lang ||= 'zh-Hans';
   root.lang = languageTags[lang];
   root.dataset.lang = lang;
   if (lang !== 'zh-Hans') root.classList.add('i18n-pending');
