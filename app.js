@@ -7,7 +7,7 @@ const I18N = {
   toggle: { zh: '切换到英文 / Switch to English', en: 'Switch to Chinese / 切换到中文' },
   invite: { zh: '每件收藏，都有一个位置。', en: 'Every object in the collection has a place.' },
   enterMainRoom: { zh: '走进主房间 →', en: 'Visit the Main Room →' },
-  pendant: { zh: '主房间吊灯', en: 'Main Room pendant light' },
+  pendant: { zh: '首页深色模式（吊灯）', en: 'Homepage dark mode (pendant light)' },
   newYorkTime: { zh: '纽约时间', en: 'New York time' },
   newYorkDate: { zh: '纽约日期', en: 'New York date' },
   switchRoom: { zh: '切换房间', en: 'Switch room' },
@@ -138,11 +138,13 @@ setInterval(updateHomeCalendar, 60000);
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden) refreshHomeTime();
 });
-$('home-pendant').addEventListener('click', event => {
-  const button = event.currentTarget;
-  const lit = button.getAttribute('aria-pressed') === 'false';
-  button.setAttribute('aria-pressed', String(lit));
-  button.closest('.home-gallery').classList.toggle('is-lit', lit);
+const homePendant = $('home-pendant');
+function setHomeDark(dark) {
+  document.body.classList.toggle('home-dark', dark);
+  homePendant.setAttribute('aria-pressed', String(dark));
+}
+homePendant.addEventListener('click', () => {
+  setHomeDark(!document.body.classList.contains('home-dark'));
 });
 
 const dialog = $('item-dialog');
@@ -552,7 +554,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261216-mainroom';
+const ASSET_V = '20261216-home-dark';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -1218,6 +1220,7 @@ function route(event) {
   if (searchHash) {
     keyboardRoomLink = null;
     $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden = $('overview-view').hidden = true;
+    setHomeDark(false);
     const q = new URLSearchParams(searchHash.slice(searchHash.indexOf('?') + 1)).get('q') || '';
     $('search-query').value = q;
     if (returningToSearch) return;
@@ -1251,6 +1254,7 @@ function route(event) {
   keyboardRoomLink = null;
   const previousCategory = $('zone-view').dataset.category;
   $('hub-view').hidden = !!(zone || gallery);
+  if ($('hub-view').hidden) setHomeDark(false);
   $('zone-view').hidden = !zone;
   $('featured-view').hidden = gallery !== 'featured';
   $('overview-view').hidden = gallery !== 'overview';

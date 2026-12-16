@@ -992,6 +992,29 @@ html[data-lang="en"] [data-lang-opt="en"] { color: var(--ink); font-weight: 600;
   .wordmark { gap: 6px; letter-spacing: 1px; }
 }
 
+body.home-dark {
+  color-scheme: dark;
+  --paper: #10192b;
+  --ink: #f4ebda;
+  --muted: #bdc7d8;
+  --line: #465672;
+  --accent: #e8c894;
+  --hover-pink: #273650;
+}
+body:has(#hub-view:not([hidden])) {
+  --home-theme-transition: 500ms cubic-bezier(.4,0,.2,1);
+  transition: background-color var(--home-theme-transition), color var(--home-theme-transition);
+}
+body:has(#hub-view:not([hidden])) :is(.masthead, footer, .edition, .header-note,
+  .lang-toggle, [data-lang-opt], .site-search input, .site-search button,
+  .browse-nav, .browse-nav a, .featured-strip-header a, .featured-strip button,
+  #featured-track a, .eyebrow, .room-tile small, .room-tile img, #back-to-top) {
+  transition: background-color var(--home-theme-transition), color var(--home-theme-transition),
+    border-color var(--home-theme-transition);
+}
+.home-dark .site-search input::placeholder { color: var(--muted); }
+.home-dark .room-tile img, .home-dark #featured-track img { background-color: #1b2942; }
+
 .home-gallery {
   --gallery-wall: #e9e3d7;
   --gallery-ink: #373529;
@@ -1004,7 +1027,7 @@ html[data-lang="en"] [data-lang-opt="en"] { color: var(--ink); font-weight: 600;
   color: var(--gallery-ink);
   transition: background-color 500ms cubic-bezier(.4,0,.2,1), color 500ms cubic-bezier(.4,0,.2,1);
 }
-.home-gallery.is-lit { --gallery-wall: #141e32; --gallery-ink: #fff2d6; }
+.home-dark .home-gallery { --gallery-wall: #141e32; --gallery-ink: #fff2d6; }
 .home-gallery-copy { container-type: inline-size; padding: clamp(20px, 3vw, 48px); }
 .home-gallery-copy h1 { font-size: clamp(34px, 21cqi, 68px); letter-spacing: -.025em; }
 .home-gallery-copy p { margin: 16px 0 28px; }
@@ -1021,13 +1044,13 @@ html[data-lang="en"] [data-lang-opt="en"] { color: var(--ink); font-weight: 600;
   opacity: 0;
   transition: opacity 500ms cubic-bezier(.4,0,.2,1);
 }
-.is-lit .home-scene::after { opacity: .68; }
+.home-dark .home-scene::after { opacity: .68; }
 .home-light, .home-clock, .home-calendar { position: absolute; z-index: 1; }
 .home-light { inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .home-glow { opacity: 0; transition: opacity 500ms cubic-bezier(.4,0,.2,1); }
-.is-lit .home-glow:nth-of-type(1) { opacity: .38; }
-.is-lit .home-glow:nth-of-type(2) { opacity: .63; }
-.is-lit .home-glow:nth-of-type(3) { opacity: .83; }
+.home-dark .home-glow:nth-of-type(1) { opacity: .38; }
+.home-dark .home-glow:nth-of-type(2) { opacity: .63; }
+.home-dark .home-glow:nth-of-type(3) { opacity: .83; }
 #home-pendant {
   position: absolute;
   z-index: 2;
