@@ -1469,6 +1469,7 @@ async function initCatalog() {
       }
       const count = document.createElement('small');
       const label = document.createElement('span');
+      label.className = 'room-tile-name';
       bindCategoryLabel(label, c);
       const rooms = catalog.zones.filter(z => z.category === c.id).length;
       bindLabel(count, () => `${t('objectCount', c.count)} · ${t('roomCount', rooms)}`);
