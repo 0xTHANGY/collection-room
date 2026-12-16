@@ -7,13 +7,19 @@
 <link rel="icon" href="favicon.svg?v=20261214-batch" type="image/svg+xml">
 <link rel="icon" href="favicon.ico?v=20261214-batch" sizes="any">
 <title data-i18n="title">收藏房间 · Collection Room</title>
-<script src="lang-init.js?v=20261214-batch"></script>
-<link rel="stylesheet" href="styles.css?v=20261214-batch"><script src="app.js?v=20261214-batch" defer></script>
+<script src="lang-init.js?v=20261216-i18n"></script>
+<link rel="stylesheet" href="styles.css?v=20261216-i18n"><script src="app.js?v=20261216-i18n" defer></script>
 </head>
 <body>
-<header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true">⌑</span> COLLECTION ROOM <span class="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note">A personal collection</span><button type="button" id="lang-toggle" class="lang-toggle" data-i18n-aria="toggle" aria-label="切换到英文 / Switch to English"><span lang="zh-CN" data-lang-opt="zh">中文</span> / <span lang="en" data-lang-opt="en">EN</span></button></div></header>
+<header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true" data-i18n="mark">⌑</span> <span data-i18n="wordmark">COLLECTION ROOM</span> <span class="edition" data-i18n="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note" data-i18n="headerNote">A personal collection</span><select id="lang-toggle" class="lang-toggle" data-i18n-aria="language" aria-label="语言">
+<option value="ja" lang="ja">日本語</option>
+<option value="en" lang="en">English</option>
+<option value="ko" lang="ko">한국어</option>
+<option value="zh-Hans" lang="zh-CN" selected>简体中文</option>
+<option value="zh-Hant" lang="zh-TW">繁體中文</option>
+</select></div></header>
 <main>
-<div id="hub-view"><section class="intro" aria-labelledby="page-title"><div><p lang="en" class="eyebrow">OBJECTS, KEPT CLOSE</p><h1 id="page-title" tabindex="-1" data-i18n="home">收藏房间</h1></div><p class="invitation"><span data-i18n="invite">每件收藏，都有一个位置。</span><br><span data-i18n="explore">点点房间里的物件，慢慢看。</span></p></section>
+<div id="hub-view"><section class="intro" aria-labelledby="page-title"><div><p lang="en" class="eyebrow" data-i18n="introEyebrow">OBJECTS, KEPT CLOSE</p><h1 id="page-title" tabindex="-1" data-i18n="home">收藏房间</h1></div><p class="invitation"><span data-i18n="invite">每件收藏，都有一个位置。</span><br><span data-i18n="explore">点点房间里的物件，慢慢看。</span></p></section>
 <form class="site-search" role="search">
 <label for="home-query" data-i18n="searchLabel">搜索藏品</label>
 <input id="home-query" type="search" name="q" data-i18n-placeholder="placeholder" placeholder="搜索名称、品牌或分类" autocomplete="off" enterkeyhint="search">
@@ -25,12 +31,12 @@
   <div class="featured-strip-header">
     <h2 id="featured-strip-title" data-i18n="featured">精选</h2>
     <a href="#/featured" data-i18n="all">查看全部 →</a>
-    <button type="button" id="featured-prev" data-i18n-aria="prev" aria-label="上一组" disabled>‹</button>
-    <button type="button" id="featured-next" data-i18n-aria="next" aria-label="下一组">›</button>
+    <button type="button" id="featured-prev" data-i18n-aria="prev" aria-label="上一组" data-i18n="prevChevron" disabled>‹</button>
+    <button type="button" id="featured-next" data-i18n-aria="next" aria-label="下一组" data-i18n="nextChevron">›</button>
   </div>
   <ul id="featured-track"></ul>
 </section>
-<section class="rooms-index" aria-labelledby="rooms-title"><p class="eyebrow">COLLECTION / ROOMS</p><h2 id="rooms-title" data-i18n="rooms">收藏分室</h2><div id="room-tiles"></div></section></div><section id="zone-view" hidden></section>
+<section class="rooms-index" aria-labelledby="rooms-title"><p lang="en" class="eyebrow" data-i18n="roomsEyebrow">COLLECTION / ROOMS</p><h2 id="rooms-title" data-i18n="rooms">收藏分室</h2><div id="room-tiles"></div></section></div><section id="zone-view" hidden></section>
 <section id="featured-view" class="browse-view" aria-labelledby="featured-title" hidden>
 <a class="zone-back" href="#/" data-i18n="back">← 收藏房间</a>
 <h1 id="featured-title" tabindex="-1" data-i18n="featured">精选</h1>
@@ -55,9 +61,9 @@
 <div id="search-empty" hidden></div>
 </section>
 <p id="data-status" role="status"></p>
-<noscript><p>请启用 JavaScript 以浏览互动收藏及清单。</p></noscript>
-<button type="button" id="back-to-top" data-i18n-aria="top" aria-label="回到顶部" hidden>↑</button>
+<noscript><p data-i18n="noscript">请启用 JavaScript 以浏览互动收藏及清单。 <span lang="en">Enable JavaScript to browse the interactive collection and lists.</span></p></noscript>
+<button type="button" id="back-to-top" data-i18n-aria="top" aria-label="回到顶部" data-i18n="upArrow" hidden>↑</button>
 </main>
-<footer><span class="collection-motto" data-i18n="motto">收藏，是日常留下的痕迹。</span><span lang="en" id="site-version">COLLECTION ROOM · V3.1.0</span></footer>
-<dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" data-i18n-aria="close" aria-label="关闭收藏卡片" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status" data-i18n="loading">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name" tabindex="-1"></h2><p class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en">STORY</span><span lang="zh-CN" id="story-label-translation"> / 故事</span></span><p id="detail-story" class="story-text"></p></div><div class="detail-related" id="detail-related" hidden><span class="eyebrow"><span lang="en">RELATED</span><span lang="zh-CN" id="related-translation"> / 相关藏品</span></span><ul id="detail-related-list"></ul></div><span lang="en" class="detail-foot">COLLECTION ROOM</span></div></dialog>
+<footer><span class="collection-motto" data-i18n="motto">收藏，是日常留下的痕迹。</span><span lang="en" id="site-version" data-i18n="version">COLLECTION ROOM · V3.1.0</span></footer>
+<dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" data-i18n-aria="close" aria-label="关闭收藏卡片" data-i18n="closeMark" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status" data-i18n="loading">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name" tabindex="-1"></h2><p class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en" data-i18n="storyHeading">STORY</span><span lang="zh-CN" id="story-label-translation" data-i18n="storyTranslation"> / 故事</span></span><p id="detail-story" class="story-text"></p></div><div class="detail-related" id="detail-related" hidden><span class="eyebrow"><span lang="en" data-i18n="relatedHeading">RELATED</span><span lang="zh-CN" id="related-translation" data-i18n="relatedTranslation"> / 相关藏品</span></span><ul id="detail-related-list"></ul></div><span lang="en" class="detail-foot" data-i18n="wordmark">COLLECTION ROOM</span></div></dialog>
 </body></html>

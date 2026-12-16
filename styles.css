@@ -1000,10 +1000,10 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
   .overview-room-list { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Item 13. Chinese / English language toggle */
+/* Language selector */
 html.i18n-pending body { visibility: hidden; }
 .invitation [data-i18n="invite"] { color: inherit; }
-html[data-lang="en"] .room-tile small { white-space: normal; }
+html:is([data-lang="en"], [data-lang="ja"], [data-lang="ko"]) .room-tile small { white-space: normal; }
 .header-tools { display: flex; align-items: center; gap: 16px; }
 .lang-toggle {
   background: var(--paper);
@@ -1019,8 +1019,7 @@ html[data-lang="en"] .room-tile small { white-space: normal; }
   cursor: pointer;
 }
 .lang-toggle:hover { background: var(--hover-pink); }
-html[data-lang="zh"] [data-lang-opt="zh"],
-html[data-lang="en"] [data-lang-opt="en"] { color: var(--ink); font-weight: 600; }
+.lang-toggle:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
 @media (max-width: 420px) {
   .wordmark { gap: 6px; letter-spacing: 1px; }
 }
