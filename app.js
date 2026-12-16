@@ -418,19 +418,24 @@ function fillDetail(item) {
   renderRelated(item);
 }
 function renderRelated(item) {
-  const brandKey = value => typeof value === 'string' ? value.trim().toLowerCase() : '';
-  const brand = brandKey(item.brand);
+  const key = value => String(value ?? '').trim().toLowerCase();
+  const attributes = [['series', 4], ['brand', 3], ['category', 2], ['year', 1]]
+    .map(([field, weight]) => ({ field, weight, value: key(item[field]) }))
+    .filter(({ value }) => value && value !== 'unknown');
   const start = catalog.items.findIndex(entry => entry.id === item.id) + 1;
   const candidates = catalog.items.slice(start).concat(catalog.items.slice(0, start))
     .filter(entry => entry.id !== item.id && (entry.detail_images?.length || entry.card_images?.length));
-  const picks = brand && brand !== 'unknown'
-    ? candidates.filter(entry => brandKey(entry.brand) === brand).slice(0, 4) : [];
-  if (picks.length < 3) {
-    for (const entry of candidates) {
-      if (entry.category === item.category && !picks.includes(entry)) picks.push(entry);
-      if (picks.length === 4) break;
-    }
-  }
+  const picks = candidates
+    .map((entry, order) => ({
+      entry,
+      order,
+      score: attributes.reduce((total, { field, weight, value }) =>
+        total + (key(entry[field]) === value ? weight : 0), 0),
+    }))
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score || a.order - b.order)
+    .slice(0, 4)
+    .map(({ entry }) => entry);
   const list = $('detail-related-list');
   list.replaceChildren();
   $('detail-related').hidden = !picks.length;
