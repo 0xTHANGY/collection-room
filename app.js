@@ -1,86 +1,86 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 const I18N = {
-  wordmark: { zh: 'COLLECTION ROOM', en: 'COLLECTION ROOM' },
-  mark: { zh: '⌑', en: '⌑' },
-  edition: { zh: '/ 001', en: '/ 001' },
-  headerNote: { zh: 'A personal collection', en: 'A personal collection' },
-  chineseOption: { zh: '中文', en: '中文' },
-  englishOption: { zh: 'EN', en: 'EN' },
-  introEyebrow: { zh: 'OBJECTS, KEPT CLOSE', en: 'OBJECTS, KEPT CLOSE' },
-  roomsEyebrow: { zh: 'COLLECTION / ROOMS', en: 'COLLECTION / ROOMS' },
-  version: { zh: 'COLLECTION ROOM · V3.1.0', en: 'COLLECTION ROOM · V3.1.0' },
-  noscript: { zh: '请启用 JavaScript 以浏览互动收藏及清单。', en: 'Enable JavaScript to browse the interactive collection and lists.' },
-  storyHeading: { zh: 'STORY', en: 'STORY' },
-  storyTranslation: { zh: ' / 故事', en: '' },
-  relatedHeading: { zh: 'RELATED', en: 'RELATED' },
-  relatedTranslation: { zh: ' / 相关藏品', en: '' },
-  storyPending: { zh: '故事待补充', en: 'Story pending.' },
-  prevChevron: { zh: '‹', en: '‹' },
-  nextChevron: { zh: '›', en: '›' },
-  upArrow: { zh: '↑', en: '↑' },
-  backArrow: { zh: '←', en: '←' },
-  closeMark: { zh: '✕', en: '✕' },
-  prevZoneLabel: { zh: '上一区', en: 'Previous zone' },
-  nextZoneLabel: { zh: '下一区', en: 'Next zone' },
-  objectCount: { zh: n => `${n} 件`, en: n => `${n} ${n === 1 ? 'object' : 'objects'}` },
-  roomCount: { zh: n => `${n} 间`, en: n => `${n} ${n === 1 ? 'room' : 'rooms'}` },
-  searchResultCount: { zh: (q, count) => `“${q}” · ${count}`, en: (q, count) => `“${q}” · ${count}` },
-  unavailableForItem: { zh: (message, name) => `${message} · ${name}`, en: message => message },
-  title: { zh: '收藏房间 · Collection Room', en: 'Collection Room' },
-  home: { zh: '收藏房间', en: 'Collection Room' },
-  homeLink: { zh: '收藏房间首页', en: 'Collection Room home' },
-  toggle: { zh: '切换到英文 / Switch to English', en: 'Switch to Chinese / 切换到中文' },
-  invite: { zh: '每件收藏，都有一个位置。', en: 'Every object in the collection has a place.' },
-  explore: { zh: '点点房间里的物件，慢慢看。', en: 'Tap the objects in the room and take your time looking around.' },
-  featured: { zh: '精选', en: 'Featured' },
-  overview: { zh: '分室总览', en: 'Room overview' },
-  search: { zh: '搜索', en: 'Search' },
-  searchLabel: { zh: '搜索藏品', en: 'Search the collection' },
-  placeholder: { zh: '搜索名称、品牌或分类', en: 'Search by name, brand or category' },
-  all: { zh: '查看全部 →', en: 'View all →' },
-  prev: { zh: '上一组', en: 'Previous' },
-  next: { zh: '下一组', en: 'Next' },
-  rooms: { zh: '收藏分室', en: 'Collection rooms' },
-  back: { zh: '← 收藏房间', en: '← Collection Room' },
-  top: { zh: '回到顶部', en: 'Back to top' },
-  motto: { zh: '收藏，是日常留下的痕迹。', en: 'A collection is the trace left by everyday life.' },
-  close: { zh: '关闭收藏卡片', en: 'Close item details' },
-  loading: { zh: '照片加载中…', en: 'Loading photo…' },
-  enter: { zh: '进入房间 →', en: 'Enter room →' },
-  empty: { zh: '没有找到相关藏品', en: 'No matching objects found' },
-  clothing: { zh: '服装', en: 'Clothing' },
-  bags: { zh: '包袋配饰', en: 'Bags & Accessories' },
-  objects: { zh: '家居物件', en: 'Home & Objects' },
-  error: { zh: '分室清单加载失败，请刷新重试。', en: 'The room list failed to load. Please refresh and try again.' },
-  brand: { zh: '品牌待补充', en: 'Brand unknown' },
-  official: { zh: '正式名称', en: 'Official name' },
-  series: { zh: '系列', en: 'Series' },
-  year: { zh: '年份', en: 'Year' },
-  size: { zh: '尺寸', en: 'Size' },
-  disc: { zh: '唱片盘面照片', en: 'Record disc photo' },
-  backPhoto: { zh: '封套背面照片', en: 'Back cover photo' },
-  unavailable: { zh: '照片暂时无法显示', en: 'Photo unavailable.' },
-  coming: { zh: '照片待补充 · Photo coming', en: 'Photo coming' },
-  shelf: { zh: '唱片架', en: 'Record shelf' },
-  playing: { zh: '正在播放', en: 'Now playing' },
-  details: { zh: '查看详情', en: 'Details' },
-  recordTitle: { zh: '标题', en: 'Title' },
-  artist: { zh: '艺人', en: 'Artist' },
-  label: { zh: '厂牌', en: 'Label' },
-  format: { zh: '格式', en: 'Format' },
-  record: { zh: '唱片', en: 'Record' },
-  pending: { zh: '待补充', en: ' pending' },
-  photoPending: { zh: '照片待补充', en: 'Photo pending' },
-  navigation: { zh: '分室导航', en: 'Room navigation' },
-  zones: { zh: '区域', en: 'Zones' },
-  prevZone: { zh: '← 上一区', en: '← Prev' },
-  nextZone: { zh: '下一区 →', en: 'Next →' },
-  hint: { zh: '点击物件，或从清单打开收藏卡片。', en: 'Click an object or select it from the list to open its details.' },
-  listHint: { zh: '物件位置待补充，请从清单打开收藏卡片。', en: 'Object positions are pending. Select an object from the list to open its details.' },
+  wordmark: { ja: 'COLLECTION ROOM', en: 'COLLECTION ROOM', ko: 'COLLECTION ROOM', 'zh-Hans': 'COLLECTION ROOM', 'zh-Hant': 'COLLECTION ROOM' },
+  mark: { ja: '⌑', en: '⌑', ko: '⌑', 'zh-Hans': '⌑', 'zh-Hant': '⌑' },
+  edition: { ja: '/ 001', en: '/ 001', ko: '/ 001', 'zh-Hans': '/ 001', 'zh-Hant': '/ 001' },
+  headerNote: { ja: 'A personal collection', en: 'A personal collection', ko: 'A personal collection', 'zh-Hans': 'A personal collection', 'zh-Hant': 'A personal collection' },
+  introEyebrow: { ja: 'OBJECTS, KEPT CLOSE', en: 'OBJECTS, KEPT CLOSE', ko: 'OBJECTS, KEPT CLOSE', 'zh-Hans': 'OBJECTS, KEPT CLOSE', 'zh-Hant': 'OBJECTS, KEPT CLOSE' },
+  roomsEyebrow: { ja: 'COLLECTION / ROOMS', en: 'COLLECTION / ROOMS', ko: 'COLLECTION / ROOMS', 'zh-Hans': 'COLLECTION / ROOMS', 'zh-Hant': 'COLLECTION / ROOMS' },
+  version: { ja: 'COLLECTION ROOM · V3.1.0', en: 'COLLECTION ROOM · V3.1.0', ko: 'COLLECTION ROOM · V3.1.0', 'zh-Hans': 'COLLECTION ROOM · V3.1.0', 'zh-Hant': 'COLLECTION ROOM · V3.1.0' },
+  noscript: { ja: 'コレクションや一覧を見るには、JavaScriptを有効にしてください。', en: 'Enable JavaScript to browse the interactive collection and lists.', ko: '컬렉션과 목록을 둘러보려면 JavaScript를 활성화해 주세요.', 'zh-Hans': '请启用 JavaScript 以浏览互动收藏及清单。', 'zh-Hant': '請啟用 JavaScript 以瀏覽互動收藏及清單。' },
+  storyHeading: { ja: 'STORY', en: 'STORY', ko: 'STORY', 'zh-Hans': 'STORY', 'zh-Hant': 'STORY' },
+  storyTranslation: { ja: '', en: '', ko: '', 'zh-Hans': ' / 故事', 'zh-Hant': ' / 故事' },
+  relatedHeading: { ja: 'RELATED', en: 'RELATED', ko: 'RELATED', 'zh-Hans': 'RELATED', 'zh-Hant': 'RELATED' },
+  relatedTranslation: { ja: '', en: '', ko: '', 'zh-Hans': ' / 相关藏品', 'zh-Hant': ' / 相關藏品' },
+  storyPending: { ja: 'エピソードは準備中です。', en: 'Story pending.', ko: '이야기는 준비 중입니다.', 'zh-Hans': '故事待补充', 'zh-Hant': '故事待補充' },
+  prevChevron: { ja: '‹', en: '‹', ko: '‹', 'zh-Hans': '‹', 'zh-Hant': '‹' },
+  nextChevron: { ja: '›', en: '›', ko: '›', 'zh-Hans': '›', 'zh-Hant': '›' },
+  upArrow: { ja: '↑', en: '↑', ko: '↑', 'zh-Hans': '↑', 'zh-Hant': '↑' },
+  backArrow: { ja: '←', en: '←', ko: '←', 'zh-Hans': '←', 'zh-Hant': '←' },
+  closeMark: { ja: '✕', en: '✕', ko: '✕', 'zh-Hans': '✕', 'zh-Hant': '✕' },
+  prevZoneLabel: { ja: '前のエリア', en: 'Previous zone', ko: '이전 구역', 'zh-Hans': '上一区', 'zh-Hant': '上一區' },
+  nextZoneLabel: { ja: '次のエリア', en: 'Next zone', ko: '다음 구역', 'zh-Hans': '下一区', 'zh-Hant': '下一區' },
+  objectCount: { ja: n => `${n}点`, en: n => `${n} ${n === 1 ? 'object' : 'objects'}`, ko: n => `${n}개`, 'zh-Hans': n => `${n} 件`, 'zh-Hant': n => `${n} 件` },
+  roomCount: { ja: n => `${n}室`, en: n => `${n} ${n === 1 ? 'room' : 'rooms'}`, ko: n => `${n}개 방`, 'zh-Hans': n => `${n} 间`, 'zh-Hant': n => `${n} 間` },
+  searchResultCount: { ja: (q, count) => `「${q}」 · ${count}`, en: (q, count) => `“${q}” · ${count}`, ko: (q, count) => `“${q}” · ${count}`, 'zh-Hans': (q, count) => `“${q}” · ${count}`, 'zh-Hant': (q, count) => `「${q}」 · ${count}` },
+  unavailableForItem: { ja: (message, name) => `${message} · ${name}`, en: message => message, ko: (message, name) => `${message} · ${name}`, 'zh-Hans': (message, name) => `${message} · ${name}`, 'zh-Hant': (message, name) => `${message} · ${name}` },
+  title: { ja: 'コレクションルーム · Collection Room', en: 'Collection Room', ko: '컬렉션 룸 · Collection Room', 'zh-Hans': '收藏房间 · Collection Room', 'zh-Hant': '收藏房間 · Collection Room' },
+  home: { ja: 'コレクションルーム', en: 'Collection Room', ko: '컬렉션 룸', 'zh-Hans': '收藏房间', 'zh-Hant': '收藏房間' },
+  homeLink: { ja: 'コレクションルームのホーム', en: 'Collection Room home', ko: '컬렉션 룸 홈', 'zh-Hans': '收藏房间首页', 'zh-Hant': '收藏房間首頁' },
+  language: { ja: '言語', en: 'Language', ko: '언어', 'zh-Hans': '语言', 'zh-Hant': '語言' },
+  invite: { ja: 'どのコレクションにも、居場所がある。', en: 'Every object in the collection has a place.', ko: '소장품마다 저마다의 자리가 있어요.', 'zh-Hans': '每件收藏，都有一个位置。', 'zh-Hant': '每件收藏，都有一個位置。' },
+  explore: { ja: '部屋の品をタップして、ゆっくり見ていってください。', en: 'Tap the objects in the room and take your time looking around.', ko: '방 안의 물건을 눌러 천천히 둘러보세요.', 'zh-Hans': '点点房间里的物件，慢慢看。', 'zh-Hant': '點點房間裡的物件，慢慢看。' },
+  featured: { ja: 'ピックアップ', en: 'Featured', ko: '추천 소장품', 'zh-Hans': '精选', 'zh-Hant': '精選' },
+  overview: { ja: '部屋の一覧', en: 'Room overview', ko: '방 한눈에 보기', 'zh-Hans': '分室总览', 'zh-Hant': '分室總覽' },
+  search: { ja: '検索', en: 'Search', ko: '검색', 'zh-Hans': '搜索', 'zh-Hant': '搜尋' },
+  searchLabel: { ja: 'コレクションを検索', en: 'Search the collection', ko: '소장품 검색', 'zh-Hans': '搜索藏品', 'zh-Hant': '搜尋藏品' },
+  placeholder: { ja: '名前・ブランド・カテゴリで検索', en: 'Search by name, brand or category', ko: '이름, 브랜드 또는 분류로 검색', 'zh-Hans': '搜索名称、品牌或分类', 'zh-Hant': '搜尋名稱、品牌或分類' },
+  all: { ja: 'すべて見る →', en: 'View all →', ko: '모두 보기 →', 'zh-Hans': '查看全部 →', 'zh-Hant': '查看全部 →' },
+  prev: { ja: '前へ', en: 'Previous', ko: '이전', 'zh-Hans': '上一组', 'zh-Hant': '上一組' },
+  next: { ja: '次へ', en: 'Next', ko: '다음', 'zh-Hans': '下一组', 'zh-Hant': '下一組' },
+  rooms: { ja: 'コレクションの部屋', en: 'Collection rooms', ko: '컬렉션 전시실', 'zh-Hans': '收藏分室', 'zh-Hant': '收藏分室' },
+  back: { ja: '← コレクションルーム', en: '← Collection Room', ko: '← 컬렉션 룸', 'zh-Hans': '← 收藏房间', 'zh-Hant': '← 收藏房間' },
+  top: { ja: 'ページの先頭へ', en: 'Back to top', ko: '맨 위로', 'zh-Hans': '回到顶部', 'zh-Hant': '回到頂端' },
+  motto: { ja: 'コレクションは、日々の暮らしの足跡。', en: 'A collection is the trace left by everyday life.', ko: '컬렉션은 일상이 남긴 흔적입니다.', 'zh-Hans': '收藏，是日常留下的痕迹。', 'zh-Hant': '收藏，是日常留下的痕跡。' },
+  close: { ja: 'アイテムの詳細を閉じる', en: 'Close item details', ko: '소장품 상세 정보 닫기', 'zh-Hans': '关闭收藏卡片', 'zh-Hant': '關閉收藏卡片' },
+  loading: { ja: '写真を読み込み中…', en: 'Loading photo…', ko: '사진을 불러오는 중…', 'zh-Hans': '照片加载中…', 'zh-Hant': '照片載入中…' },
+  enter: { ja: '部屋に入る →', en: 'Enter room →', ko: '방 들어가기 →', 'zh-Hans': '进入房间 →', 'zh-Hant': '進入房間 →' },
+  empty: { ja: '該当するアイテムが見つかりません', en: 'No matching objects found', ko: '검색 결과가 없습니다', 'zh-Hans': '没有找到相关藏品', 'zh-Hant': '找不到相關藏品' },
+  clothing: { ja: '衣類', en: 'Clothing', ko: '의류', 'zh-Hans': '服装', 'zh-Hant': '服裝' },
+  bags: { ja: 'バッグ・アクセサリー', en: 'Bags & Accessories', ko: '가방 및 액세서리', 'zh-Hans': '包袋配饰', 'zh-Hant': '包袋配飾' },
+  objects: { ja: 'インテリア・雑貨', en: 'Home & Objects', ko: '생활 소품', 'zh-Hans': '家居物件', 'zh-Hant': '居家物件' },
+  error: { ja: '部屋の一覧を読み込めませんでした。ページを再読み込みしてください。', en: 'The room list failed to load. Please refresh and try again.', ko: '방 목록을 불러오지 못했습니다. 새로고침 후 다시 시도해 주세요.', 'zh-Hans': '分室清单加载失败，请刷新重试。', 'zh-Hant': '無法載入分室清單，請重新整理後再試。' },
+  brand: { ja: 'ブランド不明', en: 'Brand unknown', ko: '브랜드 미상', 'zh-Hans': '品牌待补充', 'zh-Hant': '品牌待補充' },
+  official: { ja: '正式名称', en: 'Official name', ko: '공식 명칭', 'zh-Hans': '正式名称', 'zh-Hant': '正式名稱' },
+  series: { ja: 'シリーズ', en: 'Series', ko: '시리즈', 'zh-Hans': '系列', 'zh-Hant': '系列' },
+  year: { ja: '年', en: 'Year', ko: '연도', 'zh-Hans': '年份', 'zh-Hant': '年份' },
+  size: { ja: 'サイズ', en: 'Size', ko: '크기', 'zh-Hans': '尺寸', 'zh-Hant': '尺寸' },
+  disc: { ja: 'レコード盤の写真', en: 'Record disc photo', ko: '음반 사진', 'zh-Hans': '唱片盘面照片', 'zh-Hant': '唱片盤面照片' },
+  backPhoto: { ja: 'ジャケット裏面の写真', en: 'Back cover photo', ko: '재킷 뒷면 사진', 'zh-Hans': '封套背面照片', 'zh-Hant': '封套背面照片' },
+  unavailable: { ja: '現在、写真を表示できません', en: 'Photo unavailable.', ko: '지금은 사진을 표시할 수 없습니다', 'zh-Hans': '照片暂时无法显示', 'zh-Hant': '暫時無法顯示照片' },
+  coming: { ja: '写真は準備中です', en: 'Photo coming', ko: '사진은 준비 중입니다', 'zh-Hans': '照片待补充 · Photo coming', 'zh-Hant': '照片待補充 · Photo coming' },
+  shelf: { ja: 'レコード棚', en: 'Record shelf', ko: '음반 선반', 'zh-Hans': '唱片架', 'zh-Hant': '唱片架' },
+  playing: { ja: '再生中', en: 'Now playing', ko: '지금 재생 중', 'zh-Hans': '正在播放', 'zh-Hant': '正在播放' },
+  details: { ja: '詳細を見る', en: 'Details', ko: '상세 보기', 'zh-Hans': '查看详情', 'zh-Hant': '查看詳情' },
+  recordTitle: { ja: 'タイトル', en: 'Title', ko: '제목', 'zh-Hans': '标题', 'zh-Hant': '標題' },
+  artist: { ja: 'アーティスト', en: 'Artist', ko: '아티스트', 'zh-Hans': '艺人', 'zh-Hant': '藝人' },
+  label: { ja: 'レーベル', en: 'Label', ko: '레이블', 'zh-Hans': '厂牌', 'zh-Hant': '唱片公司' },
+  format: { ja: 'フォーマット', en: 'Format', ko: '형식', 'zh-Hans': '格式', 'zh-Hant': '格式' },
+  record: { ja: 'レコード', en: 'Record', ko: '음반', 'zh-Hans': '唱片', 'zh-Hant': '唱片' },
+  pending: { ja: '未登録', en: ' pending', ko: ' 미등록', 'zh-Hans': '待补充', 'zh-Hant': '待補充' },
+  photoPending: { ja: '写真準備中', en: 'Photo pending', ko: '사진 준비 중', 'zh-Hans': '照片待补充', 'zh-Hant': '照片待補充' },
+  navigation: { ja: '部屋のナビゲーション', en: 'Room navigation', ko: '전시실 탐색', 'zh-Hans': '分室导航', 'zh-Hant': '分室導覽' },
+  zones: { ja: 'エリア', en: 'Zones', ko: '구역', 'zh-Hans': '区域', 'zh-Hant': '區域' },
+  prevZone: { ja: '← 前のエリア', en: '← Prev', ko: '← 이전 구역', 'zh-Hans': '← 上一区', 'zh-Hant': '← 上一區' },
+  nextZone: { ja: '次のエリア →', en: 'Next →', ko: '다음 구역 →', 'zh-Hans': '下一区 →', 'zh-Hant': '下一區 →' },
+  hint: { ja: '品物をクリックするか、一覧から選ぶと詳細が開きます。', en: 'Click an object or select it from the list to open its details.', ko: '물건을 클릭하거나 목록에서 선택하면 상세 정보를 볼 수 있어요.', 'zh-Hans': '点击物件，或从清单打开收藏卡片。', 'zh-Hant': '點選物件，或從清單開啟收藏卡片。' },
+  listHint: { ja: '品物の配置は準備中です。一覧から選ぶと詳細が開きます。', en: 'Object positions are pending. Select an object from the list to open its details.', ko: '물건 배치는 준비 중입니다. 목록에서 선택하면 상세 정보를 볼 수 있어요.', 'zh-Hans': '物件位置待补充，请从清单打开收藏卡片。', 'zh-Hant': '物件位置待補充，請從清單開啟收藏卡片。' },
 };
 const root = document.documentElement;
-let lang = root.dataset.lang || 'zh';
+let lang = root.dataset.lang || 'zh-Hans';
+const languageSelects = document.querySelectorAll('select.lang-toggle');
+const isChinese = () => lang === 'zh-Hans' || lang === 'zh-Hant';
 const translate = (locale, key, ...args) => {
   const value = I18N[key][locale];
   return typeof value === 'function' ? value(...args) : value;
@@ -94,20 +94,28 @@ function bindLabel(node, getText) {
 }
 function applyLang() {
   root.dataset.lang = lang;
-  root.lang = lang === 'en' ? 'en' : 'zh-CN';
+  if (typeof languageTags !== 'undefined') root.lang = languageTags[lang];
+  for (const select of languageSelects) select.value = lang;
   for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
   for (const el of document.querySelectorAll('[data-i18n-aria]')) el.setAttribute('aria-label', t(el.dataset.i18nAria));
   for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.placeholder = t(el.dataset.i18nPlaceholder);
-  $('story-label-translation').hidden = lang === 'en';
-  $('related-translation').hidden = lang === 'en';
+  for (const id of ['story-label-translation', 'related-translation']) {
+    $(id).lang = root.lang;
+    $(id).hidden = !isChinese();
+  }
   for (const update of catalogLabels) update();
   root.classList.remove('i18n-pending');
 }
 applyLang();
-for (const toggle of document.querySelectorAll('.lang-toggle')) {
-  toggle.addEventListener('click', () => {
-    lang = lang === 'zh' ? 'en' : 'zh';
+for (const select of languageSelects) {
+  select.addEventListener('change', () => {
+    lang = select.value;
     try { localStorage.setItem('collection-room-lang', lang); } catch {}
+    const url = new URL(location.href);
+    if (url.searchParams.has('lang')) {
+      url.searchParams.set('lang', lang);
+      history.replaceState(history.state, '', url);
+    }
     applyLang();
     if (!catalog) return;
     const zoneView = $('zone-view');
@@ -318,13 +326,16 @@ function fillDetail(item) {
   const detailText = isMainRoom ? translate.bind(null, 'en') : t;
   dialog.lang = isMainRoom ? 'en' : root.lang;
   $('close-dialog').setAttribute('aria-label', detailText('close'));
-  $('story-label-translation').hidden = isMainRoom || lang === 'en';
+  for (const id of ['story-label-translation', 'related-translation']) {
+    $(id).hidden = isMainRoom || !isChinese();
+  }
+  const unknownBrand = !isRecord && (!item.brand || item.brand === 'Unknown');
   const brandText = isRecord
     ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
-    : (!item.brand || item.brand === 'Unknown') ? detailText('brand') : item.brand;
+    : unknownBrand ? detailText('brand') : item.brand;
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
-  $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
+  $('detail-brand').lang = unknownBrand ? dialog.lang : contentLanguage(brandText);
   for (const [label, value] of [
     [detailText('official'), item.officialName],
     [detailText('series'), item.series],
@@ -333,7 +344,7 @@ function fillDetail(item) {
   ]) {
     if (!value) continue;
     const detail = document.createElement('span');
-    detail.lang = hasCJK(String(value)) ? 'zh-CN' : 'en';
+    detail.lang = contentLanguage(String(value));
     detail.textContent = value;
     const caption = document.createElement('span');
     caption.lang = dialog.lang;
@@ -346,13 +357,12 @@ function fillDetail(item) {
   $('detail-id').textContent = `${item.id} / ${detailNumber}`;
   const detailName = item.display_name || item.name || item.id;
   $('detail-name').textContent = detailName;
-  $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
+  $('detail-name').lang = contentLanguage(detailName);
   $('detail-category').textContent = categoryLabel(item.category);
-  $('detail-category').lang = root.lang;
-  const story = typeof item.story === 'string' ? item.story : translate('zh', 'storyPending');
-  $('detail-story').textContent = isMainRoom && story === translate('zh', 'storyPending')
-    ? detailText('storyPending') : story;
-  $('detail-story').lang = hasCJK($('detail-story').textContent) ? 'zh-CN' : 'en';
+  $('detail-category').lang = categoryLanguage();
+  const pendingStory = typeof item.story !== 'string' || item.story === translate('zh-Hans', 'storyPending');
+  $('detail-story').textContent = pendingStory ? detailText('storyPending') : item.story;
+  $('detail-story').lang = pendingStory ? dialog.lang : contentLanguage(item.story);
   const photo = $('detail-image');
   const status = $('photo-status');
   const request = ++imageRequest;
@@ -726,14 +736,38 @@ let catalog = null;
 let activeZone = null;
 const srcset = (images) => [...new Map(images.map(i => [i.width, i])).values()].map(i => `${withV(i.src)} ${i.width}w`).join(', ');
 const isBilingualRoom = id => id === 'main-room' || id === 'objects' || id === 'rugs';
-const bilingualLabel = category => lang === 'en' ? category.label_en : category.label;
+const traditionalCategoryLabels = {
+  'main-room': '主房間',
+  shirts: '襯衫',
+  dresses: '連身裙',
+  sweaters: '針織衫',
+  hoodies: '帽T',
+  accessories: '配飾',
+  posters: '海報',
+  objects: '擺件',
+};
+const categoryLanguage = () => isChinese() ? root.lang : 'en';
+function localizedCategoryLabel(category) {
+  if (lang === 'zh-Hans') return category.label;
+  if (lang === 'zh-Hant') return traditionalCategoryLabels[category.id] || category.label;
+  return category.label_en;
+}
+function bindCategoryLabel(node, category) {
+  bindLabel(node, () => {
+    node.lang = categoryLanguage();
+    return localizedCategoryLabel(category);
+  });
+}
 const categoryLabel = id => {
   const category = catalog?.categories.find(c => c.id === id);
   if (!category) return id;
-  return bilingualLabel(category);
+  return localizedCategoryLabel(category);
 };
-function hasCJK(text) {
-  return typeof text === 'string' && /[\u3400-\u9FFF\u3040-\u30FF\uAC00-\uD7AF]/.test(text);
+function contentLanguage(text) {
+  if (/\p{Script=Hiragana}|\p{Script=Katakana}/u.test(text)) return 'ja';
+  if (/\p{Script=Hangul}/u.test(text)) return 'ko';
+  if (/\p{Script=Han}/u.test(text)) return 'zh-CN';
+  return 'en';
 }
 function itemCategoryLabel(item) {
   if (catalog) {
@@ -773,9 +807,9 @@ function fillListButton(button, item) {
   const name = item.display_name || item.name || item.id;
   const rows = [
     ['number', item.number, null],
-    ['item-name', name, hasCJK(name) ? 'zh-CN' : 'en'],
+    ['item-name', name, contentLanguage(name)],
   ];
-  if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), root.lang]);
+  if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), categoryLanguage()]);
   for (const [className, text, lang] of rows) {
     const span = document.createElement('span');
     span.className = className;
@@ -903,7 +937,7 @@ function renderRecordShelf(view, zone, selected) {
     for (const [key, label, value] of fields) {
       value.textContent = item[key] || `${label}${t('pending')}`;
       value.classList.toggle('record-pending', !item[key]);
-      value.lang = hasCJK(value.textContent) ? 'zh-CN' : 'en';
+      value.lang = item[key] ? contentLanguage(value.textContent) : root.lang;
     }
 
     const disc = document.createElement('span');
@@ -963,7 +997,7 @@ function renderZone(zone, selected) {
   title.tabIndex = -1;
   const siblings = catalog.zones.filter(z => z.category === zone.category);
   const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
-  title.lang = root.lang;
+  title.lang = categoryLanguage();
   title.append(document.createTextNode(roomTitle));
   const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = zoneText('objectCount', zone.items.length);
   count.lang = view.lang;
@@ -1080,7 +1114,7 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
   } else {
     const caption = document.createElement('span');
     caption.textContent = label;
-    caption.lang = hasCJK(label) ? 'zh-CN' : 'en';
+    caption.lang = contentLanguage(label);
     link.append(caption);
   }
   entry.append(link);
@@ -1120,7 +1154,7 @@ function renderSearch(q) {
   for (const item of catalog.items) {
     const category = catalog.categories.find(c => c.id === item.category);
     const fields = [item.display_name, item.name, item.brand === 'Unknown' ? '' : item.brand,
-      category?.label, category?.label_en, category?.id];
+      category?.label, category?.label_en, traditionalCategoryLabels[category?.id], category?.id];
     if (!fields.some(field => field?.toLowerCase().includes(needle))) continue;
     const images = item.detail_images?.length ? item.detail_images : (item.card_images || []);
     const label = cleanDisplayName(item.display_name || item.name || item.id);
@@ -1137,7 +1171,8 @@ function renderSearch(q) {
   for (const category of catalog.categories.filter(c => c.id !== 'main-room').slice(0, 6)) {
     const link = document.createElement('a');
     link.href = '#/' + category.id;
-    link.textContent = bilingualLabel(category);
+    link.lang = categoryLanguage();
+    link.textContent = localizedCategoryLabel(category);
     links.append(link);
   }
   empty.append(links);
@@ -1256,7 +1291,7 @@ async function initCatalog() {
         const copy = document.createElement('div');
         copy.className = 'featured-room-copy';
         const title = document.createElement('h2');
-        bindLabel(title, () => bilingualLabel(c));
+        bindCategoryLabel(title, c);
         const action = document.createElement('span');
         action.className = 'featured-room-action';
         bindLabel(action, () => t('enter'));
@@ -1265,7 +1300,7 @@ async function initCatalog() {
         $('featured-room').append(a);
       } else {
         const label = document.createElement('span');
-        bindLabel(label, () => bilingualLabel(c));
+        bindCategoryLabel(label, c);
         const rooms = catalog.zones.filter(z => z.category === c.id).length;
         bindLabel(count, () => `${t('objectCount', c.count)} · ${t('roomCount', rooms)}`);
         a.append(label, count);
@@ -1291,12 +1326,9 @@ async function initCatalog() {
       if (c.id !== 'main-room') continue;
       const zone = catalog.zones.find(z => z.id === c.cover_zone);
       const images = zone?.cover ? [zone.cover] : zone?.images || [];
-      appendGalleryEntry($('overview-grid'), `#/${c.id}`, bilingualLabel(c), images, '(max-width: 650px) 46vw, 30vw');
+      appendGalleryEntry($('overview-grid'), `#/${c.id}`, localizedCategoryLabel(c), images, '(max-width: 650px) 46vw, 30vw');
       const caption = $('overview-grid').querySelector('span');
-      bindLabel(caption, () => {
-        caption.lang = root.lang;
-        return bilingualLabel(c);
-      });
+      bindCategoryLabel(caption, c);
     }
     for (const group of OVERVIEW_GROUPS) {
       const rooms = catalog.categories.filter(c => group.ids.includes(c.id));
@@ -1315,7 +1347,7 @@ async function initCatalog() {
         const link = document.createElement('a');
         link.href = '#/' + c.id;
         const label = document.createElement('span');
-        bindLabel(label, () => bilingualLabel(c));
+        bindCategoryLabel(label, c);
         const count = document.createElement('small');
         bindLabel(count, () => t('objectCount', c.count));
         link.append(label, count);
