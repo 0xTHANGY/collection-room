@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.ico?v=20261216-home-dark" sizes="any">
 <title data-i18n="title">收藏房间 · Collection Room</title>
 <script src="lang-init.js?v=20261216-home-dark"></script>
-<link rel="stylesheet" href="styles.css?v=20261216-home-dark"><script src="app.js?v=20261216-home-dark" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261216-home-beam"><script src="app.js?v=20261216-home-dark" defer></script>
 </head>
 <body>
 <header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true">⌑</span> COLLECTION ROOM <span class="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note">A personal collection</span><button type="button" id="lang-toggle" class="lang-toggle" data-i18n-aria="toggle" aria-label="切换到英文 / Switch to English"><span lang="zh-CN" data-lang-opt="zh">中文</span> / <span lang="en" data-lang-opt="en">EN</span></button></div></header>
@@ -24,15 +24,40 @@
     <img class="home-backdrop" src="assets/zones/main-room-a-cover-960.webp" width="960" height="640" alt="">
     <svg class="home-light" viewBox="0 0 960 640" aria-hidden="true">
       <defs>
-        <radialGradient id="home-light-falloff">
-          <stop stop-color="#fff6bb"/>
-          <stop offset=".38" stop-color="#ffda86" stop-opacity=".65"/>
+        <filter id="home-shade-edge">
+          <feGaussianBlur stdDeviation=".65"/>
+        </filter>
+        <mask id="home-shade-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="960" height="640">
+          <rect width="960" height="640" fill="white"/>
+          <!-- Preserve the pendant face and blend the cover's antialiased edge into the wall tint. -->
+          <path d="M653 157 C672 157 688 172 695 185 C700 194 703 202 703 212
+            C703 225 695 234 685 241 C675 249 668 253 655 253
+            C641 253 630 250 621 242 C610 234 603 221 603 211
+            C603 198 609 186 617 177 C626 166 637 157 653 157Z"
+            fill="black" stroke="white" stroke-width="2.5" filter="url(#home-shade-edge)"/>
+        </mask>
+        <clipPath id="home-beam-clip">
+          <rect y="253" width="960" height="387"/>
+        </clipPath>
+        <filter id="home-beam-soften" x="-25%" y="-10%" width="150%" height="120%">
+          <feGaussianBlur stdDeviation="14"/>
+        </filter>
+        <linearGradient id="home-beam-falloff" x2="0" y2="1">
+          <stop stop-color="#ffe2a1" stop-opacity=".56"/>
+          <stop offset=".76" stop-color="#ffcd86" stop-opacity=".23"/>
+          <stop offset="1" stop-color="#ffc16c" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="home-pool-falloff">
+          <stop stop-color="#ffe5aa" stop-opacity=".55"/>
           <stop offset="1" stop-color="#ffc16c" stop-opacity="0"/>
         </radialGradient>
       </defs>
-      <ellipse class="home-glow" cx="653" cy="305" rx="284" ry="277" fill="url(#home-light-falloff)"/>
-      <ellipse class="home-glow" cx="653" cy="209" rx="136" ry="124" fill="url(#home-light-falloff)"/>
-      <ellipse class="home-glow" cx="653" cy="209" rx="64" ry="60" fill="url(#home-light-falloff)"/>
+      <rect class="home-shade" width="960" height="640" mask="url(#home-shade-mask)"/>
+      <g clip-path="url(#home-beam-clip)">
+        <path class="home-glow" d="M646 253H660L835 611H471Z" fill="url(#home-beam-falloff)" filter="url(#home-beam-soften)"/>
+        <path class="home-glow" d="M649 253H657L767 605H539Z" fill="url(#home-beam-falloff)" filter="url(#home-beam-soften)"/>
+        <ellipse class="home-glow" cx="653" cy="597" rx="181" ry="43" fill="url(#home-pool-falloff)"/>
+      </g>
     </svg>
     <button type="button" id="home-pendant" data-i18n-aria="pendant" aria-label="首页深色模式（吊灯）" aria-pressed="false"></button>
     <svg class="home-clock" viewBox="0 0 100 100" role="img" aria-labelledby="home-clock-label">

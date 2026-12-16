@@ -1035,22 +1035,14 @@ body:has(#hub-view:not([hidden])) :is(.masthead, footer, .edition, .header-note,
 .home-room-link:focus-visible, #home-pendant:focus-visible { outline-color: currentColor; }
 .home-scene { position: relative; isolation: isolate; }
 .home-backdrop { display: block; width: 100%; height: auto; }
-.home-scene::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: #0d1931;
-  opacity: 0;
-  transition: opacity 500ms cubic-bezier(.4,0,.2,1);
-}
-.home-dark .home-scene::after { opacity: .68; }
 .home-light, .home-clock, .home-calendar { position: absolute; z-index: 1; }
 .home-light { inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.home-glow { opacity: 0; transition: opacity 500ms cubic-bezier(.4,0,.2,1); }
-.home-dark .home-glow:nth-of-type(1) { opacity: .38; }
-.home-dark .home-glow:nth-of-type(2) { opacity: .63; }
-.home-dark .home-glow:nth-of-type(3) { opacity: .83; }
+.home-shade { fill: #0d1931; }
+.home-shade, .home-glow { opacity: 0; transition: opacity 500ms cubic-bezier(.4,0,.2,1); }
+.home-dark .home-shade { opacity: .68; }
+.home-dark .home-glow:nth-child(1) { opacity: .38; }
+.home-dark .home-glow:nth-child(2) { opacity: .63; }
+.home-dark .home-glow:nth-child(3) { opacity: .83; }
 #home-pendant {
   position: absolute;
   z-index: 2;
