@@ -81,10 +81,11 @@ const I18N = {
 };
 const root = document.documentElement;
 let lang = root.dataset.lang || 'zh';
-const t = (key, ...args) => {
-  const value = I18N[key][lang];
+const translate = (locale, key, ...args) => {
+  const value = I18N[key][locale];
   return typeof value === 'function' ? value(...args) : value;
 };
+const t = (key, ...args) => translate(lang, key, ...args);
 const catalogLabels = [];
 function bindLabel(node, getText) {
   const update = () => { node.textContent = getText(); };
@@ -313,18 +314,22 @@ function openItem(item, trigger) {
 }
 function fillDetail(item) {
   const isRecord = item.category === 'records';
-  dialog.lang = root.lang;
+  const isMainRoom = item.category === 'main-room';
+  const detailText = isMainRoom ? translate.bind(null, 'en') : t;
+  dialog.lang = isMainRoom ? 'en' : root.lang;
+  $('close-dialog').setAttribute('aria-label', detailText('close'));
+  $('story-label-translation').hidden = isMainRoom || lang === 'en';
   const brandText = isRecord
     ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
-    : (!item.brand || item.brand === 'Unknown') ? t('brand') : item.brand;
+    : (!item.brand || item.brand === 'Unknown') ? detailText('brand') : item.brand;
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
   $('detail-brand').lang = hasCJK(brandText) ? 'zh-CN' : 'en';
   for (const [label, value] of [
-    [t('official'), item.officialName],
-    [t('series'), item.series],
-    [t('year'), isRecord ? null : item.year],
-    [t('size'), item.size],
+    [detailText('official'), item.officialName],
+    [detailText('series'), item.series],
+    [detailText('year'), isRecord ? null : item.year],
+    [detailText('size'), item.size],
   ]) {
     if (!value) continue;
     const detail = document.createElement('span');
@@ -344,9 +349,9 @@ function fillDetail(item) {
   $('detail-name').lang = hasCJK(detailName) ? 'zh-CN' : 'en';
   $('detail-category').textContent = categoryLabel(item.category);
   $('detail-category').lang = root.lang;
-  const story = typeof item.story === 'string' ? item.story : t('storyPending');
-  $('detail-story').textContent = item.category === 'main-room' && story === I18N.storyPending.zh
-    ? I18N.storyPending.en : story;
+  const story = typeof item.story === 'string' ? item.story : translate('zh', 'storyPending');
+  $('detail-story').textContent = isMainRoom && story === translate('zh', 'storyPending')
+    ? detailText('storyPending') : story;
   $('detail-story').lang = hasCJK($('detail-story').textContent) ? 'zh-CN' : 'en';
   const photo = $('detail-image');
   const status = $('photo-status');
@@ -375,10 +380,10 @@ function fillDetail(item) {
   const cards = item.card_images;
   const sources = details?.length ? details : cards;
   const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
-  const unavailable = t('unavailableForItem', t('unavailable'), item.display_name || item.id);
+  const unavailable = detailText('unavailableForItem', detailText('unavailable'), item.display_name || item.id);
   status.textContent = isRecord && !source ? t('coming') : unavailable;
   if (source) {
-    status.textContent = t('loading');
+    status.textContent = detailText('loading');
     const loader = new Image();
     loader.onload = () => {
       if (request !== imageRequest) return;
@@ -948,18 +953,19 @@ function renderZone(zone, selected) {
   view.dataset.category = zone.category;
   view.dataset.zoneId = zone.id;
   const isMainRoom = zone.category === 'main-room';
-  view.lang = root.lang;
-  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', t('navigation'));
+  const zoneText = isMainRoom ? translate.bind(null, 'en') : t;
+  view.lang = isMainRoom ? 'en' : root.lang;
+  const nav = document.createElement('nav'); nav.className = 'zone-nav'; nav.setAttribute('aria-label', zoneText('navigation'));
   const home = document.createElement('a'); home.href = '#/'; home.className = 'zone-back';
   const backMark = document.createElement('span'); backMark.setAttribute('aria-hidden', 'true'); backMark.textContent = t('backArrow');
-  home.append(backMark, document.createTextNode(t('home'))); nav.append(home);
+  home.append(backMark, document.createTextNode(zoneText('home'))); nav.append(home);
   const title = document.createElement('h1');
   title.tabIndex = -1;
   const siblings = catalog.zones.filter(z => z.category === zone.category);
   const roomTitle = isMainRoom || (isBilingualRoom(zone.category) && siblings.length === 1) ? categoryLabel(zone.category) : `${categoryLabel(zone.category)} · ${zone.letter.toUpperCase()}`;
   title.lang = root.lang;
   title.append(document.createTextNode(roomTitle));
-  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = t('objectCount', zone.items.length);
+  const count = document.createElement('small'); count.className = 'zone-count'; count.textContent = zoneText('objectCount', zone.items.length);
   count.lang = view.lang;
   title.append(count); nav.append(title); view.append(nav);
   if (zone.layout === 'record-wall') {
