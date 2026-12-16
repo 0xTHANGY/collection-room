@@ -1080,21 +1080,21 @@ body:has(#hub-view:not([hidden])) :is(.masthead, footer, .edition, .header-note,
   transform-origin: 0 0;
 }
 .home-mobile-rim { transform: translateY(1px) scaleX(1.06); }
-.home-mobile-middle { --swing: 3deg; --period: 23s; --phase: -6s; }
-.home-mobile-low { --swing: -4deg; --period: 19s; --phase: -13s; }
+.home-mobile-middle { --swing: 4deg; --period: 13s; --phase: -6s; }
+.home-mobile-low { --swing: -5deg; --period: 11s; --phase: -13s; }
 .home-mobile-blue { --period: 26s; --phase: -3s; }
 .home-mobile-red { --period: 31s; --phase: -7s; }
 .home-mobile-black { --period: 23s; --phase: -2s; }
 .home-mobile-yellow { --period: 19s; --phase: -11s; }
 @media (prefers-reduced-motion: no-preference) {
-  .home-mobile-sway { animation: home-mobile-sway 32s ease-in-out infinite; }
+  .home-mobile-sway { animation: home-mobile-sway 18s ease-in-out infinite; }
   .home-mobile-arm { animation: home-mobile-arm var(--period) ease-in-out var(--phase) infinite; }
   .home-mobile-face { animation: home-mobile-face-turn var(--period) ease-in-out var(--phase) infinite; }
   .home-mobile-rim { animation: home-mobile-rim-turn var(--period) ease-in-out var(--phase) infinite; }
 
   @keyframes home-mobile-sway {
-    25% { transform: rotate(2.5deg); }
-    75% { transform: rotate(-2.5deg); }
+    25% { transform: rotate(6deg); }
+    75% { transform: rotate(-6deg); }
   }
   @keyframes home-mobile-arm {
     0%, 100% { transform: rotate(var(--swing)); }
