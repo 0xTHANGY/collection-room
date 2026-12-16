@@ -1,6 +1,32 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 const I18N = {
+  wardrobe: { ja: 'ワードローブ', en: 'Wardrobe', ko: '옷장', 'zh-Hans': '衣柜', 'zh-Hant': '衣櫃' },
+  outfitTitle: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '穿搭推荐', 'zh-Hant': '穿搭推薦' },
+  outfitNote: { ja: '選択肢とコーディネートはサンプルです。', en: 'The options and outfits are samples.', ko: '선택 항목과 옷차림은 예시입니다.', 'zh-Hans': '以下选项与搭配仅作示例。', 'zh-Hant': '以下選項與搭配僅作示例。' },
+  outfitWeather: { ja: '天気', en: 'Weather', ko: '날씨', 'zh-Hans': '天气', 'zh-Hant': '天氣' },
+  outfitOccasion: { ja: 'シーン', en: 'Occasion', ko: '상황', 'zh-Hans': '场合', 'zh-Hant': '場合' },
+  outfitSunny: { ja: '晴れ', en: 'Sunny', ko: '맑음', 'zh-Hans': '晴天', 'zh-Hant': '晴天' },
+  outfitRainy: { ja: '雨', en: 'Rainy', ko: '비', 'zh-Hans': '雨天', 'zh-Hant': '雨天' },
+  outfitCold: { ja: '寒い', en: 'Cold', ko: '추움', 'zh-Hans': '寒冷', 'zh-Hant': '寒冷' },
+  outfitHot: { ja: '暑い', en: 'Hot', ko: '더움', 'zh-Hans': '炎热', 'zh-Hant': '炎熱' },
+  outfitCasual: { ja: '普段着', en: 'Casual', ko: '일상', 'zh-Hans': '日常休闲', 'zh-Hant': '日常休閒' },
+  outfitWork: { ja: '仕事', en: 'Work', ko: '출근', 'zh-Hans': '上班', 'zh-Hant': '上班' },
+  outfitFormal: { ja: 'フォーマル', en: 'Formal', ko: '격식 있는 자리', 'zh-Hans': '正式场合', 'zh-Hant': '正式場合' },
+  outfitSport: { ja: 'スポーツ', en: 'Sport', ko: '운동', 'zh-Hans': '运动', 'zh-Hant': '運動' },
+  outfitSample: { ja: 'コーディネート例', en: 'Sample outfit', ko: '옷차림 예시', 'zh-Hans': '示例穿搭', 'zh-Hant': '示例穿搭' },
+  outfitTee: { ja: 'コットンTシャツ', en: 'Cotton T-shirt', ko: '면 티셔츠', 'zh-Hans': '棉质 T 恤', 'zh-Hant': '棉質 T 恤' },
+  outfitJeans: { ja: 'ストレートジーンズ', en: 'Straight-leg jeans', ko: '일자 청바지', 'zh-Hans': '直筒牛仔裤', 'zh-Hant': '直筒牛仔褲' },
+  outfitShirt: { ja: 'ボタンシャツ', en: 'Button-front shirt', ko: '버튼 셔츠', 'zh-Hans': '纽扣衬衫', 'zh-Hant': '鈕扣襯衫' },
+  outfitTrousers: { ja: 'スラックス', en: 'Tailored trousers', ko: '슬랙스', 'zh-Hans': '西装长裤', 'zh-Hant': '西裝長褲' },
+  outfitSuit: { ja: 'スーツ上下', en: 'Matching suit jacket and trousers', ko: '같은 원단의 재킷과 바지', 'zh-Hans': '成套西装外套与长裤', 'zh-Hant': '成套西裝外套與長褲' },
+  outfitDressShirt: { ja: 'ドレスシャツ', en: 'Dress shirt', ko: '드레스 셔츠', 'zh-Hans': '正装衬衫', 'zh-Hant': '正裝襯衫' },
+  outfitTrainingTop: { ja: '速乾トップス', en: 'Quick-dry top', ko: '속건성 상의', 'zh-Hans': '速干上衣', 'zh-Hant': '快乾上衣' },
+  outfitJoggers: { ja: 'ジョガーパンツ', en: 'Joggers', ko: '조거 팬츠', 'zh-Hans': '束脚运动裤', 'zh-Hant': '束口運動褲' },
+  outfitSunglasses: { ja: 'サングラス', en: 'Sunglasses', ko: '선글라스', 'zh-Hans': '太阳镜', 'zh-Hant': '太陽眼鏡' },
+  outfitRaincoat: { ja: 'レインコート', en: 'Raincoat', ko: '우비', 'zh-Hans': '雨衣', 'zh-Hant': '雨衣' },
+  outfitCoat: { ja: '防寒コート', en: 'Warm coat', ko: '방한 코트', 'zh-Hans': '保暖外套', 'zh-Hant': '保暖外套' },
+  outfitHat: { ja: 'つば広の帽子', en: 'Wide-brimmed hat', ko: '챙이 넓은 모자', 'zh-Hans': '宽檐帽', 'zh-Hant': '寬簷帽' },
   enterMainRoom: { ja: 'メインルームへ →', en: 'Visit the Main Room →', ko: '메인 룸 들어가기 →', 'zh-Hans': '走进主房间 →', 'zh-Hant': '走進主房間 →' },
   pendant: { ja: 'ホームのダークモード（ペンダントライト）', en: 'Homepage dark mode (pendant light)', ko: '홈 화면 다크 모드(펜던트 조명)', 'zh-Hans': '首页深色模式（吊灯）', 'zh-Hant': '首頁深色模式（吊燈）' },
   pendantDetail: { ja: 'ペンダントライトの詳細を開く', en: 'Open pendant light details', ko: '펜던트 조명 상세 정보 열기', 'zh-Hans': '打开吊灯详情', 'zh-Hant': '開啟吊燈詳情' },
@@ -99,6 +125,31 @@ function bindLabel(node, getText) {
   catalogLabels.push(update);
   update();
 }
+const outfitWeather = $('outfit-weather');
+const outfitOccasion = $('outfit-occasion');
+const outfitExtras = {
+  sunny: 'outfitSunglasses',
+  rainy: 'outfitRaincoat',
+  cold: 'outfitCoat',
+  hot: 'outfitHat',
+};
+const outfitBasics = {
+  casual: ['outfitTee', 'outfitJeans'],
+  work: ['outfitShirt', 'outfitTrousers'],
+  formal: ['outfitDressShirt', 'outfitSuit'],
+  sport: ['outfitTrainingTop', 'outfitJoggers'],
+};
+function renderOutfit() {
+  $('outfit-combination').textContent =
+    `${outfitWeather.selectedOptions[0].textContent} · ${outfitOccasion.selectedOptions[0].textContent}`;
+  const pieces = [...outfitBasics[outfitOccasion.value], outfitExtras[outfitWeather.value]];
+  $('outfit-pieces').replaceChildren(...pieces.map(key => {
+    const piece = document.createElement('li');
+    piece.textContent = t(key);
+    return piece;
+  }));
+}
+
 function applyLang() {
   root.dataset.lang = lang;
   if (typeof languageTags !== 'undefined') root.lang = languageTags[lang];
@@ -111,9 +162,12 @@ function applyLang() {
   storyTranslation.hidden = !isChinese();
   $('related-heading').lang = root.lang;
   for (const update of catalogLabels) update();
+  renderOutfit();
   root.classList.remove('i18n-pending');
 }
 applyLang();
+outfitWeather.addEventListener('change', renderOutfit);
+outfitOccasion.addEventListener('change', renderOutfit);
 for (const select of languageSelects) {
   select.addEventListener('change', () => {
     lang = select.value;
@@ -1291,11 +1345,10 @@ function renderSearch(q) {
 let keyboardRoomLink = null;
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
-  keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .room-switcher a, .home-room-link, .wordmark, .browse-nav a, .browse-view a') ? link : null;
+  keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .room-switcher a, .home-room-link, .home-wardrobe, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
 function route(event) {
   queueMicrotask(updateBackToTop);
-  if (!catalog) return;
   // A card opened right after our own back-navigation already owns this URL: nothing to route.
   if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
   const returningToSearch = dialog.open && opener?.closest('#search-grid') && location.hash === $('search-view').dataset.hash;
@@ -1304,6 +1357,23 @@ function route(event) {
   // Any real navigation (Back/Forward, zone tabs, links) closes an open or closing card immediately.
   if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToSearch || returningToFeatured || !!returningToStrip); }
   if (ghost || veil) stopFlip();  // a card still flying home does not follow us to another page
+  const outfitView = $('outfit-view');
+  const fromOutfit = !outfitView.hidden;
+  const isOutfit = /^#\/outfit\/?$/.test(location.hash);
+  outfitView.hidden = !isOutfit;
+  if (isOutfit) {
+    $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden =
+      $('overview-view').hidden = $('search-view').hidden = true;
+    setHomeDark(false);
+    window.scrollTo(0, 0);
+    if (keyboardRoomLink) $('outfit-title').focus({ preventScroll: true });
+    keyboardRoomLink = null;
+    return;
+  }
+  if (!catalog) {
+    $('hub-view').hidden = false;
+    return;
+  }
   const rawHash = location.hash.replace(/^#\/?/, '');
   const redirectTo = catalog.redirects?.[rawHash] || catalog.redirects?.[rawHash.replace(/\/+$/, '')];
   if (redirectTo && redirectTo !== location.hash) {
@@ -1370,7 +1440,8 @@ function route(event) {
     }
   } else {
     if (!returningToStrip) window.scrollTo(0, 0);
-    if (!fromHub && keyboardLink) $('hub-view').querySelector(`[href="#/${previousCategory}"]`)?.focus();
+    if (keyboardLink && fromOutfit) $('hub-view').querySelector('.home-wardrobe').focus({ preventScroll: true });
+    else if (!fromHub && keyboardLink) $('hub-view').querySelector(`[href="#/${previousCategory}"]`)?.focus();
   }
 }
 const OVERVIEW_GROUPS = [
@@ -1478,4 +1549,5 @@ backToTop.addEventListener('click', () => {
   $($('hub-view').hidden ? 'featured-title' : 'page-title').focus({ preventScroll: true });
 });
 window.addEventListener('hashchange', route);
+if (/^#\/outfit\/?$/.test(location.hash)) route();
 initCatalog();
