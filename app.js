@@ -2,6 +2,7 @@
 const $ = (id) => document.getElementById(id);
 const I18N = {
   wardrobe: { ja: 'ワードローブ', en: 'Wardrobe', ko: '옷장', 'zh-Hans': '衣柜', 'zh-Hant': '衣櫃' },
+  outfitNav: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '穿搭推荐', 'zh-Hant': '穿搭推薦' },
   outfitTitle: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '推荐穿搭', 'zh-Hant': '穿搭推薦' },
   outfitNote: { ja: '選択肢とコーディネートはサンプルです。', en: 'The options and outfits are samples.', ko: '선택 항목과 옷차림은 예시입니다.', 'zh-Hans': '以下选项与搭配仅作示例。', 'zh-Hant': '以下選項與搭配僅作示例。' },
   outfitWeather: { ja: '天気', en: 'Weather', ko: '날씨', 'zh-Hans': '天气', 'zh-Hant': '天氣' },
@@ -17,7 +18,9 @@ const I18N = {
   outfitStepOccasion: { ja: 'シーンで雰囲気を決める', en: 'Set the tone by occasion', ko: '상황에 맞춰 분위기 정하기', 'zh-Hans': '按场合定调', 'zh-Hant': '按場合定調' },
   outfitStepScore: { ja: '色とフィット感で評価する', en: 'Score by color and fit', ko: '색상과 핏으로 점수 매기기', 'zh-Hans': '按颜色与版型评分', 'zh-Hant': '按顏色與版型評分' },
   outfitSample: { ja: 'コーディネート例', en: 'Sample outfit', ko: '옷차림 예시', 'zh-Hans': '示例穿搭', 'zh-Hant': '示例穿搭' },
-  outfitPlaceholder: { ja: 'コーディネート画像はありません', en: 'No outfit image available', ko: '착장 이미지가 없습니다', 'zh-Hans': '暂无搭配图片', 'zh-Hant': '暫無搭配圖片' },
+  outfitLoading: { ja: 'コーディネートを検索中…', en: 'Finding an outfit…', ko: '어울리는 옷차림을 찾는 중…', 'zh-Hans': '正在寻找搭配…', 'zh-Hant': '正在尋找搭配…' },
+  outfitEmpty: { ja: 'この天気とシーンに合うコーディネートが見つかりませんでした。別の組み合わせをお試しください。', en: 'There’s no outfit for this weather and occasion yet. Try another combination.', ko: '이 날씨와 상황에 맞는 옷차림이 아직 없어요. 다른 조합을 선택해 보세요.', 'zh-Hans': '这个天气和场合暂时没有合适的搭配，试试其他组合。', 'zh-Hant': '這個天氣和場合暫時沒有合適的搭配，試試其他組合。' },
+  outfitError: { ja: 'コーディネートを読み込めませんでした。ページを再読み込みしてください。', en: 'Outfits couldn’t load. Refresh the page to try again.', ko: '옷차림을 불러오지 못했어요. 페이지를 새로고침해 주세요.', 'zh-Hans': '搭配加载失败，请刷新页面重试。', 'zh-Hant': '搭配載入失敗，請重新整理頁面再試。' },
   outfitClose: { ja: 'コーディネート画像を閉じる', en: 'Close outfit image', ko: '착장 이미지 닫기', 'zh-Hans': '关闭搭配图片', 'zh-Hant': '關閉搭配圖片' },
   enterMainRoom: { ja: 'メインルームへ →', en: 'Visit the Main Room →', ko: '메인 룸 들어가기 →', 'zh-Hans': '走进主房间 →', 'zh-Hant': '走進主房間 →' },
   pendant: { ja: 'ホームのダークモード（ペンダントライト）', en: 'Homepage dark mode (pendant light)', ko: '홈 화면 다크 모드(펜던트 조명)', 'zh-Hans': '首页深色模式（吊灯）', 'zh-Hant': '首頁深色模式（吊燈）' },
@@ -130,9 +133,137 @@ outfitDialog.addEventListener('close', () => {
 
 const outfitWeather = $('outfit-weather');
 const outfitOccasion = $('outfit-occasion');
+const outfitWeatherTags = { sunny: '晴', rainy: '雨', cold: '冷', hot: '热' };
+const outfitOccasionTags = { sport: '运动', casual: '休闲', formal: '正装' };
+const outfitLayerOrder = ['外层', '中层', '内搭', '连身', '下装', '鞋', '包', '帽', '配饰'];
+const outfitNeutrals = new Set(['黑', '白', '灰', '米', '棕', '藏青']);
+const outfitFitRanks = new Map([['修身', 0], ['常规', 1], ['宽松', 2], ['廓形', 3]]);
+let outfitDataPromise;
+let outfitItems;
+
+async function loadOutfitItems() {
+  const [tags, data] = await Promise.all([fetchSiteJSON('data/outfit-tags.json'), loadCatalog()]);
+  return data.items.flatMap(item => {
+    const tag = tags[item.id];
+    const image = [item.image, ...(item.card_images ?? []).map(source => source.src)].find(isSafePath);
+    if (!tag || !image) return [];
+    return [{ item, tag, image, complete: Boolean(tag.weather?.length && tag.occasion?.length &&
+      tag.color?.primary && tag.fit && tag.layer) }];
+  });
+}
+
+function outfitPairScore(a, b) {
+  const aColor = a.tag.color?.primary;
+  const bColor = b.tag.color?.primary;
+  let score = 0;
+  if (aColor && bColor) {
+    if (aColor === bColor) score += 3;
+    else if (outfitNeutrals.has(aColor) && outfitNeutrals.has(bColor)) score += 2;
+    else if (outfitNeutrals.has(aColor) || outfitNeutrals.has(bColor)) score += 1;
+    else score -= 2;
+  }
+  const aFit = outfitFitRanks.get(a.tag.fit);
+  const bFit = outfitFitRanks.get(b.tag.fit);
+  if (aFit !== undefined && bFit !== undefined) {
+    score += 1 - Math.abs(aFit - bFit);
+    if (b.tag.layer === '外层' && a.tag.layer !== '下装' && bFit < aFit) score -= 2;
+  }
+  return score;
+}
+
+function chooseOutfit(items, weather, occasion) {
+  const byLayer = new Map();
+  for (const piece of items) {
+    const { tag } = piece;
+    if (!tag.weather?.includes(weather) || !tag.occasion?.includes(occasion)) continue;
+    if (!byLayer.has(tag.layer)) byLayer.set(tag.layer, []);
+    byLayer.get(tag.layer).push(piece);
+  }
+  const layer = name => byLayer.get(name) ?? [];
+  const partialOutfit = () => {
+    const otherLayers = [...byLayer.keys()].filter(name => !outfitLayerOrder.includes(name));
+    return { pieces: [...outfitLayerOrder, ...otherLayers].flatMap(layer), partial: true };
+  };
+  const needsOuter = weather === '冷' || weather === '雨';
+  const shoes = layer('鞋');
+  const outer = layer('外层');
+  if (!shoes.length || (needsOuter && !outer.length)) return partialOutfit();
+
+  const tops = weather === '冷' ? [...layer('中层'), ...layer('内搭')] : [...layer('内搭'), ...layer('中层')];
+  const bottoms = layer('下装');
+  const bases = tops.flatMap(top => bottoms.map(bottom => [top, bottom]));
+  bases.push(...layer('连身').map(piece => [piece]));
+
+  const pickPiece = (candidates, outfit) => {
+    let best;
+    let bestScore = -Infinity;
+    for (const piece of candidates) {
+      const score = (piece.complete ? 5 : 0) +
+        outfit.reduce((sum, other) => sum + outfitPairScore(other, piece), 0) / outfit.length;
+      if (score > bestScore) {
+        best = piece;
+        bestScore = score;
+      }
+    }
+    return best;
+  };
+
+  let best = [];
+  let bestScore = -Infinity;
+  for (const outfit of bases) {
+    if (needsOuter) outfit.push(pickPiece(outer, outfit));
+    outfit.push(pickPiece(shoes, outfit));
+    const completeness = outfit.filter(piece => piece.complete).length / outfit.length;
+    let harmony = 0;
+    outfit.forEach((piece, index) => {
+      for (let i = 0; i < index; i++) harmony += outfitPairScore(outfit[i], piece);
+    });
+    const score = 5 * completeness + harmony / (outfit.length * (outfit.length - 1) / 2);
+    if (score > bestScore) {
+      best = outfit;
+      bestScore = score;
+    }
+  }
+  return best.length ? { pieces: best, partial: false } : partialOutfit();
+}
+
 function renderOutfit() {
+  if ($('outfit-view').hidden) return;
   $('outfit-combination').textContent =
     `${outfitWeather.selectedOptions[0].textContent} · ${outfitOccasion.selectedOptions[0].textContent}`;
+  outfitDataPromise ??= loadOutfitItems().then(items => {
+    outfitItems = items;
+  }, () => {
+    outfitItems = null;
+  }).then(renderOutfit);
+
+  const { pieces, partial } = outfitItems ? chooseOutfit(outfitItems, outfitWeatherTags[outfitWeather.value],
+    outfitOccasionTags[outfitOccasion.value]) : { pieces: [], partial: false };
+  const content = document.createElement('span');
+  if (pieces.length) {
+    content.className = 'outfit-grid';
+    if (partial) content.classList.add('outfit-grid-partial');
+    for (const { item, image } of pieces) {
+      const name = cleanDisplayName(item.display_name || item.name || item.id);
+      const piece = document.createElement('span');
+      piece.className = 'outfit-piece';
+      piece.dataset.itemId = item.id;
+      const photo = document.createElement('img');
+      photo.alt = name;
+      photo.src = withV(image);
+      const caption = document.createElement('span');
+      caption.textContent = name;
+      caption.setAttribute('aria-hidden', 'true');
+      piece.append(photo, caption);
+      content.append(piece);
+    }
+  } else {
+    content.className = 'outfit-message';
+    const message = outfitItems === undefined ? 'outfitLoading' : outfitItems === null ? 'outfitError' : 'outfitEmpty';
+    content.textContent = t(message);
+  }
+  outfitCard.replaceChildren(content);
+  $('outfit-dialog-image').replaceChildren(content.cloneNode(true));
 }
 
 function applyLang() {
@@ -1356,6 +1487,7 @@ function route(event) {
     $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden =
       $('overview-view').hidden = $('search-view').hidden = true;
     setHomeDark(false);
+    renderOutfit();
     window.scrollTo(0, 0);
     if (keyboardRoomLink) $('outfit-title').focus({ preventScroll: true });
     keyboardRoomLink = null;
@@ -1441,9 +1573,63 @@ const OVERVIEW_GROUPS = [
   { label: 'objects', ids: ['main-room','objects','toys','posters','records','rugs'] },
 ];
 
+function overviewPhotoPath(photo) {
+  const src = typeof photo === 'string' ? photo : photo?.src;
+  return typeof src === 'string' ? src.trim() : '';
+}
+
+function overviewRoomPhoto(category) {
+  for (const item of catalog.items) {
+    if (item.category !== category.id) continue;
+    const cards = (item.card_images || []).filter(overviewPhotoPath);
+    // A 400 variant can be cropped to less than 400px on both sides.
+    const smallCard = cards.find(card => /-400\.[^./?]+(?:\?|$)/.test(overviewPhotoPath(card))
+      || Math.max(card.width, card.height) === 400);
+    const src = overviewPhotoPath(smallCard || cards[0]) || overviewPhotoPath(item.image);
+    if (src) return src;
+    if (category.id === 'records') {
+      const recordPhoto = [item.cover_image, item.disc_images, item.back_images]
+        .flat().map(overviewPhotoPath).find(Boolean);
+      if (recordPhoto) return recordPhoto;
+    }
+  }
+  const zone = catalog.zones.find(z => z.id === category.cover_zone);
+  return overviewPhotoPath(zone?.cover || zone?.images?.at(-1));
+}
+
+function overviewRoomPlaceholder() {
+  const placeholder = document.createElement('span');
+  placeholder.className = 'overview-room-thumb overview-room-placeholder';
+  placeholder.setAttribute('aria-hidden', 'true');
+  return placeholder;
+}
+
+function overviewRoomThumbnail(category) {
+  const src = overviewRoomPhoto(category);
+  if (!src) return overviewRoomPlaceholder();
+  const img = document.createElement('img');
+  img.className = 'overview-room-thumb';
+  img.loading = 'lazy';
+  img.alt = '';
+  img.decoding = 'async';
+  img.addEventListener('error', () => img.replaceWith(overviewRoomPlaceholder()), { once: true });
+  img.src = withV(src);
+  return img;
+}
+
+async function fetchSiteJSON(path) {
+  const response = await fetch(withV(path));
+  if (!response.ok) throw new Error(`Unable to load ${path}`);
+  return response.json();
+}
+let catalogPromise;
+function loadCatalog() {
+  return catalogPromise ??= fetchSiteJSON('data/catalog.json');
+}
+
 async function initCatalog() {
   try {
-    const response = await fetch(withV('data/catalog.json')); if (!response.ok) throw new Error('Catalog unavailable'); catalog = await response.json();
+    catalog = await loadCatalog();
     for (const c of catalog.categories) {
       const z = catalog.zones.find(z => z.id === c.cover_zone); const a = document.createElement('a'); a.className = 'room-tile'; a.href = `#/${c.id}`;
       const cover = z?.cover || z?.images?.at(-1);
@@ -1499,10 +1685,11 @@ async function initCatalog() {
         const link = document.createElement('a');
         link.href = '#/' + c.id;
         const label = document.createElement('span');
+        label.className = 'overview-room-label';
         bindCategoryLabel(label, c);
         const count = document.createElement('small');
         bindLabel(count, () => t('objectCount', c.count));
-        link.append(label, count);
+        link.append(overviewRoomThumbnail(c), label, count);
         row.append(link);
         list.append(row);
       }
