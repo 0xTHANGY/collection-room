@@ -1,0 +1,9227 @@
+{
+  "batch2-007": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-009": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-010": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-013": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-014": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-015": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-073": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-074": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-075": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-076": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-077": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "batch2-078": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "batch2-079": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-080": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "batch2-081": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "batch2-090": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-093": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-094": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "多色"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-096": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-097": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-098": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "橙"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-099": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-196": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-197": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-198": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-199": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-237": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-312": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-314": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-329": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-330": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "batch2-331": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-334": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "batch2-335": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-336": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-355": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "batch2-236": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "batch2-260": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "batch2-261": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-292": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-328": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-332": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-333": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "cr-009": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "batch2-002": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-151": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-152": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-153": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-154": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-156": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-157": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-158": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-172": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-173": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "黄"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-174": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-175": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-176": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-177": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-178": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-179": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-180": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-181": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-182": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-183": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-184": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "灰"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-185": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-186": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-187": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-188": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-189": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-194": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-195": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-258": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "灰"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-262": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-263": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-264": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-265": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-266": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-267": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-268": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-270": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-283": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-284": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-290": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-003": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-004": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-005": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-040": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-155": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-160": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-162": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-163": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-164": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "batch2-165": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "batch2-166": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-167": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-169": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色",
+      "secondary": "橙"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-205": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-206": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "batch2-207": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-208": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色",
+      "secondary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-211": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-232": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-301": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-302": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-303": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "batch2-304": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-305": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-306": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "修身",
+    "layer": "下装"
+  },
+  "batch2-307": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-308": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-309": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-310": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-311": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-315": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "cr-005": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "batch2-016": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-033": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-034": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-035": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-036": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-037": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "灰"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-038": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "batch2-039": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-083": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "多色"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-084": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "batch2-085": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "多色"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "batch2-086": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-087": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-088": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "batch2-089": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-091": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-092": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄",
+      "secondary": "绿"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-100": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "白"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "batch2-101": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "米"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "batch2-102": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-103": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "batch2-104": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "batch2-161": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-168": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-170": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-171": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-203": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "batch2-204": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-209": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-210": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "batch2-231": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "米"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-234": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "batch2-235": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "batch2-348": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "米"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "cr-010": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "batch2-012": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-082": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "修身",
+    "layer": "中层"
+  },
+  "batch2-253": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "白"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-254": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-255": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-256": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-257": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "粉"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-259": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "batch2-271": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-272": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-273": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "橙"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-274": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-275": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-276": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-277": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-279": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-280": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-281": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-287": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "batch2-337": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-338": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-339": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-340": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-341": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-342": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-343": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "修身",
+    "layer": "中层"
+  },
+  "batch2-344": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-345": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-346": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "batch2-347": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-349": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "红"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "batch2-350": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-351": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-352": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-353": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-354": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "cr-008": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-008": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-011": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-095": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "红"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-159": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-243": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-244": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-245": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-246": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-247": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-249": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-250": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-251": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-252": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-282": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-285": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-286": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-288": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-289": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-293": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-294": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-295": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-296": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-297": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-298": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "batch2-299": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "cr-006": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "batch2-056": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-316": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-317": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-318": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-319": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-320": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-321": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-322": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-323": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-324": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-325": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-326": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-358": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-359": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-360": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-362": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "紫"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-364": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-365": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-366": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-367": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-368": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-369": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-370": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-371": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-372": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-373": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-374": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-375": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-376": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-377": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-378": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-379": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-380": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-381": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-382": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-383": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-384": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-385": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-386": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-387": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "batch2-112": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "金属"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-113": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "金属"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-230": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "金属"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-300": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "金属"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-114": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-115": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-116": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-117": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-118": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-119": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-121": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-122": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-123": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-124": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-126": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-127": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-128": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-129": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-240": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "橙"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-241": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-242": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-278": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-361": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-363": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-130": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-131": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-132": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-133": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-238": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "batch2-055": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "batch2-057": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n001": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n002": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n003": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n004": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n005": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n006": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n007": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n008": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n009": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n010": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n011": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n012": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n013": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n014": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n015": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n016": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n017": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n018": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n019": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n020": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n021": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n022": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n023": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n024": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n025": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n026": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n027": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n028": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n029": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n030": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n031": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n032": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n033": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n034": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n035": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n036": {
+    "weather": [
+      "雨"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n037": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n038": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n039": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n040": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n041": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n042": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n043": {
+    "weather": [
+      "晴",
+      "雨",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n044": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n045": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n046": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n047": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n048": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "紫"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n049": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n050": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n051": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "紫"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n052": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n053": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n054": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n055": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n056": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n057": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "金属"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n058": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n059": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "batch2-006": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-017": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-018": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-019": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-021": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-022": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-023": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-024": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-025": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-026": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-027": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-028": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-029": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-030": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-031": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-032": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-043": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-044": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-047": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-048": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-050": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-051": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-053": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-067": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-105": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-106": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-107": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-109": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-110": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-111": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色",
+      "secondary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-191": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-192": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-193": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-213": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-214": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-215": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-216": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-217": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-218": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-219": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-220": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-221": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-222": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-313": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-327": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-356": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-357": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "cr-001": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "cr-002": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "cr-003": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "cr-004": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-001": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-058": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-059": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-061": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-063": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-064": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "橙"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-065": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-069": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-070": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-071": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-072": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-136": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-137": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-138": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-140": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-141": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-142": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "橙"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-143": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-145": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-148": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-190": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-239": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-045": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-046": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-054": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-060": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-062": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-066": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-146": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-147": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-049": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-135": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-139": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-041": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-042": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-052": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-229": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-068": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-134": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-150": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-149": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-212": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-226": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-227": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-228": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-233": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-144": {
+    "weather": [
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "today-073": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-074": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-075": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-076": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-077": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄",
+      "secondary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-078": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-079": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-080": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "灰"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "today-081": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "米"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-082": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-083": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-084": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-085": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "紫"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-086": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-087": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-088": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-089": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-090": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-091": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "红"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-092": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-093": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-094": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-095": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "橙"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-096": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-097": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "today-098": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-099": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "today-100": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-101": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "多色"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-102": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "廓形",
+    "layer": "中层"
+  },
+  "today-103": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-104": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-105": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-106": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-107": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "today-108": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-109": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "黄"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-110": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-111": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-112": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "米"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-113": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-114": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-115": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-116": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-117": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-118": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-119": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-120": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-121": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-122": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-124": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "橙"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-125": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-126": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-127": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "白"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-128": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-129": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-130": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-131": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-132": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-133": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "廓形",
+    "layer": "内搭"
+  },
+  "today-134": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-135": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-136": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-137": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-138": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-139": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-140": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄",
+      "secondary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-141": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-142": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "中层"
+  },
+  "today-143": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "内搭"
+  },
+  "today-144": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-145": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-146": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-147": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-148": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "绿"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-149": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-150": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-151": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "修身",
+    "layer": "内搭"
+  },
+  "today-152": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "白"
+    },
+    "fit": "宽松",
+    "layer": "内搭"
+  },
+  "today-189": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "常规",
+    "layer": "中层"
+  },
+  "today-225": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-226": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-227": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-228": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-229": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-230": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-231": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-232": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-233": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-234": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-235": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-236": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-237": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "中层"
+  },
+  "today-238": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-239": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "多色"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-240": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "today-241": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-242": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-243": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-244": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-245": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "today-246": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "绿"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-247": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-248": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-249": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-250": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "today-251": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-252": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-253": {
+    "weather": [
+      "晴",
+      "雨"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-254": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "外层"
+  },
+  "today-255": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-256": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-257": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "白"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-258": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-259": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "廓形",
+    "layer": "外层"
+  },
+  "today-260": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-261": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-262": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "米"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-264": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-265": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-266": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-267": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-268": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "黑"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-269": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "米"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-270": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-271": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "黄"
+    },
+    "fit": "常规",
+    "layer": "外层"
+  },
+  "today-272": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-273": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "外层"
+  },
+  "today-311": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-312": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-313": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-314": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-315": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-316": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-317": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "today-318": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-319": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-320": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "多色"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-321": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "粉"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-322": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "修身",
+    "layer": "下装"
+  },
+  "today-323": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-324": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-325": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "红"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-326": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-327": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-328": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-329": {
+    "weather": [
+      "热"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-330": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "today-331": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "today-332": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "下装"
+  },
+  "today-333": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-334": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-335": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-336": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "常规",
+    "layer": "下装"
+  },
+  "today-337": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "下装"
+  },
+  "today-363": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "today-364": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "today-365": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "常规",
+    "layer": "连身"
+  },
+  "today-366": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "today-367": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "today-368": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "today-369": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "today-370": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "正装"
+    ],
+    "color": {
+      "primary": "米"
+    },
+    "fit": "修身",
+    "layer": "连身"
+  },
+  "today-371": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "宽松",
+    "layer": "连身"
+  },
+  "today-372": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "廓形",
+    "layer": "连身"
+  },
+  "today-388": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "红"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-389": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-390": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-391": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-392": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-393": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-394": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-395": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-396": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-397": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "白"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-398": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "白",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-399": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-400": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-401": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-402": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-403": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-404": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-405": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-406": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-407": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-408": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-409": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-410": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-411": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-412": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-413": {
+    "weather": [
+      "晴",
+      "冷"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-414": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-415": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-416": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-417": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-418": {
+    "weather": [
+      "晴",
+      "热"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-419": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-420": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-421": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-422": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-423": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-424": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-425": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-426": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-427": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲",
+      "正装"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-455": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-456": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-457": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-458": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-459": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "红"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-460": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿",
+      "secondary": "黄"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-461": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-462": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-463": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-464": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-465": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "米",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-466": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "棕"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-467": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-468": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝",
+      "secondary": "多色"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-469": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "包"
+  },
+  "today-486": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "粉",
+      "secondary": "米"
+    },
+    "fit": "不适用",
+    "layer": "配饰"
+  },
+  "shoes-n060": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "灰",
+      "secondary": "黑"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  },
+  "shoes-n061": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "黑",
+      "secondary": "绿"
+    },
+    "fit": "不适用",
+    "layer": "鞋"
+  }
+}

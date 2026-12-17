@@ -21,6 +21,7 @@ const I18N = {
   outfitLoading: { ja: 'コーディネートを検索中…', en: 'Finding an outfit…', ko: '어울리는 옷차림을 찾는 중…', 'zh-Hans': '正在寻找搭配…', 'zh-Hant': '正在尋找搭配…' },
   outfitEmpty: { ja: 'この天気とシーンに合うコーディネートが見つかりませんでした。別の組み合わせをお試しください。', en: 'There’s no outfit for this weather and occasion yet. Try another combination.', ko: '이 날씨와 상황에 맞는 옷차림이 아직 없어요. 다른 조합을 선택해 보세요.', 'zh-Hans': '这个天气和场合暂时没有合适的搭配，试试其他组合。', 'zh-Hant': '這個天氣和場合暫時沒有合適的搭配，試試其他組合。' },
   outfitError: { ja: 'コーディネートを読み込めませんでした。ページを再読み込みしてください。', en: 'Outfits couldn’t load. Refresh the page to try again.', ko: '옷차림을 불러오지 못했어요. 페이지를 새로고침해 주세요.', 'zh-Hans': '搭配加载失败，请刷新页面重试。', 'zh-Hant': '搭配載入失敗，請重新整理頁面再試。' },
+  outfitSwap: { ja: '別のコーデに替える', en: 'Show other outfits', ko: '다른 코디 보기', 'zh-Hans': '换一套', 'zh-Hant': '換一套' },
   outfitClose: { ja: 'コーディネート画像を閉じる', en: 'Close outfit image', ko: '착장 이미지 닫기', 'zh-Hans': '关闭搭配图片', 'zh-Hant': '關閉搭配圖片' },
   enterMainRoom: { ja: 'メインルームへ →', en: 'Visit the Main Room →', ko: '메인 룸 들어가기 →', 'zh-Hans': '走进主房间 →', 'zh-Hant': '走進主房間 →' },
   pendant: { ja: 'ホームのダークモード（ペンダントライト）', en: 'Homepage dark mode (pendant light)', ko: '홈 화면 다크 모드(펜던트 조명)', 'zh-Hans': '首页深色模式（吊灯）', 'zh-Hant': '首頁深色模式（吊燈）' },
@@ -122,13 +123,17 @@ function bindLabel(node, getText) {
 }
 const outfitDialog = $('outfit-dialog');
 const outfitCard = $('outfit-card');
-outfitCard.addEventListener('click', () => outfitDialog.showModal());
+const outfitSwap = $('outfit-swap');
+let outfitOpener;
 $('close-outfit-dialog').addEventListener('click', () => outfitDialog.close());
 outfitDialog.addEventListener('click', event => {
   if (isBackdropClick(event, outfitDialog)) outfitDialog.close();
 });
 outfitDialog.addEventListener('close', () => {
-  if (!$('outfit-view').hidden) outfitCard.focus({ preventScroll: true });
+  if (!$('outfit-view').hidden) {
+    const target = outfitOpener?.isConnected ? outfitOpener : outfitCard.querySelector('button');
+    target?.focus({ preventScroll: true });
+  }
 });
 
 const outfitWeather = $('outfit-weather');
@@ -140,6 +145,11 @@ const outfitNeutrals = new Set(['黑', '白', '灰', '米', '棕', '藏青']);
 const outfitFitRanks = new Map([['修身', 0], ['常规', 1], ['宽松', 2], ['廓形', 3]]);
 let outfitDataPromise;
 let outfitItems;
+const outfitsPerPage = 3;
+let outfitCombination;
+let outfitResults;
+let outfitPageStart = 0;
+let outfitOrderedCount = 0;
 
 async function loadOutfitItems() {
   const [tags, data] = await Promise.all([fetchSiteJSON('data/outfit-tags.json'), loadCatalog()]);
@@ -153,13 +163,14 @@ async function loadOutfitItems() {
 }
 
 function outfitPairScore(a, b) {
-  const aColor = a.tag.color?.primary;
-  const bColor = b.tag.color?.primary;
+  const aColors = new Set([a.tag.color?.primary, a.tag.color?.secondary].filter(Boolean));
+  const bColors = new Set([b.tag.color?.primary, b.tag.color?.secondary].filter(Boolean));
   let score = 0;
-  if (aColor && bColor) {
-    if (aColor === bColor) score += 3;
-    else if (outfitNeutrals.has(aColor) && outfitNeutrals.has(bColor)) score += 2;
-    else if (outfitNeutrals.has(aColor) || outfitNeutrals.has(bColor)) score += 1;
+  if (aColors.size && bColors.size) {
+    const shared = [...aColors].filter(color => bColors.has(color)).length;
+    if (shared) score += 3 * shared;
+    else if ([...aColors].some(aColor => [...bColors].some(bColor => outfitNeutrals.has(aColor) && outfitNeutrals.has(bColor)))) score += 2;
+    else if ([...aColors].some(color => outfitNeutrals.has(color)) || [...bColors].some(color => outfitNeutrals.has(color))) score += 1;
     else score -= 2;
   }
   const aFit = outfitFitRanks.get(a.tag.fit);
@@ -171,74 +182,123 @@ function outfitPairScore(a, b) {
   return score;
 }
 
-function chooseOutfit(items, weather, occasion) {
+function findOutfits(items, weather, occasion) {
   const byLayer = new Map();
+  const matchedIds = new Set();
   for (const piece of items) {
     const { tag } = piece;
     if (!tag.weather?.includes(weather) || !tag.occasion?.includes(occasion)) continue;
+    if (matchedIds.has(piece.item.id)) continue;
+    matchedIds.add(piece.item.id);
     if (!byLayer.has(tag.layer)) byLayer.set(tag.layer, []);
     byLayer.get(tag.layer).push(piece);
   }
   const layer = name => byLayer.get(name) ?? [];
   const partialOutfit = () => {
     const otherLayers = [...byLayer.keys()].filter(name => !outfitLayerOrder.includes(name));
-    return { pieces: [...outfitLayerOrder, ...otherLayers].flatMap(layer), partial: true };
+    return { outfits: [], fallback: [...outfitLayerOrder, ...otherLayers].flatMap(layer) };
   };
   const needsOuter = weather === '冷' || weather === '雨';
   const shoes = layer('鞋');
   const outer = layer('外层');
   if (!shoes.length || (needsOuter && !outer.length)) return partialOutfit();
 
+  const coats = needsOuter ? outer : [null];
   const tops = weather === '冷' ? [...layer('中层'), ...layer('内搭')] : [...layer('内搭'), ...layer('中层')];
   const bottoms = layer('下装');
   const bases = tops.flatMap(top => bottoms.map(bottom => [top, bottom]));
   bases.push(...layer('连身').map(piece => [piece]));
 
-  const pickPiece = (candidates, outfit) => {
-    let best;
-    let bestScore = -Infinity;
-    for (const piece of candidates) {
-      const score = (piece.complete ? 5 : 0) +
-        outfit.reduce((sum, other) => sum + outfitPairScore(other, piece), 0) / outfit.length;
-      if (score > bestScore) {
-        best = piece;
+  // Each ID belongs to one layer, so these layer combinations produce unique item sets.
+  const candidates = [];
+  for (const base of bases) {
+    for (const coat of coats) {
+      const layers = coat ? [...base, coat] : base;
+      for (const shoe of shoes) {
+        const pieces = [...layers, shoe];
+        let complete = 0;
+        let harmony = 0;
+        for (let j = 0; j < pieces.length; j++) {
+          if (pieces[j].complete) complete++;
+          for (let i = 0; i < j; i++) harmony += outfitPairScore(pieces[i], pieces[j]);
+        }
+        const pairs = pieces.length * (pieces.length - 1) / 2;
+        const completeness = complete / pieces.length;
+        candidates.push({ pieces, score: 5 * completeness + harmony / pairs });
+      }
+    }
+  }
+  const extras = ['包', '帽', '配饰'].flatMap(layerName =>
+    layer(layerName).filter(extra => extra.complete).slice(0, 4));
+  for (const candidate of candidates) {
+    let bestExtra;
+    let bestScore = 0;
+    for (const extra of extras) {
+      const score = 5 + candidate.pieces.reduce((total, piece) => total + outfitPairScore(piece, extra), 0) / candidate.pieces.length;
+      if (score > bestScore || (score === bestScore && score > 0 && extra.item.id < bestExtra.item.id)) {
+        bestExtra = extra;
         bestScore = score;
       }
     }
-    return best;
-  };
-
-  let best = [];
-  let bestScore = -Infinity;
-  for (const outfit of bases) {
-    if (needsOuter) outfit.push(pickPiece(outer, outfit));
-    outfit.push(pickPiece(shoes, outfit));
-    const completeness = outfit.filter(piece => piece.complete).length / outfit.length;
-    let harmony = 0;
-    outfit.forEach((piece, index) => {
-      for (let i = 0; i < index; i++) harmony += outfitPairScore(outfit[i], piece);
-    });
-    const score = 5 * completeness + harmony / (outfit.length * (outfit.length - 1) / 2);
-    if (score > bestScore) {
-      best = outfit;
-      bestScore = score;
+    if (bestExtra) {
+      candidate.pieces.push(bestExtra);
+      candidate.extra = bestExtra;
+      candidate.score += bestScore;
     }
   }
-  return best.length ? { pieces: best, partial: false } : partialOutfit();
+  candidates.sort((a, b) => b.score - a.score);
+  return candidates.length ? { outfits: candidates, fallback: [] } : partialOutfit();
 }
 
-function renderOutfit() {
-  if ($('outfit-view').hidden) return;
-  $('outfit-combination').textContent =
-    `${outfitWeather.selectedOptions[0].textContent} · ${outfitOccasion.selectedOptions[0].textContent}`;
-  outfitDataPromise ??= loadOutfitItems().then(items => {
-    outfitItems = items;
-  }, () => {
-    outfitItems = null;
-  }).then(renderOutfit);
+if (new URLSearchParams(location.search).has('outfit-test')) {
+  window.__outfitTest = {
+    load: loadOutfitItems,
+    find: findOutfits,
+    orderPage: orderOutfitPage,
+    getPage: getOutfitPage,
+    pageSize: outfitsPerPage,
+    weather: outfitWeatherTags,
+    occasion: outfitOccasionTags,
+    async getResults(weather, occasion) {
+      const items = await loadOutfitItems();
+      return findOutfits(items, weather, occasion);
+    }
+  };
+}
 
-  const { pieces, partial } = outfitItems ? chooseOutfit(outfitItems, outfitWeatherTags[outfitWeather.value],
-    outfitOccasionTags[outfitOccasion.value]) : { pieces: [], partial: false };
+function orderOutfitPage(outfits, start) {
+  const end = Math.min(start + outfitsPerPage, outfits.length);
+  const used = new Set(outfits[start].pieces);
+  for (let index = start + 1; index < end; index++) {
+    let best = index;
+    let fewestShared = Infinity;
+    // Consider nearby ranked choices to vary pieces without rescanning the whole list.
+    for (let candidate = index; candidate < Math.min(index + 96, outfits.length); candidate++) {
+      let shared = 0;
+      for (const piece of outfits[candidate].pieces) {
+        if (used.has(piece)) shared++;
+      }
+      if (shared < fewestShared) {
+        best = candidate;
+        fewestShared = shared;
+        if (!shared) break;
+      }
+    }
+    [outfits[index], outfits[best]] = [outfits[best], outfits[index]];
+    for (const piece of outfits[index].pieces) used.add(piece);
+  }
+  return end;
+}
+
+function getOutfitPage(outfits, start) {
+  const page = outfits.slice(start, start + outfitsPerPage);
+  if (start && page.length < outfitsPerPage) {
+    page.push(...outfits.slice(0, outfitsPerPage - page.length));
+  }
+  return page;
+}
+
+function createOutfitButton(pieces, partial) {
   const content = document.createElement('span');
   if (pieces.length) {
     content.className = 'outfit-grid';
@@ -262,9 +322,64 @@ function renderOutfit() {
     const message = outfitItems === undefined ? 'outfitLoading' : outfitItems === null ? 'outfitError' : 'outfitEmpty';
     content.textContent = t(message);
   }
-  outfitCard.replaceChildren(content);
-  $('outfit-dialog-image').replaceChildren(content.cloneNode(true));
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'outfit-option';
+  button.setAttribute('aria-haspopup', 'dialog');
+  button.append(content);
+  button.addEventListener('click', () => {
+    outfitOpener = button;
+    $('outfit-dialog-image').replaceChildren(content.cloneNode(true));
+    outfitDialog.showModal();
+  });
+  return button;
 }
+
+function renderOutfit() {
+  if ($('outfit-view').hidden) return;
+  $('outfit-combination').textContent =
+    `${outfitWeather.selectedOptions[0].textContent} · ${outfitOccasion.selectedOptions[0].textContent}`;
+  outfitDataPromise ??= loadOutfitItems().then(items => {
+    outfitItems = items;
+  }, () => {
+    outfitItems = null;
+  }).then(renderOutfit);
+
+  const combination = `${outfitWeather.value}/${outfitOccasion.value}`;
+  if (!outfitResults || outfitCombination !== combination) {
+    outfitCombination = combination;
+    outfitPageStart = 0;
+    outfitOrderedCount = 0;
+    outfitResults = outfitItems ? findOutfits(outfitItems, outfitWeatherTags[outfitWeather.value],
+      outfitOccasionTags[outfitOccasion.value]) : undefined;
+  }
+  const { outfits, fallback } = outfitResults ?? { outfits: [], fallback: [] };
+  outfitCard.dataset.outfitCount = outfits.length;
+  const refreshFallbackDialog = outfitDialog.open && !outfitCard.classList.contains('outfit-options');
+  outfitCard.classList.toggle('outfit-options', outfits.length > 0);
+  outfitSwap.hidden = outfits.length <= outfitsPerPage;
+  if (!outfits.length) {
+    const button = createOutfitButton(fallback, true);
+    outfitCard.replaceChildren(button);
+    if (refreshFallbackDialog) {
+      outfitOpener = button;
+      $('outfit-dialog-image').replaceChildren(button.firstElementChild.cloneNode(true));
+    }
+    return;
+  }
+  if (outfitPageStart >= outfitOrderedCount) {
+    outfitOrderedCount = orderOutfitPage(outfits, outfitPageStart);
+  }
+  outfitCard.replaceChildren(...getOutfitPage(outfits, outfitPageStart)
+    .map(({ pieces }) => createOutfitButton(pieces, false)));
+}
+
+outfitSwap.addEventListener('click', () => {
+  if (outfitSwap.hidden) return;
+  outfitPageStart += outfitsPerPage;
+  if (outfitPageStart >= outfitResults.outfits.length) outfitPageStart = 0;
+  renderOutfit();
+});
 
 function applyLang() {
   root.dataset.lang = lang;
