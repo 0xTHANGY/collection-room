@@ -47,12 +47,26 @@ def metrics(item):
     h = round(hue * 360, 2) % 360
     light = round((max(r, g, b) + min(r, g, b)) / 5.1, 2)
     neutral = saturation * value < max(13, value * .115) or value < 34
-    # Descend the hue wheel from blue through green and warm hues to purple.
-    # Blend lightness into each hue band to group pale colors before deep ones.
-    if neutral:
-        key = 500 - light
+    # Rank by CIELAB L* so saturated blues read darker than yellows.
+    # On multicolor cutouts the dominant shade can be trim or laces.
+    # Blend toward the median only where the two disagree substantially.
+    median = np.median(pixels, axis=0)
+    weight = min(.9, max(0, np.max(abs(median - center)) - 25) / 80)
+    rgb = (center + weight * (median - center)) / 255
+    linear = np.where(rgb <= .04045, rgb / 12.92, ((rgb + .055) / 1.055) ** 2.4)
+    y = linear @ [.2126, .7152, .0722]
+    luminance = 116 * y ** (1 / 3) - 16 if y > .008856 else 903.3 * y
+
+    # Keep whites and charcoal in brightness order. Between them, sweep
+    # from warm to cool hues in narrow bands, brightest in each hue first.
+    if luminance >= 78 and saturation < .18:
+        key = 100 - luminance
+    elif neutral and luminance < 22:
+        key = 1200 - luminance
     else:
-        key = (252 - h) % 360 + (100 - light) * .26
+        band = int((100 - luminance) // 12)
+        hue_group = 12 if neutral else int(((h + 15) % 360) // 30)
+        key = 100 + band * 100 + hue_group * 7 + (100 - luminance) / 2
     return dict(padding=padding, h=h, s=round(saturation, 3), l=light, neutral=neutral, key=round(key, 3))
 
 
