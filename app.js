@@ -2,6 +2,8 @@
 const $ = (id) => document.getElementById(id);
 const I18N = {
   wardrobe: { ja: 'ワードローブ', en: 'Wardrobe', ko: '옷장', 'zh-Hans': '衣柜', 'zh-Hant': '衣櫃' },
+  atlasNav: { ja: '図鑑', en: 'Atlas', ko: '도감', 'zh-Hans': '图鉴', 'zh-Hant': '圖鑑' },
+  atlasAll: { ja: 'すべて', en: 'All', ko: '전체', 'zh-Hans': '全部', 'zh-Hant': '全部' },
   outfitNav: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '穿搭推荐', 'zh-Hant': '穿搭推薦' },
   outfitTitle: { ja: 'コーディネート提案', en: 'Outfit recommendations', ko: '옷차림 추천', 'zh-Hans': '推荐穿搭', 'zh-Hant': '穿搭推薦' },
   outfitNote: { ja: '選択肢とコーディネートはサンプルです。', en: 'The options and outfits are samples.', ko: '선택 항목과 옷차림은 예시입니다.', 'zh-Hans': '以下选项与搭配仅作示例。', 'zh-Hant': '以下選項與搭配僅作示例。' },
@@ -804,7 +806,7 @@ function renderRelated(item) {
 function requestClose() {
   if (flipState === 'idle' || flipState === 'closing') return;
   if (!dialog.open) { settleClose(true); return; }
-  if (history.state?.featuredCard && location.hash === `#/item/${currentItem.id}`) {
+  if ((history.state?.featuredCard || history.state?.atlasCard) && location.hash === `#/item/${currentItem.id}`) {
     flipState = 'closing';
     history.back();
     return;
@@ -893,7 +895,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261216-home-dark';
+const ASSET_V = '20261222-atlas';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -1524,7 +1526,7 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
     link.addEventListener('click', event => {
       if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      const state = { featuredCard: true };
+      const state = grid.classList.contains('atlas-grid') ? { atlasCard: true } : { featuredCard: true };
       if (homeStrip) state.homeStrip = true;
       if (grid.id === 'search-grid') state.searchCard = location.hash;
       history.pushState(state, '', href);
@@ -1583,15 +1585,86 @@ document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
   keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .room-switcher a, .home-room-link, .home-wardrobe, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
+const atlasOrder = ['tshirts', 'shirts', 'sweaters', 'hoodies', 'jackets', 'bottoms',
+  'dresses', 'shoes', 'hats', 'bags', 'totes', 'accessories', 'objects', 'toys',
+  'records', 'posters', 'rugs', 'main-room'];
+let atlasReady;
+
+function filterAtlas(id) {
+  for (const button of $('atlas-filters').children) {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === id));
+  }
+  for (const section of $('atlas-sections').children) {
+    section.hidden = !!id && section.dataset.category !== id;
+  }
+}
+
+async function renderAtlas() {
+  let colors;
+  try {
+    const response = await fetch(withV('data/color-sort.json'));
+    if (response.ok) colors = await response.json();
+  } catch {
+    // Offline or missing palette: retain catalog order.
+  }
+  const filters = $('atlas-filters');
+  const all = makeButton('', () => filterAtlas(''));
+  all.dataset.filter = '';
+  bindLabel(all, () => t('atlasAll'));
+  filters.append(all);
+  const rank = id => colors?.[id]?.key ?? Infinity;
+  for (const id of atlasOrder) {
+    const category = catalog.categories.find(c => c.id === id);
+    const button = makeButton('', () => filterAtlas(id));
+    button.dataset.filter = id;
+    bindCategoryLabel(button, category);
+    filters.append(button);
+
+    const items = catalog.items.filter(item => item.category === id);
+    items.sort((a, b) => rank(a.id) - rank(b.id));
+    const section = document.createElement('section');
+    section.dataset.category = id;
+    const heading = document.createElement('h2');
+    const label = document.createElement('span');
+    bindCategoryLabel(label, category);
+    const count = document.createElement('small');
+    count.textContent = items.length;
+    heading.append(label, count);
+    const grid = document.createElement('ul');
+    grid.className = 'atlas-grid';
+    for (const item of items) {
+      const images = item.card_images.length ? item.card_images : item.image ? [{src: item.image}] : [];
+      const link = appendGalleryEntry(grid, '#/item/' + item.id,
+        cleanDisplayName(item.display_name || item.name), images, '200px', item);
+      link.dataset.itemId = item.id;
+      if (colors?.[item.id]?.padding) link.dataset.padding = colors[item.id].padding;
+      if (!images.length) {
+        bindLabel(link.firstChild, () => item.number + ' · ' + t('photoPending'));
+      }
+    }
+    section.append(heading, grid);
+    $('atlas-sections').append(section);
+  }
+  filterAtlas('');
+}
+
 function route(event) {
   queueMicrotask(updateBackToTop);
   // A card opened right after our own back-navigation already owns this URL: nothing to route.
   if (dialog.open && currentItem && location.hash === `#/item/${currentItem.id}`) return;
+  const returningToAtlas = dialog.open && !$('atlas-view').hidden && location.hash === '#/atlas';
+  const atlasCard = history.state?.atlasCard && location.hash.startsWith('#/item/');
+  const isAtlas = location.hash === '#/atlas' || atlasCard;
+  $('atlas-view').hidden = !isAtlas;
+  for (const link of document.querySelectorAll('.browse-nav a')) {
+    if (link.hash === (isAtlas ? '#/atlas' : location.hash)) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  }
   const returningToSearch = dialog.open && opener?.closest('#search-grid') && location.hash === $('search-view').dataset.hash;
   const returningToStrip = dialog.open && opener?.closest('#featured-track') && !location.hash.replace(/^#\/?/, '');
   const returningToFeatured = dialog.open && location.hash === '#/featured' && !$('featured-view').hidden;
   // Any real navigation (Back/Forward, zone tabs, links) closes an open or closing card immediately.
-  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToSearch || returningToFeatured || !!returningToStrip); }
+  if (dialog.open || flipState !== 'idle') { routing = true; if (dialog.open) dialog.close(); settleClose(returningToAtlas || returningToSearch || returningToFeatured || !!returningToStrip); }
   if (ghost || veil) stopFlip();  // a card still flying home does not follow us to another page
   const outfitView = $('outfit-view');
   const fromOutfit = !outfitView.hidden;
@@ -1619,6 +1692,22 @@ function route(event) {
   }
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   let item = parts[0] === 'item' ? catalog.items.find(i => i.id === parts[1]) : null;
+  if (isAtlas) {
+    $('hub-view').hidden = $('zone-view').hidden = $('featured-view').hidden =
+      $('overview-view').hidden = $('search-view').hidden = true;
+    setHomeDark(false);
+    if (!returningToAtlas && !item) window.scrollTo(0, 0);
+    if (keyboardRoomLink) $('atlas-title').focus({ preventScroll: true });
+    keyboardRoomLink = null;
+    atlasReady ||= renderAtlas();
+    if (item) atlasReady.then(() => {
+      if (location.hash !== '#/item/' + item.id) return;
+      const link = $('atlas-sections').querySelector(`[data-item-id="${item.id}"]`);
+      if (link.closest('section').hidden) filterAtlas('');
+      openItem(item, link);
+    });
+    return;
+  }
   const searchHash = parts[0]?.startsWith('search') ? location.hash : item && history.state?.searchCard;
   $('search-view').hidden = !searchHash;
   if (searchHash) {
@@ -1833,14 +1922,14 @@ async function initCatalog() {
 }
 const backToTop = $('back-to-top');
 function updateBackToTop() {
-  backToTop.hidden = ($('hub-view').hidden && $('featured-view').hidden) ||
+  backToTop.hidden = ($('hub-view').hidden && $('featured-view').hidden && $('atlas-view').hidden) ||
     window.scrollY <= window.innerHeight || document.body.classList.contains('modal-open');
 }
 window.addEventListener('scroll', updateBackToTop, { passive: true });
 window.addEventListener('resize', updateBackToTop);
 backToTop.addEventListener('click', () => {
   window.scrollTo({ top: 0, behavior: reduceMotion.matches ? 'auto' : 'smooth' });
-  $($('hub-view').hidden ? 'featured-title' : 'page-title').focus({ preventScroll: true });
+  $(!$('atlas-view').hidden ? 'atlas-title' : $('hub-view').hidden ? 'featured-title' : 'page-title').focus({ preventScroll: true });
 });
 window.addEventListener('hashchange', route);
 if (/^#\/outfit\/?$/.test(location.hash)) route();

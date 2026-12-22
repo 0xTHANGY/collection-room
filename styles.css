@@ -1291,3 +1291,57 @@ body:has(#hub-view:not([hidden])) :is(.masthead, footer, .edition, .header-note,
   transition: none;
 }
 #outfit-dialog-image { padding: 0 16px 16px; }
+
+/* Atlas */
+body:has(#atlas-view:not([hidden])) { background: white; }
+.browse-nav [aria-current] { font-weight: 600; }
+#atlas-title { margin: 14px 0 20px; font-weight: 500; }
+#atlas-filters { display: flex; flex-wrap: wrap; gap: 6px; }
+#atlas-filters button {
+  border: 1px solid #e3e5df;
+  border-radius: 20px;
+  background: transparent;
+  padding: 5px 13px;
+  font-size: var(--type-small);
+}
+#atlas-filters button:hover { border-color: var(--accent); }
+#atlas-filters [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: white; }
+#atlas-sections h2 { font-size: var(--type-large); font-weight: 400; margin: 38px 0 22px; }
+#atlas-sections small { color: var(--muted); font-size: var(--type-small); margin-inline-start: 10px; }
+.atlas-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 26px 2%;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.atlas-grid a {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  position: relative;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: var(--type-small);
+  text-align: center;
+}
+.atlas-grid img { position: absolute; width: 96%; height: 96%; object-fit: contain; }
+.atlas-grid img + span {
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  opacity: 0;
+  transition: opacity .15s;
+}
+.atlas-grid a:is(:hover, :focus-visible) span { opacity: 1; }
+@media (max-width: 980px) { .atlas-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .atlas-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .atlas-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.atlas-grid [data-padding="1"] img { scale: 1.05; }
+.atlas-grid [data-padding="2"] img { scale: 1.1; }
+.atlas-grid [data-padding="3"] img { scale: 1.15; }
+.atlas-grid [data-padding="4"] img { scale: 1.2; }
