@@ -3,6 +3,8 @@ from collections import Counter
 from math import isfinite
 import json
 import re
+import subprocess
+import sys
 
 from .common import ROOT, json_file, result, site_path
 
@@ -379,6 +381,7 @@ def color_sort(ctx):
     colors = json_file(ROOT / "data/color-sort.json")
     items = {i["id"]: i for i in ctx.catalog["items"]}
     problems = [f"ID mismatch: {iid}" for iid in colors.keys() ^ items.keys()]
+    categories = {}
     for iid, item in items.items():
         row = colors.get(iid)
         if not item["image"] and not item["card_images"]:
@@ -386,12 +389,29 @@ def color_sort(ctx):
                 problems.append(f"{iid}: unexpected missing photo or fabricated color")
             continue
         if not (isinstance(row, dict) and isinstance(row.get("neutral"), bool)
-                and all(number(row.get(k)) for k in ("h", "s", "l", "key"))
+                and all(number(row.get(k)) for k in ("h", "s", "l", "lstar", "key"))
                 and integer(row.get("padding")) and 0 <= row["padding"] <= 4
+                and 0 <= row["lstar"] <= 100
                 and 0 <= row["h"] < 360 and 0 <= row["s"] <= 1 and 0 <= row["l"] <= 100):
             problems.append(f"{iid}: invalid color metrics")
             continue
-        key = 500 - row["l"] if row["neutral"] else (252 - row["h"]) % 360 + (100 - row["l"]) * .26
-        if row["key"] != round(key, 3):
-            problems.append(f"{iid}: inconsistent key")
+        categories.setdefault(item["category"], []).append(row)
+
+    for category, rows in categories.items():
+        levels = [r["lstar"] for r in sorted(rows, key=lambda r: r["key"])]
+        expected = sorted(levels, reverse=True)
+        # Small collections such as main-room have no white or black items.
+        if levels[0] < min(70, expected[0] - 5):
+            problems.append(f"{category}: missing light start")
+        if levels[-1] > max(25, expected[-1] + 5):
+            problems.append(f"{category}: missing dark end")
+        if min(levels[:(len(rows) + 9) // 10]) < 25:
+            problems.append(f"{category}: very dark item in first tenth")
+        if any(abs(a - b) > 10 for a, b in zip(levels, expected)):
+            problems.append(f"{category}: excessive lightness displacement")
+
+    check = subprocess.run([sys.executable, str(ROOT / "tools/build_color_sort.py"), "--check"],
+                           capture_output=True, text=True)
+    if check.returncode:
+        problems.append(check.stderr.strip() or "Atlas regeneration failed")
     return result(f"{len(colors)} Atlas entries checked against catalog", problems)

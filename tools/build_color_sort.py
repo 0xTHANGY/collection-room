@@ -47,27 +47,35 @@ def metrics(item):
     h = round(hue * 360, 2) % 360
     light = round((max(r, g, b) + min(r, g, b)) / 5.1, 2)
     neutral = saturation * value < max(13, value * .115) or value < 34
-    # Rank by CIELAB L* so saturated blues read darker than yellows.
-    # On multicolor cutouts the dominant shade can be trim or laces.
-    # Blend toward the median only where the two disagree substantially.
-    median = np.median(pixels, axis=0)
-    weight = min(.9, max(0, np.max(abs(median - center)) - 25) / 80)
-    rgb = (center + weight * (median - center)) / 255
+    # Measure each pixel before aggregating. Trim the tails to suppress
+    # highlights, cast shadows and small contrasting logos or soles.
+    rgb = pixels / 255
     linear = np.where(rgb <= .04045, rgb / 12.92, ((rgb + .055) / 1.055) ** 2.4)
-    y = linear @ [.2126, .7152, .0722]
-    luminance = 116 * y ** (1 / 3) - 16 if y > .008856 else 903.3 * y
+    y = (linear * [.2126, .7152, .0722]).sum(axis=1)
+    levels = np.where(y > .008856, 116 * np.cbrt(y) - 16, 903.3 * y)
+    low, high = np.percentile(levels, [15, 85])
+    luminance = levels.clip(low, high).mean()
+
+    # A broad white or cream panel can be the defining color even when
+    # contrasting sleeves or shoe trim occupy half the silhouette. Require
+    # both a pale dominant shade and substantial coverage by pale pixels.
+    if light >= 78 and saturation < .20:
+        pale = (levels >= 80) & (np.ptp(pixels, axis=1) <= 42)
+        weight = np.clip((pale.mean() - .33) * 5, 0, .65)
+        if weight:
+            luminance += weight * (levels[pale].mean() - luminance)
 
     # Keep whites and charcoal in brightness order. Between them, sweep
     # from warm to cool hues in narrow bands, brightest in each hue first.
     if luminance >= 78 and saturation < .18:
         key = 100 - luminance
-    elif neutral and luminance < 22:
-        key = 1200 - luminance
+    elif luminance < 22:
+        key = 1300 - luminance
     else:
-        band = int((100 - luminance) // 12)
+        band = int((100 - luminance) // 9)
         hue_group = 12 if neutral else int(((h + 15) % 360) // 30)
         key = 100 + band * 100 + hue_group * 7 + (100 - luminance) / 2
-    return dict(padding=padding, h=h, s=round(saturation, 3), l=light, neutral=neutral, key=round(key, 3))
+    return dict(lstar=round(luminance, 2), padding=padding, h=h, s=round(saturation, 3), l=light, neutral=neutral, key=round(key, 3))
 
 
 def build():
