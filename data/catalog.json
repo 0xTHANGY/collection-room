@@ -119,7 +119,7 @@
       "label_en": "Posters",
       "order": 13,
       "cover_zone": "posters-b",
-      "count": 24
+      "count": 32
     },
     {
       "id": "records",
@@ -3055,12 +3055,55 @@
         "poster-015",
         "poster-016",
         "poster-017",
+        "poster-028",
         "poster-020",
         "poster-021",
         "poster-022",
         "poster-023",
         "poster-027",
         "poster-025"
+      ]
+    },
+    {
+      "id": "posters-c",
+      "category": "posters",
+      "letter": "c",
+      "images": [
+        {
+          "src": "assets/zones/posters-c-1600.webp",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "src": "assets/zones/posters-c-1024.webp",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "src": "assets/zones/posters-c-640.webp",
+          "width": 640,
+          "height": 427
+        }
+      ],
+      "cover": {
+        "src": "assets/zones/posters-c-cover-640.webp",
+        "width": 640,
+        "height": 427
+      },
+      "natural_size": [
+        1536,
+        1024
+      ],
+      "aspect": 1.5,
+      "has_layout": true,
+      "items": [
+        "poster-029",
+        "poster-030",
+        "poster-031",
+        "poster-032",
+        "poster-033",
+        "poster-034",
+        "poster-035"
       ]
     },
     {
@@ -436612,15 +436655,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-014.webp",
-        "left": 31.84792,
-        "top": 17.5293,
-        "width": 12.34584,
-        "height": 18.45703,
+        "left": 28.450521,
+        "top": 21.410807,
+        "width": 9.635417,
+        "height": 14.404948,
         "rect": {
-          "left": 31.84792,
-          "top": 17.5293,
-          "width": 12.34584,
-          "height": 18.45703
+          "left": 28.450521,
+          "top": 21.410807,
+          "width": 9.635417,
+          "height": 14.404948
         },
         "pivot": {
           "x": 50,
@@ -436633,10 +436676,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 31.84792,
-        "top": 17.5293,
-        "width": 12.34584,
-        "height": 18.45703
+        "left": 28.450521,
+        "top": 21.410807,
+        "width": 9.635417,
+        "height": 14.404948
       },
       "detail_images": [
         {
@@ -436872,15 +436915,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-015.webp",
-        "left": 46.5426,
-        "top": 14.55078,
-        "width": 13.58145,
-        "height": 24.41406,
+        "left": 39.84375,
+        "top": 19.075217,
+        "width": 10.611979,
+        "height": 19.076128,
         "rect": {
-          "left": 46.5426,
-          "top": 14.55078,
-          "width": 13.58145,
-          "height": 24.41406
+          "left": 39.84375,
+          "top": 19.075217,
+          "width": 10.611979,
+          "height": 19.076128
         },
         "pivot": {
           "x": 50,
@@ -436893,10 +436936,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 46.5426,
-        "top": 14.55078,
-        "width": 13.58145,
-        "height": 24.41406
+        "left": 39.84375,
+        "top": 19.075217,
+        "width": 10.611979,
+        "height": 19.076128
       },
       "detail_images": [
         {
@@ -436939,15 +436982,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-016.webp",
-        "left": 62.47289,
-        "top": 15.33203,
-        "width": 12.71224,
-        "height": 22.85156,
+        "left": 52.213542,
+        "top": 19.426312,
+        "width": 10.221354,
+        "height": 18.373939,
         "rect": {
-          "left": 62.47289,
-          "top": 15.33203,
-          "width": 12.71224,
-          "height": 22.85156
+          "left": 52.213542,
+          "top": 19.426312,
+          "width": 10.221354,
+          "height": 18.373939
         },
         "pivot": {
           "x": 50,
@@ -436960,10 +437003,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 62.47289,
-        "top": 15.33203,
-        "width": 12.71224,
-        "height": 22.85156
+        "left": 52.213542,
+        "top": 19.426312,
+        "width": 10.221354,
+        "height": 18.373939
       },
       "detail_images": [
         {
@@ -437270,15 +437313,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-017.webp",
-        "left": 77.13056,
-        "top": 12.90465,
-        "width": 12.52557,
-        "height": 27.70633,
+        "left": 64.192708,
+        "top": 17.380562,
+        "width": 10.15625,
+        "height": 22.465438,
         "rect": {
-          "left": 77.13056,
-          "top": 12.90465,
-          "width": 12.52557,
-          "height": 27.70633
+          "left": 64.192708,
+          "top": 17.380562,
+          "width": 10.15625,
+          "height": 22.465438
         },
         "pivot": {
           "x": 50,
@@ -437291,10 +437334,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 77.13056,
-        "top": 12.90465,
-        "width": 12.52557,
-        "height": 27.70633
+        "left": 64.192708,
+        "top": 17.380562,
+        "width": 10.15625,
+        "height": 22.465438
       },
       "detail_images": [
         {
@@ -440652,15 +440695,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-024.webp",
-        "left": 11.26811,
-        "top": 6.00586,
-        "width": 18.23098,
-        "height": 41.50391,
+        "left": 11.263021,
+        "top": 11.049978,
+        "width": 15.429688,
+        "height": 35.126607,
         "rect": {
-          "left": 11.26811,
-          "top": 6.00586,
-          "width": 18.23098,
-          "height": 41.50391
+          "left": 11.263021,
+          "top": 11.049978,
+          "width": 15.429688,
+          "height": 35.126607
         },
         "pivot": {
           "x": 50,
@@ -440673,10 +440716,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 11.26811,
-        "top": 6.00586,
-        "width": 18.23098,
-        "height": 41.50391
+        "left": 11.263021,
+        "top": 11.049978,
+        "width": 15.429688,
+        "height": 35.126607
       },
       "detail_images": [
         {
@@ -441278,6 +441321,521 @@
       "year": 2026,
       "series": "Virgil Abloh: The Codes",
       "officialName": "THE CODES — Experiments_014 (Print #431)"
+    },
+    {
+      "id": "poster-028",
+      "category": "posters",
+      "zone": "posters-b",
+      "number": "028",
+      "name": "Space Derby in a pink frame",
+      "display_name": "Space Derby in a pink frame",
+      "brand": "Hermès",
+      "type": "artwork",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-028-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-028-600.webp",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-028-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-028.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 76.106771,
+        "top": 18.457031,
+        "width": 13.541667,
+        "height": 20.3125,
+        "rect": {
+          "left": 76.106771,
+          "top": 18.457031,
+          "width": 13.541667,
+          "height": 20.3125
+        }
+      },
+      "hotspot": {
+        "left": 76.106771,
+        "top": 18.457031,
+        "width": 13.541667,
+        "height": 20.3125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-028-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-028-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-029",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "029",
+      "name": "Secession exhibition poster",
+      "display_name": "Secession exhibition poster",
+      "brand": "Gustav Klimt",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-029-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-029-600.webp",
+          "width": 435,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-029-400.webp",
+          "width": 290,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-029.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 16.172743,
+        "top": 5.46875,
+        "width": 16.470486,
+        "height": 34.960938,
+        "rect": {
+          "left": 16.172743,
+          "top": 5.46875,
+          "width": 16.470486,
+          "height": 34.960938
+        }
+      },
+      "hotspot": {
+        "left": 16.172743,
+        "top": 5.46875,
+        "width": 16.470486,
+        "height": 34.960938
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-029-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-029-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-030",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "030",
+      "name": "Shanghai exhibition poster with a streetcar",
+      "display_name": "Shanghai exhibition poster with a streetcar",
+      "brand": "Louis Vuitton",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-030-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-030-600.webp",
+          "width": 416,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-030-400.webp",
+          "width": 277,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-030.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 35.898438,
+        "top": 5.957031,
+        "width": 15.255208,
+        "height": 33.984375,
+        "rect": {
+          "left": 35.898438,
+          "top": 5.957031,
+          "width": 15.255208,
+          "height": 33.984375
+        }
+      },
+      "hotspot": {
+        "left": 35.898438,
+        "top": 5.957031,
+        "width": 15.255208,
+        "height": 33.984375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-030-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-030-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "series": "Volez, Voguez, Voyagez"
+    },
+    {
+      "id": "poster-031",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "031",
+      "name": "Shanghai exhibition poster with a waterfront view",
+      "display_name": "Shanghai exhibition poster with a waterfront view",
+      "brand": "Louis Vuitton",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-031-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-031-600.webp",
+          "width": 415,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-031-400.webp",
+          "width": 277,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-031.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 54.408854,
+        "top": 5.957031,
+        "width": 15.230035,
+        "height": 33.984375,
+        "rect": {
+          "left": 54.408854,
+          "top": 5.957031,
+          "width": 15.230035,
+          "height": 33.984375
+        }
+      },
+      "hotspot": {
+        "left": 54.408854,
+        "top": 5.957031,
+        "width": 15.230035,
+        "height": 33.984375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-031-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-031-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "series": "Volez, Voguez, Voyagez"
+    },
+    {
+      "id": "poster-032",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "032",
+      "name": "Shanghai exhibition poster with a biplane",
+      "display_name": "Shanghai exhibition poster with a biplane",
+      "brand": "Louis Vuitton",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-032-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-032-600.webp",
+          "width": 416,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-032-400.webp",
+          "width": 277,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-032.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 72.894097,
+        "top": 5.957031,
+        "width": 15.230035,
+        "height": 33.984375,
+        "rect": {
+          "left": 72.894097,
+          "top": 5.957031,
+          "width": 15.230035,
+          "height": 33.984375
+        }
+      },
+      "hotspot": {
+        "left": 72.894097,
+        "top": 5.957031,
+        "width": 15.230035,
+        "height": 33.984375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-032-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-032-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "series": "Volez, Voguez, Voyagez"
+    },
+    {
+      "id": "poster-033",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "033",
+      "name": "Bad Meets Evil poster",
+      "display_name": "Bad Meets Evil poster",
+      "brand": "Unknown",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-033-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-033-600.webp",
+          "width": 438,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-033-400.webp",
+          "width": 292,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-033.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 21.818667,
+        "top": 44.140625,
+        "width": 18.083767,
+        "height": 38.085938,
+        "rect": {
+          "left": 21.818667,
+          "top": 44.140625,
+          "width": 18.083767,
+          "height": 38.085938
+        }
+      },
+      "hotspot": {
+        "left": 21.818667,
+        "top": 44.140625,
+        "width": 18.083767,
+        "height": 38.085938
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-033-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-033-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-034",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "034",
+      "name": "Wood-framed illustration of two figures and a red sun",
+      "display_name": "Wood-framed illustration of two figures and a red sun",
+      "brand": "Unknown",
+      "type": "illustration",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-034-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-034-600.webp",
+          "width": 419,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-034-400.webp",
+          "width": 279,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-034.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 45.110767,
+        "top": 52.001953,
+        "width": 10.10489,
+        "height": 22.363281,
+        "rect": {
+          "left": 45.110767,
+          "top": 52.001953,
+          "width": 10.10489,
+          "height": 22.363281
+        }
+      },
+      "hotspot": {
+        "left": 45.110767,
+        "top": 52.001953,
+        "width": 10.10489,
+        "height": 22.363281
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-034-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-034-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-035",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "035",
+      "name": "Framed interior with a seated reader",
+      "display_name": "Framed interior with a seated reader",
+      "brand": "Unknown",
+      "type": "artwork",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-035-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-035-600.webp",
+          "width": 600,
+          "height": 599
+        },
+        {
+          "src": "assets/items/v2/poster-035-400.webp",
+          "width": 400,
+          "height": 399
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-035.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 60.423991,
+        "top": 46.679688,
+        "width": 22.054218,
+        "height": 33.007812,
+        "rect": {
+          "left": 60.423991,
+          "top": 46.679688,
+          "width": 22.054218,
+          "height": 33.007812
+        }
+      },
+      "hotspot": {
+        "left": 60.423991,
+        "top": 46.679688,
+        "width": 22.054218,
+        "height": 33.007812
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-035-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-035-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     }
   ],
   "redirects": {
@@ -441351,8 +441909,6 @@
     "toys/toys-f": "#/objects/a",
     "toys/g": "#/toys/b",
     "toys/toys-g": "#/toys/b",
-    "posters/c": "#/posters/b",
-    "posters/posters-c": "#/posters/b",
     "toys/a/toys-005": "#/item/toys-005",
     "toys/toys-a/toys-005": "#/item/toys-005",
     "toys/a/toys-006": "#/item/toys-006",

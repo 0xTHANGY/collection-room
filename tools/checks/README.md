@@ -23,9 +23,11 @@ When a detail asset changes, `detail-diff` permits detail WebPs, item `detail_im
 
 The December 22 import builds on Atlas commit `2009827`. When the diff includes these additions and the selected base predates Atlas, the detail check uses that commit to separate the import from earlier frontend work. It permits the five new entries, their cards and layers, counts, room membership, placement changes in the four rooms, covers, hat rails, two cap tags and regenerated colors. Existing item metadata, clips, other tags and the order of existing entries remain protected.
 
+Batch A adds `poster-028` in B and `poster-029` through `poster-035` in C. The check expects C to use B's empty wall at each resolution and the same layout descriptors. It allows the two zone redirects to B to be removed and B's shadow selectors to include C. The older item redirects remain protected.
+
 ## Cutouts
 
-Run `python3 tools/check_all.py --only cutout_quality` to check the five December additions. It decodes both cards and the layer for each item. It checks for one connected subject at alpha thresholds 1 and 128, compares edge brightness to nearby opaque pixels, and verifies alpha bounds, hook contact, shelf and floor contact, and solid rectangular poster coverage. Check the composites visually as well. A background remnant close in color to the subject can pass the brightness test.
+Run `python3 tools/check_all.py --only cutout_quality` to check the five December additions and `poster-028` through `poster-035`. It decodes both cards and the layer for each item. It checks for one connected subject at alpha thresholds 1 and 128, compares edge brightness to nearby opaque pixels, and verifies alpha bounds, hook contact, shelf and floor contact, and solid rectangular poster coverage. Check the composites visually as well. A background remnant close in color to the subject can pass the brightness test.
 
 The live catalog includes the Main Room. Its two items participate in the same story, image, hotspot and geometry checks as all other catalog items. The historical hub entries in the story snapshot belong to retired sprites.
 

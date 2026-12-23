@@ -140,6 +140,27 @@ def stable_catalog(data, added):
     }
 
 
+def add_poster_room(data):
+    """Expect a copy of B's layout descriptors and only the two obsolete zone redirects gone."""
+    zones = data["zones"].copy()
+    index = next(i for i, zone in enumerate(zones) if zone["id"] == "posters-b")
+    room = zones[index]
+
+    def variant(image):
+        return {**image, "src": image["src"].replace("posters-b-", "posters-c-")}
+
+    zones.insert(index + 1, {
+        **room, "id": "posters-c", "letter": "c", "items": [],
+        "images": [variant(image) for image in room["images"]],
+        "cover": variant(room["cover"]),
+    })
+    redirects = data["redirects"].copy()
+    for route in ("posters/c", "posters/posters-c"):
+        if redirects.get(route) == "#/posters/b":
+            del redirects[route]
+    return {**data, "zones": zones, "redirects": redirects}
+
+
 def detail_diff(ctx):
     if not any(path.startswith(DETAIL_DIR) for path in ctx.changes):
         return result(f"no detail asset changed vs {ctx.base[:7]}", [])
@@ -165,6 +186,15 @@ def detail_diff(ctx):
                 allowed.update(f"assets/zones/{room}-{n}.webp" for n in (640, 1024, 1600))
 
     problems = []
+    new_wall = any(DECEMBER_ADDITIONS[iid] == "posters-c" for iid in added)
+    if new_wall:
+        old = add_poster_room(old)
+        for size in (640, 1024, 1600):
+            path = f"assets/zones/posters-c-{size}.webp"
+            source = ROOT / f"assets/zones/posters-b-{size}.webp"
+            if (ROOT / path).read_bytes() != source.read_bytes():
+                problems.append(f"{path}: expected the empty wall from posters-b")
+            allowed.add(path)
     for path in paths:
         if path in allowed or (path.startswith(DETAIL_DIR) and path.endswith(".webp")):
             continue
@@ -176,6 +206,13 @@ def detail_diff(ctx):
             tags = json_file(ROOT / path)
             if (all(tags.get(i, {}).get("layer") == "帽" for i in caps)
                     and {k: v for k, v in tags.items() if k not in caps} == json_from_git(base, path)):
+                continue
+        if path == "styles.css" and new_wall:
+            # Only extend B's two existing shadow selectors to C.
+            before = git("show", f"{base}:{path}").decode()
+            selector = '[data-zone-id="posters-b"]'
+            expected = before.replace(selector, selector + ', [data-zone-id="posters-c"]')
+            if (ROOT / path).read_text() == expected:
                 continue
         if path in CACHE_FILES and (ROOT / path).is_file():
             before = git("show", f"{base}:{path}").decode()

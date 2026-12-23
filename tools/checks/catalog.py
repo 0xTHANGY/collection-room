@@ -32,6 +32,8 @@ CANDLEHOLDER_ZONE = "objects-b"
 DECEMBER_ADDITIONS = {
     "toys-113": "objects-d", "toys-114": "objects-d",
     "batch2-388": "hats-b", "batch2-389": "hats-c", "poster-027": "posters-b",
+    "poster-028": "posters-b",
+    **{f"poster-{number:03d}": "posters-c" for number in range(29, 36)},
 }
 REVIEWED_CUTOUTS = BATCH_ITEMS | {CANDLEHOLDER_ID} | set(DECEMBER_ADDITIONS)
 MAIN_ROOM_ITEMS = frozenset({"poster-018", "poster-019"})

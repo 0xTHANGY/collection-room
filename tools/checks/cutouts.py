@@ -109,8 +109,13 @@ def cutout_quality(ctx):
                     problems.extend(f"{iid}: {msg}" for msg in contact_errors(item, zones[zid], alpha))
                 elif max(pads) > max(im.size) * .04:
                     problems.append(f"{path}: excessive card insets {pads}")
-                if iid == "poster-027" and np.any(alpha[y:y2, x:x2] != 255):
-                    problems.append(f"{path}: poster must be a solid rectangle")
+                if iid.startswith("poster-"):
+                    if np.any(alpha[y:y2, x:x2] != 255):
+                        problems.append(f"{path}: poster must be a solid rectangle")
+                    if path != layer:
+                        inset = 20 if path == cards[0] else 13
+                        if pads != (inset,) * 4:
+                            problems.append(f"{path}: unexpected poster card insets {pads}")
                 counts = edge_counts(rgba)
                 if any(counts):
                     problems.append(f"{path}: detached at 1/128, light/dark fringe = {counts}")

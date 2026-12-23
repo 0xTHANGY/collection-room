@@ -799,10 +799,10 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 }
 
 /* Resting objects use the same directional light as the gallery walls. */
-#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"]) .layer-wrap {
+#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"], [data-zone-id="posters-c"]) .layer-wrap {
   filter: drop-shadow(4px 6px 5px #32271a42);
 }
-#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"]) .layer-wrap.is-glow {
+#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"], [data-zone-id="posters-c"]) .layer-wrap.is-glow {
   filter: drop-shadow(4px 6px 5px #32271a42) drop-shadow(0 0 7px #fff4dfa6) drop-shadow(0 0 16px #fff4df8c);
 }
 #zone-view:is([data-category="objects"], [data-category="rugs"]) .layer-rest { transform: none; }
