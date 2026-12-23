@@ -8,7 +8,13 @@ from .common import ROOT, result
 
 # Coordinates on the 1536 x 1024 room plates. Hook centres match the row above.
 HOOKS = {"batch2-388": (1384.30, 580.5), "batch2-389": (1352.81, 608.5)}
-SUPPORT_Y = {"toys-113": 889, "toys-114": 537}
+# Lowest visible point in each half of the cutout, in room coordinates.
+# A magnet projects below the door on the right. The basket rests at an angle.
+SUPPORT_Y = {
+    "toys-113": (889, 889), "toys-114": (537, 537),
+    "toys-115": (280, 280), "toys-116": (280, 280),
+    "toys-117": (278, 280), "toys-118": (791, 796),
+}
 RECT_KEYS = ("left", "top", "width", "height")
 
 
@@ -71,9 +77,9 @@ def contact_errors(item, zone, alpha):
                 if r - b < 20:
                     yield f"missing hook on {variant['src']}"
     elif iid in SUPPORT_Y:
-        for half in np.array_split(alpha, 2, axis=1):
+        for half, support in zip(np.array_split(alpha, 2, axis=1), SUPPORT_Y[iid], strict=True):
             bottom = np.flatnonzero(half.max(axis=1) >= 128)
-            if not len(bottom) or abs(y + height * (bottom[-1] + 1) / len(alpha) - SUPPORT_Y[iid]) > 1:
+            if not len(bottom) or abs(y + height * (bottom[-1] + 1) / len(alpha) - support) > 1:
                 yield "base misses shelf or floor"
 
 
@@ -109,6 +115,8 @@ def cutout_quality(ctx):
                     problems.extend(f"{iid}: {msg}" for msg in contact_errors(item, zones[zid], alpha))
                 elif max(pads) > max(im.size) * .04:
                     problems.append(f"{path}: excessive card insets {pads}")
+                if iid == "toys-116" and np.any(alpha[y:y2, x:x2] != 255):
+                    problems.append(f"{path}: pin shadow box must be a solid rectangle")
                 if iid.startswith("poster-"):
                     if np.any(alpha[y:y2, x:x2] != 255):
                         problems.append(f"{path}: poster must be a solid rectangle")

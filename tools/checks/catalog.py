@@ -31,6 +31,8 @@ CANDLEHOLDER_ID = "toys-097"
 CANDLEHOLDER_ZONE = "objects-b"
 DECEMBER_ADDITIONS = {
     "toys-113": "objects-d", "toys-114": "objects-d",
+    "toys-115": "toys-b", "toys-116": "objects-d",
+    "toys-117": "objects-d", "toys-118": "toys-b",
     "batch2-388": "hats-b", "batch2-389": "hats-c", "poster-027": "posters-b",
     "poster-028": "posters-b",
     **{f"poster-{number:03d}": "posters-c" for number in range(29, 36)},
@@ -229,7 +231,9 @@ def item_schema(row, label):
             problems.append(f"{label}.brand: missing or invalid")
         elif (brand.strip() == "待补充" or (is_toy and brand.strip() == "Unknown")) and not (
                 (iid == "toys-033" and row.get("zone") == "objects-d" and brand in ("待补充", "Unknown"))
-                or (iid in BATCH_ITEMS and brand == "Unknown")):
+                or (iid in BATCH_ITEMS and brand == "Unknown")
+                # The marks on individual figures do not identify the display case.
+                or (iid == "toys-115" and row.get("zone") == "toys-b" and brand == "Unknown")):
             problems.append(f"{label}.brand: unapproved placeholder")
     if (not is_record or "type" in row) and not text(row.get("type")):
         problems.append(f"{label}.type: missing or invalid")

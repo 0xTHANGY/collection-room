@@ -118,17 +118,27 @@ def only_cache_tokens(text):
 # The Atlas changes preceded this import but are not yet on live-port.
 ATLAS_BASE = "2009827a3c48749fd7e76dc02041ae2ce2bd0e5f"
 
+# The four displays share existing shelves. Limit their geometry exceptions to
+# the neighbors on each affected row, preserving the order of all existing IDs.
+DISPLAY_NEIGHBORS = {
+    "toys-115": (42, 43, 44, 59, 62, 63, 64, 55),
+    "toys-116": (5, 6, 7),
+    "toys-117": (9, 10, 89),
+    "toys-118": (18, 19, 90, 91, 108, 109, 112),
+}
+
 
 def stable_catalog(data, added):
     """Exclude only imported rows, their membership/counts and neighbor geometry."""
-    rooms = {DECEMBER_ADDITIONS[iid] for iid in added}
+    rooms = {DECEMBER_ADDITIONS[iid] for iid in added if iid not in DISPLAY_NEIGHBORS}
+    neighbors = {f"toys-{n:03d}" for iid in added for n in DISPLAY_NEIGHBORS.get(iid, ())}
     counts = Counter(row["category"] for row in data["items"] if row["id"] in added)
     items = []
     for row in data["items"]:
         if row["id"] in added:
             continue
         item = {k: v for k, v in row.items() if k != "detail_images"}
-        if item["zone"] in rooms:
+        if item["zone"] in rooms or item["id"] in neighbors:
             for field in ("layer", "hotspot"):
                 item[field] = {k: v for k, v in row[field].items()
                                if k not in {"left", "top", "width", "height", "rect"}}
