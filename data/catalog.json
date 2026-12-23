@@ -103,7 +103,7 @@
       "label_en": "Hats",
       "order": 11,
       "cover_zone": "hats-a",
-      "count": 98
+      "count": 100
     },
     {
       "id": "toys",
@@ -119,7 +119,7 @@
       "label_en": "Posters",
       "order": 13,
       "cover_zone": "posters-b",
-      "count": 23
+      "count": 24
     },
     {
       "id": "records",
@@ -135,7 +135,7 @@
       "label_en": "Objects",
       "order": 15,
       "cover_zone": "objects-a",
-      "count": 64
+      "count": 66
     },
     {
       "id": "rugs",
@@ -2609,7 +2609,8 @@
         "batch2-356",
         "batch2-222",
         "batch2-327",
-        "batch2-357"
+        "batch2-357",
+        "batch2-388"
       ]
     },
     {
@@ -2661,7 +2662,8 @@
         "batch2-043",
         "batch2-213",
         "batch2-219",
-        "batch2-220"
+        "batch2-220",
+        "batch2-389"
       ]
     },
     {
@@ -3057,6 +3059,7 @@
         "poster-021",
         "poster-022",
         "poster-023",
+        "poster-027",
         "poster-025"
       ]
     },
@@ -3254,11 +3257,13 @@
         "toys-029",
         "toys-030",
         "toys-032",
+        "toys-114",
         "toys-033",
         "toys-069",
         "toys-022",
         "toys-057",
         "toys-065",
+        "toys-113",
         "toys-068",
         "toys-081",
         "toys-111"
@@ -227172,7 +227177,7 @@
         }
       ],
       "hotspot": {
-        "left": 30.253853624885735,
+        "left": 25.383006328107687,
         "top": 59.423828125,
         "width": 10.389770515024884,
         "height": 21.27598057684277,
@@ -227225,12 +227230,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-043.webp",
-        "left": 30.253853624885735,
+        "left": 25.383006328107687,
         "top": 59.423828125,
         "width": 10.389770515024884,
         "height": 21.27598057684277,
         "rect": {
-          "left": 30.253853624885735,
+          "left": 25.383006328107687,
           "top": 59.423828125,
           "width": 10.389770515024884,
           "height": 21.27598057684277
@@ -228717,7 +228722,7 @@
         }
       ],
       "hotspot": {
-        "left": 20.873156330908287,
+        "left": 18.643998618651995,
         "top": 56.689453125,
         "width": 11.202201784824647,
         "height": 20.123715781122122,
@@ -228774,12 +228779,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-191.webp",
-        "left": 20.873156330908287,
+        "left": 18.643998618651995,
         "top": 56.689453125,
         "width": 11.202201784824647,
         "height": 20.123715781122122,
         "rect": {
-          "left": 20.873156330908287,
+          "left": 18.643998618651995,
           "top": 56.689453125,
           "width": 11.202201784824647,
           "height": 20.123715781122122
@@ -229035,7 +229040,7 @@
         }
       ],
       "hotspot": {
-        "left": 46.837019980741964,
+        "left": 39.86463800093774,
         "top": 59.423828125,
         "width": 10.282695995720863,
         "height": 21.724005624762384,
@@ -229092,12 +229097,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-213.webp",
-        "left": 46.837019980741964,
+        "left": 39.86463800093774,
         "top": 59.423828125,
         "width": 10.282695995720863,
         "height": 21.724005624762384,
         "rect": {
-          "left": 46.837019980741964,
+          "left": 39.86463800093774,
           "top": 59.423828125,
           "width": 10.282695995720863,
           "height": 21.724005624762384
@@ -229657,7 +229662,7 @@
         }
       ],
       "hotspot": {
-        "left": 63.31311181729418,
+        "left": 54.26318599911738,
         "top": 59.423828125,
         "width": 10.38443428641556,
         "height": 22.656947533997588,
@@ -229706,12 +229711,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-219.webp",
-        "left": 63.31311181729418,
+        "left": 54.26318599911738,
         "top": 59.423828125,
         "width": 10.38443428641556,
         "height": 22.656947533997588,
         "rect": {
-          "left": 63.31311181729418,
+          "left": 54.26318599911738,
           "top": 59.423828125,
           "width": 10.38443428641556,
           "height": 22.656947533997588
@@ -229751,7 +229756,7 @@
         }
       ],
       "hotspot": {
-        "left": 79.89094194454108,
+        "left": 68.42365521415448,
         "top": 59.423828125,
         "width": 10.85576638129424,
         "height": 24.034907117256623,
@@ -229812,12 +229817,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-220.webp",
-        "left": 79.89094194454108,
+        "left": 68.42365521415448,
         "top": 59.423828125,
         "width": 10.85576638129424,
         "height": 24.034907117256623,
         "rect": {
-          "left": 79.89094194454108,
+          "left": 68.42365521415448,
           "top": 59.423828125,
           "width": 10.85576638129424,
           "height": 24.034907117256623
@@ -229857,7 +229862,7 @@
         }
       ],
       "hotspot": {
-        "left": 13.354854174164677,
+        "left": 10.79921831389219,
         "top": 59.37083008732728,
         "width": 10.705603609889716,
         "height": 21.199215069088545,
@@ -229914,12 +229919,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-221.webp",
-        "left": 13.354854174164677,
+        "left": 10.79921831389219,
         "top": 59.37083008732728,
         "width": 10.705603609889716,
         "height": 21.199215069088545,
         "rect": {
-          "left": 13.354854174164677,
+          "left": 10.79921831389219,
           "top": 59.37083008732728,
           "width": 10.705603609889716,
           "height": 21.199215069088545
@@ -229959,7 +229964,7 @@
         }
       ],
       "hotspot": {
-        "left": 51.57915693514465,
+        "left": 45.04633213594905,
         "top": 56.689453125,
         "width": 10.958325251417746,
         "height": 20.61127006536253,
@@ -230016,12 +230021,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-222.webp",
-        "left": 51.57915693514465,
+        "left": 45.04633213594905,
         "top": 56.689453125,
         "width": 10.958325251417746,
         "height": 20.61127006536253,
         "rect": {
-          "left": 51.57915693514465,
+          "left": 45.04633213594905,
           "top": 56.689453125,
           "width": 10.958325251417746,
           "height": 20.61127006536253
@@ -230207,7 +230212,7 @@
         }
       ],
       "hotspot": {
-        "left": 66.80907601747069,
+        "left": 58.08156977835953,
         "top": 56.689453125,
         "width": 11.223942293792986,
         "height": 21.51554433314949,
@@ -230264,12 +230269,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-327.webp",
-        "left": 66.80907601747069,
+        "left": 58.08156977835953,
         "top": 56.689453125,
         "width": 11.223942293792986,
         "height": 21.51554433314949,
         "rect": {
-          "left": 66.80907601747069,
+          "left": 58.08156977835953,
           "top": 56.689453125,
           "width": 11.223942293792986,
           "height": 21.51554433314949
@@ -230309,7 +230314,7 @@
         }
       ],
       "hotspot": {
-        "left": 36.34695194664122,
+        "left": 31.97334815237588,
         "top": 56.689453125,
         "width": 10.960611157595146,
         "height": 20.297428069620643,
@@ -230366,12 +230371,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-356.webp",
-        "left": 36.34695194664122,
+        "left": 31.97334815237588,
         "top": 56.689453125,
         "width": 10.960611157595146,
         "height": 20.297428069620643,
         "rect": {
-          "left": 36.34695194664122,
+          "left": 31.97334815237588,
           "top": 56.689453125,
           "width": 10.960611157595146,
           "height": 20.297428069620643
@@ -230411,7 +230416,7 @@
         }
       ],
       "hotspot": {
-        "left": 82.30461214217195,
+        "left": 71.44277961532508,
         "top": 56.689453125,
         "width": 10.949835693586435,
         "height": 23.21519935035993,
@@ -230492,12 +230497,12 @@
       },
       "layer": {
         "image": "assets/zones/layers/batch2-357.webp",
-        "left": 82.30461214217195,
+        "left": 71.44277961532508,
         "top": 56.689453125,
         "width": 10.949835693586435,
         "height": 23.21519935035993,
         "rect": {
-          "left": 82.30461214217195,
+          "left": 71.44277961532508,
           "top": 56.689453125,
           "width": 10.949835693586435,
           "height": 23.21519935035993
@@ -431968,15 +431973,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-011.webp",
-        "left": 9.8,
-        "top": 44.5312433,
-        "width": 12.304683,
-        "height": 7.910163,
+        "left": 10.221354166666666,
+        "top": 44.53125,
+        "width": 12.3046875,
+        "height": 7.91015625,
         "rect": {
-          "left": 9.8,
-          "top": 44.5312433,
-          "width": 12.304683,
-          "height": 7.910163
+          "left": 10.221354166666666,
+          "top": 44.53125,
+          "width": 12.3046875,
+          "height": 7.91015625
         },
         "pivot": {
           "x": 50,
@@ -431989,10 +431994,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 9.8,
-        "top": 44.5312433,
-        "width": 12.304683,
-        "height": 7.910163
+        "left": 10.221354166666666,
+        "top": 44.53125,
+        "width": 12.3046875,
+        "height": 7.91015625
       },
       "detail_images": [
         {
@@ -432560,15 +432565,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-020.webp",
-        "left": 24.7784479,
-        "top": 39.1564981,
-        "width": 9.0275391,
-        "height": 13.3272168,
+        "left": 23.828125,
+        "top": 39.2578125,
+        "width": 9.049479166666666,
+        "height": 13.28125,
         "rect": {
-          "left": 24.7784479,
-          "top": 39.1564981,
-          "width": 9.0275391,
-          "height": 13.3272168
+          "left": 23.828125,
+          "top": 39.2578125,
+          "width": 9.049479166666666,
+          "height": 13.28125
         },
         "pivot": {
           "x": 50,
@@ -432581,10 +432586,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 24.7784479,
-        "top": 39.1564981,
-        "width": 9.0275391,
-        "height": 13.3272168
+        "left": 23.828125,
+        "top": 39.2578125,
+        "width": 9.049479166666666,
+        "height": 13.28125
       },
       "detail_images": [
         {
@@ -432692,15 +432697,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-022.webp",
-        "left": 11.10026,
-        "top": 62.4568318,
-        "width": 14.416451,
-        "height": 24.4231765,
+        "left": 8.658854166666666,
+        "top": 62.40234375,
+        "width": 14.388020833333334,
+        "height": 24.4140625,
         "rect": {
-          "left": 11.10026,
-          "top": 62.4568318,
-          "width": 14.416451,
-          "height": 24.4231765
+          "left": 8.658854166666666,
+          "top": 62.40234375,
+          "width": 14.388020833333334,
+          "height": 24.4140625
         },
         "pivot": {
           "x": 50,
@@ -432713,10 +432718,10 @@
         "zIndex": 8
       },
       "hotspot": {
-        "left": 11.10026,
-        "top": 62.4568318,
-        "width": 14.416451,
-        "height": 24.4231765
+        "left": 8.658854166666666,
+        "top": 62.40234375,
+        "width": 14.388020833333334,
+        "height": 24.4140625
       },
       "detail_images": [
         {
@@ -434460,22 +434465,22 @@
           "y": 50
         },
         "zIndex": 7,
-        "left": 36.4386549,
-        "top": 32.7764917,
-        "width": 9.63725,
-        "height": 19.72656,
+        "left": 34.1796875,
+        "top": 32.8125,
+        "width": 9.635416666666666,
+        "height": 19.7265625,
         "rect": {
-          "left": 36.4386549,
-          "top": 32.7764917,
-          "width": 9.63725,
-          "height": 19.72656
+          "left": 34.1796875,
+          "top": 32.8125,
+          "width": 9.635416666666666,
+          "height": 19.7265625
         }
       },
       "hotspot": {
-        "left": 36.4386549,
-        "top": 32.7764917,
-        "width": 9.63725,
-        "height": 19.72656
+        "left": 34.1796875,
+        "top": 32.8125,
+        "width": 9.635416666666666,
+        "height": 19.7265625
       },
       "year": 2026,
       "series": "2026 Champions Collection"
@@ -434526,22 +434531,22 @@
           "y": 50
         },
         "zIndex": 7,
-        "left": 48.7045369,
-        "top": 46.8437189,
-        "width": 2.83686,
-        "height": 5.615235,
+        "left": 45.1171875,
+        "top": 46.77734375,
+        "width": 2.8645833333333335,
+        "height": 5.6640625,
         "rect": {
-          "left": 48.7045369,
-          "top": 46.8437189,
-          "width": 2.83686,
-          "height": 5.615235
+          "left": 45.1171875,
+          "top": 46.77734375,
+          "width": 2.8645833333333335,
+          "height": 5.6640625
         }
       },
       "hotspot": {
-        "left": 48.7045369,
-        "top": 46.8437189,
-        "width": 2.83686,
-        "height": 5.615235
+        "left": 45.1171875,
+        "top": 46.77734375,
+        "width": 2.8645833333333335,
+        "height": 5.6640625
       },
       "year": 2026,
       "series": "2026 Champions Collection"
@@ -434659,22 +434664,22 @@
           "y": 50
         },
         "zIndex": 7,
-        "left": 54.1823288,
-        "top": 38.5505848,
-        "width": 7.86242,
-        "height": 13.96484,
+        "left": 49.21875,
+        "top": 38.57421875,
+        "width": 7.877604166666667,
+        "height": 13.96484375,
         "rect": {
-          "left": 54.1823288,
-          "top": 38.5505848,
-          "width": 7.86242,
-          "height": 13.96484
+          "left": 49.21875,
+          "top": 38.57421875,
+          "width": 7.877604166666667,
+          "height": 13.96484375
         }
       },
       "hotspot": {
-        "left": 54.1823288,
-        "top": 38.5505848,
-        "width": 7.86242,
-        "height": 13.96484
+        "left": 49.21875,
+        "top": 38.57421875,
+        "width": 7.877604166666667,
+        "height": 13.96484375
       },
       "year": 2026,
       "size": "240 × 300 mm"
@@ -434725,22 +434730,22 @@
           "y": 50
         },
         "zIndex": 7,
-        "left": 64.6620565,
-        "top": 37.55298,
-        "width": 7.64732,
-        "height": 14.94141,
+        "left": 72.0703125,
+        "top": 37.5,
+        "width": 7.6171875,
+        "height": 14.94140625,
         "rect": {
-          "left": 64.6620565,
-          "top": 37.55298,
-          "width": 7.64732,
-          "height": 14.94141
+          "left": 72.0703125,
+          "top": 37.5,
+          "width": 7.6171875,
+          "height": 14.94140625
         }
       },
       "hotspot": {
-        "left": 64.6620565,
-        "top": 37.55298,
-        "width": 7.64732,
-        "height": 14.94141
+        "left": 72.0703125,
+        "top": 37.5,
+        "width": 7.6171875,
+        "height": 14.94140625
       },
       "size": "8.25 × 11.5 in",
       "year": 2026
@@ -436282,15 +436287,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-057.webp",
-        "left": 28.4513764,
-        "top": 64.6997253,
-        "width": 17.369127,
-        "height": 22.1456295,
+        "left": 24.21875,
+        "top": 64.6484375,
+        "width": 17.3828125,
+        "height": 22.16796875,
         "rect": {
-          "left": 28.4513764,
-          "top": 64.6997253,
-          "width": 17.369127,
-          "height": 22.1456295
+          "left": 24.21875,
+          "top": 64.6484375,
+          "width": 17.3828125,
+          "height": 22.16796875
         },
         "pivot": {
           "x": 50,
@@ -436303,10 +436308,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 28.4513764,
-        "top": 64.6997253,
-        "width": 17.369127,
-        "height": 22.1456295
+        "left": 24.21875,
+        "top": 64.6484375,
+        "width": 17.3828125,
+        "height": 22.16796875
       },
       "detail_images": [
         {
@@ -437002,15 +437007,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-065.webp",
-        "left": 48.7355249,
-        "top": 72.4536457,
-        "width": 6.5295,
-        "height": 14.42688,
+        "left": 42.708333333333336,
+        "top": 72.36328125,
+        "width": 6.510416666666667,
+        "height": 14.453125,
         "rect": {
-          "left": 48.7355249,
-          "top": 72.4536457,
-          "width": 6.5295,
-          "height": 14.42688
+          "left": 42.708333333333336,
+          "top": 72.36328125,
+          "width": 6.510416666666667,
+          "height": 14.453125
         },
         "pivot": {
           "x": 50,
@@ -437023,10 +437028,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 48.7355249,
-        "top": 72.4536457,
-        "width": 6.5295,
-        "height": 14.42688
+        "left": 42.708333333333336,
+        "top": 72.36328125,
+        "width": 6.510416666666667,
+        "height": 14.453125
       },
       "detail_images": [
         {
@@ -437198,15 +437203,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-068.webp",
-        "left": 58.1855362,
-        "top": 72.4391885,
-        "width": 10.59461,
-        "height": 14.42688,
+        "left": 63.4765625,
+        "top": 72.4609375,
+        "width": 10.611979166666666,
+        "height": 14.453125,
         "rect": {
-          "left": 58.1855362,
-          "top": 72.4391885,
-          "width": 10.59461,
-          "height": 14.42688
+          "left": 63.4765625,
+          "top": 72.4609375,
+          "width": 10.611979166666666,
+          "height": 14.453125
         },
         "pivot": {
           "x": 50,
@@ -437219,10 +437224,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 58.1855362,
-        "top": 72.4391885,
-        "width": 10.59461,
-        "height": 14.42688
+        "left": 63.4765625,
+        "top": 72.4609375,
+        "width": 10.611979166666666,
+        "height": 14.453125
       },
       "detail_images": [
         {
@@ -437466,15 +437471,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-069.webp",
-        "left": 74.9280984,
-        "top": 38.4693592,
-        "width": 11.2319625,
-        "height": 14.0439444,
+        "left": 80.98958333333333,
+        "top": 38.4765625,
+        "width": 11.263020833333334,
+        "height": 14.0625,
         "rect": {
-          "left": 74.9280984,
-          "top": 38.4693592,
-          "width": 11.2319625,
-          "height": 14.0439444
+          "left": 80.98958333333333,
+          "top": 38.4765625,
+          "width": 11.263020833333334,
+          "height": 14.0625
         },
         "pivot": {
           "x": 50,
@@ -437487,10 +437492,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 74.9280984,
-        "top": 38.4693592,
-        "width": 11.2319625,
-        "height": 14.0439444
+        "left": 80.98958333333333,
+        "top": 38.4765625,
+        "width": 11.263020833333334,
+        "height": 14.0625
       },
       "detail_images": [
         {
@@ -437725,15 +437730,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-020.webp",
-        "left": 11.26554,
-        "top": 52.19727,
-        "width": 13.79789,
-        "height": 27.63672,
+        "left": 11.263020833333334,
+        "top": 54.3796619201315,
+        "width": 11.326191243689513,
+        "height": 22.68598865973702,
         "rect": {
-          "left": 11.26554,
-          "top": 52.19727,
-          "width": 13.79789,
-          "height": 27.63672
+          "left": 11.263020833333334,
+          "top": 54.3796619201315,
+          "width": 11.326191243689513,
+          "height": 22.68598865973702
         },
         "pivot": {
           "x": 50,
@@ -437746,10 +437751,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 11.26554,
-        "top": 52.19727,
-        "width": 13.79789,
-        "height": 27.63672
+        "left": 11.263020833333334,
+        "top": 54.3796619201315,
+        "width": 11.326191243689513,
+        "height": 22.68598865973702
       },
       "detail_images": [
         {
@@ -437919,15 +437924,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-021.webp",
-        "left": 27.4097,
-        "top": 57.70269,
-        "width": 13.93229,
-        "height": 16.62587,
+        "left": 24.347024577022847,
+        "top": 58.89886713395689,
+        "width": 11.436515365939497,
+        "height": 13.647578232086218,
         "rect": {
-          "left": 27.4097,
-          "top": 57.70269,
-          "width": 13.93229,
-          "height": 16.62587
+          "left": 24.347024577022847,
+          "top": 58.89886713395689,
+          "width": 11.436515365939497,
+          "height": 13.647578232086218
         },
         "pivot": {
           "x": 50,
@@ -437940,10 +437945,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 27.4097,
-        "top": 57.70269,
-        "width": 13.93229,
-        "height": 16.62587
+        "left": 24.347024577022847,
+        "top": 58.89886713395689,
+        "width": 11.436515365939497,
+        "height": 13.647578232086218
       },
       "detail_images": [
         {
@@ -438447,15 +438452,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-081.webp",
-        "left": 71.7234411,
-        "top": 73.3715004,
-        "width": 6.34815,
-        "height": 13.47485,
+        "left": 75.1953125,
+        "top": 73.33984375,
+        "width": 6.380208333333333,
+        "height": 13.4765625,
         "rect": {
-          "left": 71.7234411,
-          "top": 73.3715004,
-          "width": 6.34815,
-          "height": 13.47485
+          "left": 75.1953125,
+          "top": 73.33984375,
+          "width": 6.380208333333333,
+          "height": 13.4765625
         },
         "pivot": {
           "x": 50,
@@ -438468,10 +438473,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 71.7234411,
-        "top": 73.3715004,
-        "width": 6.34815,
-        "height": 13.47485
+        "left": 75.1953125,
+        "top": 73.33984375,
+        "width": 6.380208333333333,
+        "height": 13.4765625
       },
       "detail_images": [
         {
@@ -439354,15 +439359,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-022.webp",
-        "left": 43.68826,
-        "top": 55.12695,
-        "width": 11.58232,
-        "height": 21.77734,
+        "left": 37.54135244296234,
+        "top": 56.784538986460085,
+        "width": 9.507509580494546,
+        "height": 17.876234527079816,
         "rect": {
-          "left": 43.68826,
-          "top": 55.12695,
-          "width": 11.58232,
-          "height": 21.77734
+          "left": 37.54135244296234,
+          "top": 56.784538986460085,
+          "width": 9.507509580494546,
+          "height": 17.876234527079816
         },
         "pivot": {
           "x": 50,
@@ -439375,10 +439380,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 43.68826,
-        "top": 55.12695,
-        "width": 11.58232,
-        "height": 21.77734
+        "left": 37.54135244296234,
+        "top": 56.784538986460085,
+        "width": 9.507509580494546,
+        "height": 17.876234527079816
       },
       "detail_images": [
         {
@@ -439418,15 +439423,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-023.webp",
-        "left": 57.61685,
-        "top": 53.07617,
-        "width": 13.01613,
-        "height": 25.87891,
+        "left": 48.806674523456884,
+        "top": 55.101123398302065,
+        "width": 10.684472599268753,
+        "height": 21.243065703395875,
         "rect": {
-          "left": 57.61685,
-          "top": 53.07617,
-          "width": 13.01613,
-          "height": 25.87891
+          "left": 48.806674523456884,
+          "top": 55.101123398302065,
+          "width": 10.684472599268753,
+          "height": 21.243065703395875
         },
         "pivot": {
           "x": 50,
@@ -439439,10 +439444,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 57.61685,
-        "top": 53.07617,
-        "width": 13.01613,
-        "height": 25.87891
+        "left": 48.806674523456884,
+        "top": 55.101123398302065,
+        "width": 10.684472599268753,
+        "height": 21.243065703395875
       },
       "detail_images": [
         {
@@ -440515,15 +440520,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-111.webp",
-        "left": 80.9948291,
-        "top": 63.6630184,
-        "width": 11.058336,
-        "height": 23.2331355,
+        "left": 82.74739583333333,
+        "top": 63.671875,
+        "width": 11.067708333333334,
+        "height": 23.2421875,
         "rect": {
-          "left": 80.9948291,
-          "top": 63.6630184,
-          "width": 11.058336,
-          "height": 23.2331355
+          "left": 82.74739583333333,
+          "top": 63.671875,
+          "width": 11.067708333333334,
+          "height": 23.2421875
         },
         "pivot": {
           "x": 50,
@@ -440536,10 +440541,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 80.9948291,
-        "top": 63.6630184,
-        "width": 11.058336,
-        "height": 23.2331355
+        "left": 82.74739583333333,
+        "top": 63.671875,
+        "width": 11.067708333333334,
+        "height": 23.2421875
       },
       "detail_images": [
         {
@@ -440711,15 +440716,15 @@
       ],
       "layer": {
         "image": "assets/zones/layers/poster-025.webp",
-        "left": 72.97925,
-        "top": 48.98256,
-        "width": 16.27604,
-        "height": 34.06613,
+        "left": 76.28802212272564,
+        "top": 51.7408262994645,
+        "width": 13.360415377274364,
+        "height": 27.963659901071004,
         "rect": {
-          "left": 72.97925,
-          "top": 48.98256,
-          "width": 16.27604,
-          "height": 34.06613
+          "left": 76.28802212272564,
+          "top": 51.7408262994645,
+          "width": 13.360415377274364,
+          "height": 27.963659901071004
         },
         "pivot": {
           "x": 50,
@@ -440732,10 +440737,10 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 72.97925,
-        "top": 48.98256,
-        "width": 16.27604,
-        "height": 34.06613
+        "left": 76.28802212272564,
+        "top": 51.7408262994645,
+        "width": 13.360415377274364,
+        "height": 27.963659901071004
       },
       "detail_images": [
         {
@@ -440819,6 +440824,460 @@
       "series": "MARKERAD",
       "year": 2019,
       "size": "133 × 195 cm (W × L)"
+    },
+    {
+      "id": "toys-113",
+      "category": "objects",
+      "zone": "objects-d",
+      "number": "113",
+      "name": "Supreme × Vitra Panton Chair (Red)",
+      "display_name": "Supreme × Vitra Panton Chair (Red)",
+      "brand": "Supreme × Vitra",
+      "type": "chair",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-113-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-113-600.webp",
+          "width": 445,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/toys-113-400.webp",
+          "width": 297,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-113.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 50.390625,
+        "top": 62.79296875,
+        "width": 11.9140625,
+        "height": 24.0234375,
+        "rect": {
+          "left": 50.390625,
+          "top": 62.79296875,
+          "width": 11.9140625,
+          "height": 24.0234375
+        }
+      },
+      "hotspot": {
+        "left": 50.390625,
+        "top": 62.79296875,
+        "width": 11.9140625,
+        "height": 24.0234375
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-113-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-113-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "year": 2021,
+      "series": "Spring/Summer 2021",
+      "officialName": "Supreme®/Vitra® Panton Chair",
+      "size": "90 × 50 × 60 cm"
+    },
+    {
+      "id": "toys-114",
+      "category": "objects",
+      "zone": "objects-d",
+      "number": "114",
+      "name": "STAR WARS™ | Kith Resin AT-AT Bookends",
+      "display_name": "STAR WARS™ | Kith Resin AT-AT Bookends",
+      "brand": "STAR WARS™ | Kith",
+      "type": "bookends",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-114-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-114-600.webp",
+          "width": 600,
+          "height": 417
+        },
+        {
+          "src": "assets/items/v2/toys-114-400.webp",
+          "width": 400,
+          "height": 278
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-114.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 58.3984375,
+        "top": 39.55078125,
+        "width": 12.369791666666666,
+        "height": 12.890625,
+        "rect": {
+          "left": 58.3984375,
+          "top": 39.55078125,
+          "width": 12.369791666666666,
+          "height": 12.890625
+        }
+      },
+      "hotspot": {
+        "left": 58.3984375,
+        "top": 39.55078125,
+        "width": 12.369791666666666,
+        "height": 12.890625
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-114-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-114-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "year": 2026,
+      "officialName": "STAR WARS™ | Kith Resin AT-AT Bookends",
+      "size": "15.2 × 14.0 × 11.4 cm"
+    },
+    {
+      "id": "batch2-388",
+      "category": "hats",
+      "zone": "hats-b",
+      "number": "388",
+      "name": "V.A.A. × Nike \"LOGO\" '47 Clean Up navy cap",
+      "display_name": "V.A.A. × Nike \"LOGO\" '47 Clean Up navy cap",
+      "brand": "Virgil Abloh Archive × Nike",
+      "type": "cap",
+      "story": "故事待补充",
+      "image": "assets/items/v2/batch2-388-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/batch2-388-600.webp",
+          "width": 457,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/batch2-388-400.webp",
+          "width": 305,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/batch2-388.webp",
+        "pivot": {
+          "x": 50.39824224114254,
+          "y": 0.0
+        },
+        "pivotX": 50.39824224114254,
+        "pivotY": 0.0,
+        "motion": "hang",
+        "fallback": false,
+        "zIndex": 18,
+        "left": 84.51273250213855,
+        "width": 11.1328125,
+        "height": 20.180324773413897,
+        "top": 56.689453125,
+        "rect": {
+          "left": 84.51273250213855,
+          "top": 56.689453125,
+          "width": 11.1328125,
+          "height": 20.180324773413897
+        }
+      },
+      "hotspot": {
+        "clip": [
+          [
+            100.0,
+            100.0
+          ],
+          [
+            0.0,
+            100.0
+          ],
+          [
+            0.0,
+            78.875
+          ],
+          [
+            3.1722,
+            26.875
+          ],
+          [
+            9.2145,
+            13.375
+          ],
+          [
+            15.2568,
+            7.625
+          ],
+          [
+            35.1964,
+            0.0
+          ],
+          [
+            70.5438,
+            0.0
+          ],
+          [
+            81.7221,
+            3.375
+          ],
+          [
+            90.7855,
+            10.375
+          ],
+          [
+            96.2236,
+            20.375
+          ],
+          [
+            98.3384,
+            28.125
+          ]
+        ],
+        "left": 84.51273250213855,
+        "width": 11.1328125,
+        "height": 20.180324773413897,
+        "top": 56.689453125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-388-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-388-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "year": 2026,
+      "series": "Virgil Abloh: The Codes"
+    },
+    {
+      "id": "batch2-389",
+      "category": "hats",
+      "zone": "hats-c",
+      "number": "389",
+      "name": "V.A.A. \"ARTWORK\" blue cap",
+      "display_name": "V.A.A. \"ARTWORK\" blue cap",
+      "brand": "Virgil Abloh Archive",
+      "type": "cap",
+      "story": "故事待补充",
+      "image": "assets/items/v2/batch2-389-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/batch2-389-600.webp",
+          "width": 448,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/batch2-389-400.webp",
+          "width": 299,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/batch2-389.webp",
+        "pivot": {
+          "x": 51.41806020066889,
+          "y": 0.0
+        },
+        "pivotX": 51.41806020066889,
+        "pivotY": 0.0,
+        "motion": "hang",
+        "fallback": false,
+        "zIndex": 18,
+        "left": 82.51674997290668,
+        "width": 10.807291666666666,
+        "height": 19.951923076923077,
+        "top": 59.423828125,
+        "rect": {
+          "left": 82.51674997290668,
+          "top": 59.423828125,
+          "width": 10.807291666666666,
+          "height": 19.951923076923077
+        }
+      },
+      "hotspot": {
+        "clip": [
+          [
+            94.6154,
+            100.0
+          ],
+          [
+            5.0769,
+            100.0
+          ],
+          [
+            0.0,
+            96.375
+          ],
+          [
+            0.0,
+            48.125
+          ],
+          [
+            4.7692,
+            28.875
+          ],
+          [
+            10.3077,
+            15.125
+          ],
+          [
+            18.0,
+            7.625
+          ],
+          [
+            25.3846,
+            3.125
+          ],
+          [
+            30.6154,
+            1.375
+          ],
+          [
+            40.7692,
+            0.0
+          ],
+          [
+            68.7692,
+            0.0
+          ],
+          [
+            80.4615,
+            5.375
+          ],
+          [
+            90.0,
+            14.125
+          ],
+          [
+            93.0769,
+            18.875
+          ],
+          [
+            95.2308,
+            26.125
+          ],
+          [
+            100.0,
+            69.125
+          ],
+          [
+            100.0,
+            96.875
+          ]
+        ],
+        "left": 82.51674997290668,
+        "width": 10.807291666666666,
+        "height": 19.951923076923077,
+        "top": 59.423828125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-389-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-389-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "year": 2026,
+      "series": "Virgil Abloh: The Codes"
+    },
+    {
+      "id": "poster-027",
+      "category": "posters",
+      "zone": "posters-b",
+      "number": "027",
+      "name": "Virgil Abloh: The Codes exhibition poster (The Shed, NYC)",
+      "display_name": "Virgil Abloh: The Codes exhibition poster (The Shed, NYC)",
+      "brand": "Virgil Abloh Archive",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-027-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-027-600.webp",
+          "width": 450,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-027-400.webp",
+          "width": 300,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-027.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 61.24895962272564,
+        "top": 52.11894797989378,
+        "width": 13.28125,
+        "height": 27.207416540212442,
+        "rect": {
+          "left": 61.24895962272564,
+          "top": 52.11894797989378,
+          "width": 13.28125,
+          "height": 27.207416540212442
+        }
+      },
+      "hotspot": {
+        "left": 61.24895962272564,
+        "top": 52.11894797989378,
+        "width": 13.28125,
+        "height": 27.207416540212442
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-027-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-027-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "year": 2026,
+      "series": "Virgil Abloh: The Codes",
+      "officialName": "THE CODES — Experiments_014 (Print #431)"
     }
   ],
   "redirects": {

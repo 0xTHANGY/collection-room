@@ -1,11 +1,13 @@
 """Diff boundaries, static asset references and cache tokens."""
+from collections import Counter
 from html.parser import HTMLParser
 import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
+from .catalog import DECEMBER_ADDITIONS
 from .common import (
-    ASSET_SUFFIXES, CACHE_FILES, DETAIL_DIR, ROOT, git, json_from_git, json_file,
+    ASSET_SUFFIXES, CACHE_FILES, DETAIL_DIR, ROOT, changed_paths, git, json_from_git, json_file,
     looks_like_asset, result, site_path, walk_strings,
 )
 
@@ -113,31 +115,76 @@ def only_cache_tokens(text):
     return URL_VERSION.sub(r"\1<VERSION>", text)
 
 
+# The Atlas changes preceded this import but are not yet on live-port.
+ATLAS_BASE = "2009827a3c48749fd7e76dc02041ae2ce2bd0e5f"
+
+
+def stable_catalog(data, added):
+    """Exclude only imported rows, their membership/counts and neighbor geometry."""
+    rooms = {DECEMBER_ADDITIONS[iid] for iid in added}
+    counts = Counter(row["category"] for row in data["items"] if row["id"] in added)
+    items = []
+    for row in data["items"]:
+        if row["id"] in added:
+            continue
+        item = {k: v for k, v in row.items() if k != "detail_images"}
+        if item["zone"] in rooms:
+            for field in ("layer", "hotspot"):
+                item[field] = {k: v for k, v in row[field].items()
+                               if k not in {"left", "top", "width", "height", "rect"}}
+        items.append(item)
+    return {
+        **data, "items": items,
+        "categories": [{**c, "count": c["count"] - counts[c["id"]]} for c in data["categories"]],
+        "zones": [{**z, "items": [i for i in z["items"] if i not in added]} for z in data["zones"]],
+    }
+
+
 def detail_diff(ctx):
-    # Historical batch exceptions are already part of live-port. No unrelated
-    # changes are allowed alongside a detail import on this branch.
     if not any(path.startswith(DETAIL_DIR) for path in ctx.changes):
         return result(f"no detail asset changed vs {ctx.base[:7]}", [])
 
-    def without_details(data):
-        return {**data, "items": [{k: v for k, v in item.items() if k != "detail_images"}
-                                  for item in data["items"]]}
+    base, paths = ctx.base, ctx.changes
+    old = json_from_git(base, "data/catalog.json")
+    current = {i["id"] for i in ctx.catalog["items"]}
+    added = (DECEMBER_ADDITIONS.keys() & current) - {i["id"] for i in old["items"]}
+    allowed = set()
+    caps = {iid for iid in added if DECEMBER_ADDITIONS[iid].startswith("hats-")}
+    if added:
+        if git("merge-base", base, ATLAS_BASE).decode().strip() == base:
+            base = ATLAS_BASE
+            paths = changed_paths(base)
+            old = json_from_git(base, "data/catalog.json")
+        allowed.add("data/color-sort.json")  # color_sort checks exact regeneration
+        for iid in added:
+            room = DECEMBER_ADDITIONS[iid]
+            allowed.add(f"assets/zones/{room}-cover-640.webp")
+            allowed.add(f"assets/zones/layers/{iid}.webp")
+            allowed.update(f"assets/items/v2/{iid}-{n}.webp" for n in (400, 600))
+            if iid in caps:
+                allowed.update(f"assets/zones/{room}-{n}.webp" for n in (640, 1024, 1600))
 
     problems = []
-    for path in ctx.changes:
-        if path.startswith(DETAIL_DIR) and path.endswith(".webp"):
+    for path in paths:
+        if path in allowed or (path.startswith(DETAIL_DIR) and path.endswith(".webp")):
             continue
         if path == "data/catalog.json":
-            if without_details(json_from_git(ctx.base, path)) == without_details(ctx.catalog):
+            # Normalize the new counts only on the side containing the additions.
+            if stable_catalog(old, added) == stable_catalog(ctx.catalog, added):
+                continue
+        if path == "data/outfit-tags.json" and caps:
+            tags = json_file(ROOT / path)
+            if (all(tags.get(i, {}).get("layer") == "帽" for i in caps)
+                    and {k: v for k, v in tags.items() if k not in caps} == json_from_git(base, path)):
                 continue
         if path in CACHE_FILES and (ROOT / path).is_file():
-            before = git("show", f"{ctx.base}:{path}").decode()
+            before = git("show", f"{base}:{path}").decode()
             if only_cache_tokens(before) == only_cache_tokens((ROOT / path).read_text()):
                 continue
         if path.startswith("tools/checks/") or path == "tools/check_all.py":
             continue
         problems.append(path)
-    return result("detail WebPs, detail_images and cache tokens only", problems)
+    return result(f"detail assets, approved additions and cache tokens vs {base[:7]}", problems)
 
 
 def asset_version(source):

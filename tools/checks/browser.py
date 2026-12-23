@@ -194,8 +194,8 @@ def atlas(ctx):
                 items: [...s.querySelectorAll('a')].map(a => a.dataset.itemId)
             }))""")
             ids = [iid for row in rows for iid in row["items"]]
-            if len(ids) != 831 or sorted(ids) != sorted(i["id"] for i in items):
-                problems.append("expected all 831 catalog IDs exactly once")
+            if len(set(ids)) != len(items) or sorted(ids) != sorted(i["id"] for i in items):
+                problems.append(f"expected all {len(items)} catalog IDs exactly once")
             if [row["id"] for row in rows] != order:
                 problems.append("incorrect section order")
             for row in rows:

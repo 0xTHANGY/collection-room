@@ -29,7 +29,11 @@ BATCH_DISPLAY = {
 BATCH_ITEMS = frozenset.union(*BATCH_DISPLAY.values())
 CANDLEHOLDER_ID = "toys-097"
 CANDLEHOLDER_ZONE = "objects-b"
-REVIEWED_CUTOUTS = BATCH_ITEMS | {CANDLEHOLDER_ID}
+DECEMBER_ADDITIONS = {
+    "toys-113": "objects-d", "toys-114": "objects-d",
+    "batch2-388": "hats-b", "batch2-389": "hats-c", "poster-027": "posters-b",
+}
+REVIEWED_CUTOUTS = BATCH_ITEMS | {CANDLEHOLDER_ID} | set(DECEMBER_ADDITIONS)
 MAIN_ROOM_ITEMS = frozenset({"poster-018", "poster-019"})
 
 # The original batch assignments above still describe the historical diff baseline.
@@ -250,12 +254,16 @@ def item_schema(row, label):
             row.get("category") != "objects" or row.get("zone") != CANDLEHOLDER_ZONE
             or row.get("number") != iid.removeprefix("toys-")):
         problems.append(f"{label}: expected {CANDLEHOLDER_ZONE} and a number matching the item ID")
+    if iid in DECEMBER_ADDITIONS:
+        if row.get("zone") != DECEMBER_ADDITIONS[iid] or row.get("number") != iid.split("-")[1]:
+            problems.append(f"{label}: expected {DECEMBER_ADDITIONS[iid]} and matching item number")
     if iid in SHELF_TOYS or iid in REVIEWED_CUTOUTS:
         layer = row.get("layer") or {}
+        motion = "hang" if DECEMBER_ADDITIONS.get(iid, "").startswith("hats-") else "rest"
         if (not rect(row.get("hotspot")) or not rect(layer)
                 or layer.get("image") != f"assets/zones/layers/{iid}.webp"
-                or layer.get("motion") != "rest" or layer.get("fallback") is not False):
-            problems.append(f"{label}: expected a visible resting cutout and a hotspot")
+                or layer.get("motion") != motion or layer.get("fallback") is not False):
+            problems.append(f"{label}: expected a visible cutout with motion={motion} and a hotspot")
         details = row.get("detail_images")
         if not variants(details) or {entry["src"] for entry in details} != {
                 f"assets/items/detail/{iid}-{size}.webp" for size in (400, 800)}:

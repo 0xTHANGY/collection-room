@@ -19,7 +19,13 @@ including those with polygon clips.
 
 Diff checks default to the merge base of HEAD and `live-port`. Use `--base REF` to compare directly with a specified commit. Both modes include staged, unstaged and untracked changes.
 
-When a detail asset changes, `detail-diff` permits detail WebPs, item `detail_images`, cache-token edits in `app.js` and `index.html`, and check tooling under `tools/checks/` or `tools/check_all.py`. The historical photo batches and room migrations are already part of live-port. The check compares all other catalog fields and frontend code with the selected base. The cache check expects a common version for the favicons, stylesheet, scripts and ASSET_V.
+When a detail asset changes, `detail-diff` permits detail WebPs, item `detail_images`, cache-token edits in `app.js` and `index.html`, and check tooling under `tools/checks/` or `tools/check_all.py`. The cache check expects a common version for the favicons, stylesheet, scripts and ASSET_V.
+
+The December 22 import builds on Atlas commit `2009827`. When the diff includes these additions and the selected base predates Atlas, the detail check uses that commit to separate the import from earlier frontend work. It permits the five new entries, their cards and layers, counts, room membership, placement changes in the four rooms, covers, hat rails, two cap tags and regenerated colors. Existing item metadata, clips, other tags and the order of existing entries remain protected.
+
+## Cutouts
+
+Run `python3 tools/check_all.py --only cutout_quality` to check the five December additions. It decodes both cards and the layer for each item. It checks for one connected subject at alpha thresholds 1 and 128, compares edge brightness to nearby opaque pixels, and verifies alpha bounds, hook contact, shelf and floor contact, and solid rectangular poster coverage. Check the composites visually as well. A background remnant close in color to the subject can pass the brightness test.
 
 The live catalog includes the Main Room. Its two items participate in the same story, image, hotspot and geometry checks as all other catalog items. The historical hub entries in the story snapshot belong to retired sprites.
 

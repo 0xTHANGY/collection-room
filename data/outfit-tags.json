@@ -9223,5 +9223,32 @@
     },
     "fit": "不适用",
     "layer": "鞋"
+  },
+  "batch2-388": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "运动",
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
+  },
+  "batch2-389": {
+    "weather": [
+      "晴"
+    ],
+    "occasion": [
+      "休闲"
+    ],
+    "color": {
+      "primary": "蓝"
+    },
+    "fit": "不适用",
+    "layer": "帽"
   }
 }

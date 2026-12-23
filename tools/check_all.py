@@ -5,7 +5,7 @@ from contextlib import nullcontext
 import subprocess
 import sys
 
-from checks import browser, catalog, images, scope, shoes
+from checks import browser, catalog, cutouts, images, scope, shoes
 from checks.common import BASE, Context, Result, git, local_server, result
 
 CHECKS = {
@@ -25,6 +25,7 @@ CHECKS = {
     "hotspot_overlap": (catalog.hotspot_overlap, ""),
     "card_images": (images.card_images, ""),
     "layer_images": (images.layer_images, ""),
+    "cutout_quality": (cutouts.cutout_quality, ""),
     "zone_images": (images.zone_images, ""),
     "orphan_details": (images.orphan_details, ""),
     "csp": (scope.csp, ""),
