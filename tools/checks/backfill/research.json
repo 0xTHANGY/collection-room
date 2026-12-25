@@ -13700,6 +13700,93 @@
     "notes": "品牌图的棕色领、藏蓝底与两侧鹿、鱼线绣分布吻合。",
     "detail_image": null
   },
+  "today-261": {
+    "id": "today-261",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Sea Marie Broderie Anglaise Cotton And Linen-Blend Jacket in Blue | Lyst",
+        "url": "https://www.lyst.com/clothing/sea-marie-broderie-anglaise-cotton-and-linen-blend-jacket/",
+        "review_image_url": "https://cdna.lystit.com/1040/1300/n/photos/net-a-porter/8814f5eb/sea-Blue-Marie-Broderie-Anglaise-Cotton-And-Linen-Blend-Jacket.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏蓝明扣短外套无刺绣，候选肩部宽领图案不同。",
+    "detail_image": null
+  },
+  "today-262": {
+    "id": "today-262",
+    "status": "verified",
+    "brand": "Stüssy",
+    "officialName": "Colorblock Reversible Mixed Sherpa Vest Khaki",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Stussy Colorblock Reversible Mixed Sherpa Vest Khaki Men's - US",
+        "url": "https://stockx.com/stussy-colorblock-reversible-mixed-sherpa-vest-khaki",
+        "review_image_url": "https://images.stockx.com/images/Stussy-Colorblock-Reversible-Mixed-Sherpa-Vest-Khaki-Product.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1738193358&w=700",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/stussy-colorblock-reversible-mixed-sherpa-vest-khaki"
+      ],
+      "officialName": [
+        "https://stockx.com/stussy-colorblock-reversible-mixed-sherpa-vest-khaki"
+      ]
+    },
+    "notes": "米棕拼块的大小与顺序、左胸拉链袋和白刺绣均合。",
+    "detail_image": null
+  },
+  "today-264": {
+    "id": "today-264",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "The North Face × Vintage Vintage The North Face Detroit Jacket Hidden Hood | Grailed",
+        "url": "https://www.grailed.com/listings/54348075-the-north-face-x-vintage-vintage-the-north-face-detroit-jacket-hidden-hood",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/46627216/49de1ad8913c4aa1896bd899bf4fbecd?auto=format",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "牛仔蓝拼黄色肩片，候选仅领内有黄色。",
+    "detail_image": null
+  },
+  "today-265": {
+    "id": "today-265",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "THE NORTH FACE PURPLE LABEL - Women / PLAS Field Down Cardigan / OD(Olive Drab) | Stripe Online Store",
+        "url": "https://www.stripe-inc-onlinestore.com/products/detail/5983",
+        "review_image_url": "https://image.salesnauts.com/stripe/img/SG8grPNzW7Ch.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄绿紫标菱形绗缝相近，衣长、袖口和袋边未能对应。",
+    "detail_image": null
+  },
   "today-266": {
     "id": "today-266",
     "status": "verified",
@@ -13730,6 +13817,26 @@
       ]
     },
     "notes": "黑色立领、通身拉链、左袖口白色联名标和落肩位置相同。与缺图的藏蓝色 batch2-198 分开处理。",
+    "detail_image": null
+  },
+  "today-267": {
+    "id": "today-267",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "UNITED ARROWS green label relaxing(ユナイテッドアローズグリーンレーベルリラクシング) / テーラードジャケット/38/ポリエステル/BRW/3522-106-1101 | 古着の販売・通販ならセカンドストリート",
+        "url": "https://www.2ndstreet.jp/goods/detail/goodsId/2338781336963/shopsId/31267",
+        "review_image_url": "https://cdn2.2ndstreet.jp/img/pc/goods/233878/13/36963/1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "棕色平驳领近似，扣位及下摆不同。",
     "detail_image": null
   },
   "today-268": {
@@ -13772,6 +13879,101 @@
     "notes": "马匹位置接近，但皮面颜色与绣马颜色不同。",
     "detail_image": null
   },
+  "today-270": {
+    "id": "today-270",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "HELIOPOLE(エリオポール)｜STUNNER TWILL SWING TOP ブルゾン/チャコールグレー の通販｜ELLESHOP・(エル・ショップ) /WOMEN(レディース)",
+        "url": "https://elleshop.jp/web/commodity/000/333101822102/",
+        "review_image_url": "https://img.elleshop.jp/images/commodity/1018/item333101822102-1-3.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深色翻领拉链短夹克相近，未能核对侧袋与色号。",
+    "detail_image": null
+  },
+  "today-271": {
+    "id": "today-271",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MacMahon Knitting Mills+niche. [マクマホンニッティングミルズ+ニッチ] 23SS \"Crochet Cardigan\"",
+        "url": "https://loftman.co.jp/shop/pg/1coopkyoto1fblog2023042402/",
+        "review_image_url": "https://loftman.co.jp/img/page_block/blog_coop1f_2023_04_24_02_08.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品为深底黄花钩织方块，候选钩花用色和排列不同。",
+    "detail_image": null
+  },
+  "today-272": {
+    "id": "today-272",
+    "status": "verified",
+    "brand": "Soeur",
+    "officialName": "Agatha Jacket",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Agatha jacket - Blue denim Cotton Women's - Soeur",
+        "url": "https://www.soeur.fr/en/products/veste-agatha-bleu-ves1606agatha25sble01",
+        "review_image_url": "https://www.soeur.fr/cdn/shop/files/10_008_ELIOTT_AGATHA_GRENADE_ORSO_0017.jpg?v=1785754481",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Soeur Agatha Denim Jacket in Blue | Lyst",
+        "url": "https://www.lyst.com/clothing/soeur-agatha-jacket/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/24sevres/3ac327cf/soeur-blue-Veste-Agatha.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.soeur.fr/en/products/veste-agatha-bleu-ves1606agatha25sble01",
+        "https://www.lyst.com/clothing/soeur-agatha-jacket/"
+      ],
+      "officialName": [
+        "https://www.soeur.fr/en/products/veste-agatha-bleu-ves1606agatha25sble01",
+        "https://www.lyst.com/clothing/soeur-agatha-jacket/"
+      ]
+    },
+    "notes": "蓝色牛仔无领、两道盘扣、大贴袋及圆角下摆一致。",
+    "detail_image": null
+  },
+  "today-273": {
+    "id": "today-273",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Leonard cardigan caramel – Olori Boutique",
+        "url": "https://www.olori.ie/products/leonard-cardigan-caramel",
+        "review_image_url": "https://www.olori.ie/cdn/shop/files/74C391F3-427C-46AF-9A36-B2AAF86C01D7.png?v=1782735087",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "驼色无领按扣短衣未对上翻领款。",
+    "detail_image": null
+  },
   "today-311": {
     "id": "today-311",
     "status": "probable",
@@ -13790,6 +13992,26 @@
     ],
     "evidence": {},
     "notes": "印花和口袋结构相似，候选为白底藏青口袋。实物图偏米黑且腰部结构有差异，不能确定款号或年份。",
+    "detail_image": null
+  },
+  "today-312": {
+    "id": "today-312",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Buy Aimé Leon Dore Uniform Sweatshorts 'Navy Blazer' - 478939 NAVY | GOAT",
+        "url": "https://www.goat.com/apparel/aime-leon-dore-uniform-sweatshorts-navy-blazer-478939-navy",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/079/416/626/original/1061622_01.jpg.jpeg?action=crop&width=750",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝抽绳运动短裤接近，白字更靠裤脚，未能确认是否同品牌版型。",
     "detail_image": null
   },
   "today-313": {
@@ -13812,6 +14034,45 @@
     "notes": "品牌展示为短款，不能确认裤长、抽绳与馆藏相同。",
     "detail_image": null
   },
+  "today-314": {
+    "id": "today-314",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Yohji Yamamoto for Women | REVERSIBLE",
+        "url": "https://www.reversible.com/shopping/women/item/yohji-yamamoto-high-waisted-a-line-midi-skirt-234568420",
+        "review_image_url": "https://image.reversible.com/spu_thumbnail/6f835544998f5b6b7794d990c27372e15b8406d788256f50ba9840092f7655f6",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色正面排扣近似，品牌及裙片宽度不同。",
+    "detail_image": null
+  },
+  "today-315": {
+    "id": "today-315",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "カーゴロング丈スカート ATSURO TAYAMA｜クロスプラス公式通販サイト",
+        "url": "https://www.crossplus.jp/Form/Product/ProductDetail.aspx?bid=atsurotayama&pid=6779003&shop=0&swrd=Atsuro&vid=677900300050236",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "查到同品牌工装长裙，未核对两侧异色大袋。",
+    "detail_image": null
+  },
   "today-316": {
     "id": "today-316",
     "status": "probable",
@@ -13830,6 +14091,26 @@
     ],
     "evidence": {},
     "notes": "同为中蓝阔腿，品牌图有明显裤线，不能确认与藏品相同的洗水和破损位置。",
+    "detail_image": null
+  },
+  "today-317": {
+    "id": "today-317",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Denim fit | American Vintage",
+        "url": "https://www.americanvintage-store.com/en/denim-fit.html",
+        "review_image_url": "https://www.americanvintage-store.com/on/demandware.static/-/Library-Sites-AMVSharedLibrary/default/dw32d99c46/images/Editorial/Fit-denim/11.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米色锥形牛仔裤近似，裤脚收褶及后标未能核实。",
     "detail_image": null
   },
   "today-318": {
@@ -13872,6 +14153,26 @@
     "notes": "Izubird 候选为浅灰束脚，不符合馆藏深色直筒和口袋样式。",
     "detail_image": null
   },
+  "today-320": {
+    "id": "today-320",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "BEAMS BOY（ビームスボーイ）の「BEAMS BOY / ボーイ ワッペン プリント スカート（スカート）」 - WEAR",
+        "url": "https://wear.jp/item/67687831/",
+        "review_image_url": "https://c.imgz.jp/432/72289432/72289432_b_05_500.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米色裙面椰树、大象与花纹下摆组合未见。",
+    "detail_image": null
+  },
   "today-321": {
     "id": "today-321",
     "status": "verified",
@@ -13906,6 +14207,33 @@
     "notes": "米白抽绳短裤两侧裤脚的粉色动物贴布、方向、大小与实物图相符。",
     "detail_image": null
   },
+  "today-322": {
+    "id": "today-322",
+    "status": "verified",
+    "brand": "Dries Van Noten",
+    "officialName": "Rose Print Velvet Long Skirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "DRIES VAN NOTEN - Rose Print Velvet Long Skirt Dries Van Noten",
+        "url": "https://clothbase.com/items/8a7692bc_dries-van-noten-rose-print-velvet-long-skirt_dries-van-noten",
+        "review_image_url": "https://cdn.clothbase.com/uploads/725c4d99-5c88-43fd-959d-ff805918658e/110150807---fw23---driesvannoten---hey7105606_3_p.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/8a7692bc_dries-van-noten-rose-print-velvet-long-skirt_dries-van-noten"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/8a7692bc_dries-van-noten-rose-print-velvet-long-skirt_dries-van-noten"
+      ]
+    },
+    "notes": "深绿底、粉色玫瑰及蓝花的密度与布局、长直裙型一致。",
+    "detail_image": null
+  },
   "today-323": {
     "id": "today-323",
     "status": "unresolved",
@@ -13924,6 +14252,26 @@
     ],
     "evidence": {},
     "notes": "候选裤装脚长、裤褶分布及腰侧扣合不同，不能从相似色名确认款式。",
+    "detail_image": null
+  },
+  "today-324": {
+    "id": "today-324",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "YEXS Maxi Skirt - Black : EENK",
+        "url": "https://eenk.co.kr/shop_view/?idx=7915",
+        "review_image_url": "https://cdn.imweb.me/thumbnail/20240111/650b5b6de7153.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色长裙接近，丝绒光泽与下摆展开度无法确认。",
     "detail_image": null
   },
   "today-325": {
@@ -13946,6 +14294,26 @@
     "notes": "同类刺绣短裤上没有藏品两侧花簇与燕子图案，裤脚不是同样的毛边。",
     "detail_image": null
   },
+  "today-326": {
+    "id": "today-326",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Isabel Marant Etoile Pants for Women on Sale | GIGLIO.COM",
+        "url": "https://www.giglio.com/en-us/clothing-women_pants-isabel-marant-etoile-22apa220522a018e.html",
+        "review_image_url": "https://img.giglio.com/imager/prodZoom/D41763.020_1/isabel-marant-etoile.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色前褶西裤接近，候选长至鞋面，未能核版。",
+    "detail_image": null
+  },
   "today-327": {
     "id": "today-327",
     "status": "unresolved",
@@ -13964,6 +14332,130 @@
     ],
     "evidence": {},
     "notes": "候选深色条纹长裤，未核实米色条纹、圆形章和膝上小印字的版本。",
+    "detail_image": null
+  },
+  "today-328": {
+    "id": "today-328",
+    "status": "verified",
+    "brand": "On",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ON RUNNING JOGGERS - GREY",
+        "url": "https://sportsupply.uk/products/on-running-joggers-grey",
+        "review_image_url": "https://sportsupply.uk/cdn/shop/files/jd_615034_b.webp?v=1708521628&width=2048",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://sportsupply.uk/products/on-running-joggers-grey"
+      ]
+    },
+    "notes": "灰色束脚、黑抽绳，右腿特有的纵向 On 标志及斜袋一致，仅核品牌。",
+    "detail_image": null
+  },
+  "today-329": {
+    "id": "today-329",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Oakley Reserve Cargo Shorts Blackout | END.",
+        "url": "https://www.endclothing.com/us/oakley-reserve-cargo-shorts-foa406838-02e.html",
+        "review_image_url": "https://media.endclothing.com/media/catalog/product/1/0/10-04-2025-BLR_FOA406838-02E_1_1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色工装短裤相近，未确认单边口袋与小标。",
+    "detail_image": null
+  },
+  "today-330": {
+    "id": "today-330",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Studio Nicholson Paolo Volume Pant Black – END.",
+        "url": "https://www.endclothing.com/en-eu/products/studio-nicholson-paolo-volume-pant-paolosnm-1023-bla",
+        "review_image_url": "https://www.endclothing.com/cdn/shop/files/93efb310f73524122730690900d80d6c53ff5a6a.jpg?v=1789308858&width=1600",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色外鼓收脚宽腿裤，候选直筒。",
+    "detail_image": null
+  },
+  "today-331": {
+    "id": "today-331",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Capel Twill Drawstring Pant in Black",
+        "url": "https://www.studionicholson.com/products/capel-twill-drawstring-pant-in-black",
+        "review_image_url": "https://www.studionicholson.com/cdn/shop/files/CAPELSNW-1728LIGHTTENCELTWILLBLACK_0095.jpg?v=1771594007",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色抽绳阔腿形似 Capel，双层腰和缝线未确认。",
+    "detail_image": null
+  },
+  "today-332": {
+    "id": "today-332",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Studio Nicholson Dordoni Volume Cotton Pants | STUDIO NICHOLSON - IlDuomo – IL DUOMO",
+        "url": "https://www.ilduomo.it/collections/woman/products/studio-nicholson-dordoni-volume-cotton-pants?variant=58694947930452",
+        "review_image_url": "https://www.ilduomo.it/cdn/shop/files/15122025_000.jpg?v=1796055865",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "高腰宽腿近似，候选裤脚未收拢。",
+    "detail_image": null
+  },
+  "today-333": {
+    "id": "today-333",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Women's Pants | Wide Leg & Tailored Designer Trousers | Studio Nicholson",
+        "url": "https://www.studionicholson.com/collections/womens-pants",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/1070/4650/products/DORDONIBLACK-FS_1440x.jpg?v=1650533324",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色宽腿九分裤有相似款，缺能辨识的外部细节。",
     "detail_image": null
   },
   "today-334": {
@@ -14004,6 +14496,206 @@
     ],
     "evidence": {},
     "notes": "候选有类似腰带，但为窄身直筒，未呈现藏品侧边装饰及宽摆拼接。",
+    "detail_image": null
+  },
+  "today-336": {
+    "id": "today-336",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "THOM BROWNETHOM BROWNE 女士半身裙 THOM BROWNE/THOM BROWNE 灰色百褶羊毛半裙 FGC402A 02872 035正品 价格 图片 - 寺库网",
+        "url": "https://item.secoo.com/79892033.shtml",
+        "review_image_url": "https://pic11.secooimg.com/product/500/500/2020/1112/991760aaef414f7db2a8b8f41adc1741.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "前短后长百褶及三色带相近，灰度和侧扣不同。",
+    "detail_image": null
+  },
+  "today-337": {
+    "id": "today-337",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "anuke Bicolor Parachute Pants（ジャージ／トラックパンツ）｜BOICE FROM BAYCREW'S（ボイスフロムベイクルーズ）の通販｜BAYCREW’S STORE",
+        "url": "https://baycrews.jp/item/detail/boice/pants/25030115003010",
+        "review_image_url": "https://images.baycrews.jp/itemimages/i/25/030/115/25030115003010_dt_N_016_org.jpg?resize=780%3A936",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄色及米色纵向拼片未在候选中出现。",
+    "detail_image": null
+  },
+  "today-363": {
+    "id": "today-363",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Buck Mason | Dresses | Buck Mason Womens Surplus Rib Tank Midi Maxi Dress Faded Moss S A2842 | Poshmark",
+        "url": "https://poshmark.com/listing/BUCK-MASON-Womens-Surplus-Rib-Tank-Midi-Maxi-Dress-Faded-Moss-S-A012842-6b06efffb75e9fab660b961c",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/11/25/6b06efffb75e9fab660b961c/m_6b06f000c9ddec669cdd8dc6.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄色罗纹背心裙近似，袖窿和下摆宽度难核。",
+    "detail_image": null
+  },
+  "today-364": {
+    "id": "today-364",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Trousseau Lace Slip Dress - Cream – BODE",
+        "url": "https://bode.com/products/trousseau-lace-slip-dress-cream",
+        "review_image_url": "https://bode.com/cdn/shop/files/TROUSSEAULACESLIPDRESS-004.jpg?crop=center&height=826&v=1757949973&width=660",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米色拼接蕾丝背心裙为独件描述，Trousseau 蕾丝范围不同。",
+    "detail_image": null
+  },
+  "today-365": {
+    "id": "today-365",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Lululemon Define Long-Sleeve Dress *Luon - True Navy - lulu fanatics",
+        "url": "https://www.lulufanatics.com/item/89416/lululemon-define-long-sleeve-dress-luon-true-navy",
+        "review_image_url": "https://storage.googleapis.com/lulu-fanatics/product/89416/1280/lululemon-define-long-sleeve-dress-luon-true-navy-031382-474968.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "海军蓝半拉链长袖近似，实物有明显外扩裙摆及收袖口。",
+    "detail_image": null
+  },
+  "today-366": {
+    "id": "today-366",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "REFORMATION - Bryn Silk Charmeuse Midi Dress Reformation",
+        "url": "https://clothbase.com/items/e12ba17f_reformation-bryn-silk-charmeuse-midi-dress_reformation",
+        "review_image_url": "https://cdn.clothbase.com/uploads/293b9d87-6881-4641-bbe6-a76c9342c16b/36d89d6e-2732-4421-81ae-66b9b4d4ea5520231221195231.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄色缎纹垂领相似，缺同样的侧抽褶。",
+    "detail_image": null
+  },
+  "today-367": {
+    "id": "today-367",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Sukienki w kategorii odzież damska - odkryj najmodniejsze produkty na Domodi",
+        "url": "https://domodi.pl/odziez/odziez-damska/sukienki/reserved-sukienka-maxi-z-wycieciami-czarny-reserved-reserved_59150919",
+        "review_image_url": "https://lb0.dstatic.pl/images/product-details/145401716-reserved-sukienka-maxi-z-wycieciami-czarny-reserved-38-promocja-reserved.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色腰部镂空与环扣主题相近，前片切口和肩带不符。",
+    "detail_image": null
+  },
+  "today-368": {
+    "id": "today-368",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Dresses | Reformation Johnny Dress Nwt Size 8 Black Long Sleeve Square Neck Lace Up | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-Johnny-dress-NWT-size-8-black-long-sleeve-square-neck-lace-up-65221c438bb2e24b25396584",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2023/10/07/65221c438bb2e24b25396584/m_65221c4b678c3a63d829f5c6.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "正面系带但候选长袖短裙，实物背心长裙。",
+    "detail_image": null
+  },
+  "today-369": {
+    "id": "today-369",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Dresses | Reformation Christine Dress In Ivory White Mini Tie Straps | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-Christine-Dress-in-Ivory-White-Mini-Tie-Straps-65cfae3fa0aeb7faaa129cf3",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2024/02/16/65cfae3fa0aeb7faaa129cf3/m_65cfae40a0aeb7faaa129d00.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米色方领短裙有纵向针织花纹，候选系带和下摆不同。",
+    "detail_image": null
+  },
+  "today-370": {
+    "id": "today-370",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Sheer Cream Reformation Cowl Neck Dress by Reformation - Pickle",
+        "url": "https://www.shoponpickle.com/product/2390e96c-7270-11f0-a431-5f9cd2fde0dc",
+        "review_image_url": "https://pickle2c0b74c7d9c04cb1b51c68623c1135b2151048-pickleprod.s3.amazonaws.com/productImages%2Fb8b7ab33-9593-4dfc-86c5-d98131f4e3db",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅色垂领近似，未核到同样的大褶裙摆。",
     "detail_image": null
   },
   "today-371": {
