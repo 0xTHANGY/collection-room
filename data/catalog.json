@@ -119,7 +119,7 @@
       "label_en": "Posters",
       "order": 13,
       "cover_zone": "posters-b",
-      "count": 32
+      "count": 34
     },
     {
       "id": "records",
@@ -135,7 +135,7 @@
       "label_en": "Objects",
       "order": 15,
       "cover_zone": "objects-a",
-      "count": 68
+      "count": 69
     },
     {
       "id": "rugs",
@@ -3104,6 +3104,8 @@
         "poster-031",
         "poster-032",
         "poster-033",
+        "poster-036",
+        "poster-037",
         "poster-034",
         "poster-035"
       ]
@@ -3202,6 +3204,7 @@
         "toys-076",
         "toys-074",
         "toys-087",
+        "toys-119",
         "toys-088",
         "toys-021"
       ]
@@ -432677,12 +432680,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-021.webp",
-        "left": 76.15453,
+        "left": 80.9895833,
         "top": 66.894535,
         "width": 6.06515,
         "height": 10.83984,
         "rect": {
-          "left": 76.15453,
+          "left": 80.9895833,
           "top": 66.894535,
           "width": 6.06515,
           "height": 10.83984
@@ -432698,7 +432701,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 76.15453,
+        "left": 80.9895833,
         "top": 66.894535,
         "width": 6.06515,
         "height": 10.83984
@@ -438035,12 +438038,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-074.webp",
-        "left": 20.2355528,
+        "left": 12.890625,
         "top": 63.1880067,
         "width": 6.6753916,
         "height": 14.6210928,
         "rect": {
-          "left": 20.2355528,
+          "left": 12.890625,
           "top": 63.1880067,
           "width": 6.6753916,
           "height": 14.6210928
@@ -438056,7 +438059,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 20.2355528,
+        "left": 12.890625,
         "top": 63.1880067,
         "width": 6.6753916,
         "height": 14.6210928
@@ -438886,12 +438889,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-087.webp",
-        "left": 37.1075127,
+        "left": 27.0182292,
         "top": 63.9135946,
         "width": 7.6747896,
         "height": 13.8515616,
         "rect": {
-          "left": 37.1075127,
+          "left": 27.0182292,
           "top": 63.9135946,
           "width": 7.6747896,
           "height": 13.8515616
@@ -438907,7 +438910,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 37.1075127,
+        "left": 27.0182292,
         "top": 63.9135946,
         "width": 7.6747896,
         "height": 13.8515616
@@ -438951,12 +438954,12 @@
       ],
       "layer": {
         "image": "assets/zones/layers/toys-088.webp",
-        "left": 55.0001857,
+        "left": 63.5416667,
         "top": 58.5388467,
         "width": 10.91594,
         "height": 19.23828,
         "rect": {
-          "left": 55.0001857,
+          "left": 63.5416667,
           "top": 58.5388467,
           "width": 10.91594,
           "height": 19.23828
@@ -438972,7 +438975,7 @@
         "zIndex": 7
       },
       "hotspot": {
-        "left": 55.0001857,
+        "left": 63.5416667,
         "top": 58.5388467,
         "width": 10.91594,
         "height": 19.23828
@@ -441424,22 +441427,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 16.172743,
-        "top": 5.46875,
-        "width": 16.470486,
-        "height": 34.960938,
+        "left": 12.3697917,
+        "top": 7.6171875,
+        "width": 14.5381944,
+        "height": 30.859375,
         "rect": {
-          "left": 16.172743,
-          "top": 5.46875,
-          "width": 16.470486,
-          "height": 34.960938
+          "left": 12.3697917,
+          "top": 7.6171875,
+          "width": 14.5381944,
+          "height": 30.859375
         }
       },
       "hotspot": {
-        "left": 16.172743,
-        "top": 5.46875,
-        "width": 16.470486,
-        "height": 34.960938
+        "left": 12.3697917,
+        "top": 7.6171875,
+        "width": 14.5381944,
+        "height": 30.859375
       },
       "detail_images": [
         {
@@ -441488,22 +441491,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 35.898438,
-        "top": 5.957031,
-        "width": 15.255208,
-        "height": 33.984375,
+        "left": 29.0114294,
+        "top": 7.8125,
+        "width": 13.6770833,
+        "height": 30.46875,
         "rect": {
-          "left": 35.898438,
-          "top": 5.957031,
-          "width": 15.255208,
-          "height": 33.984375
+          "left": 29.0114294,
+          "top": 7.8125,
+          "width": 13.6770833,
+          "height": 30.46875
         }
       },
       "hotspot": {
-        "left": 35.898438,
-        "top": 5.957031,
-        "width": 15.255208,
-        "height": 33.984375
+        "left": 29.0114294,
+        "top": 7.8125,
+        "width": 13.6770833,
+        "height": 30.46875
       },
       "detail_images": [
         {
@@ -441553,22 +441556,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 54.408854,
-        "top": 5.957031,
-        "width": 15.230035,
-        "height": 33.984375,
+        "left": 44.791956,
+        "top": 7.8125,
+        "width": 13.6545139,
+        "height": 30.46875,
         "rect": {
-          "left": 54.408854,
-          "top": 5.957031,
-          "width": 15.230035,
-          "height": 33.984375
+          "left": 44.791956,
+          "top": 7.8125,
+          "width": 13.6545139,
+          "height": 30.46875
         }
       },
       "hotspot": {
-        "left": 54.408854,
-        "top": 5.957031,
-        "width": 15.230035,
-        "height": 33.984375
+        "left": 44.791956,
+        "top": 7.8125,
+        "width": 13.6545139,
+        "height": 30.46875
       },
       "detail_images": [
         {
@@ -441618,22 +441621,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 72.894097,
-        "top": 5.957031,
-        "width": 15.230035,
-        "height": 33.984375,
+        "left": 60.5499132,
+        "top": 7.8125,
+        "width": 13.6545139,
+        "height": 30.46875,
         "rect": {
-          "left": 72.894097,
-          "top": 5.957031,
-          "width": 15.230035,
-          "height": 33.984375
+          "left": 60.5499132,
+          "top": 7.8125,
+          "width": 13.6545139,
+          "height": 30.46875
         }
       },
       "hotspot": {
-        "left": 72.894097,
-        "top": 5.957031,
-        "width": 15.230035,
-        "height": 33.984375
+        "left": 60.5499132,
+        "top": 7.8125,
+        "width": 13.6545139,
+        "height": 30.46875
       },
       "detail_images": [
         {
@@ -441683,22 +441686,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 21.818667,
-        "top": 44.140625,
-        "width": 18.083767,
-        "height": 38.085938,
+        "left": 76.3078704,
+        "top": 7.421875,
+        "width": 14.837963,
+        "height": 31.25,
         "rect": {
-          "left": 21.818667,
-          "top": 44.140625,
-          "width": 18.083767,
-          "height": 38.085938
+          "left": 76.3078704,
+          "top": 7.421875,
+          "width": 14.837963,
+          "height": 31.25
         }
       },
       "hotspot": {
-        "left": 21.818667,
-        "top": 44.140625,
-        "width": 18.083767,
-        "height": 38.085938
+        "left": 76.3078704,
+        "top": 7.421875,
+        "width": 14.837963,
+        "height": 31.25
       },
       "detail_images": [
         {
@@ -441747,22 +441750,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 45.110767,
-        "top": 52.001953,
-        "width": 10.10489,
-        "height": 22.363281,
+        "left": 58.4629942,
+        "top": 50.4394531,
+        "width": 10.8991609,
+        "height": 24.1210938,
         "rect": {
-          "left": 45.110767,
-          "top": 52.001953,
-          "width": 10.10489,
-          "height": 22.363281
+          "left": 58.4629942,
+          "top": 50.4394531,
+          "width": 10.8991609,
+          "height": 24.1210938
         }
       },
       "hotspot": {
-        "left": 45.110767,
-        "top": 52.001953,
-        "width": 10.10489,
-        "height": 22.363281
+        "left": 58.4629942,
+        "top": 50.4394531,
+        "width": 10.8991609,
+        "height": 24.1210938
       },
       "detail_images": [
         {
@@ -441811,22 +441814,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 7,
-        "left": 60.423991,
-        "top": 46.679688,
-        "width": 22.054218,
-        "height": 33.007812,
+        "left": 71.5058347,
+        "top": 47.8027344,
+        "width": 19.6399986,
+        "height": 29.3945312,
         "rect": {
-          "left": 60.423991,
-          "top": 46.679688,
-          "width": 22.054218,
-          "height": 33.007812
+          "left": 71.5058347,
+          "top": 47.8027344,
+          "width": 19.6399986,
+          "height": 29.3945312
         }
       },
       "hotspot": {
-        "left": 60.423991,
-        "top": 46.679688,
-        "width": 22.054218,
-        "height": 33.007812
+        "left": 71.5058347,
+        "top": 47.8027344,
+        "width": 19.6399986,
+        "height": 29.3945312
       },
       "detail_images": [
         {
@@ -441903,7 +441906,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "subcollection": "data/subcollections/toys-115.json"
     },
     {
       "id": "toys-116",
@@ -441967,7 +441971,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "subcollection": "data/subcollections/toys-116.json"
     },
     {
       "id": "toys-117",
@@ -442031,7 +442036,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "subcollection": "data/subcollections/toys-117.json"
     },
     {
       "id": "toys-118",
@@ -442092,6 +442098,199 @@
         },
         {
           "src": "assets/items/detail/toys-118-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ],
+      "subcollection": "data/subcollections/toys-118.json"
+    },
+    {
+      "id": "poster-036",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "036",
+      "name": "COACHELLA helmet print",
+      "display_name": "COACHELLA helmet print",
+      "brand": "Unknown",
+      "type": "poster",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-036-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-036-600.webp",
+          "width": 460,
+          "height": 600
+        },
+        {
+          "src": "assets/items/v2/poster-036-400.webp",
+          "width": 306,
+          "height": 400
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-036.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 12.3697917,
+        "top": 45.9960938,
+        "width": 16.5283565,
+        "height": 33.0078125,
+        "rect": {
+          "left": 12.3697917,
+          "top": 45.9960938,
+          "width": 16.5283565,
+          "height": 33.0078125
+        }
+      },
+      "hotspot": {
+        "left": 12.3697917,
+        "top": 45.9960938,
+        "width": 16.5283565,
+        "height": 33.0078125
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-036-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-036-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "poster-037",
+      "category": "posters",
+      "zone": "posters-c",
+      "number": "037",
+      "name": "White-framed collage of black-and-white sketches",
+      "display_name": "White-framed collage of black-and-white sketches",
+      "brand": "Unknown",
+      "type": "artwork",
+      "story": "故事待补充",
+      "image": "assets/items/v2/poster-037-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/poster-037-600.webp",
+          "width": 600,
+          "height": 448
+        },
+        {
+          "src": "assets/items/v2/poster-037-400.webp",
+          "width": 400,
+          "height": 298
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/poster-037.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 31.0418278,
+        "top": 48.6816406,
+        "width": 25.2774867,
+        "height": 27.6367188,
+        "rect": {
+          "left": 31.0418278,
+          "top": 48.6816406,
+          "width": 25.2774867,
+          "height": 27.6367188
+        }
+      },
+      "hotspot": {
+        "left": 31.0418278,
+        "top": 48.6816406,
+        "width": 25.2774867,
+        "height": 27.6367188
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/poster-037-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/poster-037-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
+    },
+    {
+      "id": "toys-119",
+      "category": "objects",
+      "zone": "objects-b",
+      "number": "119",
+      "name": "Stoneware cups and stacked bowls on a wooden shelf",
+      "display_name": "Stoneware cups and stacked bowls on a wooden shelf",
+      "brand": "Unknown",
+      "type": "ceramics",
+      "story": "故事待补充",
+      "image": "assets/items/v2/toys-119-600.webp",
+      "card_images": [
+        {
+          "src": "assets/items/v2/toys-119-600.webp",
+          "width": 600,
+          "height": 264
+        },
+        {
+          "src": "assets/items/v2/toys-119-400.webp",
+          "width": 400,
+          "height": 176
+        }
+      ],
+      "layer": {
+        "image": "assets/zones/layers/toys-119.webp",
+        "pivot": {
+          "x": 50,
+          "y": 50
+        },
+        "pivotX": 50,
+        "pivotY": 50,
+        "motion": "rest",
+        "fallback": false,
+        "zIndex": 7,
+        "left": 39.84375,
+        "top": 65.9179688,
+        "width": 19.53125,
+        "height": 11.8164062,
+        "rect": {
+          "left": 39.84375,
+          "top": 65.9179688,
+          "width": 19.53125,
+          "height": 11.8164062
+        }
+      },
+      "hotspot": {
+        "left": 39.84375,
+        "top": 65.9179688,
+        "width": 19.53125,
+        "height": 11.8164062
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/toys-119-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/toys-119-400.webp",
           "width": 400,
           "height": 400
         }

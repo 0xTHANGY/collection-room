@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 RUNTIME_FILES = {
+    "subcollections.js", "subcollections.css",
     "index.html", "app.js", "styles.css", "favicon.ico", "favicon.svg",
     "data/catalog.json", "data/featured.json", "lang-init.js", "data/outfit-tags.json", "data/color-sort.json",
 }
@@ -19,7 +20,8 @@ class PreviewHandler(SimpleHTTPRequestHandler):
             relative = path.relative_to(ROOT).as_posix()
             public_asset = (relative.startswith("assets/") and path.suffix == ".webp"
                             and not relative.startswith("assets/records/src/"))
-            if path.is_file() and (relative in RUNTIME_FILES or public_asset):
+            public_catalog = path.parent == ROOT / "data/subcollections" and path.suffix == ".json"
+            if path.is_file() and (relative in RUNTIME_FILES or public_asset or public_catalog):
                 return super().send_head()
         self.send_error(404)
         return None

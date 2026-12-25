@@ -4,11 +4,13 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
 <meta name="theme-color" content="#f5f1e9">
-<link rel="icon" href="favicon.svg?v=20261222-batchB" type="image/svg+xml">
-<link rel="icon" href="favicon.ico?v=20261222-batchB" sizes="any">
+<link rel="icon" href="favicon.svg?v=20261225-collections" type="image/svg+xml">
+<link rel="icon" href="favicon.ico?v=20261225-collections" sizes="any">
 <title data-i18n="title">收藏房间 · Collection Room</title>
-<script src="lang-init.js?v=20261222-batchB"></script>
-<link rel="stylesheet" href="styles.css?v=20261222-batchB"><script src="app.js?v=20261222-batchB" defer></script>
+<script src="lang-init.js?v=20261225-collections"></script>
+<script src="subcollections.js?v=20261225-collections" defer></script>
+<link rel="stylesheet" href="styles.css?v=20261225-collections"><script src="app.js?v=20261225-collections" defer></script>
+<link rel="stylesheet" href="subcollections.css?v=20261225-collections">
 </head>
 <body>
 <header class="masthead"><a lang="en" class="wordmark" href="#/" data-i18n-aria="homeLink" aria-label="收藏房间首页"><span class="mark" aria-hidden="true" data-i18n="mark">⌑</span> <span data-i18n="wordmark">COLLECTION ROOM</span> <span class="edition" data-i18n="edition">/ 001</span></a><div class="header-tools"><span lang="en" class="header-note" data-i18n="headerNote">A personal collection</span><select id="lang-toggle" class="lang-toggle" data-i18n-aria="language" aria-label="语言">
@@ -290,6 +292,49 @@
 </main>
 <footer><span class="collection-motto" data-i18n="motto">收藏，是日常留下的痕迹。</span><span lang="en" id="site-version" data-i18n="version">COLLECTION ROOM · V3.1.0</span></footer>
 <dialog id="item-dialog" aria-labelledby="detail-name"><div class="detail-header"><button class="close" id="close-dialog" data-i18n-aria="close" aria-label="关闭收藏卡片" data-i18n="closeMark" autofocus>✕</button></div><div class="detail-photo" id="detail-photo"><p id="photo-status" role="status" data-i18n="loading">照片加载中…</p><img id="detail-image" alt="" loading="lazy"></div><div class="detail-copy"><p lang="en" class="eyebrow" id="detail-id"></p><h2 lang="en" id="detail-name" tabindex="-1"></h2><p class="category" id="detail-category"></p><p id="detail-brand" hidden></p><div class="story"><span class="eyebrow"><span lang="en" data-i18n="storyHeading">STORY</span><span lang="zh-CN" id="story-label-translation" data-i18n="storyTranslation"> / 故事</span></span><p id="detail-story" class="story-text"></p></div><div class="detail-related" id="detail-related" hidden><span class="eyebrow"><span id="related-heading" data-i18n="relatedHeading">RELATED</span></span><ul id="detail-related-list"></ul></div><span lang="en" class="detail-foot" data-i18n="wordmark">COLLECTION ROOM</span></div></dialog>
+<!-- Subcollections -->
+<dialog id="collection-dialog" class="is-open" aria-labelledby="collection-heading">
+  <div class="collection-top">
+    <h2 id="collection-heading"></h2>
+    <button class="close" type="button" autofocus>✕</button>
+  </div>
+  <div class="collection-filters">
+    <div id="slot-status"></div>
+    <div class="slot-query">
+      <input type="search" id="slot-search">
+      <select id="slot-door" hidden></select>
+      <select id="slot-row" hidden></select>
+      <select id="slot-zone" hidden></select>
+      <button id="slot-reset" type="button"></button>
+    </div>
+  </div>
+  <div class="collection-content">
+    <div class="locator">
+      <div class="locator-tools">
+        <select id="slot-view"></select>
+        <button type="button" id="map-labels" aria-pressed="true"></button>
+        <button type="button" id="map-out">−</button>
+        <button type="button" id="map-in">＋</button>
+      </div>
+      <div class="locator-scroll"><div id="slot-map"></div></div>
+    </div>
+    <div class="slot-results">
+      <div class="slot-summary">
+        <output id="slot-count"></output>
+        <button type="button" id="slot-toggle"></button>
+      </div>
+      <div id="slot-cards"></div>
+    </div>
+  </div>
+</dialog>
+<dialog id="collection-photo" class="is-open" aria-labelledby="photo-caption">
+  <div class="collection-top">
+    <h2 id="photo-caption"></h2>
+    <button class="close" type="button" autofocus>✕</button>
+  </div>
+  <div id="photo-large"></div>
+</dialog>
+<!-- /Subcollections -->
 <dialog id="outfit-dialog" data-i18n-aria="outfitSample" aria-label="示例穿搭">
   <div class="detail-header">
     <button type="button" class="close" id="close-outfit-dialog" data-i18n-aria="outfitClose" aria-label="关闭搭配图片" data-i18n="closeMark" autofocus>✕</button>

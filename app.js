@@ -660,6 +660,7 @@ function openItem(item, trigger) {
   openFlip(origin);
 }
 function fillDetail(item) {
+  subcollections.attach(item);
   const isRecord = item.category === 'records';
   const isMainRoom = item.category === 'main-room';
   const detailText = isMainRoom ? translate.bind(null, 'en') : t;
@@ -874,6 +875,7 @@ dialog.addEventListener('cancel', (event) => {
 });
 let cardReturnHash = null, flipGen = 0;
 function settleClose(restoreFocus = true) {
+  subcollections.close();
   if (flipState === 'idle' && !currentItem) return;  // already settled (idempotent)
   flipGen++;  // invalidate any pending open/close animation callbacks
   // Synchronous URL restore (no history.back()): the zone URL comes back before any later click runs.
@@ -895,7 +897,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261222-batchB';
+const ASSET_V = '20261225-collections';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;

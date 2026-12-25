@@ -3,7 +3,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from .catalog import MAIN_ROOM_ITEMS, STORY_PLACEHOLDER
-from .common import result
+from .common import ROOT, json_file, result
 
 ITEM_OPEN = """([id, expectsPhoto]) => {
     const dialog = document.querySelector('#item-dialog');
@@ -261,3 +261,61 @@ def atlas(ctx):
     return result(f"{len(ids)} items in {len(rows)} sections, {len(photos)} images, "
                   f"{len(console)} console errors, {len(errors)} page errors, {len(broken)} broken images",
                   problems + console + errors + broken)
+
+
+def collection_locators(ctx):
+    """Every slot needs a reachable marker, including on narrow screens."""
+    from playwright.sync_api import sync_playwright
+
+    documents = [json_file(ROOT / i["subcollection"]) for i in ctx.catalog["items"] if i.get("subcollection")]
+    checked, problems = 0, []
+    with sync_playwright() as driver:
+        launch = {} if Path(driver.chromium.executable_path).is_file() else {"channel": "chrome"}
+        with driver.chromium.launch(**launch) as browser:
+            for width, height in ((1440, 900), (390, 844)):
+                mobile = width == 390
+                page = browser.new_page(viewport={"width": width, "height": height},
+                                        has_touch=mobile, is_mobile=mobile, reduced_motion="reduce")
+                page.set_default_timeout(5000)
+                page.on("pageerror", lambda error: problems.append(str(error)))
+                page.on("console", lambda msg: problems.append(msg.text) if msg.type == "error" else None)
+                page.on("response", lambda r: problems.append(f"{r.status} {r.url}") if r.status >= 400 else None)
+                for data in filter(None, documents):
+                    label = f"{width}px/{data['id']}"
+                    page.goto(ctx.origin + "#/item/" + data["id"])
+                    page.locator("#item-dialog .collection-open").click()
+                    slots = data["slots"]
+                    cards = page.locator(".slot-card")
+                    if cards.count() != len(slots):
+                        problems.append(f"{label}: wrong number of cards")
+                    links = cards.locator(".slot-source").evaluate_all("a => a.map(e => e.getAttribute('href'))")
+                    if links != [row["source_url"] for row in slots if row.get("source_url")]:
+                        problems.append(f"{label}: source links differ")
+                    if mobile:
+                        page.locator("#slot-toggle").click()
+                    for key in data["views"]:
+                        select = page.locator("#slot-view")
+                        if select.input_value() != key:
+                            select.select_option(key)
+                        page.locator("#slot-map img").evaluate("img => img.decode()")
+                        markers = page.locator(".slot-marker")
+                        reachable = markers.evaluate_all("""async buttons => {
+                            await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+                            return buttons.filter(el => {
+                                const r = el.getBoundingClientRect();
+                                return el.contains(document.elementFromPoint(r.x + r.width/2, r.y + r.height/2));
+                            }).map(el => el.dataset.slot);
+                        }""")
+                        if reachable != [row["slot_id"] for row in slots if row["view"] == key]:
+                            problems.append(f"{label}/{key}: missing or covered marker")
+                        checked += len(reachable)
+                    markers.last.click()
+                    selected = page.locator(".slot-card.selected")
+                    selected.wait_for()
+                    if selected.get_attribute("data-slot") != reachable[-1]:
+                        problems.append(f"{label}: marker opened wrong card")
+                    page.keyboard.press("Escape")
+                    page.locator("#collection-dialog").wait_for(state="hidden")
+                    page.keyboard.press("Escape")
+                page.close()
+    return result(f"{checked} marker hit tests and source links at desktop and mobile widths", problems)

@@ -45,7 +45,7 @@ class Page(HTMLParser):
 
 
 def frontend_references():
-    for name in ("index.html", "app.js", "styles.css"):
+    for name in ("index.html", "app.js", "styles.css", "subcollections.js", "subcollections.css"):
         source = (ROOT / name).read_text()
         if name.endswith(".html"):
             yield from ((name, value) for value in Page(source).references)
@@ -125,6 +125,7 @@ DISPLAY_NEIGHBORS = {
     "toys-116": (5, 6, 7),
     "toys-117": (9, 10, 89),
     "toys-118": (18, 19, 90, 91, 108, 109, 112),
+    "toys-119": (74, 87, 88, 21),
 }
 
 
@@ -138,6 +139,8 @@ def stable_catalog(data, added):
         if row["id"] in added:
             continue
         item = {k: v for k, v in row.items() if k != "detail_images"}
+        if item.get("subcollection") == f"data/subcollections/{row['id']}.json":
+            del item["subcollection"]
         if item["zone"] in rooms or item["id"] in neighbors:
             for field in ("layer", "hotspot"):
                 item[field] = {k: v for k, v in row[field].items()
@@ -171,6 +174,17 @@ def add_poster_room(data):
     return {**data, "zones": zones, "redirects": redirects}
 
 
+def frontend_without_collections(source):
+    """Allow only the dialog markup, its stylesheet, script and two detail hooks."""
+    source = only_cache_tokens(source)
+    source = re.sub(r"<!-- Subcollections -->\n.*?<!-- /Subcollections -->\n", "", source, flags=re.S)
+    for line in ('<script src="subcollections.js?v=<VERSION>" defer></script>',
+                 '<link rel="stylesheet" href="subcollections.css?v=<VERSION>">',
+                 '  subcollections.attach(item);', '  subcollections.close();'):
+        source = source.replace(line + "\n", "")
+    return source
+
+
 def detail_diff(ctx):
     if not any(path.startswith(DETAIL_DIR) for path in ctx.changes):
         return result(f"no detail asset changed vs {ctx.base[:7]}", [])
@@ -196,7 +210,8 @@ def detail_diff(ctx):
                 allowed.update(f"assets/zones/{room}-{n}.webp" for n in (640, 1024, 1600))
 
     problems = []
-    new_wall = any(DECEMBER_ADDITIONS[iid] == "posters-c" for iid in added)
+    new_wall = (any(DECEMBER_ADDITIONS[iid] == "posters-c" for iid in added)
+                and not any(z["id"] == "posters-c" for z in old["zones"]))
     if new_wall:
         old = add_poster_room(old)
         for size in (640, 1024, 1600):
@@ -205,7 +220,11 @@ def detail_diff(ctx):
             if (ROOT / path).read_bytes() != source.read_bytes():
                 problems.append(f"{path}: expected the empty wall from posters-b")
             allowed.add(path)
+    # Subcollection JSON and WebPs are checked for membership, schema and orphans separately.
+    allowed.update({"data/README.md", "subcollections.js", "subcollections.css"})
     for path in paths:
+        if re.fullmatch(r"(?:data/subcollections/[\w-]+\.json|assets/subcollections/[\w-]+/[\w-]+\.webp)", path):
+            continue
         if path in allowed or (path.startswith(DETAIL_DIR) and path.endswith(".webp")):
             continue
         if path == "data/catalog.json":
@@ -226,7 +245,7 @@ def detail_diff(ctx):
                 continue
         if path in CACHE_FILES and (ROOT / path).is_file():
             before = git("show", f"{base}:{path}").decode()
-            if only_cache_tokens(before) == only_cache_tokens((ROOT / path).read_text()):
+            if frontend_without_collections(before) == frontend_without_collections((ROOT / path).read_text()):
                 continue
         if path.startswith("tools/checks/") or path == "tools/check_all.py":
             continue
@@ -244,7 +263,7 @@ def cache_version(ctx):
     problems = []
     if not current:
         problems.append("app.js: expected one ASSET_V assignment")
-    for name in ("index.html", "app.js", "styles.css", "favicon.svg"):
+    for name in ("index.html", "app.js", "styles.css", "subcollections.js", "subcollections.css", "favicon.svg"):
         source = (ROOT / name).read_text()
         for match in URL_VERSION.finditer(source):
             version = match[2]

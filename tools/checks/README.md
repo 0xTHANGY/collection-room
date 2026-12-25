@@ -40,3 +40,9 @@ Run `python3 tools/build_color_sort.py` to rebuild the palette with Pillow and N
 Each entry stores hue in degrees, HSV saturation, HSL lightness as a percentage, neutral classification, a numeric ascending sort key and a padding adjustment in 5% steps. Only pixels with alpha of at least 128 contribute. Records without photos use null entries and keep catalog order.
 
 Run `python3 tools/check_all.py --slow --only atlas` to check the localized gallery, image decoding, ordering, desktop and mobile grids, filters and modal history in Chromium.
+
+## Subcollections and December 25 additions
+
+The `subcollections` check verifies parent links, local images, confidence counts, source link formats, the two lower-door detail views and the excluded badge area on the upper door. The browser check `--slow --only collection_locators` tests all numbered markers at desktop and mobile widths. See [the data schema](../../data/README.md).
+
+The new cutouts are `poster-036` and `poster-037` in Posters C and `toys-119` in Objects B. The diff check allows the subcollection dialog block, two item hooks, new JS and CSS, linked data and assets, plus the shelf positions listed for `toys-119`.

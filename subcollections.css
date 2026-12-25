@@ -1,0 +1,273 @@
+.collection-actions:not(:empty) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 18px;
+  margin-top: 18px;
+}
+.collection-actions button {
+  border: 0;
+  min-height: var(--target);
+  padding: 0;
+  background: transparent;
+}
+.collection-actions .collection-open {
+  padding: 0 18px;
+  color: var(--paper);
+  background: var(--accent);
+  border-radius: 4px;
+}
+.collection-open:hover { background: var(--ink); }
+.collection-view { text-decoration: underline; text-underline-offset: 4px; }
+
+#collection-dialog[open], #collection-photo[open] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: min(1360px, 96vw);
+  height: 94dvh;
+  max-width: none;
+  max-height: none;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  align-content: stretch;
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+#collection-dialog::backdrop, #collection-photo::backdrop {
+  background: #25271fc9;
+  backdrop-filter: none;
+}
+.collection-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px 8px 24px;
+  gap: 16px;
+}
+.collection-top h2 { font-size: var(--type-subhead); margin: 0; }
+.collection-top .close {
+  position: static;
+  background: none;
+  border: 0;
+  width: var(--target);
+  height: var(--target);
+  flex: none;
+}
+.collection-filters, .slot-query, #slot-status, .locator-tools, .slot-summary, .slot-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.collection-filters {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding: 0 24px 16px;
+}
+#collection-dialog :is(input, select), .locator-tools button, #slot-reset, #slot-toggle {
+  font: inherit;
+  min-width: 0;
+  color: inherit;
+  border: 1px solid #b1b3a4;
+  border-radius: 4px;
+  background: #ffffff65;
+  height: 40px;
+  padding: 0 10px;
+}
+.slot-query { flex: 1 1 460px; max-width: 720px; }
+#slot-search { flex: 1; }
+#slot-reset { flex: none; }
+#slot-status { flex-wrap: wrap; }
+#slot-status button, .slot-badge {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--tone, var(--ink));
+  font-size: var(--type-small);
+  white-space: nowrap;
+}
+[data-status="verified"] { --tone: #30604c; }
+[data-status="likely"] { --tone: #8d500f; }
+[data-status="unresolved"] { --tone: #506077; }
+[data-status="occluded"] { --tone: #7b425a; }
+#slot-status button {
+  border-radius: 24px;
+  padding: 7px 11px;
+  font-weight: 600;
+}
+#slot-status button[aria-pressed="true"] { background: var(--tone, var(--ink)); color: white; }
+#collection-dialog button:disabled { opacity: .62; cursor: default; }
+#slot-status button:enabled:hover { border-color: var(--tone, var(--ink)); }
+#collection-dialog :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.collection-content {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: minmax(0, 46fr) minmax(0, 54fr);
+}
+.locator, .slot-results {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+}
+.locator { padding: 0 20px 20px; background: #eae6dc; }
+.locator-tools, .slot-summary { min-height: 60px; }
+.locator-tools { justify-content: end; }
+.locator-tools button { width: 40px; flex: none; }
+#collection-dialog #slot-view:disabled {
+  background: transparent;
+  border-color: transparent;
+  appearance: none;
+  padding-left: 0;
+  opacity: 1;
+}
+#slot-view { margin-right: auto; font-weight: bold; }
+.locator-scroll {
+  position: relative;
+  overflow: auto;
+  display: flex;
+  background: #dcd7ca;
+  overscroll-behavior: contain;
+}
+#slot-map { margin: auto; position: relative; flex: none; isolation: isolate; }
+#slot-map img { display: block; width: 100%; height: 100%; }
+.slot-marker {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  font: 700 min(11px, var(--diameter) * .45)/1 var(--sans);
+  width: var(--diameter);
+  height: var(--diameter);
+  background: var(--tone);
+  padding: 0;
+  color: white;
+  border: 1px solid white;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px #1118;
+}
+.slot-marker::before {
+  content: '';
+  position: absolute;
+  height: 1px;
+  box-shadow: 0 0 2px black;
+  background: white;
+  top: 50%;
+  left: calc(50% + 12px);
+  width: max(0px, var(--length) - 12px);
+  transform-origin: -12px 50%;
+  transform: rotate(var(--angle));
+  pointer-events: none;
+}
+#slot-map .slot-marker:is([aria-current], :hover, :focus-visible) {
+  background: #fff4c9;
+  color: #241c10;
+  z-index: 1;
+  outline: 3px solid #342817;
+  border-color: white;
+  box-shadow: 0 0 0 5px white;
+}
+#slot-map:has([aria-current]) .slot-marker:not([aria-current], :hover, :focus-visible) { opacity: .66; }
+.slot-summary { justify-content: space-between; color: var(--muted); padding: 0 20px; }
+#slot-toggle { display: none; }
+#slot-cards {
+  display: grid;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 4px 20px 20px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: 12px;
+  align-content: start;
+}
+.slot-card {
+  position: relative;
+  background: #fffcf6;
+  padding: 12px;
+  border: 1px solid var(--line);
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-size: var(--type-small);
+  line-height: var(--leading-compact);
+}
+.slot-card:hover, .slot-card:focus-within { border-color: var(--tone); }
+.slot-card.selected { outline: 2px solid var(--tone); background: #fff8df; }
+.slot-heading { justify-content: space-between; margin-bottom: 8px; }
+.slot-number {
+  font-weight: bold;
+  background: transparent;
+  border: 0;
+  padding: 4px 0;
+  color: var(--tone);
+}
+.slot-card { cursor: pointer; }
+.slot-image, .slot-placeholder {
+  display: grid;
+  width: 100%;
+  place-items: center;
+  height: 138px;
+  padding: 0;
+  border: 0;
+  margin-bottom: 10px;
+}
+.slot-image { position: relative; background: white; cursor: zoom-in; }
+.slot-image img { width: 100%; height: 138px; object-fit: contain; }
+.slot-placeholder { background: #efede5; color: var(--muted); text-align: center; }
+.slot-position { color: var(--muted); font-size: 12px; }
+.slot-card h3 { margin: 6px 0; font-size: var(--type-body); }
+.slot-meta, .slot-note { margin: 4px 0; }
+.slot-notes, .slot-source { position: relative; }
+.slot-notes summary, .slot-source {
+  display: inline-block;
+  padding: 9px 0 4px;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.slot-notes summary::after { content: ' ＋'; }
+.slot-notes[open] summary::after { content: ' −'; }
+#collection-photo[open] {
+  width: min(1060px, 96vw);
+  grid-template-rows: auto minmax(0, 1fr);
+}
+#photo-large { min-height: 0; background: white; }
+#photo-large img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 860px) {
+  #collection-dialog[open], #collection-photo[open] { width: 100vw; height: 100dvh; }
+  .collection-top { padding: 6px 8px 4px 14px; gap: 4px; }
+  .collection-top h2 { font-size: 17px; }
+  .collection-filters { padding: 0 12px 10px; }
+  #slot-status, .slot-query { gap: 4px; }
+  #slot-status { width: 100%; flex-wrap: nowrap; justify-content: space-between; }
+  #slot-status button {
+    flex: 1 1 auto;
+    min-width: 0;
+    border-radius: 6px;
+    font-size: 12px;
+    padding: 4px;
+  }
+  .slot-total { display: block; font-size: var(--type-body); }
+  #collection-dialog :is(input, select), #slot-reset { padding: 0 6px; }
+  .slot-query { flex-wrap: wrap; max-width: none; }
+  #collection-dialog #slot-search { font-size: 16px; flex: 1 0 100%; }
+  .slot-query select { flex: 1; }
+  .collection-content { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+  .slot-results { display: contents; }
+  .slot-summary { grid-row: 1; padding: 0 12px; min-height: 52px; }
+  .locator { grid-row: 2; padding: 0 10px 10px; }
+  #slot-toggle { display: block; }
+  #collection-dialog:not(.show-map) .locator, #collection-dialog.show-map #slot-cards { display: none; }
+  #slot-cards { padding: 4px 10px 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .slot-card { padding: 9px; }
+}
+@media (max-width: 374px) {
+  #slot-status { flex-wrap: wrap; }
+  .slot-total { display: inline; }
+  #slot-status button { padding: 6px; }
+}
+@media (max-height: 540px) {
+  #collection-dialog[open] { overflow-y: auto; grid-template-rows: auto auto minmax(340px, 1fr); }
+  #collection-dialog .collection-top { position: sticky; top: 0; z-index: 3; background: var(--paper); }
+}
+#collection-dialog #map-labels { width: auto; font-size: var(--type-small); }
+#collection-dialog #map-labels[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+#slot-map.hide-numbers .slot-marker { visibility: hidden; }
