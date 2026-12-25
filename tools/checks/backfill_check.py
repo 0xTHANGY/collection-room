@@ -60,6 +60,8 @@ def check():
                 error("invalid citation")
             if "review_image_url" in source and not url(source["review_image_url"]):
                 error("invalid visual reference")
+            if any(not url(ref) for ref in source.get("additional_image_urls", [])):
+                error("invalid alternate product view")
             date.fromisoformat(source["accessed"])
             urls.add(source["url"])
         evidence = entry["evidence"]

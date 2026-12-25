@@ -1,4 +1,24 @@
 {
+  "accessory-001": {
+    "id": "accessory-001",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://brigittetanaka.com/en/products/organza-caviar-pouch",
+        "title": "Organza caviar pouch – Brigitte Tanaka",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://brigittetanaka.com/cdn/shop/files/PochettebrodeeCaviar_800x.png?v=1790944540"
+      }
+    ],
+    "evidence": {},
+    "notes": "官网 Caviar 包与藏品中蓝色款的图案相符，未同时核实粉色款。该条为组合，暂不整组赋值。",
+    "detail_image": null
+  },
   "batch2-001": {
     "id": "batch2-001",
     "status": "probable",
@@ -16,6 +36,26 @@
     ],
     "evidence": {},
     "notes": "球场活动款有相似字样，但无法从单面核实另一面 NY 标及面料。",
+    "detail_image": null
+  },
+  "batch2-002": {
+    "id": "batch2-002",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.onelove0702.com/?pid=181941440",
+        "title": "ONLY NY オンリーニューヨーク New York Special T-Shirt",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img13.shop-pro.jp/PA01278/677/product/181941440.jpg?cmsp_timestamp=20240728122117"
+      }
+    ],
+    "evidence": {},
+    "notes": "热狗与文字版式相近，但零售图为白底，未找到同一黑色版本。",
     "detail_image": null
   },
   "batch2-006": {
@@ -1471,22 +1511,50 @@
   },
   "batch2-110": {
     "id": "batch2-110",
-    "status": "probable",
-    "brand": "",
-    "officialName": "",
+    "status": "verified",
+    "brand": "Nike",
+    "officialName": "2014 Michigan State Rose Bowl Champions Snapback Hat",
     "series": "",
     "year": "",
     "size": "",
     "sources": [
+      {
+        "url": "https://www.ebay.com/itm/206568152984",
+        "title": "Nike Team 2014 Michigan State Rose Bowl Champions Snapback Hat NWT | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/GK8AAeSwf8pqrs38/s-l1600.webp",
+        "additional_image_urls": [
+          "https://i.ebayimg.com/images/g/vnAAAeSwnyhqrs4J/s-l1600.webp"
+        ]
+      },
       {
         "url": "https://www.ebay.com/itm/266408589105",
         "title": "Michigan State Spartans 2014 Rose Bowl Champions Nike Official NCAA Cap | eBay",
         "accessed": "2026-12-25"
       }
     ],
-    "evidence": {},
-    "notes": "侧面玫瑰碗标相近，正面图的年份居中，馆藏年份靠左。",
-    "detail_image": null
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/206568152984"
+      ],
+      "officialName": [
+        "https://www.ebay.com/itm/206568152984"
+      ]
+    },
+    "notes": "转售页的新照片可见左上角小号 2014、浅灰色双行刺绣、黑色平檐。侧图核实玫瑰碗百届纪念章，背图核实白勾和调节扣。排除年份居中的另一款。",
+    "detail_image": {
+      "source_url": "https://i.ebayimg.com/images/g/IBAAAeSwUuBqrs3w/s-l1600.webp",
+      "source_page": "https://www.ebay.com/itm/206568152984",
+      "sha256": "8ffd18dace39e4bc251e536c50563dc296c23f23055b8369376eb9ca9f453ee1",
+      "local_files": [
+        "assets/items/detail/batch2-110-800.webp",
+        "assets/items/detail/batch2-110-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-110-800.webp": "7c4d6f793147dc729de34044a7eb9d2fa16c8d2c2b0d19aa872fa9219cb93141",
+        "assets/items/detail/batch2-110-400.webp": "dab5595b6c42b04149b73f31a47f0fec63cfc08e7895aebf604d1eef9076115c"
+      }
+    }
   },
   "batch2-111": {
     "id": "batch2-111",
@@ -1505,6 +1573,26 @@
     ],
     "evidence": {},
     "notes": "配色、圆章与拼接均不同。",
+    "detail_image": null
+  },
+  "batch2-114": {
+    "id": "batch2-114",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/skims-x-tnf-retro-denali-fleece-gloves-sienna",
+        "title": "SKIMS x TNF Retro Denali Fleece Gloves Sienna - FW24 - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/SKIMS-x-TNF-Retro-Denali-Fleece-Gloves-Sienna.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1733853270&w=700"
+      }
+    ],
+    "evidence": {},
+    "notes": "同系列手套参考图为浅棕带拉链，馆藏深色手套没有这一结构。",
     "detail_image": null
   },
   "batch2-116": {
@@ -2047,9 +2135,16 @@
     "series": "",
     "year": "",
     "size": "",
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://www.svalbardvibe.com/products/beanie-ny-alesund",
+        "title": "BEANIE NY-ÅLESUND – Svalbard Vibe",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.svalbardvibe.com/cdn/shop/files/20241015_171740.jpg?v=1729008931&width=1445"
+      }
+    ],
     "evidence": {},
-    "notes": "未找到同时匹配象牙色、蓝色 NY-ÅLESUND 织标和北极熊的实拍。",
+    "notes": "同名零售款为黑色圆章，未找到同时匹配象牙色、DEVOLD 织标和北极熊刺绣的实拍。",
     "detail_image": null
   },
   "batch2-146": {
@@ -4107,6 +4202,94 @@
     "notes": "深蓝斜盖、黑色网袋、亮色绳带与红色提环相符。零售标题拼作 Hrid，与目录 name 的 HRUD 有别。",
     "detail_image": null
   },
+  "batch2-386": {
+    "id": "batch2-386",
+    "status": "verified",
+    "brand": "Topologie",
+    "officialName": "Phone Sacoche 90",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://eu.topologie.com/collections/fw26/products/phone-sacoche-90?variant=47474184192084",
+        "title": "Phone Sacoche 90 – Topologie EU",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://eu.topologie.com/cdn/shop/files/PhoneSacoche90Moss_Packshot1_900x.jpg?v=1772436736"
+      },
+      {
+        "url": "https://topologie.jp/products/phone-sacoche-90",
+        "title": "Phone Sacoche 90（フォンサコッシュ90） – Topologie (トポロジー)",
+        "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://intl.topologie.com/products/phone-sacoche",
+        "title": "Phone Sacoche – Topologie INTL",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://eu.topologie.com/collections/fw26/products/phone-sacoche-90?variant=47474184192084"
+      ],
+      "officialName": [
+        "https://eu.topologie.com/collections/fw26/products/phone-sacoche-90?variant=47474184192084"
+      ]
+    },
+    "notes": "实拍中标志竖向、双拉链在右边；把包横放后，绳环、角褶与 Moss 的 Phone Sacoche 90 对应。目录原款名与尺寸属于竖版，建议核对，暂不填尺寸。",
+    "detail_image": null
+  },
+  "batch2-388": {
+    "id": "batch2-388",
+    "status": "verified",
+    "brand": "Nike × V.A.A.",
+    "officialName": "",
+    "series": "The Codes",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.cafr.ebay.ca/itm/377722485183",
+        "title": "Casquette chapeau Nike x VAA Virgil Abloh The Codes NYC « logo » violet marine 47 2026 NEUVE | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/~T4AAeSw2J5rG1Px/s-l500.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.cafr.ebay.ca/itm/377722485183"
+      ],
+      "series": [
+        "https://www.cafr.ebay.ca/itm/377722485183"
+      ]
+    },
+    "notes": "深蓝帽身、紫色带引号 LOGO、轮廓式勾形刺绣和 47 CLEAN UP 贴纸均与转售照片一致。",
+    "detail_image": null
+  },
+  "batch2-389": {
+    "id": "batch2-389",
+    "status": "verified",
+    "brand": "",
+    "officialName": "“ARTWORK” Cap",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://canary---yellow.com/products/artwork-cap",
+        "title": "“ARTWORK” Cap – Canary Yellow",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://canary---yellow.com/cdn/shop/files/120826_VAA_VAAArtworksCap_0150.jpg?v=1796837067&width=1445"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://canary---yellow.com/products/artwork-cap"
+      ]
+    },
+    "notes": "宝蓝色、居中的白色带引号 ARTWORK 与同色帽檐车线相符。按商店标题记录款名。",
+    "detail_image": null
+  },
   "cr-001": {
     "id": "cr-001",
     "status": "verified",
@@ -4269,6 +4452,40 @@
       }
     }
   },
+  "cr-006": {
+    "id": "cr-006",
+    "status": "verified",
+    "brand": "Bode",
+    "officialName": "School of Music Polo",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://aperture-app.com/products/189e9de5-7d1b-49fb-a589-dd664eab12d9",
+        "title": "Navy and Ivory Yale University Polo - BODE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/1218/8970/files/Yale_MRP26CS014_MDM_FLeece_FRONT.jpg?v=1785252411&width=1200"
+      },
+      {
+        "url": "https://bode.com/collections/bode-and-yale-norfolk-chamber-music-festival/products/school-of-music-polo-blue",
+        "title": "School of Music Polo – BODE",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://aperture-app.com/products/189e9de5-7d1b-49fb-a589-dd664eab12d9",
+        "https://bode.com/collections/bode-and-yale-norfolk-chamber-music-festival/products/school-of-music-polo-blue"
+      ],
+      "officialName": [
+        "https://aperture-app.com/products/189e9de5-7d1b-49fb-a589-dd664eab12d9",
+        "https://bode.com/collections/bode-and-yale-norfolk-chamber-music-festival/products/school-of-music-polo-blue"
+      ]
+    },
+    "notes": "海军蓝开领、五行浅色 Yale 字样、左袖三条立体横褶和前短后长的下摆与零售图一致。品牌确认系列，未据书写的学校历史推断年份。",
+    "detail_image": null
+  },
   "cr-008": {
     "id": "cr-008",
     "status": "probable",
@@ -4311,6 +4528,96 @@
     ],
     "evidence": {},
     "notes": "浅蓝细条纹、宽水手领和蓬袖接近，但零售实拍为四扣，馆藏卡片和图层均绘有六扣且领边弧度不同。暂不采用。",
+    "detail_image": null
+  },
+  "poster-002": {
+    "id": "poster-002",
+    "status": "verified",
+    "brand": "",
+    "officialName": "ApeFest 2022 New York - Day 1 Poster",
+    "series": "ApeFest 2022 New York",
+    "year": 2022,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5",
+        "title": "ApeFest 2022 New York - Day 1 Poster | BAYC P2P",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://boredapeyachtclub.com/_next/image?q=95&url=https%3A%2F%2Fcdn.boredapeyachtclub.com%2Fuploads%2Fmarketplace%2F0xae7ff4420c95bb5244db06702c1d96001e285cf2-8354f7dd-80f9-40a1-8469-f4328c4e7712.jpg&w=3840"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5"
+      ],
+      "series": [
+        "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5"
+      ],
+      "year": [
+        "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5"
+      ]
+    },
+    "notes": "活动首日海报的红衣人物、绿色手臂、桌面小猿和标题逐一对应。下方另外三天的画面不同，未沿用此来源。",
+    "detail_image": null
+  },
+  "poster-003": {
+    "id": "poster-003",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5",
+        "title": "ApeFest 2022 New York - Day 1 Poster | BAYC P2P",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://boredapeyachtclub.com/_next/image?q=95&url=https%3A%2F%2Fcdn.boredapeyachtclub.com%2Fuploads%2Fmarketplace%2F0xae7ff4420c95bb5244db06702c1d96001e285cf2-8354f7dd-80f9-40a1-8469-f4328c4e7712.jpg&w=3840"
+      }
+    ],
+    "evidence": {},
+    "notes": "只核实了第一天的海报。该件为高楼与红衣站立人物，未取得同画面的原始发布页。",
+    "detail_image": null
+  },
+  "poster-004": {
+    "id": "poster-004",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5",
+        "title": "ApeFest 2022 New York - Day 1 Poster | BAYC P2P",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://boredapeyachtclub.com/_next/image?q=95&url=https%3A%2F%2Fcdn.boredapeyachtclub.com%2Fuploads%2Fmarketplace%2F0xae7ff4420c95bb5244db06702c1d96001e285cf2-8354f7dd-80f9-40a1-8469-f4328c4e7712.jpg&w=3840"
+      }
+    ],
+    "evidence": {},
+    "notes": "只核实了第一天的海报。该件为深红色室内场景，未取得同画面的原始发布页。",
+    "detail_image": null
+  },
+  "poster-005": {
+    "id": "poster-005",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://boredapeyachtclub.com/p2p/apefest-2022-new-york-day-1-poster-077dfcb5",
+        "title": "ApeFest 2022 New York - Day 1 Poster | BAYC P2P",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://boredapeyachtclub.com/_next/image?q=95&url=https%3A%2F%2Fcdn.boredapeyachtclub.com%2Fuploads%2Fmarketplace%2F0xae7ff4420c95bb5244db06702c1d96001e285cf2-8354f7dd-80f9-40a1-8469-f4328c4e7712.jpg&w=3840"
+      }
+    ],
+    "evidence": {},
+    "notes": "只核实了第一天的海报。该件为水面及远处城市，未取得同画面的原始发布页。",
     "detail_image": null
   },
   "poster-008": {
@@ -4534,6 +4841,26 @@
     "notes": "红蓝弧形、黑色大叶片、小黄块与绿色球的组合对应。未据图推定吊饰尺寸。",
     "detail_image": null
   },
+  "poster-019": {
+    "id": "poster-019",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://citylightssf.com/products/mirror-ball-round-led-multi-light-pendant-light-by-tom-dixon",
+        "title": "Mirror Ball Round LED Multi Light Pendant Light – City Lights SF",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://citylightssf.com/cdn/shop/products/tom-dixon-mirror-ball-round-led-multi-light-pendant-light-03.jpg?v=1735136363&width=1946"
+      }
+    ],
+    "evidence": {},
+    "notes": "镜面球灯下半部有白色扩散罩，不能确认现有灯具的品牌和款名。",
+    "detail_image": null
+  },
   "poster-025": {
     "id": "poster-025",
     "status": "verified",
@@ -4583,6 +4910,26 @@
       ]
     },
     "notes": "长方形绿色长绒地毯，白色带引号 WET GRASS 字样位于中央。",
+    "detail_image": null
+  },
+  "poster-027": {
+    "id": "poster-027",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/67820001-virgil-abloh-virgil-abloh-options-poster",
+        "title": "Virgil Abloh Virgil Abloh “Options” Poster | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/46232981/7c70f3b3a23441438fa4c79dcbafc450?auto=format"
+      }
+    ],
+    "evidence": {},
+    "notes": "参考画面不是馆藏蓝字拼贴版，不能据其他单品或展览名补填海报信息。",
     "detail_image": null
   },
   "poster-028": {
@@ -4661,6 +5008,26 @@
       ]
     },
     "notes": "上海展览电车、街角树木及下方题字构图一致。只核对原画，未确认装裱批次。",
+    "detail_image": null
+  },
+  "poster-031": {
+    "id": "poster-031",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.vogue.com.cn/fashion/brand_news/news_101gc6e260728d77.html",
+        "title": "LOUIS VUITTON 路易威登《飞行、航行、旅行》展览",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img3.selfimg.com.cn/uedvoguecms/2018/11/09/1541732298_rO56Wr.png"
+      }
+    ],
+    "evidence": {},
+    "notes": "同一展览的其他宣传画为橙色飞机图，未见对应的船舷、街景和行李箱构图。",
     "detail_image": null
   },
   "poster-032": {
@@ -6021,6 +6388,26 @@
     "notes": "海军蓝圆领、领下三角线、飞象和小老鼠的姿态及配色吻合。",
     "detail_image": null
   },
+  "today-121": {
+    "id": "today-121",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.2ndstreet.jp/goods/detail/goodsId/2326751986553/shopsId/30860",
+        "title": "MARTINE ROSE(マーティンローズ) / 歌舞伎和柄アロハシャツ/半袖シャツ/L/ポリエステル/BLU/総柄/S10MR429W | 古着の販売・通販ならセカンドストリート",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn2.2ndstreet.jp/img/pc/goods/232675/19/86553/1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "印花构图接近，但候选是蓝底，未核对到相同的黄绿色底。",
+    "detail_image": null
+  },
   "today-122": {
     "id": "today-122",
     "status": "unresolved",
@@ -6039,6 +6426,53 @@
     ],
     "evidence": {},
     "notes": "同为蓝色提花，候选没有馆藏的大幅人像图案。",
+    "detail_image": null
+  },
+  "today-136": {
+    "id": "today-136",
+    "status": "verified",
+    "brand": "The North Face Purple Label",
+    "officialName": "7oz H/S Pocket Tee",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.sheth.jp/?pid=169012980",
+        "title": "THE NORTH FACE PURPLE LABEL - 7oz H/S Pocket Tee(NT3103N)正規取扱商品 - Sheth Online Store - シスオンラインストア",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img07.shop-pro.jp/PA01385/487/product/169012980_o4.jpg?cmsp_timestamp=20220713144843"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://store.sheth.jp/?pid=169012980"
+      ],
+      "officialName": [
+        "https://store.sheth.jp/?pid=169012980"
+      ]
+    },
+    "notes": "米白宽袖，胸前五角贴袋上的同色小标、领口和版型与零售页细节对应。",
+    "detail_image": null
+  },
+  "today-138": {
+    "id": "today-138",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.nordstrom.com/browse/women/clothing?filterByBrand=thom-browne",
+        "title": "Women's Thom Browne Clothing | Nordstrom",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://n.nordstrommedia.com/it/56bd2229-4407-470a-9e30-5ce09bc73829.jpeg?dpr=2&h=368&w=240"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色短袖未见馆藏口袋上的横向三色饰条。",
     "detail_image": null
   },
   "today-139": {
@@ -6096,6 +6530,58 @@
       ]
     },
     "notes": "黑色连帽硬壳，左胸标、胸袋拉链与左袖袋的相对位置一致。",
+    "detail_image": null
+  },
+  "today-237": {
+    "id": "today-237",
+    "status": "verified",
+    "brand": "Arc’teryx",
+    "officialName": "",
+    "series": "Kyanite",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://arcteryx.com/us/en/shop/womens/kyanite-lt-hoody-9645?Email=em_cam_outd_reg_nap_eng_s26_na_nam_ca_nap_no_2_back-in-stock_prod&LKNM=2x1_Product_1&RID=200767145&UUID=b61357e9-a775-48aa-9b8f-c4fb6ad12e85&bvstate=pg%3A2%2Fct%3Ar",
+        "title": "Kyanite LT Hoody Women's | Arc'teryx United States",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images-dynamic-arcteryx.imgix.net/details/1350x1710/S26-X000009645-Kyanite-LT-Hoody-Black-Women-s-Front-View.jpg"
+      },
+      {
+        "url": "https://www.steigenberger-sport.de/products/arcteryx-kyanite-lightweight-hoody-women",
+        "title": "Arcteryx KYANITE LT HOODY WOMEN'S,BLACK,XXS Damen – Steigenberger Sport - Aschau i. Chiemgau",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://arcteryx.com/us/en/shop/womens/kyanite-lt-hoody-9645?Email=em_cam_outd_reg_nap_eng_s26_na_nam_ca_nap_no_2_back-in-stock_prod&LKNM=2x1_Product_1&RID=200767145&UUID=b61357e9-a775-48aa-9b8f-c4fb6ad12e85&bvstate=pg%3A2%2Fct%3Ar"
+      ],
+      "series": [
+        "https://arcteryx.com/us/en/shop/womens/kyanite-lt-hoody-9645?Email=em_cam_outd_reg_nap_eng_s26_na_nam_ca_nap_no_2_back-in-stock_prod&LKNM=2x1_Product_1&RID=200767145&UUID=b61357e9-a775-48aa-9b8f-c4fb6ad12e85&bvstate=pg%3A2%2Fct%3Ar"
+      ]
+    },
+    "notes": "黑色修身连帽、两侧拉链袋、弧形下摆和左下小标位置吻合。只记录系列，不指定尺码和货号。",
+    "detail_image": null
+  },
+  "today-238": {
+    "id": "today-238",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.outsidersstore.com/products/arc-teryx-men-s-nodin-jacket-233045-velvet-sand",
+        "title": "Arc'teryx Men's Nodin Jacket - Velvet Sand – Outsiders Store UK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.outsidersstore.com/cdn/shop/files/233045920_OS.jpg?v=1694691038"
+      }
+    ],
+    "evidence": {},
+    "notes": "图片为胸前标与连帽款式，馆藏是袖标立领。目录的 Nodin 款名需复核。",
     "detail_image": null
   },
   "today-239": {
@@ -6287,6 +6773,152 @@
     ],
     "evidence": {},
     "notes": "品牌展示为短款，不能确认裤长、抽绳与馆藏相同。",
+    "detail_image": null
+  },
+  "today-316": {
+    "id": "today-316",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.acnestudios.com/us/en/acne-studios-2021f-mid-crease/A00726-863.html",
+        "title": "Acne Studios - Regular fit jeans - 2021F - Mid Blue",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.acnestudios.com/dw/image/v2/AAXV_PRD/on/demandware.static/-/Sites-acne-product-catalog/default/dwca9ad048/images/A0/A00726-/2000x/A00726-863_FLAT.jpg?sw=750&sh=1125"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为中蓝阔腿，品牌图有明显裤线，不能确认与藏品相同的洗水和破损位置。",
+    "detail_image": null
+  },
+  "today-318": {
+    "id": "today-318",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://galaxies.theshop.jp/items/133465007",
+        "title": "00s AMERICANINO WASHED BAGGY DENIM | GALAXIES",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/b5a1d3173139518a942dc5828cacbb61.jpg?im=Resize%2Cwidth%3D1200%2Ctype%3Dnormal&imformat=generic&q=90"
+      }
+    ],
+    "evidence": {},
+    "notes": "颜色接近，但参考图是其他品牌，裤脚版型不符。",
+    "detail_image": null
+  },
+  "today-319": {
+    "id": "today-319",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.americanvintage-store.com/us/en/IZU05BH25-BROVIN.html",
+        "title": "Women's joggers Izubird - FOG VINTAGE Grey - H25 | American Vintage United States",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.americanvintage-store.com/dw/image/v2/BGNV_PRD/on/demandware.static/-/Sites-master-catalog/default/dw39dedd61/images/productPictures/H25/IZU05BH25/IZU05BH25-BROVIN-1-large.jpg?sw=90&sh=143"
+      }
+    ],
+    "evidence": {},
+    "notes": "Izubird 候选为浅灰束脚，不符合馆藏深色直筒和口袋样式。",
+    "detail_image": null
+  },
+  "today-321": {
+    "id": "today-321",
+    "status": "verified",
+    "brand": "Bode",
+    "officialName": "Tiny Zoo Shorts",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/88c95495_bode-white-tiny-zoo-shorts_bode",
+        "title": "Bode White Tiny Zoo Shorts Bode",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/b00be5b3-09b7-40ec-a4c6-c473d171de21/white-tiny-zoo-shorts.jpg"
+      },
+      {
+        "url": "https://bode.com/products/tiny-zoo-shorts",
+        "title": "Tiny Zoo Shorts – BODE",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/88c95495_bode-white-tiny-zoo-shorts_bode",
+        "https://bode.com/products/tiny-zoo-shorts"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/88c95495_bode-white-tiny-zoo-shorts_bode",
+        "https://bode.com/products/tiny-zoo-shorts"
+      ]
+    },
+    "notes": "米白抽绳短裤两侧裤脚的粉色动物贴布、方向、大小与实物图相符。",
+    "detail_image": null
+  },
+  "today-389": {
+    "id": "today-389",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://mygemma.com/en-nl/products/120122-balenciaga-pale-rose-leather-mini-city-with-logo-strap",
+        "title": "Balenciaga Pale Rose Leather Mini City with Logo Strap | myGemma | NL | Item #120122",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://mygemma.com/cdn/shop/products/120122-fv_1200x.jpg?v=1654046157"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色小号同系列相近，候选的提手、肩带和五金无法完全对应。",
+    "detail_image": null
+  },
+  "today-391": {
+    "id": "today-391",
+    "status": "verified",
+    "brand": "Bottega Veneta",
+    "officialName": "",
+    "series": "Padded Cassette Nylon Stitch",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fwrd.com/product-bottega-veneta-small-padded-cassette-nylon-stitch-in-deep-blue-white/BOTT-MY227/?d=Mens",
+        "title": "Bottega Veneta Small Padded Cassette Nylon Stitch in Deep Blue & White | FWRD",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://is8.fwrdassets.com/images/p/fw/45/BOTT-MY227_V1.jpg"
+      },
+      {
+        "url": "https://bobobobo.com/products/small-padded-cassette-nylon-stitch",
+        "title": "Small Padded Cassette Nylon Stitch",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.fwrd.com/product-bottega-veneta-small-padded-cassette-nylon-stitch-in-deep-blue-white/BOTT-MY227/?d=Mens"
+      ],
+      "series": [
+        "https://www.fwrd.com/product-bottega-veneta-small-padded-cassette-nylon-stitch-in-deep-blue-white/BOTT-MY227/?d=Mens"
+      ]
+    },
+    "notes": "深蓝色两排三格、白色对比车线和左右侧短格位置吻合。未从实物照片推测尺寸。",
     "detail_image": null
   },
   "today-392": {
@@ -7023,6 +7655,26 @@
     "notes": "白色广口罐中部为通栏红底白字，非小标款。",
     "detail_image": null
   },
+  "toys-007": {
+    "id": "toys-007",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://snapklik.com/en-ca/product/08234PV74O1V5",
+        "title": "Snapklik.com : THERMOS Stainless King Vacuum-Insulated Food Jar",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://m.media-amazon.com/images/I/61ByDK5gjDL.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "白罐候选为金属盖，未对应到白盖及正面红标的版本。",
+    "detail_image": null
+  },
   "toys-008": {
     "id": "toys-008",
     "status": "verified",
@@ -7048,6 +7700,36 @@
       ]
     },
     "notes": "套装中保温瓶的红盖、黄色人物海报和侧面红色提手吻合。只引用套装系列。",
+    "detail_image": null
+  },
+  "toys-009": {
+    "id": "toys-009",
+    "status": "verified",
+    "brand": "Bored Ape Yacht Club",
+    "officialName": "",
+    "series": "ApeFest Hong Kong",
+    "year": 2023,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://boringmerch.com/shop/bayc-bored-ape-yacht-club-flask/",
+        "title": "OUT OF STOCK - BAYC Bored Ape Yacht Club Flask - Boring Merch",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://boringmerch.com/wp-content/uploads/2026/04/baycflask.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://boringmerch.com/shop/bayc-bored-ape-yacht-club-flask/"
+      ],
+      "series": [
+        "https://boringmerch.com/shop/bayc-bored-ape-yacht-club-flask/"
+      ],
+      "year": [
+        "https://boringmerch.com/shop/bayc-bored-ape-yacht-club-flask/"
+      ]
+    },
+    "notes": "银色圆角扁壶、螺旋盖连杆和同一方向的猿头骨图案一致。转售页注明 2023 年香港活动，未确认制造商、材质或容量。",
     "detail_image": null
   },
   "toys-011": {
@@ -7226,6 +7908,26 @@
     "notes": "弧形楼顶、蓝色窗户及左下黄色车相符。",
     "detail_image": null
   },
+  "toys-018": {
+    "id": "toys-018",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://boringmerch.com/shop/bored-ape-yacht-club-basketball-x-round21/",
+        "title": "OUT OF STOCK - BAYC Bored Ape Yacht Club Basketball x Round21 - Boring Merch",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://boringmerch.com/wp-content/uploads/2026/02/round21-x-Board-Ape-Basketball-2.webp"
+      }
+    ],
+    "evidence": {},
+    "notes": "外盒类似，候选球面为 BA YC，藏品朝前的一面为头骨图。目录与 toys-019 的说明疑似互换，暂不把两者归为同一款。",
+    "detail_image": null
+  },
   "toys-019": {
     "id": "toys-019",
     "status": "verified",
@@ -7348,6 +8050,33 @@
       ]
     },
     "notes": "红色 A 字梯、横跨梯腿的白色大字和侧面标志相符。",
+    "detail_image": null
+  },
+  "toys-023": {
+    "id": "toys-023",
+    "status": "verified",
+    "brand": "Mutant Ape Yacht Club",
+    "officialName": "Mutant Ape Yacht Club Skate Deck",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/178528264546",
+        "title": "MAYC Mutant Ape Yacht Club Skate Deck New & In Hand by BAYC Bored Ape | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/LdUAAeSwPdNqj0dt/s-l1600.webp"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/178528264546"
+      ],
+      "officialName": [
+        "https://www.ebay.com/itm/178528264546"
+      ]
+    },
+    "notes": "橙底、顶部的红色脑组织、沿板身的绿色变异图案及底部白色骷髅和 MAYC 字样相同。",
     "detail_image": null
   },
   "toys-029": {
@@ -7860,6 +8589,36 @@
     "notes": "品牌图为深型直壁碗，馆藏较浅且向外展开。",
     "detail_image": null
   },
+  "toys-046": {
+    "id": "toys-046",
+    "status": "verified",
+    "brand": "Astier de Villatte",
+    "officialName": "Mon Cher Cup",
+    "series": "",
+    "year": "",
+    "size": "125 × 105 × 55 mm",
+    "sources": [
+      {
+        "url": "https://www.astierdevillatte.com/en/cups-teapots/1845-mon-cher-cup.html",
+        "title": "Mon Cher Cup",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.astierdevillatte.com/6390-large_default/mon-cher-cup.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.astierdevillatte.com/en/cups-teapots/1845-mon-cher-cup.html"
+      ],
+      "officialName": [
+        "https://www.astierdevillatte.com/en/cups-teapots/1845-mon-cher-cup.html"
+      ],
+      "size": [
+        "https://www.astierdevillatte.com/en/cups-teapots/1845-mon-cher-cup.html"
+      ]
+    },
+    "notes": "品牌图中手写 Mon cher、浅直杯身、卷形把手及薄边相符。尺寸照录自品牌页。",
+    "detail_image": null
+  },
   "toys-048": {
     "id": "toys-048",
     "status": "verified",
@@ -7979,6 +8738,36 @@
       ]
     },
     "notes": "浅粉色圆角三角形盒与上盖压印标志相符。不推断腮红色号。",
+    "detail_image": null
+  },
+  "toys-058": {
+    "id": "toys-058",
+    "status": "verified",
+    "brand": "Shrig Shop",
+    "officialName": "David Shrigley Limited Edition Rug - I'm Special",
+    "series": "",
+    "year": "",
+    "size": "H 200 cm × W 140 cm",
+    "sources": [
+      {
+        "url": "https://shrigshop.com/products/david-shrigley-limited-edition-rug-im-special",
+        "title": "David Shrigley Limited Edition Rug - I'm Special – Shrig Shop",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shrigshop.com/cdn/shop/products/shrig-shop-rug-I_m-Special-1_50493f45-30bb-45e2-8ae4-28936079dc21_2048x.jpg?v=1737115348"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://shrigshop.com/products/david-shrigley-limited-edition-rug-im-special"
+      ],
+      "officialName": [
+        "https://shrigshop.com/products/david-shrigley-limited-edition-rug-im-special"
+      ],
+      "size": [
+        "https://shrigshop.com/products/david-shrigley-limited-edition-rug-im-special"
+      ]
+    },
+    "notes": "浅底手绘椭圆、中央小圈和下方 I’m Special 文字完全对应。尺寸照录自商店。",
     "detail_image": null
   },
   "toys-059": {
@@ -8329,6 +9118,26 @@
     "notes": "三罐金色罐盖、绿红黄图案和白色包装内页相符。",
     "detail_image": null
   },
+  "toys-079": {
+    "id": "toys-079",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://jp.mercari.com/item/m97636241649",
+        "title": "50周年 ハローキティ展 八幡屋磯五郎 コラボ 七味 2点セット - メルカリ",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://static.mercdn.net/item/detail/orig/photos/m97636241649_1.jpg?1745295525"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为联名调味罐但照片看不到罐盖上的黄色书本和白猫构图。",
+    "detail_image": null
+  },
   "toys-080": {
     "id": "toys-080",
     "status": "verified",
@@ -8651,6 +9460,31 @@
     ],
     "evidence": {},
     "notes": "柱体与手工浮雕不同。",
+    "detail_image": null
+  },
+  "toys-099": {
+    "id": "toys-099",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.astierdevillatte.com/en/cups-teapots/1524-product.html",
+        "title": "Regence Tea Cup without Handle",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.astierdevillatte.com/3734-large_default/product.jpg"
+      },
+      {
+        "url": "https://santafedrygoods.com/product/astier-de-villatte-alexandre-tumbler-in-white/",
+        "title": "Astier de Villatte Alexandre Tumbler in White | Santa Fe Dry Goods . Workshop . Wild Life",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "官网同名页面图中杯身下半部有棱，未见浮雕圆章。另一个杯型有浮雕但杯沿不同，保留疑问。",
     "detail_image": null
   },
   "toys-100": {

@@ -228749,7 +228749,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-110-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-110-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-111",
