@@ -637,10 +637,16 @@
         "url": "https://the-fashion-square.com/us/en/women/accessories/p/3cx43yq3/miu-miu-brimmed-polyester-blend-hat",
         "title": "Miu Miu Brimmed polyester blend hat | The Fashion Square",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://www.sypehat.com/index.php?product_id=6203&route=product%2Fproduct",
+        "title": "Miu Miu Bucket Hat | Wide Brim Luxury Designer Fisherman Cap",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.sypehat.com/image/cache/catalog/Product/Bucket%20Hat/YF1561/miu-miu-brand-embroidery-front-logo1-1074x1074.jpg"
       }
     ],
     "evidence": {},
-    "notes": "粉色桶帽为单排白色字标，馆藏为同色双排标。",
+    "notes": "粉色桶帽为单排白色字标，馆藏为同色双排标。另一个双行字标候选为浅蓝色字，帽边也有浅蓝滚边。",
     "detail_image": null
   },
   "batch2-047": {
@@ -751,10 +757,16 @@
         "url": "https://www.makartechnologies.com/products/stranger-things-broadway-musical-new-york-hat-playbill-cup-bag/13398933/",
         "title": "Stranger Things Broadway Musical New York Hat Playbill Cup & Bag",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://www.ebay.com/itm/257313179740",
+        "title": "Stranger Things The First Shadow Broadway Hat First Preview Gift New RARE Unworn | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/WBgAAeSwIexpaqVf/s-l1200.jpg"
       }
     ],
     "evidence": {},
-    "notes": "联售照片可见倒置 NEW YORK，但不能确认商家及图片出处，暂不采用。",
+    "notes": "联售照片可见倒置 NEW YORK，但不能确认商家及图片出处，暂不采用。另一转售款倒置文字是 BROADWAY，与藏品的 NEW YORK 不符。",
     "detail_image": null
   },
   "batch2-052": {
@@ -1116,10 +1128,16 @@
         "url": "https://www.buyma.com/item/130156326/",
         "title": "6万取引突破★UPS速達便利用！MIUMIU 5HC370_キャップ (MiuMiu/キャップ) 5HC370_2CR2_F0229BUYMA",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://ottodisanpietro.com/products/miu-miu-green-baseball-cap-2a001363",
+        "title": "Green baseball cap | Miu Miu | OTTODISANPIETRO",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://ottodisanpietro.com/cdn/shop/files/miu-miu-cap-ottodisanpietro-5HC370-2CR2-F0572.jpg?v=1783681336&width=2048"
       }
     ],
     "evidence": {},
-    "notes": "浅绿双行标相近，但无法从小图确认色号，另一张候选更接近薄荷绿。",
+    "notes": "浅绿双行标相近，但无法从小图确认色号，另一张候选更接近薄荷绿。零售页的 F0572 款有同类帽檐车线，但帽身呈棕褐色。",
     "detail_image": null
   },
   "batch2-068": {
@@ -1389,6 +1407,39 @@
       ]
     },
     "notes": "品牌图中的肩部绒球、前中一排六颗黑绒球、米白衣身及低腰黑裙摆一致。",
+    "detail_image": null
+  },
+  "batch2-095": {
+    "id": "batch2-095",
+    "status": "verified",
+    "brand": "Acne Studios",
+    "officialName": "",
+    "series": "Faraz",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/fc1c1c73_acne-studios-faraz-cotton-panelled-fleece-half-zip-jacket-teal_acne-studios",
+        "title": "Acne Studios - Faraz Cotton-Panelled Fleece Half-Zip Jacket - Teal Acne Studios",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/7306865d-f161-4387-8d2b-57be51269082/image.jpg"
+      },
+      {
+        "url": "https://hbx.com/men/brands/acne-studios/faraz-patch-cotton-sweatshirt",
+        "title": "Acne Studios - Faraz Patch Cotton Sweatshirt | HBX",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A/s3.store.hypebeast.com/media/image/ad/0f/jacket_3_2-ee8f78ea713c55806dd60401c250.jpg?fit=max&q=90&w=720"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/fc1c1c73_acne-studios-faraz-cotton-panelled-fleece-half-zip-jacket-teal_acne-studios"
+      ],
+      "series": [
+        "https://clothbase.com/items/fc1c1c73_acne-studios-faraz-cotton-panelled-fleece-half-zip-jacket-teal_acne-studios"
+      ]
+    },
+    "notes": "蓝绿色绒面、红色立领和前袋、浅色半拉链及两侧绳结都相符。两个零售图的命名不同，只记录共同的 Faraz。",
     "detail_image": null
   },
   "batch2-096": {
@@ -1747,11 +1798,12 @@
       {
         "url": "https://wear.jp/item/15871221/",
         "title": "BEAMS BOY（ビームスボーイ）の「BEAMS BOY / ワイドターバン ヘアバンド（ヘアバンド）」 - WEAR",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://c.imgz.jp/653/13820653/13820653B_16_D_500.jpg"
       }
     ],
     "evidence": {},
-    "notes": "同为蓝色交叉头带，未能确认小标与罗纹。",
+    "notes": "同为蓝色交叉头带，未能确认小标与罗纹。佩戴图可见蓝色交叠布料，未见小方标。",
     "detail_image": null
   },
   "batch2-131": {
@@ -1870,10 +1922,16 @@
         "url": "https://the-fashion-square.com/us/en/women/accessories/p/47pvvf2v/a.p.c.-sacha-balaclava-knitted-ribbed-texture",
         "title": "A.P.C. Sacha balaclava knitted ribbed texture | The Fashion Square",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://models.com/work/apc-collection-fallwinter-22",
+        "title": "COLLECTION FALL/WINTER 22 (A.P.C.)",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.mdel.net/i/db/2023/10/2071885/2071885-800w.jpg"
       }
     ],
     "evidence": {},
-    "notes": "驼色罗纹接近，但缺可辨标志，无法确定具体型号。",
+    "notes": "驼色罗纹接近，但缺可辨标志，无法确定具体型号。秋冬造型图也看不到足以区分帽型的侧面接缝。",
     "detail_image": null
   },
   "batch2-135": {
@@ -1924,10 +1982,16 @@
         "url": "https://stockholmsurfboardclub.com/products/gas",
         "title": "Striped Beanie | Stockholm Surfboard Club",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://stockholmsurfboardclub.com/collections/new",
+        "title": "New arrivals - Stockholm Surfboard Club | Collection",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0082/2689/7972/products/221003_Stockholm_Surfboard_Club_129_345x345%402x.jpg?v=1665066259"
       }
     ],
     "evidence": {},
-    "notes": "候选为条纹款，馆藏为纯红白字。",
+    "notes": "候选为条纹款，馆藏为纯红白字。另查品牌实拍，白色刺绣位置相似但为黑色帽身。",
     "detail_image": null
   },
   "batch2-137": {
@@ -1962,10 +2026,16 @@
         "url": "https://www.goat.com/sneakers/ader-error-beanie-pink-bo01fwhw0505pp",
         "title": "Buy Ader Error Beanie 'Pink' - BO01FWHW0505PP | GOAT",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://x.com/txt_info0304/status/1347881404705632262",
+        "title": "TXT INFO (@txt_info0304) on X",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://pbs.twimg.com/media/ErSi_fMVoAIC1Tu.jpg"
       }
     ],
     "evidence": {},
-    "notes": "粉色商品图与帽口黄色 ADER 刺绣不符。",
+    "notes": "粉色商品图与帽口黄色 ADER 刺绣不符。淡黄色字母位置相近的另一张图为灰蓝底。",
     "detail_image": null
   },
   "batch2-139": {
@@ -2079,10 +2149,16 @@
         "url": "https://www.idntimes.com/men/style/10-harga-beanie-hat-branded-s-coups-seventeen-pencinta-chrome-hearts-01-gcvvx-k9cdcb",
         "title": "10 Harga Beanie Hat Branded S.Coups SEVENTEEN | IDN Times",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://clothbase.com/items/f032ad53_ganni-red-rib-beanie_ganni",
+        "title": "GANNI Red Rib Beanie GANNI",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/64d640e8-b11e-4af9-9a31-5dd65b6471f2/red-rib-beanie.jpg"
       }
     ],
     "evidence": {},
-    "notes": "编辑配图可见橘色 GANNI 字标款，未获得单件零售实拍。",
+    "notes": "编辑配图可见橘色 GANNI 字标款，未获得单件零售实拍。零售候选为红色，仍未找到同款橘色。",
     "detail_image": null
   },
   "batch2-143": {
@@ -2281,6 +2357,12 @@
         "title": "MISBHV Black Signature Beret MISBHV",
         "accessed": "2026-12-25",
         "review_image_url": "https://cdn.clothbase.com/uploads/9a30502e-0183-41ea-9649-0fc77720ed91/black-signature-beret.jpg"
+      },
+      {
+        "url": "https://www.thebs.com/en/signature-beret-misbhv-287859",
+        "title": "Misbhv Signature beret - Black - Men|4121A584BLACK | thebs.com",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.thebestshops.com/product_images/large/SL09851-061_01-a2943f.jpg"
       }
     ],
     "evidence": {
@@ -2291,7 +2373,7 @@
         "https://clothbase.com/items/bca952c2_misbhv-black-signature-beret_misbhv"
       ]
     },
-    "notes": "黑色帽身、光面窄帽边及浅金色哥特体 M 一致。未采用五金呈银色的其他版本。",
+    "notes": "黑色帽身、光面窄帽边及浅金色哥特体 M 一致。未采用五金呈银色的其他版本。另一零售页有单件照片，但金属标偏银白。已核实的款式图为模特佩戴，未核到五金颜色一致的单件照片。",
     "detail_image": null
   },
   "batch2-151": {
@@ -2453,10 +2535,16 @@
         "url": "https://clothbase.com/items/17ebd37f_loewe-paula-s-ibiza-oversized-logo-print-tie-dyed-cotton-jersey-t-shirt-green_loewe",
         "title": "Loewe - Paula's Ibiza Oversized Logo-Print Tie-Dyed Cotton-Jersey T-Shirt - Green Loewe",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://goetheweb.jp/lifestyle/fashion/20240602-cg-21-color",
+        "title": "ロエベ、ヒューマンメイド…大人のためのカラーTシャツ4選野口強厳選 | GOETHE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://goetheweb.jp/uploads/2024/06/cg-21-color-1-1024x963.jpg"
       }
     ],
     "evidence": {},
-    "notes": "中心为橘粉色、白字，馆藏为黄色中心、黑字。",
+    "notes": "中心为橘粉色、白字，馆藏为黄色中心、黑字。同品牌黄绿色款为满版树叶，缺少黑字和放射状扎染。",
     "detail_image": null
   },
   "batch2-174": {
@@ -2751,10 +2839,16 @@
         "url": "https://store.shopping.yahoo.co.jp/nextamerican/9764214141.html",
         "title": "THE NORTH FACE（ザ ノースフェイス） The North Face X CDG North Dome Wind Jacket ノースフェイス TNF × CDG ノースドームウインドジャケット9764214141 : ネクストアメリカンショップ - 通販 - Yahoo!ショッピング",
         "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://snkrdunk.com/apparels/758298",
+        "title": "The North Face x COMME des GARCONS CDG Nylon Coach Jacket (Unisex) \"TNF Black\"の新品/中古フリマ(通販)｜スニダン",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.snkrdunk.com/upload_bg_removed/NP02600CD.webp"
       }
     ],
     "evidence": {},
-    "notes": "同类夹克候选为黑色，未核到藏蓝同款。",
+    "notes": "同类夹克候选为黑色，未核到藏蓝同款。另一黑色教练夹克还有翻领、胸前白色字标及按扣，藏品为立领拉链。",
     "detail_image": null
   },
   "batch2-199": {
@@ -3351,6 +3445,62 @@
     "notes": "候选正面图案较大，无法核实小胸标款。",
     "detail_image": null
   },
+  "batch2-245": {
+    "id": "batch2-245",
+    "status": "verified",
+    "brand": "Supreme",
+    "officialName": "Striped Crewneck",
+    "series": "",
+    "year": 2017,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/supreme-striped-crewneck-white",
+        "title": "Supreme Striped Crewneck White Men's - FW17 - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Supreme-Striped-Crewneck-White.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1623271606&w=700"
+      },
+      {
+        "url": "https://nanaitn.theshop.jp/items/88716523",
+        "title": "SUPREME シュプリーム 17AW STRIPED CREWNECK ストライプ クルーネック スウェット ホワイト トレーナー トップス中古 | Nana International",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/e2d5630f0aa2997c9e8b63675d5e9517.jpg?imformat=generic"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/supreme-striped-crewneck-white"
+      ],
+      "officialName": [
+        "https://stockx.com/supreme-striped-crewneck-white"
+      ],
+      "year": [
+        "https://stockx.com/supreme-striped-crewneck-white"
+      ]
+    },
+    "notes": "米白底、红色细条纹与深绿领边、袖口和下摆相符。二手店特写能核实红色织标与胸口黑色小字。",
+    "detail_image": null
+  },
+  "batch2-246": {
+    "id": "batch2-246",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/e00d922e_jw-anderson-white-padlock-sweatshirt_jw-anderson",
+        "title": "JW Anderson White Padlock Sweatshirt JW Anderson",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/7bb8ddad-cbc5-4c93-b7a3-dc076505d059/white-padlock-sweatshirt.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为白色挂锁标圆领衫，没有同款红色玫瑰与拉链领。",
+    "detail_image": null
+  },
   "batch2-249": {
     "id": "batch2-249",
     "status": "verified",
@@ -3393,6 +3543,26 @@
     ],
     "evidence": {},
     "notes": "黑色短版卫衣，但正面没有刺绣龙图案。",
+    "detail_image": null
+  },
+  "batch2-251": {
+    "id": "batch2-251",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lamoda.ru/p/rtlads576701/clothes-billionaireboysclub-svitshot/",
+        "title": "Свитшот Billionaire Boys Club STANDING ASTRO, цвет: фиолетовый, RTLADS576701 — купить в интернет-магазине Lamoda",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://a.lmcdn.ru/img600x866/R/T/RTLADS576701_24836059_1_v1_2x.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为全身宇航员印花，未找到同款紫色短版及两行黄色字样。",
     "detail_image": null
   },
   "batch2-253": {
@@ -3527,6 +3697,26 @@
     "notes": "藏蓝色水果图案上衣，但候选为多枚果实，未见相同橙子与白色波浪纹。",
     "detail_image": null
   },
+  "batch2-286": {
+    "id": "batch2-286",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hbx.com/men/brands/jw-anderson/beaded-string-hoodie-1?srsltid=AfmBOorxG4iwpH0QC8RIjpy-otMLgQNSuTOzPIl1BynVZ0-N3p6GKR5K",
+        "title": "JW Anderson - Beaded String Hoodie | HBX",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2F62%2Ff2%2Fhoodie_2_1-ddf1387d1a62c5b976f4ec425961.jpg?fit=max&q=90&w=720"
+      }
+    ],
+    "evidence": {},
+    "notes": "红黑双色抽绳和串珠接近，参考款缺少末端大号红色流苏，胸前标志也不同。",
+    "detail_image": null
+  },
   "batch2-299": {
     "id": "batch2-299",
     "status": "verified",
@@ -3656,6 +3846,26 @@
     "notes": "灰紫色宽松西装、三粒深色纽扣、缺口领与翻盖袋位置一致。仅记录品牌，不取转售尺码。",
     "detail_image": null
   },
+  "batch2-318": {
+    "id": "batch2-318",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://sasom.co.th/th/bags/SUP-TBBSSPDTBL95W/Supreme%20Skull%20Pile%20Denim%20Tote%20Black",
+        "title": "ช้อป Supreme Skull Pile Denim Tote Blackของแท้ที่ SASOM",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://d2cva83hdk3bwc.cloudfront.net/supreme-skull-pile-denim-tote-black-1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选满幅骷髅图案、黑色提带，与荧光绿底、猿头及印字提带款不同。",
+    "detail_image": null
+  },
   "batch2-319": {
     "id": "batch2-319",
     "status": "unresolved",
@@ -3697,6 +3907,26 @@
     ],
     "evidence": {},
     "notes": "活动视觉设计资料可见鱼类图案，未见四条鱼围绕罐头的米白提袋全图。",
+    "detail_image": null
+  },
+  "batch2-321": {
+    "id": "batch2-321",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.theboredapegazette.com/post/bored-buying-the-bored-ape-yacht-club-went-bananas-for-apefest-2023-merch-check-out-the-collection",
+        "title": "BORED BUYING: The Bored Ape Yacht Club Went Bananas For ApeFest 2023 Merch. Check Out The Collection",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://static.wixstatic.com/media/95db9b_6e384ce2b8924d1a80c73aac761f3e0b~mv2.jpeg/v1/fill/w_680,h_630,al_c,q_85,enc_auto/95db9b_6e384ce2b8924d1a80c73aac761f3e0b~mv2.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "香港活动现场报道的商品图中是绿色迷彩包，未找到蓝绿横条交错方格、黑色包边与中央贴标的相同款。",
     "detail_image": null
   },
   "batch2-322": {
@@ -4230,6 +4460,26 @@
     "notes": "候选是展开的粉色购物袋，未能确认折起后的尺寸、拉链和挂扣与藏品相同。",
     "detail_image": null
   },
+  "batch2-364": {
+    "id": "batch2-364",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/BRAIN-DEAD-STUDIOS-FAIRFAX-LIMITED-EDITION-CANVAS-TOTE-BAG-636a9e9575f02ae132b0eb2f",
+        "title": "Brain Dead | Bags | Brain Dead Studios Fairfax Limited Edition Canvas Tote Bag | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2022/11/08/636a9e9575f02ae132b0eb2f/m_636a9e9575f02ae132b0eb30.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同一地点的米色袋，候选为普通侧面头像，藏品上是头部展开的图案与 611 N FAIRFAX AVE。",
+    "detail_image": null
+  },
   "batch2-365": {
     "id": "batch2-365",
     "status": "verified",
@@ -4284,6 +4534,63 @@
     "notes": "红色卷口袋、黑色气阀、白色纵排字标与黑肩带一致。缺少比例参照，仅录联名系列。",
     "detail_image": null
   },
+  "batch2-367": {
+    "id": "batch2-367",
+    "status": "verified",
+    "brand": "1LDK",
+    "officialName": "",
+    "series": "",
+    "year": 2020,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fashion-press.net/news/61498",
+        "title": "1LDKの関西初店舗が京都・新風館にオープン、アンユーズドのメッシュバッグなど別注アイテムも - ファッションプレス",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.fashion-press.net/img/news/61498/WuY.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.fashion-press.net/news/61498"
+      ],
+      "year": [
+        "https://www.fashion-press.net/news/61498"
+      ]
+    },
+    "notes": "米白袋中央菱形街区线描、左侧黑点、树木和上方双行小字对应。报道为 1LDK 京都店开业时发布的新版购物袋，年份指设计推出时间。",
+    "detail_image": null
+  },
+  "batch2-369": {
+    "id": "batch2-369",
+    "status": "verified",
+    "brand": "Alt & Neu Records",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://alt-neu.shop/en/products/alt-neu-bags",
+        "title": "ALT & NEU \"Bags\" – Alt & Neu Records",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://alt-neu.shop/cdn/shop/files/IMG_2319.jpg?v=1715959014"
+      },
+      {
+        "url": "https://alt-neu.shop/en/collections/merch",
+        "title": "ALT & NEU – Alt & Neu Records",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://alt-neu.shop/cdn/shop/files/DSC08156-2.jpg?v=1779184657&width=533"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://alt-neu.shop/en/products/alt-neu-bags"
+      ]
+    },
+    "notes": "唱片店实拍中原色布面上方的蓝色圆盘、正中红点和红色 ALT & NEU 文字与藏品对应。",
+    "detail_image": null
+  },
   "batch2-371": {
     "id": "batch2-371",
     "status": "verified",
@@ -4326,6 +4633,26 @@
     ],
     "evidence": {},
     "notes": "品牌在售款为蓝色线条和另一行题字，馆藏为黑色图案、三行 NOMA PROJECTS COPENHAGEN。旧名称待复核。",
+    "detail_image": null
+  },
+  "batch2-373": {
+    "id": "batch2-373",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.plageprivee.com/france/06-alpes-maritimes/nice/la-plage-hotel-amour",
+        "title": "La Plage de l'Hôtel Amour - Plage privée Nice",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.plageprivee.com/assets/img/plage/1074_0_36170_big.png"
+      }
+    ],
+    "evidence": {},
+    "notes": "标志参考图为彩色 PLAGE 版，未能核对到深蓝包面和下方 NICE 白字。",
     "detail_image": null
   },
   "batch2-375": {
@@ -5270,6 +5597,26 @@
     "notes": "镜面球灯下半部有白色扩散罩，不能确认现有灯具的品牌和款名。",
     "detail_image": null
   },
+  "poster-022": {
+    "id": "poster-022",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.newyorktheaterguide.com/show/41967-stranger-things-the-first-shadow-on-broadway",
+        "title": "Stranger Things: The First Shadow Broadway Tickets | The Official NY Theatre Guide",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.ctfassets.net/6pezt69ih962/5OcOWXTT2K4xmtvtpGNYJI/bf337e0f7f87a6fb1c9c188358460018/STTFS-NewKeyArt-ThirdPartyAssets_TodayTix-1600x1200.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同部舞台剧的宣传画面有两个人像，未确认同款红色几何花形上半幅及下方建筑剪影。",
+    "detail_image": null
+  },
   "poster-025": {
     "id": "poster-025",
     "status": "verified",
@@ -5457,6 +5804,33 @@
     ],
     "evidence": {},
     "notes": "双翼飞机构图接近，但商品为手提袋，无法核对印刷版。",
+    "detail_image": null
+  },
+  "poster-033": {
+    "id": "poster-033",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Bad Meets Evil",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/265672519824",
+        "title": "Eminem Royce da 5'9\" Signed Autograph Bad Meets Evil Lithograph Print | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/iA8AAOSwzxhibwnH/s-l1200.png",
+        "additional_image_urls": [
+          "https://i.ebayimg.com/images/g/I9gAAOSwKV9ibwlP/s-l1200.jpg"
+        ]
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://www.ebay.com/itm/265672519824"
+      ]
+    },
+    "notes": "黄色圆形背光、左右手臂和话筒、中央轮廓、上方白色叠字与拍品对应。只记录画面文字，不把拍品签名或版数视为藏品信息。",
     "detail_image": null
   },
   "shoes-n001": {
@@ -5722,6 +6096,26 @@
     "notes": "红麂皮、白色宽扁鞋带、双行黑标白鞋舌与鞋头突起的生胶底相符，款名取自品牌产品链接。",
     "detail_image": null
   },
+  "shoes-n013": {
+    "id": "shoes-n013",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/175767164609",
+        "title": "NEW GUCCI LADIES BROWN SURE HORSEBIT WEB LOGO LOAFERS SHOES 36/US 6 | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/gIYAAOSwZItkhb4m/s-l1600.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选鞋为流苏马衔扣，藏品为侧边双 G、金色铆钉和方形鞋头。",
+    "detail_image": null
+  },
   "shoes-n014": {
     "id": "shoes-n014",
     "status": "probable",
@@ -5964,6 +6358,26 @@
     ],
     "evidence": {},
     "notes": "褶皱带结构接近，页面为 Ash，目录名称与既有字段分别为 Amelia 与 Crete。",
+    "detail_image": null
+  },
+  "shoes-n025": {
+    "id": "shoes-n025",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/b/Nike-Air-Force-1-07-LX-Thank-You-Plastic-Bag-Pink-Foam/15709/bn_7118500161",
+        "title": "Nike Air Force 1 '07 LX Thank You Plastic Bag - Pink Foam for Sale | Authenticity Guaranteed | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/clgAAOSwFJlk0JUR/s-l2400.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色鞋面相近，鞋舌是红色文字，未核实白鞋带、彩色小勾和鞋垫上的红色标志。",
     "detail_image": null
   },
   "shoes-n026": {
@@ -6603,6 +7017,26 @@
     "notes": "粉色候选是 990v1，与目录的 996 不同，需复核鞋舌。",
     "detail_image": null
   },
+  "shoes-n054": {
+    "id": "shoes-n054",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/Fendi-Black-leather-zebra-pony-hair-ankle-boots-65bd1d5d678c3a2a0c95061e",
+        "title": "Fendi | Shoes | Fendi Black Leather Zebra Pony Hair Ankle Boots | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2024/02/02/65bd1d5d678c3a2a0c95061e/m_65bd1d6481078ad9b6974b77.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑靴浅色条带接近，鞋口扣件、拼接位置和马毛配色未能从同一角度核实。",
+    "detail_image": null
+  },
   "shoes-n055": {
     "id": "shoes-n055",
     "status": "unresolved",
@@ -6641,6 +7075,32 @@
     ],
     "evidence": {},
     "notes": "彩色织纹相近，但为黑流苏，馆藏为米白色流苏。",
+    "detail_image": null
+  },
+  "shoes-n057": {
+    "id": "shoes-n057",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/Chanel-21A-Blue-Velvet-Denim-CC-Logo-Mule-Slide-Strap-Flat-Teva-Dad-Sandal-365-690d592a47842cd8c0f1b8c4",
+        "title": "CHANEL | Shoes | Chanel 2a Blue Velvet Denim Cc Logo Mule Slide Strap Flat Teva Dad Sandal 365 | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2025/11/06/690d592a47842cd8c0f1b8c4/m_690d593121bd42951273b9c8.jpeg"
+      },
+      {
+        "url": "https://www.1stdibs.com/fashion/clothing/shoes/chanel-navy-quilted-denim-dad-sandals-rare-sold-out-colourway-us-size-8/id-v_12897262/",
+        "title": "Chanel Navy Quilted Denim Dad Sandals - Rare sold out colourway - Us size 8 at 1stDibs | chanel dad sandals, chanel denim dad sandals, chanel denim sandals",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://a.1stdibscdn.com/chanel-navy-quilted-denim-dad-sandals-rare-sold-out-colourway-us-size-8-for-sale/1121189/v_128972621627495688867/12897262_master.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选深蓝凉鞋有金色标志，藏品带面有散点小花及圆形金属扣，未在候选照片看到相同装饰。",
     "detail_image": null
   },
   "shoes-n058": {
@@ -6837,6 +7297,26 @@
     "notes": "同为蓝色提花，候选没有馆藏的大幅人像图案。",
     "detail_image": null
   },
+  "today-126": {
+    "id": "today-126",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.isseymiyake.com/products/pp63jk113",
+        "title": "MONTHLY COLORS : JULY – isseymiyake.com",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.isseymiyake.com/cdn/shop/files/PP63JK113-m-01.jpg?v=1782779971&width=1946"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌同名同月款为圆弧一体袖，与藏品的分层短袖不同，不能只按月份匹配。",
+    "detail_image": null
+  },
   "today-136": {
     "id": "today-136",
     "status": "verified",
@@ -6912,6 +7392,62 @@
       ]
     },
     "notes": "品牌原图的自由女神、星条曲线与双袖图案对应。2026 属于系列名。",
+    "detail_image": null
+  },
+  "today-142": {
+    "id": "today-142",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.uniqlo.com/jp/ja/products/E443221-000/00",
+        "title": "ユニクロ公式 | フリースオーバーサイズプルオーバー（長袖）(メンズ)",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/443221/item/goods_32_443221.jpg?width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品是米色短门襟、低位明袋，候选是棕色、长拉链和不同的口袋。",
+    "detail_image": null
+  },
+  "today-230": {
+    "id": "today-230",
+    "status": "verified",
+    "brand": "Aimé Leon Dore",
+    "officialName": "Village Chore Shirt",
+    "series": "",
+    "year": 2023,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/en-gb/aime-leon-dore-village-chore-shirt-olive",
+        "title": "Aime Leon Dore Village Chore Shirt Olive Men's - FW23 - GB",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Aime-Leon-Dore-Village-Chore-Shirt-Olive.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1697820749&w=700"
+      },
+      {
+        "url": "https://www.goat.com/apparel/aime-leon-dore-village-chore-shirt-olive-fw23wt019-oliv",
+        "title": "Buy Aimé Leon Dore Village Chore Shirt 'Olive' - FW23WT019 OLIV | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/094/515/094/original/1308610_01.jpg.jpeg?action=crop&width=750"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/en-gb/aime-leon-dore-village-chore-shirt-olive"
+      ],
+      "officialName": [
+        "https://stockx.com/en-gb/aime-leon-dore-village-chore-shirt-olive"
+      ],
+      "year": [
+        "https://stockx.com/en-gb/aime-leon-dore-village-chore-shirt-olive"
+      ]
+    },
+    "notes": "橄榄绿色、双口袋太阳、两侧村庄与人物刺绣及袖口树枝逐一对应。两家交易平台均作 Village Chore Shirt，年份对应 FW23。",
     "detail_image": null
   },
   "today-236": {
@@ -7164,6 +7700,26 @@
     "notes": "马匹位置接近，但皮面颜色与绣马颜色不同。",
     "detail_image": null
   },
+  "today-311": {
+    "id": "today-311",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.solesense.com/en-gb/the-north-face-x-brain-dead-tech-skirt-58-5-3263406",
+        "title": "The North Face x Brain Dead TECH SKIRT - 58.5 | Solesense",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://assets.solesense.com/en/images/products/500/the-north-face-x-brain-dead-tech-skirt-58-5-3263406_1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "印花和口袋结构相似，候选为白底藏青口袋。实物图偏米黑且腰部结构有差异，不能确定款号或年份。",
+    "detail_image": null
+  },
   "today-313": {
     "id": "today-313",
     "status": "probable",
@@ -7276,6 +7832,26 @@
       ]
     },
     "notes": "米白抽绳短裤两侧裤脚的粉色动物贴布、方向、大小与实物图相符。",
+    "detail_image": null
+  },
+  "today-323": {
+    "id": "today-323",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/eeadfbd1_dries-van-noten-pamplona-wide-leg-cotton-trousers-taupe_dries-van-noten",
+        "title": "Dries Van Noten Pamplona Wide-leg Cotton Trousers Taupe Dries Van Noten",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/461224c0-5e3f-45ac-b599-d8523b5581c8/27919_TAUP_1__74835.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选裤装脚长、裤褶分布及腰侧扣合不同，不能从相似色名确认款式。",
     "detail_image": null
   },
   "today-389": {
@@ -7491,6 +8067,38 @@
     "notes": "黑色菱格小翻盖、皮穿链及心形双 C 扣一致。",
     "detail_image": null
   },
+  "today-402": {
+    "id": "today-402",
+    "status": "verified",
+    "brand": "Call It By Your Name",
+    "officialName": "Seau bandana-print cotton tote",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lyst.com/bags/call-it-by-your-name-seau-bandana-print-bucket-bag-3/",
+        "title": "Call it By Your Name Seau Bandana-Print Bucket Bag in White | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/1040/1300/n/photos/farfetch/55529e02/call-it-by-your-name-brown-Seau-Bandana-Print-Bucket-Bag.jpeg"
+      },
+      {
+        "url": "https://www.net-a-porter.com/en-lt/shop/product/call-it-by-your-name/bags/bucket-bags/seau-bandana-print-cotton-tote/46376663163048102",
+        "title": "CALL IT BY YOUR NAME Seau bandana-print cotton tote | NET-A-PORTER LT",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.lyst.com/bags/call-it-by-your-name-seau-bandana-print-bucket-bag-3/"
+      ],
+      "officialName": [
+        "https://www.net-a-porter.com/en-lt/shop/product/call-it-by-your-name/bags/bucket-bags/seau-bandana-print-cotton-tote/46376663163048102"
+      ]
+    },
+    "notes": "棕底、桶形、浅色单肩带、腰果花与下部半朵花的位置对应。聚合页标题色名有误，棕色及款名以零售页为准。",
+    "detail_image": null
+  },
   "today-407": {
     "id": "today-407",
     "status": "probable",
@@ -7685,6 +8293,26 @@
     "notes": "草编与棕色皮牌相似，不能从角度判定皮牌所处位置和手柄固定方式。",
     "detail_image": null
   },
+  "today-419": {
+    "id": "today-419",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fashionphile.com/p/mansur-gavriel-shearling-mini-bucket-bag-blush-1075937",
+        "title": "Mansur Gavriel Shearling Mini Bucket Bag Blush 1075937 – FASHIONPHILE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.fashionphile.com/cdn/shop/files/f49322490173008195000f4f8850f927.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色毛绒外观接近，但照片有外系绳结且底部轮廓不同，不能认定为同款。",
+    "detail_image": null
+  },
   "today-420": {
     "id": "today-420",
     "status": "unresolved",
@@ -7845,6 +8473,26 @@
     "notes": "同为深蓝白边，候选正面是金色小字，未见馆藏的同色大字。",
     "detail_image": null
   },
+  "today-456": {
+    "id": "today-456",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/62354385-bode-bode-checkered-big-picnic-zipper-bag-os",
+        "title": "Bode Bode Checkered Big Picnic Zipper Bag [OS] | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/temp/c607730b13904c86b4f3c3b47df9a199?auto=format"
+      }
+    ],
+    "evidence": {},
+    "notes": "同样有前方两条纵向包带，但藏品是蓝紫细格和黄绿色包带，候选为暗绿大格和粉色包带。",
+    "detail_image": null
+  },
   "today-457": {
     "id": "today-457",
     "status": "verified",
@@ -7875,6 +8523,66 @@
       ]
     },
     "notes": "绿底米色横条、BODE 字样、四角串珠花及下方垂饰均对应。Mytheresa 商品图可查看，旧商品页已跳转，Nordstrom 也有同款说明。",
+    "detail_image": null
+  },
+  "today-458": {
+    "id": "today-458",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.therealreal.com/products/women/handbags/totes/bode-nylon-weekender-bag-sxagn",
+        "title": "BODE Nylon Weekender Bag - Blue Totes, Handbags - WBODE26344 | The RealReal",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://product-images.therealreal.com/WBODE26344_1_enlarged.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选蓝紫格纹、粉色包带与藏品黄边、蓝色和玫红竖条纹不符。",
+    "detail_image": null
+  },
+  "today-459": {
+    "id": "today-459",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/62782776-bode-bode-small-tote-bag",
+        "title": "Bode Bode Small Tote Bag | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/temp/5a0a21d771a64c6182c31ee55e67387a?auto=format"
+      }
+    ],
+    "evidence": {},
+    "notes": "同品牌方形购物袋，但中部橙色宽条和窄绿条与藏品红绿白条不符。",
+    "detail_image": null
+  },
+  "today-460": {
+    "id": "today-460",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hbx.com/archives/brands/bode/bode-market-tote-bag-green?srsltid=AfmBOoqwuqnlARWxppyA4HQawPu0cf_-gSV0DQJqYivn8amPy-EER0Ln",
+        "title": "BODE - BODE MARKET TOTE BAG | HBX",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fs3.store.hypebeast.com%2Fmedia%2Fimage%2Fd4%2Fd7%2FBODE-NYLON-HAND-BAG-OS033-1-50316.jpg?fit=max&q=90&w=1080"
+      }
+    ],
+    "evidence": {},
+    "notes": "白标及包形相似，候选格纹版不能佐证黄绿白竖条及红白格提手。",
     "detail_image": null
   },
   "today-463": {
@@ -7915,6 +8623,53 @@
     ],
     "evidence": {},
     "notes": "粉色图案相近，文字带和挂饰不符，尺寸也未核实。",
+    "detail_image": null
+  },
+  "today-465": {
+    "id": "today-465",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://pariswave.com/products/23627",
+        "title": "Le Bon Marche | COTTON TOTEBAG PASTEL JAUNE – PARISWAVE.COM",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://pariswave.com/cdn/shop/files/e_23627_e3cd7afd-9873-461e-b4c5-2b180ff65324.jpg?v=1756225581"
+      }
+    ],
+    "evidence": {},
+    "notes": "同一商店的黄色拼接印字袋，缺少绿色遮阳伞、躺椅和提篮图案。",
+    "detail_image": null
+  },
+  "today-466": {
+    "id": "today-466",
+    "status": "verified",
+    "brand": "Verlet × Brigitte Tanaka",
+    "officialName": "Verlet x Brigitte Tanaka organza tote bag",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://verlet.fr/en/products/sac-cabas-organza-verlet-x-brigitte-tanaka",
+        "title": "Verlet x Brigitte Tanaka organza tote bag",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://verlet.fr/cdn/shop/files/DO1130917_1_2_2f0679c4-8fb2-4cfa-b177-ea853812e57e.jpg?v=1741690116"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://verlet.fr/en/products/sac-cabas-organza-verlet-x-brigitte-tanaka"
+      ],
+      "officialName": [
+        "https://verlet.fr/en/products/sac-cabas-organza-verlet-x-brigitte-tanaka"
+      ]
+    },
+    "notes": "棕色半透明袋身、黑色拱形店面、深绿门头和下方 MAISON DE CAFÉ 位置与联名商店图对应。商品旧页可能失效，保留店方图片链接。",
     "detail_image": null
   },
   "today-467": {
@@ -7968,6 +8723,44 @@
       ]
     },
     "notes": "棕棋盘格、橙色横条和绿色疣猪图样逐一吻合。仅取发布资料标明的系列。",
+    "detail_image": null
+  },
+  "today-496": {
+    "id": "today-496",
+    "status": "verified",
+    "brand": "Louis Vuitton",
+    "officialName": "LV x The Darjeeling Limited Mini Trunk Pouch",
+    "series": "Louis Vuitton x The Darjeeling Limited",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.buyma.com/item/126434246/",
+        "title": "モテる☆国内発 LV × ザ・ダージリン ポーチ ミニ トランク (Louis Vuitton/キーケース・キーリング) M03681BUYMA",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn-images.buyma.com/imgdata/item/251231/0126434246/747985602/428.jpg"
+      },
+      {
+        "url": "https://eu.louisvuitton.com/eng-e1/products/lv-x-the-darjeling-limited-mini-trunk-pouch-s00-nvprod7290151v/M03681",
+        "title": "LV x The Darjeling Limited Mini Trunk Pouch S00 - Accessories | LOUIS VUITTON",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.buyma.com/item/126434246/"
+      ],
+      "officialName": [
+        "https://eu.louisvuitton.com/eng-e1/products/lv-x-the-darjeling-limited-mini-trunk-pouch-s00-nvprod7290151v/M03681"
+      ],
+      "series": [
+        "https://eu.louisvuitton.com/eng-e1/products/lv-x-the-darjeling-limited-mini-trunk-pouch-s00-nvprod7290151v/M03681"
+      ],
+      "year": [
+        "https://eu.louisvuitton.com/eng-e1/products/lv-x-the-darjeling-limited-mini-trunk-pouch-s00-nvprod7290151v/M03681"
+      ]
+    },
+    "notes": "棕色小箱形挂包，正面犀牛、斑马、LV 字母及棕榈树的位置与金色钩扣一致。交易页货号 M03681 与品牌页相同。年份指品牌系列。",
     "detail_image": null
   },
   "today-497": {
@@ -8283,6 +9076,26 @@
       ]
     },
     "notes": "银色圆角扁壶、螺旋盖连杆和同一方向的猿头骨图案一致。转售页注明 2023 年香港活动，未确认制造商、材质或容量。",
+    "detail_image": null
+  },
+  "toys-010": {
+    "id": "toys-010",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.boredapeyachtclub.com/products/mayc-lighter-green",
+        "title": "MAYC Lighter – Bored Ape Yacht Club Store",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://store.boredapeyachtclub.com/cdn/shop/files/MAYC-LIGHTER-OPEN-S_ae99ef20-1945-4caa-bfa8-636b1806eeb6.jpg?v=1697806232&width=1996"
+      }
+    ],
+    "evidence": {},
+    "notes": "商店绿色款有滴落图案，藏品透明套中的银色外壳与图案皆不同。",
     "detail_image": null
   },
   "toys-011": {
@@ -9379,6 +10192,26 @@
     "notes": "浅粉色圆角三角形盒与上盖压印标志相符。不推断腮红色号。",
     "detail_image": null
   },
+  "toys-057": {
+    "id": "toys-057",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mutualart.com/Artwork/KAWS-Chair-Black/49D11756CE53C0C6B53F19B5F12F381B",
+        "title": "Fernando & Humberto Campana | KAWS Chair Black (2018) | MutualArt",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.mutualart.com/Images/2026_04/28/22/124832058/kaws-chair-black-MV04L.Jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为黑白玩偶椅，候选的扶手、椅脚与白色玩偶分布不符，未找到相同的深色桶状椅身。",
+    "detail_image": null
+  },
   "toys-058": {
     "id": "toys-058",
     "status": "verified",
@@ -9546,6 +10379,26 @@
     "notes": "汉堡造型、尖牙、圆眼及黄铜色底座相符。仅确认品牌，无法区分批次。",
     "detail_image": null
   },
+  "toys-066": {
+    "id": "toys-066",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/275656935488",
+        "title": "Day Of The Dead Dr Tongue 12” 1/6 Custom Figure Zombie Survival Horror Walking | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/nsgAAOSwWqZj2UAV/s-l1200.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同类西装人物的头部造型和双手姿势不同，无法核实双膝破损、红领带及灰白色面部的版本。",
+    "detail_image": null
+  },
   "toys-068": {
     "id": "toys-068",
     "status": "verified",
@@ -9629,6 +10482,26 @@
       ]
     },
     "notes": "琥珀色玻璃杯上是黑色面锅图案，标签印有 Jupiter 与 D.S. & Durga。",
+    "detail_image": null
+  },
+  "toys-073": {
+    "id": "toys-073",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.trenddeko.ch/alu-dibond-botticelli-geburt-der-venus-rund-wa351659-m",
+        "title": "Alu-Dibond Botticelli - Geburt der Venus - Rund - trenddeko.ch",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.trenddeko.ch/media/catalog/product/1080x1080/8/5/alu-dibond-botticelli-geburt-der-venus-rund-wa352004_wa352004_1_20230704143827.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "相同画作及近似裁切，但候选为铝制圆形墙饰，藏品是带弧度的盘子，不能认定制作者。",
     "detail_image": null
   },
   "toys-074": {
@@ -10059,6 +10932,26 @@
       ]
     },
     "notes": "放大看清白标上的 REPTILE，黑色圆盖、琥珀色瓶液和厚底一致。未抄录商家容量。",
+    "detail_image": null
+  },
+  "toys-094": {
+    "id": "toys-094",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shafa.ua/cosmetics/parfyumeriya/duhi/57319045-parfum-de-peau-montana-miniatyura-20-ml-vintazh",
+        "title": "Parfum de peau montana миниатюра 2,0 мл винтаж — цена 200 грн в каталоге Духи ✓ Купить товары для красоты и здоровья по доступной цене на Шафе | Украина #57319045",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.shafastatic.net/245899018"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为琥珀色和黑盖，候选瓶体向下收窄，与馆藏下方变宽的圆润分层外形不同。",
     "detail_image": null
   },
   "toys-096": {

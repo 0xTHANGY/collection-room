@@ -1,11 +1,11 @@
 {
   "all": {
     "items": 848,
-    "researched": 258,
-    "unresearched": 590,
-    "sourced": 188,
-    "unsourced": 660,
-    "verified_web": 188,
+    "researched": 267,
+    "unresearched": 581,
+    "sourced": 197,
+    "unsourced": 651,
+    "verified_web": 197,
     "with_details": 746,
     "missing_details": 102,
     "missing_by_category": {
@@ -21,11 +21,11 @@
   },
   "non_records": {
     "items": 824,
-    "researched": 258,
-    "unresearched": 566,
-    "sourced": 188,
-    "unsourced": 636,
-    "verified_web": 188,
+    "researched": 267,
+    "unresearched": 557,
+    "sourced": 197,
+    "unsourced": 627,
+    "verified_web": 197,
     "with_details": 746,
     "missing_details": 78,
     "missing_by_category": {
@@ -39,8 +39,8 @@
     }
   },
   "sidecar": {
-    "probable": 86,
-    "unresolved": 144,
-    "verified": 188
+    "probable": 95,
+    "unresolved": 162,
+    "verified": 197
   }
 }
