@@ -3078,6 +3078,30 @@
     "notes": "卡车正前方、熊、红伞和蓝天与日景版吻合。",
     "detail_image": null
   },
+  "poster-014": {
+    "id": "poster-014",
+    "status": "verified",
+    "brand": "",
+    "officialName": "Self Portrait",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://dope.gallery/shop/p/self-portrait-yoshitomo-nara",
+        "title": "Yoshitomo Nara | SELF PORTRAIT - Dope! Gallery",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.squarespace-cdn.com/content/624c7514b33b0168ade16519/1654266552883-HUH3DA7ZTC5QS1BP7H1J/yoshitomo-nara-self-portrait-1.jpg?content-type=image%2Fjpeg&format=1500w"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://dope.gallery/shop/p/self-portrait-yoshitomo-nara"
+      ]
+    },
+    "notes": "卷发、蓝色 Y.N. 上衣及面部线条相同。仅识别画面，不推断版次或真伪。",
+    "detail_image": null
+  },
   "poster-015": {
     "id": "poster-015",
     "status": "verified",
@@ -3266,6 +3290,30 @@
     "notes": "黑色星空、彩色飞马与对角线构图对应。尺寸不含画框。",
     "detail_image": null
   },
+  "poster-029": {
+    "id": "poster-029",
+    "status": "verified",
+    "brand": "",
+    "officialName": "Poster for the first art exhibition (after censorship)",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shop.albertina.at/en/poster-klimt-plakat-fuer-die-1-kunstausstellung-p3597/",
+        "title": "Poster - For the first art exhibition | Albertina Online-Shop",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.albertina.at/userdata/dcshop/images/normal/575806_klimt_1._kunstausstellung.jpg"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://shop.albertina.at/en/poster-klimt-plakat-fuer-die-1-kunstausstellung-p3597/"
+      ]
+    },
+    "notes": "上方人物、遮挡竖线及右侧持盾构图与馆藏字排对应。仅识别原作图案，不将创作日期当作藏品年份。",
+    "detail_image": null
+  },
   "poster-030": {
     "id": "poster-030",
     "status": "verified",
@@ -3342,6 +3390,46 @@
     "notes": "芝麻色鞋面、深蓝与白色双鞋带及双鞋舌对应 DD1875 200。",
     "detail_image": null
   },
+  "shoes-n002": {
+    "id": "shoes-n002",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.studiocbr.jp/products/o199",
+        "title": "(中古)チャーチ 65G シャノン コードバン プレーントゥ 103ラスト★o199 | 高級中古革靴の買取販売店舗｜studio.CBR代官山",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.studiocbr.jp/cdn/shop/files/IMGP6235_21ac5138-2d24-47b0-bae5-7ad823f4bdc8.jpg?v=1765034084&width=1000"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为深红色皮鞋，鞋带孔、鞋耳和鞋头弧度仍有差异。",
+    "detail_image": null
+  },
+  "shoes-n003": {
+    "id": "shoes-n003",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/ec780940_acne-studios-black-sully-heels_acne-studios",
+        "title": "Acne Studios Black Sully Heels Acne Studios",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/df308d58-a83f-4ac6-89f8-85c2117236d5/181129F122001_5.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色圆头接近，未核实棕色鞋跟和鞋垫。",
+    "detail_image": null
+  },
   "shoes-n004": {
     "id": "shoes-n004",
     "status": "probable",
@@ -3360,6 +3448,30 @@
     ],
     "evidence": {},
     "notes": "候选为 Sea Salt，鞋带与鞋面明度不能确认。",
+    "detail_image": null
+  },
+  "shoes-n005": {
+    "id": "shoes-n005",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://modesens.com/product/miu-miu-leather-laceup-with-front-lettering-logo-multi-136517389/",
+        "title": "Miu Miu Leather Lace-up With Front Lettering Logo In Multi | ModeSens",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn-images.farfetch-contents.com/21/57/35/18/21573518_51518621_1000.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://modesens.com/product/miu-miu-leather-laceup-with-front-lettering-logo-multi-136517389/"
+      ]
+    },
+    "notes": "做旧棕色皮面、围裙缝线、黑鞋带与鞋舌上的两行金色字母相同。",
     "detail_image": null
   },
   "shoes-n006": {
@@ -3417,6 +3529,100 @@
     "notes": "OG 候选鞋头有白色美洲狮标，馆藏为深色光面且未见相同标记。",
     "detail_image": null
   },
+  "shoes-n008": {
+    "id": "shoes-n008",
+    "status": "verified",
+    "brand": "Ganni",
+    "officialName": "",
+    "series": "Chelsea",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.revolve.com/ganni-chunky-heel-chelsea-boot-in-black-pink/dp/GANR-WZ36/",
+        "title": "Ganni BOTA CHELSEA en Black & Pink | REVOLVE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://is4.revolveassets.com/images/p4/n/d/GANR-WZ36_V1.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.revolve.com/ganni-chunky-heel-chelsea-boot-in-black-pink/dp/GANR-WZ36/"
+      ],
+      "series": [
+        "https://www.revolve.com/ganni-chunky-heel-chelsea-boot-in-black-pink/dp/GANR-WZ36/"
+      ]
+    },
+    "notes": "黑色厚齿底、浅粉松紧侧片与前后黑色提带一致。",
+    "detail_image": null
+  },
+  "shoes-n009": {
+    "id": "shoes-n009",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/sneakers/dries-van-noten-suede-sneaker-tan-252-021726-126-712",
+        "title": "Buy Dries Van Noten Suede Sneaker 'Tan' - 252 021726 126 712 | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_pictures/images/112/871/012/original/252_021726_126_712.png.png?width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "棕色麂皮近似，鞋带配色和前掌线条不一致。",
+    "detail_image": null
+  },
+  "shoes-n011": {
+    "id": "shoes-n011",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.zalando.co.uk/wandler-isa-boot-high-heeled-ankle-boots-blackwhite-w2x11n000-q12.html",
+        "title": "Wandler ISA BOOT - Classic ankle boots - black/white/black - Zalando.co.uk",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img01.ztat.net/article/spp-media-p1/73bf921e16d4436193f4c9eea7a7516a/2c12dd63fee64b7693f8c76d8bab5656.jpg?imwidth=762"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑白拼接靴的品牌、拼接弧线均不符。",
+    "detail_image": null
+  },
+  "shoes-n012": {
+    "id": "shoes-n012",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "Plume Suede Sneakers",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.miumiu.com/ww/en/p/plume-suede-sneakers/5E114E_054_F0D56_F_005",
+        "title": "Official Website and Online Boutique | Miu Miu",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5E1/5E114E/054F0D56/5E114E_054_F0D56_F_005_SLR.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.miumiu.com/ww/en/p/plume-suede-sneakers/5E114E_054_F0D56_F_005"
+      ],
+      "officialName": [
+        "https://www.miumiu.com/ww/en/p/plume-suede-sneakers/5E114E_054_F0D56_F_005"
+      ]
+    },
+    "notes": "红麂皮、白色宽扁鞋带、双行黑标白鞋舌与鞋头突起的生胶底相符，款名取自品牌产品链接。",
+    "detail_image": null
+  },
   "shoes-n014": {
     "id": "shoes-n014",
     "status": "probable",
@@ -3464,6 +3670,98 @@
       ]
     },
     "notes": "粉色打孔鞋头、黑色覆片与粉色鞋舌标相符。",
+    "detail_image": null
+  },
+  "shoes-n016": {
+    "id": "shoes-n016",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://marais.com.au/products/flat-piped-slippers-in-black-dark-chocolate",
+        "title": "LEMAIRE - Womens Flat Piped Slippers in Black/Dark Chocolate — MARAIS",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://marais.com.au/cdn/shop/files/FO0291LL0023_MU096_7.jpg?v=1779238414&width=2000"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为黑色 V 口，但候选鞋头较圆，未看到馆藏的粗线锁边。",
+    "detail_image": null
+  },
+  "shoes-n017": {
+    "id": "shoes-n017",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/5e86777d_kapital-fringed-leather-trimmed-suede-sandals-yellow_kapital",
+        "title": "KAPITAL - Fringed Leather-Trimmed Suede Sandals - Yellow KAPITAL",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/1577c7a2-b530-43e0-b001-885c2550b0a2/image.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "鞋面均为流苏，但候选无多色珠饰且品牌不同。",
+    "detail_image": null
+  },
+  "shoes-n018": {
+    "id": "shoes-n018",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://web.croket.co.kr/en/seller/product/67d2badc41242a0aa646dc72",
+        "title": "Adidas Song for the Mute Adista Cushion Sneakers Brown JR8044 | Croket",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img.croketglobal.net/item/thumbnail/cdf8289c-7c2f-4e6c-a549-9fed92c84fd5.webp"
+      }
+    ],
+    "evidence": {},
+    "notes": "鞋面拼色、鞋舌和鞋带孔不符。",
+    "detail_image": null
+  },
+  "shoes-n019": {
+    "id": "shoes-n019",
+    "status": "verified",
+    "brand": "Hereu",
+    "officialName": "Pesca",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.cinqueclassico.com/view/item/000000004544",
+        "title": "HEREUへリュー フィッシャーマンサンダル Pesca BLACK ブラック | 靴・シューケア用品,HEREU | CINQUECLASSICOチンクエクラシコ",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://gigaplus.makeshop.jp/cclassico01/2026ss/hereu04001blk1.jpg"
+      },
+      {
+        "url": "https://biglietta.com/fs/biglietta/25061001077",
+        "title": "HEREU（へリュー）PESCA WFPESC フィッシャーマンサンダル 25061001077 レディース｜biglietta（ビリエッタ）オンラインショップ",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.cinqueclassico.com/view/item/000000004544"
+      ],
+      "officialName": [
+        "https://www.cinqueclassico.com/view/item/000000004544"
+      ]
+    },
+    "notes": "黑色编织包头、中央宽皮带及两侧开口与金属搭扣相同。",
     "detail_image": null
   },
   "shoes-n020": {
@@ -3528,6 +3826,26 @@
     "notes": "黑色绗缝鞋面、后跟提环、外侧联名白字对应。",
     "detail_image": null
   },
+  "shoes-n023": {
+    "id": "shoes-n023",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.farfetch.com/shopping/men/prada-collapse-re-nylon-suede-sneakers-item-27360670.aspx",
+        "title": "Prada Collapse Re-Nylon Suede Sneakers | Blue | FARFETCH HK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn-images.farfetch-contents.com/27/36/06/70/27360670_57238297_1000.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝色面料及深色鞋带近似，但鞋面拼接和穿孔不同。",
+    "detail_image": null
+  },
   "shoes-n024": {
     "id": "shoes-n024",
     "status": "probable",
@@ -3576,6 +3894,26 @@
       ]
     },
     "notes": "奶白网眼、橄榄绿鞋面饰片与 991 鞋舌标一致。",
+    "detail_image": null
+  },
+  "shoes-n027": {
+    "id": "shoes-n027",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.complex.com/sneakers/a/brandon-richard/kith-adidas-samba-golf-shoes-release-date",
+        "title": "Kith Is Releasing Adidas Samba Golf Shoes",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.complex.com/complex/image/upload/q_auto%2Cc_fill%2Car_1.68%2Cw_3840%2Cf_auto%2Cg_auto/v1723834786/sanity-new/sub-buzz-2417-1691196872-1-135368267.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "检索到高尔夫版本，条带、鞋头麂皮与馆藏不符。",
     "detail_image": null
   },
   "shoes-n028": {
@@ -3630,6 +3968,117 @@
       ]
     },
     "notes": "黑色西部短靴，靴筒到鞋尖的同色星星位置、形状一致。",
+    "detail_image": null
+  },
+  "shoes-n030": {
+    "id": "shoes-n030",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.kicksonfire.com/on-cloudventure-loewe-2-khaki",
+        "title": "On Cloudventure Loewe 2 Khaki | KicksOnFire",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://app.kicksonfire.com/kofapp/upload/events_images/ipad_on-cloudventure-loewe-2-khaki-0.png"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为暗绿色，候选鞋带和鞋口字标不一致。",
+    "detail_image": null
+  },
+  "shoes-n031": {
+    "id": "shoes-n031",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.miumiu.cn/cn/zh/p/suede-loafers/5D499E_054_F0003_F_015",
+        "title": "深棕色 绒面皮革乐福鞋 | Miu Miu - 中国",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5D4/5D499E/054F0003/5D499E_054_F0003_F_015_SLT.jpg/_jcr_content/renditions/cq5dam.web.hE7E3DA.2400.2400.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选有不同的金属装饰和鞋头缝线。",
+    "detail_image": null
+  },
+  "shoes-n032": {
+    "id": "shoes-n032",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lyst.com/shoes/miu-miu-ruches-nappa-leather-loafers-7/",
+        "title": "Miu Miu Logo-Detailed Ballet Flats in Brown | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/1040/1300/n/photos/senser/f1dea8b7/miu-miu-F0NBL-Ruches-Nappa-Leather-Loafers.jpeg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.lyst.com/shoes/miu-miu-ruches-nappa-leather-loafers-7/"
+      ]
+    },
+    "notes": "棕色软皮、圆头双行金字与横跨脚背的褶皱弹力带吻合。",
+    "detail_image": null
+  },
+  "shoes-n034": {
+    "id": "shoes-n034",
+    "status": "verified",
+    "brand": "Jil Sander",
+    "officialName": "Gathered Square-Toe Leather Loafers",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.endource.com/product/jil-sander-gathered-square-toe-leather-loafers/YHhqxEbg-wABNAvw",
+        "title": "JIL SANDER Gathered Square-Toe Leather Loafers | endource",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.endource.com/image/7a11c5a9c193fa4935a9e0d276ee86f0/detail/jil-sander-gathered-square-toe-leather-loafers.jpg?class=1600&optimizer=image"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.endource.com/product/jil-sander-gathered-square-toe-leather-loafers/YHhqxEbg-wABNAvw"
+      ],
+      "officialName": [
+        "https://www.endource.com/product/jil-sander-gathered-square-toe-leather-loafers/YHhqxEbg-wABNAvw"
+      ]
+    },
+    "notes": "米色方头、褶皱围边、直角黑鞋底与平口鞋面对应。",
+    "detail_image": null
+  },
+  "shoes-n035": {
+    "id": "shoes-n035",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://tao.hooos.com/goods_624786599078.html",
+        "title": "老北京布鞋男手工千层底一脚蹬耐磨中老年爸爸鞋透气黑布鞋干活穿_虎窝淘",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img.alicdn.com/i3/1810723786/O1CN01K1FogR1dq27ShEBZ3_%21%211810723786.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "通用布鞋的轮廓接近，缺少松赞品牌依据。",
     "detail_image": null
   },
   "shoes-n036": {
@@ -3688,6 +4137,66 @@
     "notes": "紫色菱格绗缝丝绒与白色鞋头、联名花朵相符。",
     "detail_image": null
   },
+  "shoes-n038": {
+    "id": "shoes-n038",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://item.rakuten.co.jp/jordan23/25_58666/",
+        "title": "楽天市場 ヴァンズ バンズ ボルト オーセンティック 黄色 イエロー & スニーカー メンズ VANS VAULT OG AUTHENTIC LX BEDWIN THE HEARTBREAKERS MULTI-COLOR YELLOW BANDANA / MULTI MULTI：スニケス",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.r10s.jp/jordan23/cabinet/25/2074/25_58666_1_1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "都是方巾图案，但鞋头不是玫红色。",
+    "detail_image": null
+  },
+  "shoes-n039": {
+    "id": "shoes-n039",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.uniqlo.com/jp/ja/products/E457688-000/00",
+        "title": "ユニクロ公式 | サンダル(男女兼用)",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/457688/item/goods_56_457688.jpg?width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌图使用交叉织带，馆藏为平行细带。",
+    "detail_image": null
+  },
+  "shoes-n040": {
+    "id": "shoes-n040",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.sportsshoes.com/es-es/product/hok2600/hoka-challenger-7-zapatillas-trail-running-mujer---aw24",
+        "title": "Hoka Challenger 7 zapatillas trail running mujer - AW24 | SportsShoes.com",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/original/products/70417/349532/HOK2600_1000_1__50310.1720801041.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "全黑款型相似，侧图无法核实鞋头和鞋舌的具体代次。",
+    "detail_image": null
+  },
   "shoes-n041": {
     "id": "shoes-n041",
     "status": "verified",
@@ -3713,6 +4222,46 @@
       ]
     },
     "notes": "全黑鞋面、大号侧 N 标、前后上翻的颗粒鞋底及鞋舌标对应。",
+    "detail_image": null
+  },
+  "shoes-n042": {
+    "id": "shoes-n042",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hypebae.com/2020/11/chanel-penny-loafer-spring-summer-2021-collection-shoes-logo-black-beige-navy-release",
+        "title": "Chanel's SS21 Loafers Feature Gold Logo Detailing | Hypebae",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fwp-content%2Fblogs.dir%2F6%2Ffiles%2F2020%2F11%2Fchanel-loafer-spring-summer-2021-penny-black-beige-navy-0.jpeg?cbr=1&fit=max&q=90&w=960"
+      }
+    ],
+    "evidence": {},
+    "notes": "侧面金标版本无法核实馆藏鞋面和鞋底。",
+    "detail_image": null
+  },
+  "shoes-n043": {
+    "id": "shoes-n043",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.coolantarctica.com/fezd/women_casual_shoes/Arcteryx.php",
+        "title": "Arcteryx - Women's Boots and Shoes",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.arcteryx.com/S23/1350x1710/Acrux-TR-GTX-Boot-W-Black-Silk.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色高帮候选没有馆藏明显的米色鞋舌。",
     "detail_image": null
   },
   "shoes-n044": {
@@ -3777,6 +4326,63 @@
     "notes": "黑色抛光皮、围绕鞋头的打孔、横带与露跟搭扣结构相同。",
     "detail_image": null
   },
+  "shoes-n046": {
+    "id": "shoes-n046",
+    "status": "verified",
+    "brand": "New Balance",
+    "officialName": "990v3 Kith Daytona",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/91841799-kith-x-new-balance-nee-balance-990v3-kith-daytona",
+        "title": "Kith × New Balance Nee balance 990v3 kith daytona | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/temp/a443e60dc7cc43cf96ec3ab1072c2e28?auto=format"
+      },
+      {
+        "url": "https://www.ebay.com/itm/225794042802",
+        "title": "Kith x New Balance 990v3 Made In USA ‘Daytona’ Cream Pink Blue M990KH3 Men’s 7.5 | eBay",
+        "accessed": "2026-12-25"
+      },
+      {
+        "url": "https://www.ebay.com/itm/285519066682",
+        "title": "New Balance 990v3 Kith Daytona Size 9 Men’s | eBay",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.grailed.com/listings/91841799-kith-x-new-balance-nee-balance-990v3-kith-daytona"
+      ],
+      "officialName": [
+        "https://www.grailed.com/listings/91841799-kith-x-new-balance-nee-balance-990v3-kith-daytona"
+      ]
+    },
+    "notes": "深蓝网布鞋头、米色侧片、蓝色鞋口、紫色混编鞋带与鞋舌相同。其他转售页亦可核对配色。",
+    "detail_image": null
+  },
+  "shoes-n047": {
+    "id": "shoes-n047",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://atmos.ph/products/nike-wmns-air-rift",
+        "title": "NIKE WMNS AIR RIFT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://atmos.ph/cdn/shop/files/women-s-air-rift-lace-sail-hm8288-101-release-date_2fba3d49-2960-4263-9a6a-d423ad44ced8_1360x.png?v=1769407967"
+      }
+    ],
+    "evidence": {},
+    "notes": "分趾和脚背带相近，候选面料有网孔，不能确认毛圈材质。",
+    "detail_image": null
+  },
   "shoes-n048": {
     "id": "shoes-n048",
     "status": "probable",
@@ -3797,6 +4403,86 @@
     "notes": "配色相近，但转售页为 990v4，目录为 990v3。",
     "detail_image": null
   },
+  "shoes-n049": {
+    "id": "shoes-n049",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lyst.com/shoes/toteme-leather-chelsea-boots-3/",
+        "title": "TOTEME Leather Chelsea Boots in Black | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/mytheresa/39c114b6/885x1000/toteme-black-Leather-Chelsea-Boots.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色方头相近，提带与靴筒接缝不能核实。",
+    "detail_image": null
+  },
+  "shoes-n050": {
+    "id": "shoes-n050",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://snkrdunk.com/products/HV3932-699",
+        "title": "Nike Women's Air Zoom Spiridon Cage 2 \"Pale Pink\"の新品/中古フリマ(通販)｜スニダン",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.snkrdunk.com/upload_bg_removed/20240813051333-2.webp"
+      }
+    ],
+    "evidence": {},
+    "notes": "来源 Pale Pink 为银粉色，馆藏为通体亮粉色。原款名和联名信息需复核。",
+    "detail_image": null
+  },
+  "shoes-n051": {
+    "id": "shoes-n051",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/a7f62b9f_acne-studios-men-s-bubba-sneakers-in-dark-purple-black_acne-studios",
+        "title": "Acne Studios Men's Bubba Sneakers in Dark Purple/Black Acne Studios",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/19dd24e9-7314-47d8-a69d-2875bf7e56f6/27-03-23-LS_BD0265-AVU_5_1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "Bubba 的鞋舌装饰、鞋带钩和侧片不同，原款名与图像需复核。",
+    "detail_image": null
+  },
+  "shoes-n052": {
+    "id": "shoes-n052",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.miumiu.cn/cn/zh/shoes/loafers_and_lace-ups/products.Churchs_X_Miu_Miu%E4%BA%AE%E9%9D%A2%E7%9A%AE%E9%9D%A9%E5%8F%8C%E6%89%A3%E5%B8%A6%E5%AD%9F%E5%85%8B%E9%9E%8B.5E039E_055_F0002_F_M030.html",
+        "title": "Church's X Miu Miu亮面皮革双扣带孟克鞋 黑色 | Miu Miu",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5E0/5E039E/055F0002/5E039E_055_F0002_F_M030_SLR.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为黑色，品牌图是双扣，馆藏是大号单扣。",
+    "detail_image": null
+  },
   "shoes-n053": {
     "id": "shoes-n053",
     "status": "probable",
@@ -3815,6 +4501,86 @@
     ],
     "evidence": {},
     "notes": "粉色候选是 990v1，与目录的 996 不同，需复核鞋舌。",
+    "detail_image": null
+  },
+  "shoes-n055": {
+    "id": "shoes-n055",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.joom.com/en/products/67e659ffa8a76401f533529b",
+        "title": "[Converse] Chuck Taylor All Star Seasonal Color Pink Foam High, A08580C, 1010107977, Popular Korean Shoes Buy cheaply on Joom",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img.joomcdn.net/9d50774789adf98c410c23b9c6f6a29edb0372f9_1024_1024.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为 Pink Foam，鞋头和外底颜色与馆藏不符。",
+    "detail_image": null
+  },
+  "shoes-n056": {
+    "id": "shoes-n056",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/NWOB-Chloe-Kerenn-Woven-Leather-Fringe-Sandal-Slide-6475e728a0aeb7795d94ea60",
+        "title": "Chloe | Shoes | Nwob Chloe Kerenn Woven Leather Fringe Sandal Slide | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2023/05/30/6475e728a0aeb7795d94ea60/m_647633448d7a3c30cd8bd3f1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "彩色织纹相近，但为黑流苏，馆藏为米白色流苏。",
+    "detail_image": null
+  },
+  "shoes-n058": {
+    "id": "shoes-n058",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.hiver.co.kr/products/112875545",
+        "title": "구템즈 국내배송 23FW 프라다 삼각로고 브러시드 로퍼 2DB205 055 F0002 | 하이버",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.brandi.co.kr/cproduct/BRANDI/2024/01/08/846c60e2-b535-450f-ac96-c4cfa0402ab9/SB000000000106134431_1704707744_image1_S.webp"
+      }
+    ],
+    "evidence": {},
+    "notes": "同有三角标，但鞋边车线和鞋底高度不能对上。",
+    "detail_image": null
+  },
+  "shoes-n059": {
+    "id": "shoes-n059",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.1stdibs.com/fashion/accessories/shoes/chanel-black-leather-loafers-cc-turnkey-detail-40/id-v_2359353/",
+        "title": "Chanel Black Leather Loafers with \"CC\" Turnkey Detail - 40 at 1stDibs | chanel turnlock loafers, chanel loafer turnlock, chanel turnlock loafer",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://a.1stdibscdn.com/archivesE/upload/v_259/v_23593531485185977142/DSC08483_l.JPG"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为金色双 C，与馆藏方形银色扣有别。",
     "detail_image": null
   },
   "shoes-n060": {
@@ -5587,6 +6353,26 @@
     "notes": "六个不同角色的套娃，尺寸顺序、肖像和衣着一致。高度按官方页面标示。",
     "detail_image": null
   },
+  "toys-045": {
+    "id": "toys-045",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.astierdevillatte.com/en/plates/2188-victoria-bowl.html",
+        "title": "Victoria Bowl",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.astierdevillatte.com/6350-large_default/victoria-bowl.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌图为深型直壁碗，馆藏较浅且向外展开。",
+    "detail_image": null
+  },
   "toys-048": {
     "id": "toys-048",
     "status": "verified",
@@ -5612,6 +6398,46 @@
       ]
     },
     "notes": "细颈白釉、外翻口与 A dozen roses 正面题字一致。",
+    "detail_image": null
+  },
+  "toys-050": {
+    "id": "toys-050",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.shopping.yahoo.co.jp/deepinsideinc/20147198.html",
+        "title": "ASTIER de VILLATTE. P15倍 Simple -Soup Plate /16cm (ASCSMP2) Astier de Villatte(アスティエ・ド・ヴィラット) : Deepinsideinc.com Store - 通販 - Yahoo!ショッピング",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/deepinsideinc_20147198"
+      }
+    ],
+    "evidence": {},
+    "notes": "相近的白釉轮廓，无法确认边沿的双道细线和盘深。",
+    "detail_image": null
+  },
+  "toys-051": {
+    "id": "toys-051",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://item.rakuten.co.jp/deepinsideinc-store/20147236/",
+        "title": "楽天市場 P20倍 R?gence -Small Salad Bowl / 23cm×20cm(CPBRGN5) Astier de Villatte(アスティエ・ド・ヴィラット)：Deepinsideinc.Store",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.r10s.jp/deepinsideinc-store/cabinet/item14/7/0/photo517043_src.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选有波浪口沿，不符合直口浮雕碗。",
     "detail_image": null
   },
   "toys-053": {
@@ -5696,6 +6522,26 @@
       ]
     },
     "notes": "黑色皮制达摩、周缘缝线与凸起的鼻梁形状相符。",
+    "detail_image": null
+  },
+  "toys-060": {
+    "id": "toys-060",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.nsyard.shop/?pid=181768887",
+        "title": "5 COASTERS \"rooster\" red-base - N's YARD OFFICIAL ONLINE SHOP",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img07.shop-pro.jp/PA01411/049/etc_base64/MjAyNMjms9Ols6G8pbmlv6G8.png?cmsp_timestamp=20240722125757"
+      }
+    ],
+    "evidence": {},
+    "notes": "只核到红色方形杯垫，不能将单款商品信息套用到三款组合。",
     "detail_image": null
   },
   "toys-061": {
@@ -5869,6 +6715,33 @@
     "notes": "琥珀色玻璃杯上是黑色面锅图案，标签印有 Jupiter 与 D.S. & Durga。",
     "detail_image": null
   },
+  "toys-074": {
+    "id": "toys-074",
+    "status": "verified",
+    "brand": "Human Made",
+    "officialName": "",
+    "series": "Human Made × Cup Noodle",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.humanmade.jp/ko/news/human-made-cupnoodleitems-2026-Sep.html",
+        "title": "“HUMAN MADE × 컵 누들” 콜라보레이션 아이템 발매의 알림",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.humanmade.jp/on/demandware.static/-/Sites-HUMANMADE-Library/default/dwcdd7b4dc/images/News/image/human-made-cupnoodleitems-2026-Sep/1DiC7H2RuNGXS/image_3.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.humanmade.jp/ko/news/human-made-cupnoodleitems-2026-Sep.html"
+      ],
+      "series": [
+        "https://www.humanmade.jp/ko/news/human-made-cupnoodleitems-2026-Sep.html"
+      ]
+    },
+    "notes": "品牌发布图中红色双排 HUMAN MADE 字、金色竖纹、蓝盖及鸭形盖钮均相符。",
+    "detail_image": null
+  },
   "toys-075": {
     "id": "toys-075",
     "status": "verified",
@@ -5891,6 +6764,33 @@
       ]
     },
     "notes": "一对白色不规则锥形调味瓶，正面两列黑色手写字均相符。",
+    "detail_image": null
+  },
+  "toys-076": {
+    "id": "toys-076",
+    "status": "verified",
+    "brand": "MoMA",
+    "officialName": "奈良美智 コースター 4枚セット",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000001331.000018324.html",
+        "title": "MoMA Design Store 「2024 MoMA福袋」をオンラインストア限定で発売 | 株式会社ロフトのプレスリリース",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://prcdn.freetls.fastly.net/release_image/18324/1331/18324-1331-918e0698fd37bcd37c43f8096ac55df7-1061x1061.jpg?auto=webp&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://prtimes.jp/main/html/rd/p/000001331.000018324.html"
+      ],
+      "officialName": [
+        "https://prtimes.jp/main/html/rd/p/000001331.000018324.html"
+      ]
+    },
+    "notes": "MoMA 发布资料列明奈良美智四件套，左下杯垫的绿底、斜视人物与包装封面相同。",
     "detail_image": null
   },
   "toys-077": {
@@ -6004,6 +6904,74 @@
       ]
     },
     "notes": "乳白色纸灯笼、红色方标、钢丝提手及支架相符。",
+    "detail_image": null
+  },
+  "toys-082": {
+    "id": "toys-082",
+    "status": "verified",
+    "brand": "",
+    "officialName": "Robot K Hello Kitty",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.carousell.sg/p/robot-k-hello-kitty-1194754523/",
+        "title": "Robot K Hello Kitty, Toys & Collectibles, Figurines & Models, Figurines & Statues on Carousell",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.karousell.com/media/photos/products/2022/11/5/robot_k_hello_kitty_1667608699_6baf8fd3_progressive.jpg"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://www.carousell.sg/p/robot-k-hello-kitty-1194754523/"
+      ]
+    },
+    "notes": "白色机器猫、红蝴蝶结、额头及两颊拼缝和腹部圆形零件相符。仅取转售款名。",
+    "detail_image": null
+  },
+  "toys-084": {
+    "id": "toys-084",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.loewe.com/usa/es/mujer/home/scented-candles/vela-mediana-honeysuckle/P000250X27-8100.html",
+        "title": "Vela mediana Honeysuckle Amarillo - Web oficial de LOEWE Estados Unidos",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwa2889532/images_rd/P000250X27/P000250X27-8100/P000250X27_8100_3F.jpg?q=75&sfrm=jpg&sm=fit&sw=1500"
+      }
+    ],
+    "evidence": {},
+    "notes": "外盒为另一种彩色植物印花，尚无法确认香型。",
+    "detail_image": null
+  },
+  "toys-085": {
+    "id": "toys-085",
+    "status": "verified",
+    "brand": "Loewe",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://nowre.com/fashion/497576/loewe-tuichuquanxinxiangxunlazhuxilie/",
+        "title": "LOEWE 推出全新香薰蜡烛系列 – NOWRE现客",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://files.nowre.com/articles/2020/04/95266039_667493214045785_4961521903033466330_n.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://nowre.com/fashion/497576/loewe-tuichuquanxinxiangxunlazhuxilie/"
+      ]
+    },
+    "notes": "绿釉横纹、浅绿方盒、深色掌状叶及盒底白色横带吻合。未依据外观推测容量和香型。",
     "detail_image": null
   },
   "toys-087": {
@@ -6123,6 +7091,46 @@
     "notes": "同系列有多个容量和把手款，照片不足以确定。",
     "detail_image": null
   },
+  "toys-097": {
+    "id": "toys-097",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lilypond.net.au/products/astier-de-villatte-amalfi-candlestick",
+        "title": "Astier de Villatte Amalfi Candlestick – Lily Pond",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.lilypond.net.au/cdn/shop/products/AstierdeVillatteAmalfiCandlestick.jpg?v=1749096723&width=1946"
+      }
+    ],
+    "evidence": {},
+    "notes": "柱体与手工浮雕不同。",
+    "detail_image": null
+  },
+  "toys-100": {
+    "id": "toys-100",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.jaysonhome.com/products/astier-de-villatte-rocaille-vase",
+        "title": "Astier de Villatte Rocaille Vase | Jayson Home",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.jaysonhome.com/cdn/shop/products/hg155628_1_600x.jpg?v=1594439496"
+      }
+    ],
+    "evidence": {},
+    "notes": "杯身为竖棱，和馆藏光滑窄身不符。",
+    "detail_image": null
+  },
   "toys-101": {
     "id": "toys-101",
     "status": "verified",
@@ -6183,6 +7191,66 @@
       ]
     },
     "notes": "白色花瓣形盘、黄色高脚杯图案一致。尺寸为商店约数。",
+    "detail_image": null
+  },
+  "toys-107": {
+    "id": "toys-107",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.bergdorfgoodman.com/p/loewe-21-5-oz-medium-liquorice-candle-prod176760138",
+        "title": "Loewe 21.5 oz. Medium Liquorice Candle - Bergdorf Goodman",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.bergdorfgoodman.com/f_auto%2Cq_auto%3Alow%2Car_5%3A7%2Cc_fill%2Cdpr_2.0%2Cw_720/01/bg_4446243_100876_a"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为黑色横纹，但光泽及比例不符，无法辨认香型。",
+    "detail_image": null
+  },
+  "toys-108": {
+    "id": "toys-108",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.foco.com/products/new-york-yankees-snoopy-woodstock-peanuts-christmas-light-up-bobblehead",
+        "title": "New York Yankees Snoopy & Woodstock Peanuts Christmas Light Up Bobbleh FOCO",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.foco.com/cdn/shop/files/BHMB24XMASSSPPNNY_p_700x875_crop_center.jpg?v=1731723516"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选是圣诞睡帽，馆藏是戴手套的投捕姿势。",
+    "detail_image": null
+  },
+  "toys-109": {
+    "id": "toys-109",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/ko-kr/kaws-bff-open-edition-vinyl-figure-pink-blue-black-set",
+        "title": "KAWS BFF Open Edition Vinyl Figure Pink/Blue/Black Set - KR",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/KAWS-BFF-Open-Edition-Vinyl-Figure-Pink-Blue-Black-Set.jpg?auto=format%2Ccompress&bg=FFFFFF&dpr=2&fit=fill&h=500&q=90&trim=color&updated_at=1611612627&w=700"
+      }
+    ],
+    "evidence": {},
+    "notes": "上层三只与 BFF 相近，来源未包括下方两只，不能覆盖整组。",
     "detail_image": null
   },
   "toys-111": {
