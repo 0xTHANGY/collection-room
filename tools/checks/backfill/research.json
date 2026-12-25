@@ -11092,6 +11092,26 @@
     "notes": "黑色多层曲线鞋面、亮面黑饰片、鞋侧 1000 与联名款 M1000AD1 对应。",
     "detail_image": null
   },
+  "today-073": {
+    "id": "today-073",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "& Other Stories Embroidered Denim Shirt in White | Lyst Australia",
+        "url": "https://www.lyst.com/en-au/clothing/other-stories-embroidered-denim-shirt-1/",
+        "review_image_url": "https://cdna.lystit.com/1200/630/tr/photos/stories/2675ac14/other-stories-designer-White-Embroidered-Denim-Shirt.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白圆摆衬衫近似，但未见同样的黑色胸前小字。",
+    "detail_image": null
+  },
   "today-074": {
     "id": "today-074",
     "status": "unresolved",
@@ -11110,6 +11130,53 @@
     ],
     "evidence": {},
     "notes": "深色约克线条和白色底相近，马头朝向、红色饰边与袖口不符。",
+    "detail_image": null
+  },
+  "today-075": {
+    "id": "today-075",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "A.P.C. White Pinstriped Curved Hem Shirt for men",
+        "url": "https://www.lyst.com/en-au/clothing/apc-striped-cotton-shirt-57/",
+        "review_image_url": "https://cdna.lystit.com/1200/630/tr/photos/senser/8fe15bc2/apc--Striped-Cotton-Shirt.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色细纹衬衫相近，半门襟与领口不明。",
+    "detail_image": null
+  },
+  "today-076": {
+    "id": "today-076",
+    "status": "verified",
+    "brand": "adidas",
+    "officialName": "Women's Crop Zip Polo Shirt, Night Sky",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Adidas Women's Crop Zip Polo Shirt, Night Sky – Fanletic",
+        "url": "https://fanletic.com/products/adidas-womens-crop-zip-polo-shirt-night-sky",
+        "review_image_url": "https://fanletic.com/cdn/shop/files/11cd7d3a-3630-438e-9d24-0a2e5ea0e5c8_2000x.jpg?v=1722267694",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://fanletic.com/products/adidas-womens-crop-zip-polo-shirt-night-sky"
+      ],
+      "officialName": [
+        "https://fanletic.com/products/adidas-womens-crop-zip-polo-shirt-night-sky"
+      ]
+    },
+    "notes": "藏蓝短版、白半拉链及左胸横框字标一致。",
     "detail_image": null
   },
   "today-077": {
@@ -11148,6 +11215,106 @@
     "notes": "荧光黄绿色、两色 V 领和袖口、斜写 New York 与白色队徽均相符。来源对春秋季标注不一，仅记共同年份。",
     "detail_image": null
   },
+  "today-078": {
+    "id": "today-078",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ブルーストライプシャツ（シャツ／ブラウス）｜AP STUDIO（エーピーストゥディオ）の通販｜BAYCREW’S STORE",
+        "url": "https://baycrews.jp/item/detail/apstudio/cutsew/25050586103010",
+        "review_image_url": "https://images.baycrews.jp/itemimages/i/25/050/586/25050586103010_ma_047_N_org.jpg?resize=780%3A936",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝白条纹与落肩版型接近，后背褶和袖口难核。",
+    "detail_image": null
+  },
+  "today-079": {
+    "id": "today-079",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "花柄プリントプルオーバー ATSURO TAYAMA｜クロスプラス公式通販サイト",
+        "url": "https://www.crossplus.jp/Form/Product/ProductDetail.aspx?bid=atsurotayama&cat=APPTOPCUT&pid=6712523&shop=0",
+        "review_image_url": "https://www.crossplus.jp/Contents/ProductImages/0/6712523_color_0305_LL.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "肩上单独花朵和侧绑带，不同于正面大幅花卉图。",
+    "detail_image": null
+  },
+  "today-080": {
+    "id": "today-080",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "フェイクレイヤードプルオーバー ATSURO TAYAMA｜クロスプラス公式通販サイト",
+        "url": "https://www.crossplus.jp/Form/Product/ProductDetail.aspx?bid=atsurotayama&cat=APPTOPKNT&pid=373321003&shop=0",
+        "review_image_url": "https://www.crossplus.jp/Contents/ProductSubImages/0/373321003_detail_02_LL.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色叠层及条纹内摆相近，但实物斜侧开口不同。",
+    "detail_image": null
+  },
+  "today-081": {
+    "id": "today-081",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Auralee Check Shirt Pink Check – END.",
+        "url": "https://www.endclothing.com/en-row/products/auralee-check-shirt-a26as02kc-pnk",
+        "review_image_url": "https://www.endclothing.com/cdn/shop/files/os5s9aip9he2evonl9yb.jpg?v=1791301893&width=1600",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅粉双袋细格，不符候选粗格及衣长。",
+    "detail_image": null
+  },
+  "today-082": {
+    "id": "today-082",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios Striped Cropped Shirt | Garmentory",
+        "url": "https://www.garmentory.com/sale/acne-studios/tops-button-ups/3424592-acne-studios-striped-cropped-shirt",
+        "review_image_url": "https://images.garmentory.com/images/18196192/large/Striped-Cropped-Shirt-20261101160240.jpg?1793549414",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝条纹短衫相似，衣摆弧度与袖口比例未能确定。",
+    "detail_image": null
+  },
   "today-083": {
     "id": "today-083",
     "status": "unresolved",
@@ -11168,6 +11335,133 @@
     "notes": "参考款为大面积深色印花及短直下摆，和浅粉暗纹、左胸袋、弧形下摆不符。",
     "detail_image": null
   },
+  "today-084": {
+    "id": "today-084",
+    "status": "verified",
+    "brand": "Acne Studios",
+    "officialName": "1996 Logo T-Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios | Mens 1996 Logo T-Shirt | Flannels",
+        "url": "https://www.flannels.com/acne-studios-logo-t-shirt-616711",
+        "review_image_url": "https://www.flannels.com/images/products/61671103_l.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.flannels.com/acne-studios-logo-t-shirt-616711"
+      ],
+      "officialName": [
+        "https://www.flannels.com/acne-studios-logo-t-shirt-616711"
+      ]
+    },
+    "notes": "黑色宽版，胸前三行 Stockholm 1996 字体、顺序与位置相符，1996 为印字。",
+    "detail_image": null
+  },
+  "today-085": {
+    "id": "today-085",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Débardeurs & tops Femme | American Vintage France",
+        "url": "https://www.americanvintage-store.com/fr/fr/femme-debardeurs/",
+        "review_image_url": "https://www.americanvintage-store.com/dw/image/v2/BGNV_PRD/on/demandware.static/-/Sites-master-catalog/default/dwfff38342/images/productPictures/H24/MAS00H24/MAS00H24-PARVIN-MODEL-1-large.jpg?sh=1125&sw=720",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "紫色宽肩短背心与网页细肩长款不符。",
+    "detail_image": null
+  },
+  "today-086": {
+    "id": "today-086",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Débardeur Sonoma Blanc American Vintage– trinity mode & maison",
+        "url": "https://shop-trinity.com/products/debardeur-sonoma-blanc",
+        "review_image_url": "https://shop-trinity.com/cdn/shop/files/trinity-debardeur-sonoma-blanc-american-vintage.jpg?v=1738412221",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "宽松浅色背心接近 Sonoma，面料和领缘无近照。",
+    "detail_image": null
+  },
+  "today-087": {
+    "id": "today-087",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Paarse AMERICAN VINTAGE Sweater PLIZZY | Omoda",
+        "url": "https://www.omoda.nl/dames/truien-vesten/paarse-american-vintage-sweater-plizzy-358974.html",
+        "review_image_url": "https://www.omoda.nl/dw/image/v2/BCCT_PRD/on/demandware.static/-/Sites-omoda-master/default/dwa7038798/83/P176983/358974_3.jpg?sh=650&sm=fit&sw=650",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白短款有多行紫标，未找到同色胸标组合。",
+    "detail_image": null
+  },
+  "today-088": {
+    "id": "today-088",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Balenciaga Stripe Regular Fit Shirt Blue/White – END.",
+        "url": "https://www.endclothing.com/en-eu/products/balenciaga-stripe-regular-fit-shirt-a001zi-tum31-4640",
+        "review_image_url": "https://www.endclothing.com/cdn/shop/files/7d39db2c0eec41fe583caa8bc244d017d0d10aa1.jpg?v=1788520676&width=1600",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝白条纹近似，藏品前后长度差明显，领型不同。",
+    "detail_image": null
+  },
+  "today-089": {
+    "id": "today-089",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Beams Boy Sailor Collar Long Sleeve Shirt - Off White – Goodhood",
+        "url": "https://goodhoodstore.com/products/beams-boy-sailor-collar-long-sleeve-shirt-off-white",
+        "review_image_url": "https://goodhoodstore.com/cdn/shop/files/BEAMS-BOY-SAILOR-COLLAR-LONG-SLEEVE-SHIRT---OFF-WHITE_SS24_GOODHOOD_11.jpg?v=1715102414",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色衬衫为小翻领，与水手领款不同。",
+    "detail_image": null
+  },
   "today-090": {
     "id": "today-090",
     "status": "unresolved",
@@ -11186,6 +11480,53 @@
     ],
     "evidence": {},
     "notes": "候选是短袖开领，蓝色线条走向不同，未找到下摆四朵粉色花与长袖花边组合。",
+    "detail_image": null
+  },
+  "today-091": {
+    "id": "today-091",
+    "status": "verified",
+    "brand": "Bored Ape Yacht Club",
+    "officialName": "Bored Ape Yacht Club Cropped Tank",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Tops | Bored Ape Yacht Club Cropped Tank | Poshmark",
+        "url": "https://poshmark.ca/listing/Bored-APE-Yacht-Club-Cropped-Tank-6a8f99de6c358339278e74ef",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/26/6a8f99de6c358339278e74ef/m_6a8f9ad2b3acde6d70a16ed8.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://poshmark.ca/listing/Bored-APE-Yacht-Club-Cropped-Tank-6a8f99de6c358339278e74ef"
+      ],
+      "officialName": [
+        "https://poshmark.ca/listing/Bored-APE-Yacht-Club-Cropped-Tank-6a8f99de6c358339278e74ef"
+      ]
+    },
+    "notes": "白色短背心、红色手写 Yacht Club 及下摆小黑标完全对应，采用刊载款名。",
+    "detail_image": null
+  },
+  "today-092": {
+    "id": "today-092",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "BEAMS（ビームス）ベーシックフィット ヘビーウェイト ポケットTシャツ（Tシャツ・カットソー Tシャツ）通販｜BEAMS",
+        "url": "https://www.beams.co.jp/item/beams/t-shirt/11041390458/",
+        "review_image_url": "https://cdn.beams.co.jp/img/goods/11041390458/O/11041390458_C_1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色单袋 T 恤近似，缺克重和领标依据。",
     "detail_image": null
   },
   "today-093": {
@@ -11278,6 +11619,220 @@
     "notes": "棕色短袖、左胸方形贴袋与正中黑色小方章的白色头像相符。",
     "detail_image": null
   },
+  "today-097": {
+    "id": "today-097",
+    "status": "verified",
+    "brand": "Comme des Garçons Girl",
+    "officialName": "White Peter Pan Collar Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Comme des Garçons Girl White Peter Pan Collar Shirt Comme des Garcons Girl",
+        "url": "https://clothbase.com/items/64313d06_comme-des-garcons-girl-white-peter-pan-collar-shirt_comme-des-garcons-girl",
+        "review_image_url": "https://cdn.clothbase.com/uploads/f50fa862-37ab-4c89-b724-2d14116ca53e/white-peter-pan-collar-shirt.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/64313d06_comme-des-garcons-girl-white-peter-pan-collar-shirt_comme-des-garcons-girl"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/64313d06_comme-des-garcons-girl-white-peter-pan-collar-shirt_comme-des-garcons-girl"
+      ]
+    },
+    "notes": "白色大圆领延至肩头、胸袋与长袖衬衫结构相符。",
+    "detail_image": null
+  },
+  "today-098": {
+    "id": "today-098",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chemises Cordera pour femme | Réductions en ligne jusqu'à 46 % | Lyst",
+        "url": "https://www.lyst.com/fr-fr/parcourir/chemises-cordera/",
+        "review_image_url": "https://cdna.lystit.com/photos/ssense/cb5791ab/cordera-Checked-Chemise-A-Carreaux.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅格箱型短身近似，未见同款前短后长的弧形下摆。",
+    "detail_image": null
+  },
+  "today-099": {
+    "id": "today-099",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "DRIES VAN NOTEN 100% silk purple optical psychedellic puff sleeve blouse FR40 M at 1stDibs",
+        "url": "https://www.1stdibs.com/fashion/clothing/shirts/dries-van-noten-100-silk-purple-optical-psychedellic-puff-sleeve-blouse-fr40-m/id-v_14631512/",
+        "review_image_url": "https://a.1stdibscdn.com/dries-van-noten-100-silk-purple-optical-psychedellic-puff-sleeve-blouse-fr40-m-for-sale-picture-6/22569652/v_146315121643766585305/3f9a0c07ba3e1748f8fab040ed5e6a3399ce5a5bea16f50e038333d784c7c5a2_master.jpg?width=768",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藕紫色相近，实物长袖和下摆均有松紧抽褶。",
+    "detail_image": null
+  },
+  "today-100": {
+    "id": "today-100",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MUSINSA公式 | DEPOUND ワッペンリネンTシャツ[アイボリー]",
+        "url": "https://global.musinsa.com/jp/goods/5116031",
+        "review_image_url": "https://image.msscdn.net/thumbnails/images/goods_img/20250515/5116031/5116031_17473607466104_big.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白翻领长袖与检索到的圆领短袖不同。",
+    "detail_image": null
+  },
+  "today-101": {
+    "id": "today-101",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Juniors' Disney's Goofy The Original Goof 1932 Cropped Tee",
+        "url": "https://www.kohls.com/product/prd-7902478/juniors-disneys-goofy-the-original-goof-1932-cropped-tee.jsp",
+        "review_image_url": "https://media.kohlsimg.com/is/image/kohls/7902478?hei=400&op_sharpen=1&wid=400",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "高飞图案位置及彩色大字与候选黑白图不同。",
+    "detail_image": null
+  },
+  "today-102": {
+    "id": "today-102",
+    "status": "verified",
+    "brand": "Dries Van Noten",
+    "officialName": "Cocoon Hoodie",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Dries Van Noten Beige Cocoon Hoodie Dries Van Noten",
+        "url": "https://clothbase.com/items/f91088fa_dries-van-noten-beige-cocoon-hoodie_dries-van-noten",
+        "review_image_url": "https://cdn.clothbase.com/uploads/1b206506-758c-47e5-85f7-f258e315fecb/beige-cocoon-hoodie.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/f91088fa_dries-van-noten-beige-cocoon-hoodie_dries-van-noten"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/f91088fa_dries-van-noten-beige-cocoon-hoodie_dries-van-noten"
+      ]
+    },
+    "notes": "象牙白双头拉链、弧线拼接、下摆中部抽绳和宽大茧形相符。",
+    "detail_image": null
+  },
+  "today-103": {
+    "id": "today-103",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "The Boxy Oxford | Light Blue – Everlane",
+        "url": "https://www.everlane.com/products/womens-boxy-oxford-light-blue",
+        "review_image_url": "https://media.everlane.com/images/c_fill%2Cw_3840%2Car_4%3A5%2Cq_auto%2Cdpr_1.0%2Cf_auto%2Cfl_progressive%3Asteep/i/489991b5_7567/womens-boxy-oxford-light-blue",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "淡蓝宽松单袋衫相近，无法确定牛津纺及长度。",
+    "detail_image": null
+  },
+  "today-104": {
+    "id": "today-104",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "FRAME The Classic Shirt in White | Lyst",
+        "url": "https://www.lyst.com/clothing/frame-the-classic-shirt/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/shopbop/9fbf21ae/frame-denim-White-The-Classic-Shirt.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白衬衫近似，袖口宽度和暗纹未确认。",
+    "detail_image": null
+  },
+  "today-105": {
+    "id": "today-105",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "スカラップマッチシャツ｜BIGI ONLINE STORE - ビギオンラインストア",
+        "url": "https://store.bigi.co.jp/items/B1564RFB018?cc=015018",
+        "review_image_url": "https://bgs.store-image.jp/img03/trim/w_1000.h_1200/trim_ofbml_itemacdcca80a4f711f1ac4e0242ac110007.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色蓬袖与大扣未见候选的对比色拼片。",
+    "detail_image": null
+  },
+  "today-106": {
+    "id": "today-106",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Fritur - DeeCee style",
+        "url": "https://deeceestyle.ch/collections/fritur",
+        "review_image_url": "https://deeceestyle.ch/cdn/shop/files/01-18145_FriurNana_navy_4641_600x.jpg?v=1788870930",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌候选为绣花拉链外套，非海军领套头衫。",
+    "detail_image": null
+  },
   "today-107": {
     "id": "today-107",
     "status": "unresolved",
@@ -11296,6 +11851,26 @@
     ],
     "evidence": {},
     "notes": "同品牌候选是小花图案与 V 领，未确认高领、双层荷叶边及白色锁边。",
+    "detail_image": null
+  },
+  "today-108": {
+    "id": "today-108",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ISABEL MARANT Madiana Flap-Pocket Corduroy Shirt | endource",
+        "url": "https://www.endource.com/product/isabel-marant-madiana-flap-pocket-corduroy-shirt/Yz15I0bg-wABEGJA",
+        "review_image_url": "https://cdn.endource.com/image/9106671d4fb59925e3fe2f8278e2792d/detail/isabel-marant-madiana-flap-pocket-corduroy-shirt.jpg?class=1600&optimizer=image",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "姜黄灯芯绒短前摆无双翻袋，不符 Madiana。",
     "detail_image": null
   },
   "today-109": {
@@ -11338,6 +11913,25 @@
     "notes": "只有黑色圆领和短袖能对上，系列页无法确认这件短版的肩线及款名。",
     "detail_image": null
   },
+  "today-111": {
+    "id": "today-111",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "- Kijun",
+        "url": "https://kijun.co/product/list.html?cate_no=258",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌目录出现 Hula Girls Tee Off-White，白底环形舞者符合主题，未取到可核版的商品图。",
+    "detail_image": null
+  },
   "today-112": {
     "id": "today-112",
     "status": "unresolved",
@@ -11378,6 +11972,81 @@
     "notes": "零售款为深黄色双口袋直摆，藏品为亮黄色细条纹弧形下摆，没有相同的袋型。",
     "detail_image": null
   },
+  "today-114": {
+    "id": "today-114",
+    "status": "verified",
+    "brand": "Loewe",
+    "officialName": "",
+    "series": "Paula’s Ibiza",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Loewe - Paula's Ibiza Oversized Printed Cotton-Jersey T-Shirt - Multi Loewe",
+        "url": "https://clothbase.com/items/9dc835f5_loewe-paula-s-ibiza-oversized-printed-cotton-jersey-t-shirt-multi_loewe",
+        "review_image_url": "https://cdn.clothbase.com/uploads/75263c29-c2bc-40fd-b25b-e187c0c5b4f7/image.jpg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Summer of LOEWE: The story behind the latest Paula’s Ibiza collection",
+        "url": "https://i-d.co/article/summer-of-loewe-the-story-behind-the-latest-paulas-ibiza-collection/",
+        "review_image_url": "https://media.i-d.co/wp-content/uploads/2024/05/1591172406675-000773-LOW-14H-GRS-CC-F02_LE.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/9dc835f5_loewe-paula-s-ibiza-oversized-printed-cotton-jersey-t-shirt-multi_loewe",
+        "https://i-d.co/article/summer-of-loewe-the-story-behind-the-latest-paulas-ibiza-collection/"
+      ],
+      "series": [
+        "https://clothbase.com/items/9dc835f5_loewe-paula-s-ibiza-oversized-printed-cotton-jersey-t-shirt-multi_loewe",
+        "https://i-d.co/article/summer-of-loewe-the-story-behind-the-latest-paulas-ibiza-collection/"
+      ]
+    },
+    "notes": "胸前 Paula’s 分色字及左右拼接印花、扎染与该合作系列对应，图版不同，仅录系列，不推具体款号。",
+    "detail_image": null
+  },
+  "today-115": {
+    "id": "today-115",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "LE17SEPTEMBRE Green Printed Shirt LE17SEPTEMBRE",
+        "url": "https://clothbase.com/items/082d3153_le17septembre-green-printed-shirt_le17septembre",
+        "review_image_url": "https://cdn.clothbase.com/uploads/081e4994-c633-4123-b5c4-51eae7b22b59/green-printed-shirt.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "绿棕水彩晕染的位置和图形与候选不同。",
+    "detail_image": null
+  },
+  "today-116": {
+    "id": "today-116",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Waveinn | Online store for nautical and fishing equipment",
+        "url": "https://www.tradeinn.com/waveinn/en/pasion-morena-deer-long-sleeve-shirt/139490987/p",
+        "review_image_url": "https://www.tradeinn.com/f/13949/139490987_2/pasion-morena-deer-long-sleeve-shirt.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅米底散布整只鹿，不同于等距排列的鹿头。",
+    "detail_image": null
+  },
   "today-117": {
     "id": "today-117",
     "status": "verified",
@@ -11408,6 +12077,72 @@
       ]
     },
     "notes": "海军蓝圆领、领下三角线、飞象和小老鼠的姿态及配色吻合。",
+    "detail_image": null
+  },
+  "today-118": {
+    "id": "today-118",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Black Crewneck T-shirt | MM6 Official",
+        "url": "https://www.maisonmargiela.com/en-us/crewneck-t-shirt-8059039263315.html",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "纯黑 T 恤只有正面，无法证实 MM6 款的背面异料设计。",
+    "detail_image": null
+  },
+  "today-119": {
+    "id": "today-119",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "Peter Pan-Collar Striped Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Miu Miu Peter Pan-Collar Striped Shirt - Blue | Editorialist",
+        "url": "https://editorialist.com/p/blue-peter-pan-collar-striped-shirt-miu/",
+        "review_image_url": "https://editorialist.com/thumbnail/600/2021/3/013/910/809/13910809~blue_0.webp?quality=60&width=600",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://editorialist.com/p/blue-peter-pan-collar-striped-shirt-miu/"
+      ],
+      "officialName": [
+        "https://editorialist.com/p/blue-peter-pan-collar-striped-shirt-miu/"
+      ]
+    },
+    "notes": "蓝白细条纹、大圆白领波浪边、蓬袖及贴袋黑标吻合。",
+    "detail_image": null
+  },
+  "today-120": {
+    "id": "today-120",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Single-Pocket Shirt in Allday Oxford | Madewell",
+        "url": "https://www.madewell.com/p/mens/clothing/single-pocket-shirt-in-allday-oxford/NZ254/",
+        "review_image_url": "https://www.madewell.com/images/NZ254_WT0005_m?wid=700&hei=889&fmt=jpeg&fit=crop&qlt=75",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅色单袋近似，但颜色和衣摆比例不能确认。",
     "detail_image": null
   },
   "today-121": {
@@ -11470,6 +12205,26 @@
     "notes": "参考款为尖领，花朵位置、图案和口袋与藏品开领不同，不能确认款式。",
     "detail_image": null
   },
+  "today-125": {
+    "id": "today-125",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Short Sleeve Boxy Shirt by Opening Ceremony - La GarÁonne – La Garçonne",
+        "url": "https://lagarconne.com/collections/items-exempt-from-all-promotions/products/toch08ps13-opening-ceremony-short-sleeve-boxy-shirt",
+        "review_image_url": "https://lagarconne.com/cdn/shop/products/OpeningCeremonyShortSleeveBoxyShirt_344055_grande.jpg?v=1491099927",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选短袖素袋，藏品为长袖绣花贴章。",
+    "detail_image": null
+  },
   "today-126": {
     "id": "today-126",
     "status": "unresolved",
@@ -11488,6 +12243,106 @@
     ],
     "evidence": {},
     "notes": "品牌同名同月款为圆弧一体袖，与藏品的分层短袖不同，不能只按月份匹配。",
+    "detail_image": null
+  },
+  "today-127": {
+    "id": "today-127",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Tops | Reformation Shirt Womens Xs Blue Red Ringer Short Sleeve Organic Cotton Tee Top | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-Shirt-Womens-XS-Blue-Red-Ringer-Short-Sleeve-Organic-Cotton-Tee-Top-6adbcd601a24d04eb3b4ea9c",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/10/23/6adbcd601a24d04eb3b4ea9c/m_6adbcd62ab650b5ba4f4b1ac.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "撞色边款式接近，蓝红配色不同于咖啡与米白。",
+    "detail_image": null
+  },
+  "today-128": {
+    "id": "today-128",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Tops | Reformation Tie Front Crop Top | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-Tie-Front-Crop-top-65710e1804166d4618005c17",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2023/12/06/65710e1804166d4618005c17/m_65710e231741bedfef8bb3d0.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色抽绳短 T 相近，抽褶及松紧位置不明。",
+    "detail_image": null
+  },
+  "today-129": {
+    "id": "today-129",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Frill Hem Regular Collar Shirt",
+        "url": "https://beams-america.com/products/6111178611101",
+        "review_image_url": "https://beams-america.com/cdn/shop/files/111786111_01_d07.webp?v=1797019239&width=1024",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "荷叶边位于大领而非下摆。",
+    "detail_image": null
+  },
+  "today-130": {
+    "id": "today-130",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Tops | Reformation White Cropped Button Down | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-White-Cropped-Button-Down-67e3603e741271030547f04a",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2025/03/25/67e3603e741271030547f04a/m_67e3605187aeb6a97cd8b6a7.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白短款近似，但实物下摆平直，候选中间收束。",
+    "detail_image": null
+  },
+  "today-131": {
+    "id": "today-131",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Randall Stripe Relaxed Tee | Saturdays NYC",
+        "url": "https://www.saturdaysnyc.com/products/226randallstriperelaxedsstee-1",
+        "review_image_url": "https://www.saturdaysnyc.com/cdn/shop/files/0201_0250.jpg?v=1776212166&width=2048",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深色窄条、胸袋和罗纹领接近 Randall，条距与明暗有差异。",
     "detail_image": null
   },
   "today-136": {
