@@ -1,4 +1,23 @@
 {
+  "batch2-001": {
+    "id": "batch2-001",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mlb.com/yankees/tickets/promotions/schedule?affiliateId=nyy-starwarsday-panel-042925",
+        "title": "Promotional Schedule | New York Yankees",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "球场活动款有相似字样，但无法从单面核实另一面 NY 标及面料。",
+    "detail_image": null
+  },
   "batch2-006": {
     "id": "batch2-006",
     "status": "probable",
@@ -282,6 +301,25 @@
     "notes": "袋鼠标不是白色，另有文字。",
     "detail_image": null
   },
+  "batch2-028": {
+    "id": "batch2-028",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.linkedin.com/pulse/merch-virality-flywheel-carolina-yumi-ylnhc",
+        "title": "The Merch virality flywheel",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "报道提及 Trading Department，封面照片只显示 0x 标，无法核对灰色版本。",
+    "detail_image": null
+  },
   "batch2-029": {
     "id": "batch2-029",
     "status": "unresolved",
@@ -358,6 +396,44 @@
     "notes": "竖条纹与徽章不符。",
     "detail_image": null
   },
+  "batch2-041": {
+    "id": "batch2-041",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.hatsandcaps.co.uk/products/bailey-hats-noclin-leather-newsboy-cap-black",
+        "title": "Bailey Hats Noclin Leather Newsboy Cap - Black – Village Hats",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑皮报童帽的面片拼接不同，无法识别品牌。",
+    "detail_image": null
+  },
+  "batch2-042": {
+    "id": "batch2-042",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.classicclothing13.com/c/Mr_FATMAN/gd926",
+        "title": "Mr.FATMAN×HORIDAI Casquette（Beige） | Classic clothing",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "未获得相同品牌与棕色的报童帽实拍。",
+    "detail_image": null
+  },
   "batch2-043": {
     "id": "batch2-043",
     "status": "probable",
@@ -375,6 +451,19 @@
     ],
     "evidence": {},
     "notes": "棕色 NY 帽款相似，无法确认联名版本。",
+    "detail_image": null
+  },
+  "batch2-044": {
+    "id": "batch2-044",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [],
+    "evidence": {},
+    "notes": "没有找到红山动物园同款蓝色 GREAT APE TEAM 猩猩头像刺绣帽的可靠商品页。",
     "detail_image": null
   },
   "batch2-045": {
@@ -414,6 +503,25 @@
         "assets/items/detail/batch2-045-400.webp": "c214cd3271f903d7cb8a60e95f40be21f9df0584326270d8c69f83a377715759"
       }
     }
+  },
+  "batch2-046": {
+    "id": "batch2-046",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://the-fashion-square.com/us/en/women/accessories/p/3cx43yq3/miu-miu-brimmed-polyester-blend-hat",
+        "title": "Miu Miu Brimmed polyester blend hat | The Fashion Square",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色桶帽为单排白色字标，馆藏为同色双排标。",
+    "detail_image": null
   },
   "batch2-047": {
     "id": "batch2-047",
@@ -472,6 +580,25 @@
       }
     }
   },
+  "batch2-049": {
+    "id": "batch2-049",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1118820",
+        "title": "モンベル ｜ オンラインストア ｜ クリマプラス200 O.D.イヤーウォーマーキャップ #2",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "北极熊章和护耳式样相近，未核到灰色前片缝线相同的款式。",
+    "detail_image": null
+  },
   "batch2-050": {
     "id": "batch2-050",
     "status": "unresolved",
@@ -508,6 +635,25 @@
     ],
     "evidence": {},
     "notes": "联售照片可见倒置 NEW YORK，但不能确认商家及图片出处，暂不采用。",
+    "detail_image": null
+  },
+  "batch2-052": {
+    "id": "batch2-052",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.kiltane.com/products/brown-check",
+        "title": "Harris Tweed Baseball Cap - Brown Check – Kiltane",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "人字纹与棕帽檐相近，帽顶扣及具体生产商无法核实。",
     "detail_image": null
   },
   "batch2-053": {
@@ -550,6 +696,44 @@
         "assets/items/detail/batch2-053-400.webp": "b2425dee9d85f57229cacbb1d41a10261f333de28ac8391903e4433dd872f142"
       }
     }
+  },
+  "batch2-054": {
+    "id": "batch2-054",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.chokolids.com/products/washed-cotton-string-bucket-hat",
+        "title": "Wide Brim Bucket Hat for Summer – Cotton UPF Protection & Adjustable F",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "扣眼与绑带不同，原品牌未明。",
+    "detail_image": null
+  },
+  "batch2-058": {
+    "id": "batch2-058",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lulufanatics.com/item/92494/disney-x-lululemon-warm-revelation-beanie-black",
+        "title": "Disney x Lululemon *Warm Revelation Beanie - Black - lulu fanatics",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色联名款没有角色头像。",
+    "detail_image": null
   },
   "batch2-059": {
     "id": "batch2-059",
@@ -594,6 +778,111 @@
       }
     }
   },
+  "batch2-060": {
+    "id": "batch2-060",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://goodfluff.com/products/good-fluff-faux-fur-long-fluffy-bucket-hat-deep-red",
+        "title": "Faux Fur Bucket Hat - Deep Red, Winter Hats | Good Fluff – GOOD FLUFF",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "未能核到相同毛长、版型与红底标。",
+    "detail_image": null
+  },
+  "batch2-061": {
+    "id": "batch2-061",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/41846074-designer-x-hat-x-new-york-new-york-brooklyn-beanie-hat",
+        "title": "Designer New York Brooklyn Beanie Hat | Grailed",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "布标和文字不同，未发现相同芥黄文字款。",
+    "detail_image": null
+  },
+  "batch2-062": {
+    "id": "batch2-062",
+    "status": "verified",
+    "brand": "HUF",
+    "officialName": "Script Knit Bucket Hat",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://jp.mercari.com/item/m45049074396",
+        "title": "SCRIPT KNIT BUCKET HAT HUF ハフ 帽子 ニット帽 - メルカリ",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://jp.mercari.com/item/m45049074396"
+      ],
+      "officialName": [
+        "https://jp.mercari.com/item/m45049074396"
+      ]
+    },
+    "notes": "墨绿针织桶帽，浅棕环带及 HUF 手写标相同。仅去掉转售图两侧黑边及等量上下留白。",
+    "detail_image": {
+      "source_url": "https://static.mercdn.net/item/detail/orig/photos/m45049074396_1.jpg?1736508347",
+      "source_page": "https://jp.mercari.com/item/m45049074396",
+      "sha256": "0c9d4dd93d41a1fd0f66ca98391c387bf22c3bf44dd43a034a1263a635b10cca",
+      "local_files": [
+        "assets/items/detail/batch2-062-800.webp",
+        "assets/items/detail/batch2-062-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-062-800.webp": "9a08b28c402e670618575ec43b6201e09d4be8be104513bdc6dcb5357290e561",
+        "assets/items/detail/batch2-062-400.webp": "c359454679b0f32f21d43eba7329c801044b829c062c1c0d78041a469d87209c"
+      }
+    }
+  },
+  "batch2-063": {
+    "id": "batch2-063",
+    "status": "verified",
+    "brand": "Supreme × White Castle",
+    "officialName": "Supreme/White Castle® Beanie",
+    "series": "",
+    "year": 2015,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.supremecommunity.com/season/spring-summer2015/springsummer15preview-supreme-white-castle-r-beanie/",
+        "title": "Supreme/White Castle® Beanie - SupremeCommunity",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.supremecommunity.com/season/spring-summer2015/springsummer15preview-supreme-white-castle-r-beanie/"
+      ],
+      "officialName": [
+        "https://www.supremecommunity.com/season/spring-summer2015/springsummer15preview-supreme-white-castle-r-beanie/"
+      ],
+      "year": [
+        "https://www.supremecommunity.com/season/spring-summer2015/springsummer15preview-supreme-white-castle-r-beanie/"
+      ]
+    },
+    "notes": "档案图中第二顶为相同的蓝白拼色、双色绒球及双行 White Castle 方标。整组档案图不采用。",
+    "detail_image": null
+  },
   "batch2-064": {
     "id": "batch2-064",
     "status": "unresolved",
@@ -612,6 +901,66 @@
     "evidence": {},
     "notes": "翻边为红色框标，并非白色手写字。",
     "detail_image": null
+  },
+  "batch2-065": {
+    "id": "batch2-065",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://thepremierstore.com/products/signature-rib-knit-beanie-1",
+        "title": "Signature Rib Knit Beanie – Premier",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "颜色近似，但翻边是连笔签名字样。",
+    "detail_image": null
+  },
+  "batch2-066": {
+    "id": "batch2-066",
+    "status": "verified",
+    "brand": "Bored Ape Yacht Club",
+    "officialName": "",
+    "series": "ApeFest 2022",
+    "year": 2022,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/284865093690",
+        "title": "Bored Ape Yacht Club BAYC APEFEST 2022 WHAT IS REAL? BUCKET HAT Large | eBay",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/284865093690"
+      ],
+      "series": [
+        "https://www.ebay.com/itm/284865093690"
+      ],
+      "year": [
+        "https://www.ebay.com/itm/284865093690"
+      ]
+    },
+    "notes": "浅卡其面料、黑色双行 EVERYTHING IS REAL，卖家侧面图亦可核对黄色 ApeFest 2022 绣标。",
+    "detail_image": {
+      "source_url": "https://i.ebayimg.com/images/g/-kcAAOSwkWNisbqo/s-l1600.webp",
+      "source_page": "https://www.ebay.com/itm/284865093690",
+      "sha256": "82a10b160c6bd2927b6a2f5f6fc043c7c15e59bab1910d247f9f65638d395531",
+      "local_files": [
+        "assets/items/detail/batch2-066-800.webp",
+        "assets/items/detail/batch2-066-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-066-800.webp": "d4ca7f2bab92f911c556f968b6abf1982e6bcd028c42f60d7fc9820ea8a19f66",
+        "assets/items/detail/batch2-066-400.webp": "c1532ce5d29703e57570ba8d0028690c9e3c011bd9abcdad3fc76abbb904d5af"
+      }
+    }
   },
   "batch2-067": {
     "id": "batch2-067",
@@ -727,6 +1076,44 @@
     "notes": "没有米色编织装饰带。",
     "detail_image": null
   },
+  "batch2-105": {
+    "id": "batch2-105",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://chinati.org/product/chinati-cap/",
+        "title": "Chinati Cap – The Chinati Foundation",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "官网图为黑底红字，未见米色黑字实拍。",
+    "detail_image": null
+  },
+  "batch2-106": {
+    "id": "batch2-106",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fuelforfans.com/us/en/red-bull-racing-2024-new-era-camper-cap-us-edition/701232455-multicolor.html",
+        "title": "2024 New Era Camper Cap US Edition - Red Bull Racing | Fuel For Fans",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "配色和比赛徽章不同，未找到相同美国站版本。",
+    "detail_image": null
+  },
   "batch2-107": {
     "id": "batch2-107",
     "status": "verified",
@@ -767,6 +1154,63 @@
         "assets/items/detail/batch2-107-400.webp": "ffda1c8379d3e23ea6b2efc24ae6e726b799377ff1424ca8b702647174b46f05"
       }
     }
+  },
+  "batch2-109": {
+    "id": "batch2-109",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/shop/corduroy-snapback-hat?_nkw=corduroy+snapback+hat",
+        "title": "Corduroy Snapback Hat | eBay",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "棕色灯芯绒帽的棕榈树章形状不同。",
+    "detail_image": null
+  },
+  "batch2-110": {
+    "id": "batch2-110",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/266408589105",
+        "title": "Michigan State Spartans 2014 Rose Bowl Champions Nike Official NCAA Cap | eBay",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "侧面玫瑰碗标相近，正面图的年份居中，馆藏年份靠左。",
+    "detail_image": null
+  },
+  "batch2-111": {
+    "id": "batch2-111",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.macys.com/shop/product/mens-new-era-white-blue-new-york-knicks-9forty-snapback-hat?ID=14846238",
+        "title": "Men's New Era White, Blue New York Knicks 9FORTY Snapback Hat - Macy's",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "配色、圆章与拼接均不同。",
+    "detail_image": null
   },
   "batch2-130": {
     "id": "batch2-130",
@@ -866,6 +1310,25 @@
       }
     }
   },
+  "batch2-134": {
+    "id": "batch2-134",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://the-fashion-square.com/us/en/women/accessories/p/47pvvf2v/a.p.c.-sacha-balaclava-knitted-ribbed-texture",
+        "title": "A.P.C. Sacha balaclava knitted ribbed texture | The Fashion Square",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "驼色罗纹接近，但缺可辨标志，无法确定具体型号。",
+    "detail_image": null
+  },
   "batch2-135": {
     "id": "batch2-135",
     "status": "verified",
@@ -900,6 +1363,63 @@
         "assets/items/detail/batch2-135-400.webp": "2cdfd326dc9d45dc8407ec2d6ba5e6a18d8799a427a3261991a00efc8076e921"
       }
     }
+  },
+  "batch2-136": {
+    "id": "batch2-136",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockholmsurfboardclub.com/products/gas",
+        "title": "Striped Beanie | Stockholm Surfboard Club",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为条纹款，馆藏为纯红白字。",
+    "detail_image": null
+  },
+  "batch2-137": {
+    "id": "batch2-137",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.hollisterco.sa/en/product/cozy-pom-beanie/KPV0930282",
+        "title": "Cozy Pom Beanie | Hollister KSA",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "绒球颜色、麻花织纹和品牌不符。",
+    "detail_image": null
+  },
+  "batch2-138": {
+    "id": "batch2-138",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/sneakers/ader-error-beanie-pink-bo01fwhw0505pp",
+        "title": "Buy Ader Error Beanie 'Pink' - BO01FWHW0505PP | GOAT",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色商品图与帽口黄色 ADER 刺绣不符。",
+    "detail_image": null
   },
   "batch2-139": {
     "id": "batch2-139",
@@ -942,6 +1462,25 @@
       }
     }
   },
+  "batch2-140": {
+    "id": "batch2-140",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/kith-x-bmw-rondel-classic-beanie-desert-khm050901-219",
+        "title": "Buy Kith x BMW Rondel Classic Beanie 'Desert' - KHM050901 219 | GOAT",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "翻边为横标，与馆藏棕色竖标不同。",
+    "detail_image": null
+  },
   "batch2-141": {
     "id": "batch2-141",
     "status": "verified",
@@ -979,6 +1518,44 @@
         "assets/items/detail/batch2-141-400.webp": "9bf5c929cfbf60118b1815527f971a4b57251f4eb8530634607134a05703d8ca"
       }
     }
+  },
+  "batch2-142": {
+    "id": "batch2-142",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.idntimes.com/men/style/10-harga-beanie-hat-branded-s-coups-seventeen-pencinta-chrome-hearts-01-gcvvx-k9cdcb",
+        "title": "10 Harga Beanie Hat Branded S.Coups SEVENTEEN | IDN Times",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "编辑配图可见橘色 GANNI 字标款，未获得单件零售实拍。",
+    "detail_image": null
+  },
+  "batch2-143": {
+    "id": "batch2-143",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ryugi-onlineshop.jp/c/Rg-headpiece/1001616",
+        "title": "≪50%OFF≫YOIDORE “ヘベレケ”総刺繍ニットキャップ≪返品・取寄対応不可≫ | 流儀圧搾 ONLINE SHOP流儀圧搾／METHOD 公式通販",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "虎头及文字不符，未取得米色小虎头款实拍。",
+    "detail_image": null
   },
   "batch2-144": {
     "id": "batch2-144",
@@ -1022,6 +1599,38 @@
         "assets/items/detail/batch2-144-400.webp": "e3eeae8ac607b346e33981bfb1e65774b7997f0df7c25a290d20609912303ded"
       }
     }
+  },
+  "batch2-145": {
+    "id": "batch2-145",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [],
+    "evidence": {},
+    "notes": "未找到同时匹配象牙色、蓝色 NY-ÅLESUND 织标和北极熊的实拍。",
+    "detail_image": null
+  },
+  "batch2-146": {
+    "id": "batch2-146",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://next-used.jp/product/HMRY0ZYS4434",
+        "title": "モンベル(mont bell),mont bell, フィッシングハット,1118603 | HIMARAYA NEXT USED（ヒマラヤネクストユーズド）｜安心・高品質なスポーツ用品のリユース商品を販売するECサイト|中古",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄色帽的徽标、帽绳和帽身结构不符。",
+    "detail_image": null
   },
   "batch2-147": {
     "id": "batch2-147",
@@ -1083,6 +1692,25 @@
     ],
     "evidence": {},
     "notes": "底色与字样接近，但杂色纱线的颜色分布不同，无法确认具体款。",
+    "detail_image": null
+  },
+  "batch2-149": {
+    "id": "batch2-149",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.agnoulitahats.com/ru/products/wide-brim-fedora-mens-style-pathfinder-brown",
+        "title": "Pathfinder | Широкополая фетровая шляпа цвета светло-коричневый – Agnoulita Hats",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "未见相同无帽带的帽冠折痕及帽檐。",
     "detail_image": null
   },
   "batch2-150": {
@@ -1164,6 +1792,25 @@
         "assets/items/detail/batch2-190-400.webp": "3b48734ef79a866f54acb60b9b2160f059f5334572247eb2258ec54885fefe96"
       }
     }
+  },
+  "batch2-191": {
+    "id": "batch2-191",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://paypayfleamarket.yahoo.co.jp/item/z564314404",
+        "title": "青山学院 ベースボールキャップ 帽子｜Yahoo!フリマ（旧PayPayフリマ）",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "青山学院帽款为拼色、蓝色 A，未核对到藏青白标版。",
+    "detail_image": null
   },
   "batch2-192": {
     "id": "batch2-192",
@@ -1342,6 +1989,82 @@
     "notes": "绿色帽身、黑色 IT-03 帽檐字与发布报道一致。新闻配图不作详情图。",
     "detail_image": null
   },
+  "batch2-214": {
+    "id": "batch2-214",
+    "status": "verified",
+    "brand": "Bored Ape Yacht Club",
+    "officialName": "BAYC Contract Address Dad Hat",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.boredapewear.com/product-page/bayc-contract-address-dad-hat",
+        "title": "BAYC Contract Address Dad Hat | Bored Ape Wear",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.boredapewear.com/product-page/bayc-contract-address-dad-hat"
+      ],
+      "officialName": [
+        "https://www.boredapewear.com/product-page/bayc-contract-address-dad-hat"
+      ]
+    },
+    "notes": "黑色六片帽、白色地址的三行断行和首尾字符均与转售页吻合。",
+    "detail_image": {
+      "source_url": "https://static.wixstatic.com/media/6d2e36_70953c9005cf492686220e26a417a153~mv2.webp",
+      "source_page": "https://www.boredapewear.com/product-page/bayc-contract-address-dad-hat",
+      "sha256": "b43be4736745f428bf94dd453ea2659f13a59110b4ece112d63b02ffc16fbb0e",
+      "local_files": [
+        "assets/items/detail/batch2-214-800.webp",
+        "assets/items/detail/batch2-214-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-214-800.webp": "66e7c1f66e0066443ab438b3d7f3beeaa839c9d623b429777e63e5afd9ff42c3",
+        "assets/items/detail/batch2-214-400.webp": "65f54d7a35c239f1738a83635a0e65fd9ae1d651e112cd42c662468eab20ca5b"
+      }
+    }
+  },
+  "batch2-215": {
+    "id": "batch2-215",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/Pablo-Escobar-hat-olive-green-572e69276802787ac803c59e",
+        "title": "Accessories | Pablo Escobar Hat Olive Green | Poshmark",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "人像刺绣不符，品牌未明。",
+    "detail_image": null
+  },
+  "batch2-216": {
+    "id": "batch2-216",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.snipes.com/nl-nl/p/mister-tee-letter-a-pink-low-profile-cap-lichtroze-11820",
+        "title": "Mister Tee Letter A Pink Low Profile Cap lichtroze | MT2288-00263 | SNIPES",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色帽正面为字母 A，未找到相同全拼绣字。",
+    "detail_image": null
+  },
   "batch2-217": {
     "id": "batch2-217",
     "status": "verified",
@@ -1383,6 +2106,25 @@
       }
     }
   },
+  "batch2-218": {
+    "id": "batch2-218",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.musinsa.com/products/2013408",
+        "title": "로우클래식(LOW CLASSIC) SUSTAINABLE SOCIETY CAP - KHAKI - 사이즈 & 후기 | 무신사",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "款名与卡其色一致，但商店图为 06 28，馆藏图为 08 28。",
+    "detail_image": null
+  },
   "batch2-219": {
     "id": "batch2-219",
     "status": "verified",
@@ -1420,6 +2162,44 @@
         "assets/items/detail/batch2-219-400.webp": "82b081b70ec00e82f54c7796f36672b590696076b2aa449d12b9f843f2ad9daa"
       }
     }
+  },
+  "batch2-220": {
+    "id": "batch2-220",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.neweracap.jp/products/14942544",
+        "title": "9TWENTY POLO RALPH LAUREN ポロ ラルフ ローレン クーパーズタウン ニューヨーク・ヤンキース ネイビー | ニューエラオンラインストア",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "马球刺绣方向及颜色不符。",
+    "detail_image": null
+  },
+  "batch2-221": {
+    "id": "batch2-221",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.snipes.com/nl-nl/p/polo-ralph-lauren-cls-sport-cap-lichtroze-96925",
+        "title": "Polo Ralph Lauren CLS Sport Cap lichtroze | 710667709504 | SNIPES",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "未能同时核对粉色、马球图案与 9TWENTY 版型。",
+    "detail_image": null
   },
   "batch2-222": {
     "id": "batch2-222",
@@ -1465,6 +2245,82 @@
       }
     }
   },
+  "batch2-226": {
+    "id": "batch2-226",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.etsy.com/market/pillbox_hat",
+        "title": "Buy Pillbox Hat Online In India - Etsy India",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "绿色无檐帽候选没有相同环形立边，品牌不明。",
+    "detail_image": null
+  },
+  "batch2-227": {
+    "id": "batch2-227",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.neimanmarcus.com/p/eugenia-kim-sunny-sheer-large-brim-hat-prod268810856",
+        "title": "Eugenia Kim Sunny Sheer Large-Brim Hat | Neiman Marcus",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "未确认同款黑色毡帽，候选帽檐材质不同。",
+    "detail_image": null
+  },
+  "batch2-228": {
+    "id": "batch2-228",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://janessaleone.com/products/roma-hat-natural",
+        "title": "Roma Hat | Janessa Leoné",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "草编颜色接近，帽冠及饰带无法核实。",
+    "detail_image": null
+  },
+  "batch2-229": {
+    "id": "batch2-229",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shengliroadmarket.com/products/vivienne-westwood-orb-wool-beret",
+        "title": "Vivienne Westwood Orb Wool Beret - SRM – SHENGLI ROAD MARKET",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为软贝雷帽，不符圆筒帽身和短帽檐。",
+    "detail_image": null
+  },
   "batch2-233": {
     "id": "batch2-233",
     "status": "unresolved",
@@ -1501,6 +2357,25 @@
     ],
     "evidence": {},
     "notes": "黑色贴标与馆藏白色贴标不符。",
+    "detail_image": null
+  },
+  "batch2-239": {
+    "id": "batch2-239",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/supreme-loose-gauge-beanie-green-fw25bn25-green",
+        "title": "Buy Supreme Loose Gauge Beanie 'Green' - FW25BN25 GREEN | GOAT",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "相似小字款有多种绿色，无法确定季节及色号。",
     "detail_image": null
   },
   "batch2-313": {
@@ -1603,6 +2478,44 @@
       }
     }
   },
+  "batch2-356": {
+    "id": "batch2-356",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.magaseek.com/commodity/SJUN1982D/JU818EM014401/",
+        "title": "ジュンレッド JUNRed j.n.r.d/ウォッシュ加工ロゴキャップ （パープル（50）） - ファッション通販 MAGASEEK(マガシーク)",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "紫色帽相近，但缺方括号式字标。",
+    "detail_image": null
+  },
+  "batch2-357": {
+    "id": "batch2-357",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://capstown.mx/products/tampa-bay-rays-cord-dream-tropicana-field",
+        "title": "Tampa Bay Rays Cord Dream Tropicana Field | Caps Town",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "棕色灯芯绒候选为球队标。",
+    "detail_image": null
+  },
   "cr-001": {
     "id": "cr-001",
     "status": "verified",
@@ -1702,6 +2615,25 @@
         "assets/items/detail/cr-003-400.webp": "f44225e71de6365d12333cebba026de8d2a912d0928b7588f88ada2976c67045"
       }
     }
+  },
+  "cr-004": {
+    "id": "cr-004",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://medium.com/the-link-art-blocks/growing-art-blocks-reputation-in-the-art-world-231928923fe3",
+        "title": "Growing Art Blocks’ Reputation in the Art World | by Druid | The Link — Art Blocks | Medium",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "合作资料未展示对应的蓝色纪念帽实物。",
+    "detail_image": null
   },
   "cr-005": {
     "id": "cr-005",

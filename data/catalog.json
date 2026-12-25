@@ -229387,7 +229387,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-214-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-214-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-215",
@@ -234494,7 +234506,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-062-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-062-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-066",
@@ -234616,7 +234640,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 3
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-066-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-066-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-146",
