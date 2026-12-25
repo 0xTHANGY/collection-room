@@ -12345,6 +12345,97 @@
     "notes": "深色窄条、胸袋和罗纹领接近 Randall，条距与明暗有差异。",
     "detail_image": null
   },
+  "today-132": {
+    "id": "today-132",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "SN X BEAMS Plus Golightly Jersey in Darkest Navy",
+        "url": "https://www.studionicholson.com/products/golightly-jersey-sweat-in-darkest-navy",
+        "review_image_url": "https://www.studionicholson.com/cdn/shop/files/GOLIGHTLYSWEATBEAMSFRENCHTERRYDARKESTNAVY5.jpg?v=1756308288",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "船领宽袖、两侧系带组合未见于候选。",
+    "detail_image": null
+  },
+  "today-133": {
+    "id": "today-133",
+    "status": "verified",
+    "brand": "Sea NY",
+    "officialName": "Odessa Top",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Sea NY Odessa Top - Blue | Garmentory",
+        "url": "https://warehouse.garmentory.com/sale/sea-ny/tops-blouses/3255463-sea-ny-odessa-top-blue",
+        "review_image_url": "https://images.garmentory.com/images/14968763/large/Odessa-Top-20260529175107.webp?1780077069",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://warehouse.garmentory.com/sale/sea-ny/tops-blouses/3255463-sea-ny-odessa-top-blue"
+      ],
+      "officialName": [
+        "https://warehouse.garmentory.com/sale/sea-ny/tops-blouses/3255463-sea-ny-odessa-top-blue"
+      ]
+    },
+    "notes": "浅蓝大水手领、领下密褶、短前摆与袖口对应。",
+    "detail_image": null
+  },
+  "today-134": {
+    "id": "today-134",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "STUSSY（ステューシー） シャツ 長袖 メンズ Crazy Button Oxford ( stussy shirt オックスフォードシャツ トップス 1110097 USAモデル 正規 ) : ice field - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/icefield/stu-1110097.html",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/icefield_stu-1110097_6",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅粉细条相似，深扣、胸前小标和圆摆未齐。",
+    "detail_image": null
+  },
+  "today-135": {
+    "id": "today-135",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Classics Collection",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Parsons Champion T-Shirt (Regular Fit) Classics Collection – The New School | thenewstore.nyc",
+        "url": "https://www.thenewstore.nyc/products/parsons-t-shirt",
+        "review_image_url": "https://www.thenewstore.nyc/cdn/shop/files/tns_champion_shirt_parsons.png?v=1749573340",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://www.thenewstore.nyc/products/parsons-t-shirt"
+      ]
+    },
+    "notes": "黑底白红校名字标排列和断线符合校商店经典系列，未推具体剪裁。",
+    "detail_image": null
+  },
   "today-136": {
     "id": "today-136",
     "status": "verified",
@@ -12370,6 +12461,26 @@
       ]
     },
     "notes": "米白宽袖，胸前五角贴袋上的同色小标、领口和版型与零售页细节对应。",
+    "detail_image": null
+  },
+  "today-137": {
+    "id": "today-137",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "THE NORTH FACE PURPLE LABEL / ザ・ノースフェイス パープルレーベル | Field Crewneck Sweatshirt - BLACK | WAGON | For our field life ～フィールドを楽しむ為のウェア～ | オフィシャルオンラインストア",
+        "url": "https://wagonoffice.co.jp/products/nt6350n_black",
+        "review_image_url": "https://wagonoffice.co.jp/cdn/shop/files/645896ba5dcde.jpg?v=1699251204",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色圆领及宽袖接近，素面不能核实款号。",
     "detail_image": null
   },
   "today-138": {
@@ -12486,6 +12597,237 @@
     "notes": "藏品是米色短门襟、低位明袋，候选是棕色、长拉链和不同的口袋。",
     "detail_image": null
   },
+  "today-143": {
+    "id": "today-143",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Butterflies - Navy Short Sleeve Scoop Neck T-Shirt",
+        "url": "https://crazyshirts.com/products/womens-american-butterflies-navy-short-sleeve-scoop-neck-t-shirts",
+        "review_image_url": "https://crazyshirts.com/cdn/shop/files/2019335_1M.png?v=1774991124&width=1024",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "彩蝶围领一圈，与检索到的偏侧蝶群不同。",
+    "detail_image": null
+  },
+  "today-144": {
+    "id": "today-144",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ユニクロ公式 | スーピマコットンオーバーサイズスタンドカラーシャツ（長袖）(メンズ)",
+        "url": "https://www.uniqlo.com/jp/ja/products/E446430-000/00",
+        "review_image_url": "https://image.uniqlo.com/UQ/ST3/AsianCommon/imagesgoods/446430/sub/goods_446430_sub13_3x4.jpg?width=600",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色小立领近似，前后摆和拼片不明。",
+    "detail_image": null
+  },
+  "today-145": {
+    "id": "today-145",
+    "status": "verified",
+    "brand": "YMC",
+    "officialName": "Marianne Shirt L/S",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "YMC - Marianne Shirt L/S indigo | STIMM",
+        "url": "https://stimm.com/en/collections/camicie-donna/products/ymc-camicia-marianne-l-s-indigo",
+        "review_image_url": "https://stimm.com/cdn/shop/files/ymc-camicia-marianne-l-s-indigo1.jpg?v=1699370277",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stimm.com/en/collections/camicie-donna/products/ymc-camicia-marianne-l-s-indigo"
+      ],
+      "officialName": [
+        "https://stimm.com/en/collections/camicie-donna/products/ymc-camicia-marianne-l-s-indigo"
+      ]
+    },
+    "notes": "靛蓝衬衫、圆领彩色花绣、袖口绣边及门襟一致。",
+    "detail_image": null
+  },
+  "today-146": {
+    "id": "today-146",
+    "status": "verified",
+    "brand": "adidas",
+    "officialName": "EQT Equipment Vest Sweater",
+    "series": "EQT",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "adidas Originals EQT Equipment Vest Sweater - Navy - HG8092",
+        "url": "https://viaductclothing.co.uk/products/adidas-originals-eqt-equipment-vest-sweater-navy",
+        "review_image_url": "https://viaductclothing.co.uk/cdn/shop/files/adidas_Originals_EQT_Equipment_Vest_Sweater_-_Navy_-_ViaductClothing_-_-_-243041.jpg?v=1717048482&width=2048",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://viaductclothing.co.uk/products/adidas-originals-eqt-equipment-vest-sweater-navy"
+      ],
+      "officialName": [
+        "https://viaductclothing.co.uk/products/adidas-originals-eqt-equipment-vest-sweater-navy"
+      ],
+      "series": [
+        "https://viaductclothing.co.uk/products/adidas-originals-eqt-equipment-vest-sweater-navy"
+      ]
+    },
+    "notes": "藏蓝背心、绿边 V 领、中央绿色三线标及横向拼缝对应 HG8092。",
+    "detail_image": null
+  },
+  "today-147": {
+    "id": "today-147",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "White Linen Shirt - Etsy Australia",
+        "url": "https://www.etsy.com/market/white_linen_shirt",
+        "review_image_url": "https://i.etsystatic.com/13074965/c/1996/1996/0/0/il/caca48/2216304417/il_600x600.2216304417_8hjb.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "象牙白短衫双排扣，但候选翻领短袖，与无领长袖不同。",
+    "detail_image": null
+  },
+  "today-148": {
+    "id": "today-148",
+    "status": "verified",
+    "brand": "Baziszt",
+    "officialName": "Tinees Floral-Embroidered Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "BAZISZT Tinees Floral-Embroidered Shirt in Blue for Men | Lyst",
+        "url": "https://www.lyst.com/clothing/baziszt-tinees-floral-embroidered-shirt/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/farfetch/58a0f89a/baziszt-blue-Tinees-Floral-Embroidered-Shirt.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.lyst.com/clothing/baziszt-tinees-floral-embroidered-shirt/"
+      ],
+      "officialName": [
+        "https://www.lyst.com/clothing/baziszt-tinees-floral-embroidered-shirt/"
+      ]
+    },
+    "notes": "浅蓝开领及两道绿枝花绣的分布和颜色对应。",
+    "detail_image": null
+  },
+  "today-149": {
+    "id": "today-149",
+    "status": "verified",
+    "brand": "Baziszt",
+    "officialName": "Beauly Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Beauly Shirt – Baziszt",
+        "url": "https://baziszt.com/products/beauly-shirt",
+        "review_image_url": "https://baziszt.com/cdn/shop/files/Baziszt_2.jpg?v=1769536945&width=2000",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://baziszt.com/products/beauly-shirt"
+      ],
+      "officialName": [
+        "https://baziszt.com/products/beauly-shirt"
+      ]
+    },
+    "notes": "米色翻领，门襟两侧橙紫麦穗花束图案与官网相同。",
+    "detail_image": null
+  },
+  "today-150": {
+    "id": "today-150",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "RUFFLED-COLLAR COTTON-SILK SHIRT - CHALK | COS GB",
+        "url": "https://www.cos.com/en-gb/women/womenswear/shirts/product/ruffled-collar-cotton-silk-shirt-chalk-1346907002",
+        "review_image_url": "https://media.cos.com/assets/001/02/18/0218c584a1ee8bbe0cc484d9962a47748e512551_xxl-1.jpg?imwidth=820",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色荷叶立领可比，候选下摆为弧形，未核实正面压褶。",
+    "detail_image": null
+  },
+  "today-151": {
+    "id": "today-151",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "COS cropped poplin shirt white no zara kemeja crop putih oversized, Fesyen Wanita, Pakaian Wanita, Atasan di Carousell",
+        "url": "https://id.carousell.com/p/cos-cropped-poplin-shirt-white-no-zara-kemeja-crop-putih-oversized-1322544353/",
+        "review_image_url": "https://media.karousell.com/media/photos/products/2024/8/28/cos_cropped_poplin_shirt_white_1724862561_8ce0022a_progressive.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为白色短身尖领，前摆斜线及左胸袋难确认。",
+    "detail_image": null
+  },
+  "today-152": {
+    "id": "today-152",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "SOEUR Fidji Cowl-Neck Cotton Blouse | endource",
+        "url": "https://www.endource.com/product/soeur-fidji-cowl-neck-cotton-blouse/5vpaumoovyu0",
+        "review_image_url": "https://cdn.endource.com/image/direct/eb9b34528956b1ac65b950a37bb132c8a8f426ea/default.jpg?class=1600&optimizer=image",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "实物为敞口衬衫，候选为垂领款。",
+    "detail_image": null
+  },
   "today-189": {
     "id": "today-189",
     "status": "unresolved",
@@ -12504,6 +12846,106 @@
     ],
     "evidence": {},
     "notes": "同品牌候选为黑白条纹。目录细节图有裁切，不能据外形将玫红毛绒开衫与另一条藏品认定为同款。",
+    "detail_image": null
+  },
+  "today-225": {
+    "id": "today-225",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Plush, Acne Studios - Acne Studios Oversized Satin-Twill Blazer",
+        "url": "https://www.plush.shop/product/outnet-acne-studios-oversized-satin-twill-blazer/6a1ab579c50ca642b6efee96",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0791/3544/1122/files/a30a0edb-f1ba-4a50-854f-56be31419984.jpg?v=1783307409",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "暗粉绒面驳领近似，候选色浅且套装版型不同。",
+    "detail_image": null
+  },
+  "today-226": {
+    "id": "today-226",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios | Jackets & Coats | Acne Studios Simone Wool Double Breasted Blazer In Blushed Pink Aw1 | Poshmark",
+        "url": "https://poshmark.com/listing/ACNE-studios-simone-wool-double-breasted-blazer-in-blushed-pink-aw11-66f97a80c38372e8c7917fcf",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2024/09/29/66f97a80c38372e8c7917fcf/m_66f97a80c38372e8c7917fd0.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为粉色双排扣，实物为深粉平直剪裁，候选为浅粉收腰。",
+    "detail_image": null
+  },
+  "today-227": {
+    "id": "today-227",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios - Velvet trousers Dark brown | Outerwear women, Fitted denim jacket, Shearling jacket",
+        "url": "https://www.pinterest.com/pin/395824254752873370/",
+        "review_image_url": "https://i.pinimg.com/originals/7d/e3/f4/7de3f439957e428928fb43d8cf767640.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "酒红丝绒金扣近似，未获得同版夹克的独立商品证据。",
+    "detail_image": null
+  },
+  "today-228": {
+    "id": "today-228",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios Striped Blazer by Acne Studios | Pickle",
+        "url": "https://www.shoponpickle.com/product/b34329e2-048a-11f0-8125-e3a5d18f6a46",
+        "review_image_url": "https://dnlc2p0nyuqvz.cloudfront.net/productImages/e1fc7ddf-6569-4a2e-9ffc-cb20255b63d6",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "纵条纹与四扣近似，实物暖黄色条纹宽深有别。",
+    "detail_image": null
+  },
+  "today-229": {
+    "id": "today-229",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Ader Error - Bid blazer (Navy) | TRAB K-Fashion Australia",
+        "url": "https://trab.com.au/products/ader-error-bid-blazer-navy-unisex",
+        "review_image_url": "https://trab.com.au/cdn/shop/files/1765343287_BMADSSBZ0201NV_3.jpg?v=1796911232",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝单扣轮廓近似，未识别到同款领标。",
     "detail_image": null
   },
   "today-230": {
@@ -12540,6 +12982,121 @@
       ]
     },
     "notes": "橄榄绿色、双口袋太阳、两侧村庄与人物刺绣及袖口树枝逐一对应。两家交易平台均作 Village Chore Shirt，年份对应 FW23。",
+    "detail_image": null
+  },
+  "today-231": {
+    "id": "today-231",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "AP STUDIO（エーピーストゥディオ）の「ウールジップブルゾン（ブルゾン）」 - WEAR",
+        "url": "https://wear.jp/item/63717986/",
+        "review_image_url": "https://c.imgz.jp/360/68576360/68576360_b_01_500.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色翻领宽身，未核到同样的大斜袋盖及领带。",
+    "detail_image": null
+  },
+  "today-232": {
+    "id": "today-232",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "切り替え使いジップパーカー ATSURO TAYAMA｜クロスプラス公式通販サイト",
+        "url": "https://www.crossplus.jp/Form/Product/ProductDetail.aspx?bid=atsurotayama&cat=APPTOPCAR&pid=6730501&shop=0",
+        "review_image_url": "https://www.crossplus.jp/Contents/ProductImages/0/6730501_color_0005_LL.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色拉链拼料接近，未见两侧的亮面拼条。",
+    "detail_image": null
+  },
+  "today-233": {
+    "id": "today-233",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Selvedge Faded Light Denim Blouson",
+        "url": "https://www.incu.com/products/selvedge-faded-light-denim-blouson-a25sb01de-ind",
+        "review_image_url": "https://www.incu.com/cdn/shop/files/mens-incu-387_3a9980e7-f030-4df8-b9f3-218cd5707520.jpg?v=1746149287",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝色短身牛仔外套轮廓接近，口袋及水洗版本未定。",
+    "detail_image": null
+  },
+  "today-234": {
+    "id": "today-234",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios - Double-breasted suit jacket - Navy/white",
+        "url": "https://www.acnestudios.com/us/en/double-breasted-suit-jacket-navy-white/BH0233-AH4.html?g=man",
+        "review_image_url": "https://www.acnestudios.com/dw/image/v2/AAXV_PRD/on/demandware.static/-/Sites-acne-product-catalog/default/dw9d4cb203/images/BH/BH0233-/2000x/BH0233-AH4_A.jpg?sw=1120&sh=1680",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝双排扣相近，未核对蓝色胸章和细条纹。",
+    "detail_image": null
+  },
+  "today-235": {
+    "id": "today-235",
+    "status": "verified",
+    "brand": "American Vintage",
+    "officialName": "",
+    "series": "Hoktown",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Femme vestes hoktown - Dragee Chine – Butler Loftet NO",
+        "url": "https://butler-loftet.no/products/femme-vestes-hoktown-dragee-chine",
+        "review_image_url": "https://butler-loftet.no/cdn/shop/files/Femme-vestes-hoktown-Dragee-Chine-American-Vintage_71867da5.jpg?v=1749069547",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "American Vintage Waistcoats and gilets for Women | Online Sale up to 40% off | Lyst",
+        "url": "https://www.lyst.com/clothing/american-vintage-hoktown-logo-fleece-gilet/",
+        "review_image_url": "https://cdna.lystit.com/1040/1300/n/photos/harveynichols/7e35f2ee/american-vintage-Light-Pink-Hoktown-Logo-Fleece-Gilet.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://butler-loftet.no/products/femme-vestes-hoktown-dragee-chine",
+        "https://www.lyst.com/clothing/american-vintage-hoktown-logo-fleece-gilet/"
+      ],
+      "series": [
+        "https://butler-loftet.no/products/femme-vestes-hoktown-dragee-chine",
+        "https://www.lyst.com/clothing/american-vintage-hoktown-logo-fleece-gilet/"
+      ]
+    },
+    "notes": "无袖绒面、包边圆 V 领、彩色织章和斜插袋对应 Hoktown，网页为浅粉，仅录系列。",
     "detail_image": null
   },
   "today-236": {
@@ -12641,6 +13198,140 @@
     "notes": "候选绣花配色及袖面花枝均不符。",
     "detail_image": null
   },
+  "today-240": {
+    "id": "today-240",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "BEAMS BOY（ビームスボーイ）の「BEAMS BOY / コーデュロイ フード コート（その他アウター）」 - WEAR",
+        "url": "https://wear.jp/item/71432398/",
+        "review_image_url": "https://c.imgz.jp/110/76782110/76782110_b_01_500.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色中式盘扣及高腰打褶裙摆与候选连帽长衣不同。",
+    "detail_image": null
+  },
+  "today-241": {
+    "id": "today-241",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Duckert & Co. Neo Noir Blazer Francine",
+        "url": "https://duckertogco.dk/neo-noir-blazer-francine",
+        "review_image_url": "https://duckertogco.dk/images/thumbs/0021264_neo-noir-blazer-francine.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深棕单扣西装无标签可查，候选仅轮廓相似。",
+    "detail_image": null
+  },
+  "today-242": {
+    "id": "today-242",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Coco Neige Velour Drawstring Zip Jacket 2018 – Vintage by Misty",
+        "url": "https://vintagebymisty.com/products/chanel-coco-neige-velour-drawstring-zip-jacket-2018",
+        "review_image_url": "https://vintagebymisty.com/cdn/shop/files/ScreenShot2025-09-03at12.31.44PM_grande.png?v=1756927931",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "拉链夹克为四个金属拉链袋配抽绳，候选白色包边。",
+    "detail_image": null
+  },
+  "today-243": {
+    "id": "today-243",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "TOMORROW X TOGETHER、初の5大ドームツアーをレポート！ 日本デビュー5周年の軌跡を感じさせる初日公演 | anan",
+        "url": "https://ananweb.jp/categories/entertainment/74174",
+        "review_image_url": "https://ananweb.jp/_next/image?q=75&url=https%3A%2F%2Fapi.ananweb.jp%2Fwp-content%2Fuploads%2F2025%2F11%2F03_04-TAEHYUN.jpg&w=828",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "演出牛仔外套搜索未见同版四袋拉链短衣。",
+    "detail_image": null
+  },
+  "today-244": {
+    "id": "today-244",
+    "status": "verified",
+    "brand": "Fritur",
+    "officialName": "Embroidery Western Windbreaker - Navy",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Embroidery Western Windbreaker - Navy – onionbkk.com / Onion",
+        "url": "https://onionbkk.com/en/products/fritur-fw26-embroidery-western-windbreaker-navy",
+        "review_image_url": "https://onionbkk.com/cdn/shop/files/fritur-fw26-embroidery-western-windbreaker-navy-001.webp?v=1788329414",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://onionbkk.com/en/products/fritur-fw26-embroidery-western-windbreaker-navy"
+      ],
+      "officialName": [
+        "https://onionbkk.com/en/products/fritur-fw26-embroidery-western-windbreaker-navy"
+      ]
+    },
+    "notes": "深蓝底、对称白色雏菊刺绣及下弯西部式滚边、双斜拉链对应。",
+    "detail_image": null
+  },
+  "today-245": {
+    "id": "today-245",
+    "status": "verified",
+    "brand": "Ganni",
+    "officialName": "Short Quilted Vest",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Ganni Short Quilted Vest – Balardi",
+        "url": "https://balardi.com/en-jp/products/ganni-short-quilted-vest",
+        "review_image_url": "https://balardi.com/cdn/shop/files/190005877---fw24---gannipre---f9208861.jpg?v=1719402268",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://balardi.com/en-jp/products/ganni-short-quilted-vest"
+      ],
+      "officialName": [
+        "https://balardi.com/en-jp/products/ganni-short-quilted-vest"
+      ]
+    },
+    "notes": "橄榄色短背心、立领、斜拉链胸袋及收口与商品图一致。",
+    "detail_image": null
+  },
   "today-246": {
     "id": "today-246",
     "status": "unresolved",
@@ -12659,6 +13350,25 @@
     ],
     "evidence": {},
     "notes": "校队标志相近，绿白拼色方向和袖部文字不一致。",
+    "detail_image": null
+  },
+  "today-247": {
+    "id": "today-247",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Charly checked wool blazer in grey - Marant Etoile | Mytheresa",
+        "url": "https://www.mytheresa.com/us/en/women/isabel-marant-etoile-charly-checked-wool-blazer-grey-p00323043",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰格驳领相近，缺能区分 Charly 与其他版型的细节。",
     "detail_image": null
   },
   "today-248": {
@@ -12681,6 +13391,81 @@
     "notes": "粉色条纹近似，但门襟、袖口和衣袋排布无法对应。",
     "detail_image": null
   },
+  "today-249": {
+    "id": "today-249",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Lemaire Leather blouson Lemaire",
+        "url": "https://clothbase.com/items/14101c9b_lemaire-leather-blouson_lemaire",
+        "review_image_url": "https://cdn.clothbase.com/uploads/f7d2cb93-8167-4fdd-b20f-6ba08d67e2b2/P01021635.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深棕皮质翻领与束腰相近，口袋和袖口结构不同。",
+    "detail_image": null
+  },
+  "today-250": {
+    "id": "today-250",
+    "status": "verified",
+    "brand": "Lemaire",
+    "officialName": "Puffer Vest",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Puffer Vest – La Garçonne",
+        "url": "https://lagarconne.com/collections/promo_201805/products/fw23cl016-lemaire-puffer-vest",
+        "review_image_url": "https://lagarconne.com/cdn/shop/files/Feb2021Session23678_TMHILHPS20_S_grande.jpg?v=1696626446",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Lemaire Puffer Gilet - Ochre Khaki | Garmentory",
+        "url": "https://www.garmentory.com/sale/lemaire/mens-vests/1897436-puffer-gilet-ochre-khaki",
+        "review_image_url": "https://images.garmentory.com/images/9646162/large/Puffer-Gilet-Ochre-Khaki-20230830150605.jpg?1693407969",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://lagarconne.com/collections/promo_201805/products/fw23cl016-lemaire-puffer-vest",
+        "https://www.garmentory.com/sale/lemaire/mens-vests/1897436-puffer-gilet-ochre-khaki"
+      ],
+      "officialName": [
+        "https://lagarconne.com/collections/promo_201805/products/fw23cl016-lemaire-puffer-vest",
+        "https://www.garmentory.com/sale/lemaire/mens-vests/1897436-puffer-gilet-ochre-khaki"
+      ]
+    },
+    "notes": "赭卡其色高领、偏置门襟、侧袋及肩宽对应两处零售资料。",
+    "detail_image": null
+  },
+  "today-251": {
+    "id": "today-251",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Loewe Cognac Leather Lace Biker Jacket 38 ALL0522 – Luxury Promise",
+        "url": "https://luxurypromise.com/products/loewe-cognac-leather-lace-biker-jacket-38-all0522",
+        "review_image_url": "https://luxurypromise.com/cdn/shop/files/loewe-ready-to-wear-loewe-cognac-leather-lace-biker-jacket-38-all0522-37048012341404.jpg?v=1702652652&width=2048",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "干邑色机车领接近，腰带、肩袢和口袋组合未完全核到。",
+    "detail_image": null
+  },
   "today-252": {
     "id": "today-252",
     "status": "unresolved",
@@ -12699,6 +13484,107 @@
     ],
     "evidence": {},
     "notes": "候选是大面积卡其拼块，未找到右侧单个矩形口袋拼片和条纹驳领一致的黑西装。",
+    "detail_image": null
+  },
+  "today-253": {
+    "id": "today-253",
+    "status": "verified",
+    "brand": "Nahmias",
+    "officialName": "",
+    "series": "Marty Supreme",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Buy Nahmias x Marty Supreme Jacket 'Navy' - 02670 1002506NXMSJN NAVY | GOAT",
+        "url": "https://www.goat.com/apparel/nahmias-x-marty-supreme-jacket-navy-02670-1002506nxmsjn-navy",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "A24 Marty Supreme Nahmias Jacket - L Black/Navy-Timothee Chalamet LIMITED | eBay",
+        "url": "https://www.ebay.com/itm/236514226669",
+        "review_image_url": "https://i.ebayimg.com/images/g/YHUAAeSwctdpNsFl/s-l960.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/apparel/nahmias-x-marty-supreme-jacket-navy-02670-1002506nxmsjn-navy",
+        "https://www.ebay.com/itm/236514226669"
+      ],
+      "series": [
+        "https://www.goat.com/apparel/nahmias-x-marty-supreme-jacket-navy-02670-1002506nxmsjn-navy",
+        "https://www.ebay.com/itm/236514226669"
+      ]
+    },
+    "notes": "黑蓝撞色、胸前两行白字、三颗橙星及反光拼线对应合作系列。",
+    "detail_image": null
+  },
+  "today-254": {
+    "id": "today-254",
+    "status": "verified",
+    "brand": "Issey Miyake",
+    "officialName": "",
+    "series": "Pleats Please",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Issey Miyake Draped Pleated Jacket – mondō london",
+        "url": "https://mondo-london.uk/products/issey-miyake-draped-pleated-jacket",
+        "review_image_url": "https://mondo-london.uk/cdn/shop/files/IMG_2383.jpg?v=1789564878&width=1200",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://mondo-london.uk/products/issey-miyake-draped-pleated-jacket"
+      ],
+      "series": [
+        "https://mondo-london.uk/products/issey-miyake-draped-pleated-jacket"
+      ]
+    },
+    "notes": "黑色竖褶、大翻领及敞开前襟对应零售描述和实物图，仅核品牌及系列。",
+    "detail_image": null
+  },
+  "today-255": {
+    "id": "today-255",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "HOMME PLISSÉ ISSEY MIYAKE Cavern Ring Homme Plisse Issey Miyake",
+        "url": "https://clothbase.com/items/63a74642_homme-plisse-issey-miyake-cavern-ring_homme-plisse-issey-miyake",
+        "review_image_url": "https://cdn.clothbase.com/uploads/6e0829b2-9abb-451e-b474-c4ba1c9d2d67/BR_HP66JL130-48-48_1_1.jpg?class=card",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深褐立领拉链相近，褶向及袖型存在差异。",
+    "detail_image": null
+  },
+  "today-256": {
+    "id": "today-256",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Prada Leather-Collar Cropped Cotton Jacket in Brown | Lyst UK",
+        "url": "https://www.lyst.co.uk/clothing/prada-leather-collar-cropped-cotton-jacket/",
+        "review_image_url": "https://cdna.lystit.com/photos/sugar/c3ab27ce/prada-Beige-Giacca-Crop-In-Denim.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "短版皮领双贴袋接近，实物偏深卡其，扣数和衣长有别。",
     "detail_image": null
   },
   "today-257": {
@@ -12731,6 +13617,33 @@
       ]
     },
     "notes": "黑色棒球领、双肩弧形白条、白色斜袋口和下摆条纹相符。",
+    "detail_image": null
+  },
+  "today-258": {
+    "id": "today-258",
+    "status": "verified",
+    "brand": "Soeur",
+    "officialName": "Adeline",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Jacket Adeline - Heathered Beige - Wool - Women - Soeur",
+        "url": "https://www.soeur.fr/en/products/blouson-adeline-beige-chine-bls1405adeline24sbei04",
+        "review_image_url": "https://www.soeur.fr/cdn/shop/files/06_019_KELIA_LIVIA_ADELINE_JUNE_0026.jpg?v=1785315177",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.soeur.fr/en/products/blouson-adeline-beige-chine-bls1405adeline24sbei04"
+      ],
+      "officialName": [
+        "https://www.soeur.fr/en/products/blouson-adeline-beige-chine-bls1405adeline24sbei04"
+      ]
+    },
+    "notes": "羊毛无袖背心偏扣、小立领及圆弧贴袋与官网一致。",
     "detail_image": null
   },
   "today-259": {
