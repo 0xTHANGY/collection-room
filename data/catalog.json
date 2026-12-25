@@ -158,7 +158,7 @@
       },
       "order": 17,
       "cover_zone": "magnets-a",
-      "count": 66
+      "count": 57
     }
   ],
   "zones": [
@@ -4008,13 +4008,7 @@
         "magnet-114",
         "magnet-116",
         "magnet-117",
-        "magnet-118",
-        "magnet-119",
-        "magnet-120",
-        "magnet-121",
-        "magnet-122",
-        "magnet-123",
-        "magnet-124"
+        "magnet-118-set"
       ]
     },
     {
@@ -4050,9 +4044,6 @@
       "aspect": 1.5,
       "has_layout": true,
       "items": [
-        "magnet-125",
-        "magnet-126",
-        "magnet-127",
         "magnet-132",
         "magnet-133",
         "magnet-134",
@@ -461409,22 +461400,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 12.1338976,
-        "top": 6.1523438,
-        "width": 11.3007813,
-        "height": 19.3359375,
+        "left": 11.5,
+        "top": 11.1673004,
+        "width": 15.0,
+        "height": 25.6653991,
         "rect": {
-          "left": 12.1338976,
-          "top": 6.1523438,
-          "width": 11.3007813,
-          "height": 19.3359375
+          "left": 11.5,
+          "top": 11.1673004,
+          "width": 15.0,
+          "height": 25.6653991
         }
       },
       "hotspot": {
-        "left": 12.1338976,
-        "top": 6.1523438,
-        "width": 11.3007813,
-        "height": 19.3359375
+        "left": 11.5,
+        "top": 11.1673004,
+        "width": 15.0,
+        "height": 25.6653991
       },
       "detail_images": [
         {
@@ -461493,22 +461484,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 25.8680556,
-        "top": 8.9539931,
-        "width": 12.2612847,
-        "height": 13.7326389,
+        "left": 28.5,
+        "top": 15.6,
+        "width": 15.0,
+        "height": 16.8,
         "rect": {
-          "left": 25.8680556,
-          "top": 8.9539931,
-          "width": 12.2612847,
-          "height": 13.7326389
+          "left": 28.5,
+          "top": 15.6,
+          "width": 15.0,
+          "height": 16.8
         }
       },
       "hotspot": {
-        "left": 25.8680556,
-        "top": 8.9539931,
-        "width": 12.2612847,
-        "height": 13.7326389
+        "left": 28.5,
+        "top": 15.6,
+        "width": 15.0,
+        "height": 16.8
       },
       "detail_images": [
         {
@@ -461578,22 +461569,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 40.0824653,
-        "top": 7.1863245,
-        "width": 12.2612847,
-        "height": 17.267976,
+        "left": 45.5,
+        "top": 13.4375,
+        "width": 15.0,
+        "height": 21.1250001,
         "rect": {
-          "left": 40.0824653,
-          "top": 7.1863245,
-          "width": 12.2612847,
-          "height": 17.267976
+          "left": 45.5,
+          "top": 13.4375,
+          "width": 15.0,
+          "height": 21.1250001
         }
       },
       "hotspot": {
-        "left": 40.0824653,
-        "top": 7.1863245,
-        "width": 12.2612847,
-        "height": 17.267976
+        "left": 45.5,
+        "top": 13.4375,
+        "width": 15.0,
+        "height": 21.1250001
       },
       "detail_images": [
         {
@@ -461665,22 +461656,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 54.5479601,
-        "top": 6.1523438,
-        "width": 11.7591146,
-        "height": 19.3359375,
+        "left": 62.5,
+        "top": 11.6674787,
+        "width": 15.0,
+        "height": 24.6650426,
         "rect": {
-          "left": 54.5479601,
-          "top": 6.1523438,
-          "width": 11.7591146,
-          "height": 19.3359375
+          "left": 62.5,
+          "top": 11.6674787,
+          "width": 15.0,
+          "height": 24.6650426
         }
       },
       "hotspot": {
-        "left": 54.5479601,
-        "top": 6.1523438,
-        "width": 11.7591146,
-        "height": 19.3359375
+        "left": 62.5,
+        "top": 11.6674787,
+        "width": 15.0,
+        "height": 24.6650426
       },
       "detail_images": [
         {
@@ -461753,22 +461744,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 68.5112847,
-        "top": 6.7265263,
-        "width": 12.2612847,
-        "height": 18.1875723,
+        "left": 79.5,
+        "top": 12.875,
+        "width": 15.0,
+        "height": 22.25,
         "rect": {
-          "left": 68.5112847,
-          "top": 6.7265263,
-          "width": 12.2612847,
-          "height": 18.1875723
+          "left": 79.5,
+          "top": 12.875,
+          "width": 15.0,
+          "height": 22.25
         }
       },
       "hotspot": {
-        "left": 68.5112847,
-        "top": 6.7265263,
-        "width": 12.2612847,
-        "height": 18.1875723
+        "left": 79.5,
+        "top": 12.875,
+        "width": 15.0,
+        "height": 22.25
       },
       "detail_images": [
         {
@@ -461840,22 +461831,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 86.3498264,
-        "top": 6.1523438,
-        "width": 5.0130208,
-        "height": 19.3359375,
+        "left": 15.6296297,
+        "top": 49.0,
+        "width": 6.7407407,
+        "height": 26,
         "rect": {
-          "left": 86.3498264,
-          "top": 6.1523438,
-          "width": 5.0130208,
-          "height": 19.3359375
+          "left": 15.6296297,
+          "top": 49.0,
+          "width": 6.7407407,
+          "height": 26
         }
       },
       "hotspot": {
-        "left": 86.3498264,
-        "top": 6.1523438,
-        "width": 5.0130208,
-        "height": 19.3359375
+        "left": 15.6296297,
+        "top": 49.0,
+        "width": 6.7407407,
+        "height": 26
       },
       "detail_images": [
         {
@@ -461927,22 +461918,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 14.0423177,
-        "top": 33.8867188,
-        "width": 10.3268229,
-        "height": 19.3359375,
+        "left": 29.057037,
+        "top": 49.0,
+        "width": 13.8859259,
+        "height": 26,
         "rect": {
-          "left": 14.0423177,
-          "top": 33.8867188,
-          "width": 10.3268229,
-          "height": 19.3359375
+          "left": 29.057037,
+          "top": 49.0,
+          "width": 13.8859259,
+          "height": 26
         }
       },
       "hotspot": {
-        "left": 14.0423177,
-        "top": 33.8867188,
-        "width": 10.3268229,
-        "height": 19.3359375
+        "left": 29.057037,
+        "top": 49.0,
+        "width": 13.8859259,
+        "height": 26
       },
       "detail_images": [
         {
@@ -462014,22 +462005,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 28.7109375,
-        "top": 39.1115451,
-        "width": 15.1041667,
-        "height": 8.8862847,
+        "left": 45.5,
+        "top": 57.5875,
+        "width": 15.0,
+        "height": 8.825,
         "rect": {
-          "left": 28.7109375,
-          "top": 39.1115451,
-          "width": 15.1041667,
-          "height": 8.8862847
+          "left": 45.5,
+          "top": 57.5875,
+          "width": 15.0,
+          "height": 8.825
         }
       },
       "hotspot": {
-        "left": 28.7109375,
-        "top": 39.1115451,
-        "width": 15.1041667,
-        "height": 8.8862847
+        "left": 45.5,
+        "top": 57.5875,
+        "width": 15.0,
+        "height": 8.825
       },
       "detail_images": [
         {
@@ -462101,22 +462092,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 45.7682292,
-        "top": 37.0976562,
-        "width": 15.1041667,
-        "height": 12.9140625,
+        "left": 62.5,
+        "top": 55.5875,
+        "width": 15.0,
+        "height": 12.825,
         "rect": {
-          "left": 45.7682292,
-          "top": 37.0976562,
-          "width": 15.1041667,
-          "height": 12.9140625
+          "left": 62.5,
+          "top": 55.5875,
+          "width": 15.0,
+          "height": 12.825
         }
       },
       "hotspot": {
-        "left": 45.7682292,
-        "top": 37.0976562,
-        "width": 15.1041667,
-        "height": 12.9140625
+        "left": 62.5,
+        "top": 55.5875,
+        "width": 15.0,
+        "height": 12.825
       },
       "detail_images": [
         {
@@ -462135,386 +462126,62 @@
       "year": "2022"
     },
     {
-      "id": "magnet-118",
+      "id": "magnet-118-set",
       "category": "magnets",
       "zone": "magnets-c",
       "number": "118",
       "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Head",
+      "display_name": "The Magnetic Dead – 3D Zombie Magnet Set",
       "names": {
-        "zh-Hans": "立体僵尸磁贴 · 头部",
-        "zh-Hant": "立體殭屍磁貼 · 頭部",
-        "en": "The Magnetic Dead – Head",
-        "ja": "ゾンビマグネット・頭",
-        "ko": "좀비 자석 · 머리"
+        "zh-Hans": "The Magnetic Dead 立体僵尸磁贴套装",
+        "zh-Hant": "The Magnetic Dead 立體殭屍磁貼套裝",
+        "en": "The Magnetic Dead – 3D Zombie Magnet Set",
+        "ja": "The Magnetic Dead 立体ゾンビマグネットセット",
+        "ko": "The Magnetic Dead 입체 좀비 자석 세트"
       },
       "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
+        "zh-Hans": "10 枚手绘冰箱磁贴，可自由组合成不同姿势的僵尸。",
+        "zh-Hant": "10 枚手繪冰箱磁貼，可自由組合成不同姿勢的殭屍。",
+        "en": "Arrange the 10 hand-painted fridge magnets to pose the zombie.",
+        "ja": "手塗りの冷蔵庫用マグネット10個を組み合わせて、ゾンビのポーズを自由に変えられます。",
+        "ko": "손으로 채색한 냉장고 자석 10개를 조합해 좀비의 자세를 바꿀 수 있습니다."
       },
       "product": {
         "slot_id": "mag-118",
         "confidence": "verified",
         "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
         "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
+        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454",
+        "slot_ids": [
+          "mag-118",
+          "mag-119",
+          "mag-120",
+          "mag-121",
+          "mag-122",
+          "mag-123",
+          "mag-124",
+          "mag-125",
+          "mag-126",
+          "mag-127"
+        ]
       },
       "type": "magnet",
       "story": "故事待补充",
-      "image": "assets/items/v2/magnet-118-600.webp",
+      "image": "assets/items/v2/magnet-118-set-600.webp",
       "card_images": [
         {
-          "src": "assets/items/v2/magnet-118-600.webp",
-          "width": 514,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-118-400.webp",
-          "width": 342,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-118.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 64.90625,
-        "top": 33.8867188,
-        "width": 10.9427083,
-        "height": 19.3359375,
-        "rect": {
-          "left": 64.90625,
-          "top": 33.8867188,
-          "width": 10.9427083,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 64.90625,
-        "top": 33.8867188,
-        "width": 10.9427083,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-118-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-118-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-119",
-      "category": "magnets",
-      "zone": "magnets-c",
-      "number": "119",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Upper Arm (viewer’s left)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 左侧上臂",
-        "zh-Hant": "立體殭屍磁貼 · 左側上臂",
-        "en": "The Magnetic Dead – Upper Arm (viewer’s left)",
-        "ja": "ゾンビマグネット・向かって左の上腕",
-        "ko": "좀비 자석 · 왼쪽 위팔"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-119",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-119-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-119-600.webp",
-          "width": 600,
-          "height": 519
-        },
-        {
-          "src": "assets/items/v2/magnet-119-400.webp",
-          "width": 400,
-          "height": 346
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-119.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 79.9209305,
-        "top": 33.8867188,
-        "width": 15.0279307,
-        "height": 19.3359375,
-        "rect": {
-          "left": 79.9209305,
-          "top": 33.8867188,
-          "width": 15.0279307,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 79.9209305,
-        "top": 33.8867188,
-        "width": 15.0279307,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-119-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-119-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-120",
-      "category": "magnets",
-      "zone": "magnets-c",
-      "number": "120",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Upper Arm (viewer’s right)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 右侧上臂",
-        "zh-Hant": "立體殭屍磁貼 · 右側上臂",
-        "en": "The Magnetic Dead – Upper Arm (viewer’s right)",
-        "ja": "ゾンビマグネット・向かって右の上腕",
-        "ko": "좀비 자석 · 오른쪽 위팔"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-120",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-120-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-120-600.webp",
-          "width": 600,
-          "height": 569
-        },
-        {
-          "src": "assets/items/v2/magnet-120-400.webp",
-          "width": 400,
-          "height": 379
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-120.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 12.3973005,
-        "top": 61.6210938,
-        "width": 13.6168574,
-        "height": 19.3359375,
-        "rect": {
-          "left": 12.3973005,
-          "top": 61.6210938,
-          "width": 13.6168574,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 12.3973005,
-        "top": 61.6210938,
-        "width": 13.6168574,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-120-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-120-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-121",
-      "category": "magnets",
-      "zone": "magnets-c",
-      "number": "121",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Forearm (viewer’s left)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 左侧前臂",
-        "zh-Hant": "立體殭屍磁貼 · 左側前臂",
-        "en": "The Magnetic Dead – Forearm (viewer’s left)",
-        "ja": "ゾンビマグネット・向かって左の前腕",
-        "ko": "좀비 자석 · 왼쪽 아래팔"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-121",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-121-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-121-600.webp",
-          "width": 257,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-121-400.webp",
-          "width": 171,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-121.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 33.6848958,
-        "top": 61.6210938,
-        "width": 5.15625,
-        "height": 19.3359375,
-        "rect": {
-          "left": 33.6848958,
-          "top": 61.6210938,
-          "width": 5.15625,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 33.6848958,
-        "top": 61.6210938,
-        "width": 5.15625,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-121-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-121-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-122",
-      "category": "magnets",
-      "zone": "magnets-c",
-      "number": "122",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Torso",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 躯干",
-        "zh-Hant": "立體殭屍磁貼 · 軀幹",
-        "en": "The Magnetic Dead – Torso",
-        "ja": "ゾンビマグネット・胴体",
-        "ko": "좀비 자석 · 몸통"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-122",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-122-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-122-600.webp",
-          "width": 300,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-122-400.webp",
+          "src": "assets/items/v2/magnet-118-set-600.webp",
           "width": 200,
-          "height": 400
+          "height": 320
+        },
+        {
+          "src": "assets/items/v2/magnet-118-set-400.webp",
+          "width": 133,
+          "height": 213
         }
       ],
       "layer": {
-        "image": "assets/zones/layers/magnet-122.webp",
+        "image": "assets/zones/layers/magnet-118-set.webp",
         "pivot": {
           "x": 50,
           "y": 50
@@ -462524,451 +462191,31 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 50.2552083,
-        "top": 61.6210938,
-        "width": 6.1302083,
-        "height": 19.3359375,
+        "left": 80.5416667,
+        "top": 46.5,
+        "width": 12.9166667,
+        "height": 31,
         "rect": {
-          "left": 50.2552083,
-          "top": 61.6210938,
-          "width": 6.1302083,
-          "height": 19.3359375
+          "left": 80.5416667,
+          "top": 46.5,
+          "width": 12.9166667,
+          "height": 31
         }
       },
       "hotspot": {
-        "left": 50.2552083,
-        "top": 61.6210938,
-        "width": 6.1302083,
-        "height": 19.3359375
+        "left": 80.5416667,
+        "top": 46.5,
+        "width": 12.9166667,
+        "height": 31
       },
       "detail_images": [
         {
-          "src": "assets/items/detail/magnet-122-800.webp",
+          "src": "assets/items/detail/magnet-118-set-800.webp",
           "width": 800,
           "height": 800
         },
         {
-          "src": "assets/items/detail/magnet-122-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-123",
-      "category": "magnets",
-      "zone": "magnets-c",
-      "number": "123",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Forearm (viewer’s right)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 右侧前臂",
-        "zh-Hant": "立體殭屍磁貼 · 右側前臂",
-        "en": "The Magnetic Dead – Forearm (viewer’s right)",
-        "ja": "ゾンビマグネット・向かって右の前腕",
-        "ko": "좀비 자석 · 오른쪽 아래팔"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-123",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-123-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-123-600.webp",
-          "width": 405,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-123-400.webp",
-          "width": 270,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-123.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 66.1308594,
-        "top": 61.6210938,
-        "width": 8.4934896,
-        "height": 19.3359375,
-        "rect": {
-          "left": 66.1308594,
-          "top": 61.6210938,
-          "width": 8.4934896,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 66.1308594,
-        "top": 61.6210938,
-        "width": 8.4934896,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-123-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-123-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-124",
-      "category": "magnets",
-      "zone": "magnets-c",
-      "number": "124",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Thigh (viewer’s left)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 左侧大腿",
-        "zh-Hant": "立體殭屍磁貼 · 左側大腿",
-        "en": "The Magnetic Dead – Thigh (viewer’s left)",
-        "ja": "ゾンビマグネット・向かって左の太もも",
-        "ko": "좀비 자석 · 왼쪽 허벅지"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-124",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-124-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-124-600.webp",
-          "width": 278,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-124-400.webp",
-          "width": 185,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-124.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 84.6132812,
-        "top": 61.6210938,
-        "width": 5.6432292,
-        "height": 19.3359375,
-        "rect": {
-          "left": 84.6132812,
-          "top": 61.6210938,
-          "width": 5.6432292,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 84.6132812,
-        "top": 61.6210938,
-        "width": 5.6432292,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-124-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-124-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-125",
-      "category": "magnets",
-      "zone": "magnets-d",
-      "number": "125",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Thigh (viewer’s right)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 右侧大腿",
-        "zh-Hant": "立體殭屍磁貼 · 右側大腿",
-        "en": "The Magnetic Dead – Thigh (viewer’s right)",
-        "ja": "ゾンビマグネット・向かって右の太もも",
-        "ko": "좀비 자석 · 오른쪽 허벅지"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-125",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-125-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-125-600.webp",
-          "width": 274,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-125-400.webp",
-          "width": 183,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-125.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 15.0056424,
-        "top": 6.1523438,
-        "width": 5.5572917,
-        "height": 19.3359375,
-        "rect": {
-          "left": 15.0056424,
-          "top": 6.1523438,
-          "width": 5.5572917,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 15.0056424,
-        "top": 6.1523438,
-        "width": 5.5572917,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-125-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-125-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-126",
-      "category": "magnets",
-      "zone": "magnets-d",
-      "number": "126",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Lower Leg (viewer’s left)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 左侧小腿",
-        "zh-Hant": "立體殭屍磁貼 · 左側小腿",
-        "en": "The Magnetic Dead – Lower Leg (viewer’s left)",
-        "ja": "ゾンビマグネット・向かって左のすね",
-        "ko": "좀비 자석 · 왼쪽 종아리"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-126",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-126-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-126-600.webp",
-          "width": 335,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-126-400.webp",
-          "width": 224,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-126.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 28.5325521,
-        "top": 6.1523438,
-        "width": 6.9322917,
-        "height": 19.3359375,
-        "rect": {
-          "left": 28.5325521,
-          "top": 6.1523438,
-          "width": 6.9322917,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 28.5325521,
-        "top": 6.1523438,
-        "width": 6.9322917,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-126-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-126-400.webp",
-          "width": 400,
-          "height": 400
-        }
-      ]
-    },
-    {
-      "id": "magnet-127",
-      "category": "magnets",
-      "zone": "magnets-d",
-      "number": "127",
-      "name": "The Magnetic Dead – 3D Zombie Magnets",
-      "display_name": "The Magnetic Dead – Lower Leg (viewer’s right)",
-      "names": {
-        "zh-Hans": "立体僵尸磁贴 · 右侧小腿",
-        "zh-Hant": "立體殭屍磁貼 · 右側小腿",
-        "en": "The Magnetic Dead – Lower Leg (viewer’s right)",
-        "ja": "ゾンビマグネット・向かって右のすね",
-        "ko": "좀비 자석 · 오른쪽 종아리"
-      },
-      "descriptions": {
-        "zh-Hans": "十件套可拼装磁贴组件",
-        "zh-Hant": "十件套可拼裝磁貼組件",
-        "en": "Part of a 10-piece magnetic figure",
-        "ja": "全10パーツの組み立てマグネット",
-        "ko": "10개로 구성된 자석 피규어 부품"
-      },
-      "product": {
-        "slot_id": "mag-127",
-        "confidence": "verified",
-        "source_url": "https://www.neatoshop.com/product/The-Magnetic-Dead-3D-Zombie-Magnets",
-        "image_url": "https://static.neatoshop.com/images/product/10/3010/The-Magnetic-Dead-3D-Zombie-Magnets_12412-l.jpg?v=12412",
-        "sha256": "8b6de1567034db0329b7e56ecebe4c3db2793770357f8c0de82cfd4ee4a93454"
-      },
-      "type": "magnet",
-      "story": "故事待补充",
-      "image": "assets/items/v2/magnet-127-600.webp",
-      "card_images": [
-        {
-          "src": "assets/items/v2/magnet-127-600.webp",
-          "width": 349,
-          "height": 600
-        },
-        {
-          "src": "assets/items/v2/magnet-127-400.webp",
-          "width": 233,
-          "height": 400
-        }
-      ],
-      "layer": {
-        "image": "assets/zones/layers/magnet-127.webp",
-        "pivot": {
-          "x": 50,
-          "y": 50
-        },
-        "pivotX": 50,
-        "pivotY": 50,
-        "motion": "rest",
-        "fallback": false,
-        "zIndex": 1,
-        "left": 42.5965712,
-        "top": 6.1523438,
-        "width": 7.2330729,
-        "height": 19.3359375,
-        "rect": {
-          "left": 42.5965712,
-          "top": 6.1523438,
-          "width": 7.2330729,
-          "height": 19.3359375
-        }
-      },
-      "hotspot": {
-        "left": 42.5965712,
-        "top": 6.1523438,
-        "width": 7.2330729,
-        "height": 19.3359375
-      },
-      "detail_images": [
-        {
-          "src": "assets/items/detail/magnet-127-800.webp",
-          "width": 800,
-          "height": 800
-        },
-        {
-          "src": "assets/items/detail/magnet-127-400.webp",
+          "src": "assets/items/detail/magnet-118-set-400.webp",
           "width": 400,
           "height": 400
         }
@@ -463029,22 +462276,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 55.6365017,
-        "top": 6.1523438,
-        "width": 9.5820312,
-        "height": 19.3359375,
+        "left": 18.0444445,
+        "top": 6.0,
+        "width": 9.9111111,
+        "height": 20,
         "rect": {
-          "left": 55.6365017,
-          "top": 6.1523438,
-          "width": 9.5820312,
-          "height": 19.3359375
+          "left": 18.0444445,
+          "top": 6.0,
+          "width": 9.9111111,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 55.6365017,
-        "top": 6.1523438,
-        "width": 9.5820312,
-        "height": 19.3359375
+        "left": 18.0444445,
+        "top": 6.0,
+        "width": 9.9111111,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463116,22 +462363,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 69.328125,
-        "top": 6.1523438,
-        "width": 10.6276042,
-        "height": 19.3359375,
+        "left": 37.5037037,
+        "top": 6.0,
+        "width": 10.9925926,
+        "height": 20,
         "rect": {
-          "left": 69.328125,
-          "top": 6.1523438,
-          "width": 10.6276042,
-          "height": 19.3359375
+          "left": 37.5037037,
+          "top": 6.0,
+          "width": 10.9925926,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 69.328125,
-        "top": 6.1523438,
-        "width": 10.6276042,
-        "height": 19.3359375
+        "left": 37.5037037,
+        "top": 6.0,
+        "width": 10.9925926,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463203,22 +462450,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 85.9201389,
-        "top": 6.1523438,
-        "width": 5.8723958,
-        "height": 19.3359375,
+        "left": 59.962963,
+        "top": 6.0,
+        "width": 6.074074,
+        "height": 20,
         "rect": {
-          "left": 85.9201389,
-          "top": 6.1523438,
-          "width": 5.8723958,
-          "height": 19.3359375
+          "left": 59.962963,
+          "top": 6.0,
+          "width": 6.074074,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 85.9201389,
-        "top": 6.1523438,
-        "width": 5.8723958,
-        "height": 19.3359375
+        "left": 59.962963,
+        "top": 6.0,
+        "width": 6.074074,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463290,22 +462537,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 14.4147135,
-        "top": 33.8867188,
-        "width": 9.5820312,
-        "height": 19.3359375,
+        "left": 78.0444445,
+        "top": 6.0,
+        "width": 9.9111111,
+        "height": 20,
         "rect": {
-          "left": 14.4147135,
-          "top": 33.8867188,
-          "width": 9.5820312,
-          "height": 19.3359375
+          "left": 78.0444445,
+          "top": 6.0,
+          "width": 9.9111111,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 14.4147135,
-        "top": 33.8867188,
-        "width": 9.5820312,
-        "height": 19.3359375
+        "left": 78.0444445,
+        "top": 6.0,
+        "width": 9.9111111,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463377,22 +462624,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 29.968099,
-        "top": 33.8867188,
-        "width": 12.5898437,
-        "height": 19.3359375,
+        "left": 16.4888889,
+        "top": 34.0,
+        "width": 13.0222222,
+        "height": 20,
         "rect": {
-          "left": 29.968099,
-          "top": 33.8867188,
-          "width": 12.5898437,
-          "height": 19.3359375
+          "left": 16.4888889,
+          "top": 34.0,
+          "width": 13.0222222,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 29.968099,
-        "top": 33.8867188,
-        "width": 12.5898437,
-        "height": 19.3359375
+        "left": 16.4888889,
+        "top": 34.0,
+        "width": 13.0222222,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463464,22 +462711,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 47.0325521,
-        "top": 33.8867188,
-        "width": 12.5755208,
-        "height": 19.3359375,
+        "left": 36.4962963,
+        "top": 34.0,
+        "width": 13.0074074,
+        "height": 20,
         "rect": {
-          "left": 47.0325521,
-          "top": 33.8867188,
-          "width": 12.5755208,
-          "height": 19.3359375
+          "left": 36.4962963,
+          "top": 34.0,
+          "width": 13.0074074,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 47.0325521,
-        "top": 33.8867188,
-        "width": 12.5755208,
-        "height": 19.3359375
+        "left": 36.4962963,
+        "top": 34.0,
+        "width": 13.0074074,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463551,22 +462798,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 67.577474,
-        "top": 33.8867188,
-        "width": 5.6002604,
-        "height": 19.3359375,
+        "left": 60.1037037,
+        "top": 34.0,
+        "width": 5.7925926,
+        "height": 20,
         "rect": {
-          "left": 67.577474,
-          "top": 33.8867188,
-          "width": 5.6002604,
-          "height": 19.3359375
+          "left": 60.1037037,
+          "top": 34.0,
+          "width": 5.7925926,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 67.577474,
-        "top": 33.8867188,
-        "width": 5.6002604,
-        "height": 19.3359375
+        "left": 60.1037037,
+        "top": 34.0,
+        "width": 5.7925926,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463638,22 +462885,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 81.4550781,
-        "top": 33.8867188,
-        "width": 11.9596354,
-        "height": 19.3359375,
+        "left": 76.8148148,
+        "top": 34.0,
+        "width": 12.3703704,
+        "height": 20,
         "rect": {
-          "left": 81.4550781,
-          "top": 33.8867188,
-          "width": 11.9596354,
-          "height": 19.3359375
+          "left": 76.8148148,
+          "top": 34.0,
+          "width": 12.3703704,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 81.4550781,
-        "top": 33.8867188,
-        "width": 11.9596354,
-        "height": 19.3359375
+        "left": 76.8148148,
+        "top": 34.0,
+        "width": 12.3703704,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463725,22 +462972,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 14.4003906,
-        "top": 61.6210938,
-        "width": 9.6106771,
-        "height": 19.3359375,
+        "left": 14.0296296,
+        "top": 62.0,
+        "width": 9.9407408,
+        "height": 20,
         "rect": {
-          "left": 14.4003906,
-          "top": 61.6210938,
-          "width": 9.6106771,
-          "height": 19.3359375
+          "left": 14.0296296,
+          "top": 62.0,
+          "width": 9.9407408,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 14.4003906,
-        "top": 61.6210938,
-        "width": 9.6106771,
-        "height": 19.3359375
+        "left": 14.0296296,
+        "top": 62.0,
+        "width": 9.9407408,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463812,22 +463059,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 29.4385723,
-        "top": 61.6210938,
-        "width": 13.6488971,
-        "height": 19.3359375,
+        "left": 28.9411764,
+        "top": 62.0,
+        "width": 14.1176471,
+        "height": 20,
         "rect": {
-          "left": 29.4385723,
-          "top": 61.6210938,
-          "width": 13.6488971,
-          "height": 19.3359375
+          "left": 28.9411764,
+          "top": 62.0,
+          "width": 14.1176471,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 29.4385723,
-        "top": 61.6210938,
-        "width": 13.6488971,
-        "height": 19.3359375
+        "left": 28.9411764,
+        "top": 62.0,
+        "width": 14.1176471,
+        "height": 20
       },
       "detail_images": [
         {
@@ -463898,22 +463145,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 45.7682292,
-        "top": 62.5412326,
-        "width": 15.1041667,
-        "height": 17.4956597,
+        "left": 45.5,
+        "top": 63.3125,
+        "width": 15.0,
+        "height": 17.3749999,
         "rect": {
-          "left": 45.7682292,
-          "top": 62.5412326,
-          "width": 15.1041667,
-          "height": 17.4956597
+          "left": 45.5,
+          "top": 63.3125,
+          "width": 15.0,
+          "height": 17.3749999
         }
       },
       "hotspot": {
-        "left": 45.7682292,
-        "top": 62.5412326,
-        "width": 15.1041667,
-        "height": 17.4956597
+        "left": 45.5,
+        "top": 63.3125,
+        "width": 15.0,
+        "height": 17.3749999
       },
       "detail_images": [
         {
@@ -463982,22 +463229,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 65.8085938,
-        "top": 61.6210938,
-        "width": 9.1380208,
-        "height": 19.3359375,
+        "left": 65.2740741,
+        "top": 62.0,
+        "width": 9.4518518,
+        "height": 20,
         "rect": {
-          "left": 65.8085938,
-          "top": 61.6210938,
-          "width": 9.1380208,
-          "height": 19.3359375
+          "left": 65.2740741,
+          "top": 62.0,
+          "width": 9.4518518,
+          "height": 20
         }
       },
       "hotspot": {
-        "left": 65.8085938,
-        "top": 61.6210938,
-        "width": 9.1380208,
-        "height": 19.3359375
+        "left": 65.2740741,
+        "top": 62.0,
+        "width": 9.4518518,
+        "height": 20
       },
       "detail_images": [
         {
@@ -464069,22 +463316,22 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 1,
-        "left": 79.8828125,
-        "top": 64.9830729,
-        "width": 15.1041667,
-        "height": 12.6119792,
+        "left": 79.5,
+        "top": 65.7375,
+        "width": 15.0,
+        "height": 12.525,
         "rect": {
-          "left": 79.8828125,
-          "top": 64.9830729,
-          "width": 15.1041667,
-          "height": 12.6119792
+          "left": 79.5,
+          "top": 65.7375,
+          "width": 15.0,
+          "height": 12.525
         }
       },
       "hotspot": {
-        "left": 79.8828125,
-        "top": 64.9830729,
-        "width": 15.1041667,
-        "height": 12.6119792
+        "left": 79.5,
+        "top": 65.7375,
+        "width": 15.0,
+        "height": 12.525
       },
       "detail_images": [
         {
@@ -465412,6 +464659,46 @@
     "toys-118": "#/toys/n",
     "item/toys-118": "#/toys/n",
     "toys/b/toys-118": "#/toys/n",
-    "toys/toys-b/toys-118": "#/toys/n"
+    "toys/toys-b/toys-118": "#/toys/n",
+    "magnet-118": "#/item/magnet-118-set",
+    "item/magnet-118": "#/item/magnet-118-set",
+    "magnets/c/magnet-118": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-118": "#/item/magnet-118-set",
+    "magnet-119": "#/item/magnet-118-set",
+    "item/magnet-119": "#/item/magnet-118-set",
+    "magnets/c/magnet-119": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-119": "#/item/magnet-118-set",
+    "magnet-120": "#/item/magnet-118-set",
+    "item/magnet-120": "#/item/magnet-118-set",
+    "magnets/c/magnet-120": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-120": "#/item/magnet-118-set",
+    "magnet-121": "#/item/magnet-118-set",
+    "item/magnet-121": "#/item/magnet-118-set",
+    "magnets/c/magnet-121": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-121": "#/item/magnet-118-set",
+    "magnet-122": "#/item/magnet-118-set",
+    "item/magnet-122": "#/item/magnet-118-set",
+    "magnets/c/magnet-122": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-122": "#/item/magnet-118-set",
+    "magnet-123": "#/item/magnet-118-set",
+    "item/magnet-123": "#/item/magnet-118-set",
+    "magnets/c/magnet-123": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-123": "#/item/magnet-118-set",
+    "magnet-124": "#/item/magnet-118-set",
+    "item/magnet-124": "#/item/magnet-118-set",
+    "magnets/c/magnet-124": "#/item/magnet-118-set",
+    "magnets/magnets-c/magnet-124": "#/item/magnet-118-set",
+    "magnet-125": "#/item/magnet-118-set",
+    "item/magnet-125": "#/item/magnet-118-set",
+    "magnets/d/magnet-125": "#/item/magnet-118-set",
+    "magnets/magnets-d/magnet-125": "#/item/magnet-118-set",
+    "magnet-126": "#/item/magnet-118-set",
+    "item/magnet-126": "#/item/magnet-118-set",
+    "magnets/d/magnet-126": "#/item/magnet-118-set",
+    "magnets/magnets-d/magnet-126": "#/item/magnet-118-set",
+    "magnet-127": "#/item/magnet-118-set",
+    "item/magnet-127": "#/item/magnet-118-set",
+    "magnets/d/magnet-127": "#/item/magnet-118-set",
+    "magnets/magnets-d/magnet-127": "#/item/magnet-118-set"
   }
 }
