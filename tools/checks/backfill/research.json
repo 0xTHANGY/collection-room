@@ -1076,6 +1076,33 @@
     "notes": "没有米色编织装饰带。",
     "detail_image": null
   },
+  "batch2-077": {
+    "id": "batch2-077",
+    "status": "verified",
+    "brand": "SKIMS × The North Face",
+    "officialName": "",
+    "series": "Retro Nuptse",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/skims-x-tnf-2000-retro-nuptse-jacket-coca",
+        "title": "SKIMS x TNF 2000 Retro Nuptse Jacket Cocoa - FW24 - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/SKIMS-x-TNF-2000-Retro-Nuptse-Jacket-Coca.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1733853213&w=700"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/skims-x-tnf-2000-retro-nuptse-jacket-coca"
+      ],
+      "series": [
+        "https://stockx.com/skims-x-tnf-2000-retro-nuptse-jacket-coca"
+      ]
+    },
+    "notes": "棕色短款、领口拼接与胸部上下排列的白色联名标相符。",
+    "detail_image": null
+  },
   "batch2-105": {
     "id": "batch2-105",
     "status": "unresolved",
@@ -1739,6 +1766,30 @@
     "notes": "黑色帽身、光面窄帽边及浅金色哥特体 M 一致。未采用五金呈银色的其他版本。",
     "detail_image": null
   },
+  "batch2-153": {
+    "id": "batch2-153",
+    "status": "verified",
+    "brand": "Kalshi",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://kalshi.com/jersey-giveaway",
+        "title": "Win the game-worn Messi jersey from the match where he scored his 800th career goal. | Kalshi",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://d112yanpcc6n0c.cloudfront.net/world-cup/jersey5.webp"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://kalshi.com/jersey-giveaway"
+      ]
+    },
+    "notes": "品牌页白红棋盘球衣、蓝领、10 号和盾形章吻合。",
+    "detail_image": null
+  },
   "batch2-173": {
     "id": "batch2-173",
     "status": "unresolved",
@@ -1892,6 +1943,60 @@
         "assets/items/detail/batch2-193-400.webp": "5301d7873658c7c9a7763b7852a9f003f275052d83b79eea36937953cc6896ac"
       }
     }
+  },
+  "batch2-196": {
+    "id": "batch2-196",
+    "status": "verified",
+    "brand": "Supreme",
+    "officialName": "",
+    "series": "",
+    "year": 2017,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hypebeast.kr/2017/8/supreme-fall-winter-clothing-collection",
+        "title": "슈프림 2017 가을, 겨울 컬렉션 의류 전 제품군 | Hypebeast.KR | 하입비스트",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2017%2F08%2Fsupreme-2017-fall-winter-jackets-2.jpg?cbr=1&fit=max&q=75&w=800"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://hypebeast.kr/2017/8/supreme-fall-winter-clothing-collection"
+      ],
+      "year": [
+        "https://hypebeast.kr/2017/8/supreme-fall-winter-clothing-collection"
+      ]
+    },
+    "notes": "2017 秋冬发布图中两袖外侧流苏、斜拉链和下摆腰带均相符。",
+    "detail_image": null
+  },
+  "batch2-197": {
+    "id": "batch2-197",
+    "status": "verified",
+    "brand": "Nahmias",
+    "officialName": "",
+    "series": "Marty Supreme",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.whentocop.fr/blog/nahmias-marty-supreme-collection-2025",
+        "title": "Nahmias présente Marty Supreme avec A24 et Timothée Chalamet",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://statics.whentocop.fr/media/AyAYuAxzp3Wu/tmpnahmias-marty-supreme-capsule-collection-release-info-010_converted-2000x2000.webp?format=auto&quality=75&width=2048"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.whentocop.fr/blog/nahmias-marty-supreme-collection-2025"
+      ],
+      "series": [
+        "https://www.whentocop.fr/blog/nahmias-marty-supreme-collection-2025"
+      ]
+    },
+    "notes": "全红连帽款，前胸白字及下排三颗金星，区别于蓝袖款。",
+    "detail_image": null
   },
   "batch2-198": {
     "id": "batch2-198",
@@ -2716,6 +2821,227 @@
     "notes": "候选为蕾丝领，不是馆藏的浅色水手领。",
     "detail_image": null
   },
+  "poster-008": {
+    "id": "poster-008",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Coachella",
+    "year": 2016,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://soldoutposters.com/products/coachella-2016-tim-doyle-poster-ap-signed-empire-polo-indio-ca",
+        "title": "Coachella - 2016 Tim Doyle poster AP signed Empire Polo Indio, CA – Sold Out Posters",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://soldoutposters.com/cdn/shop/products/DSC02511_1400x.jpg?v=1571270242"
+      },
+      {
+        "url": "https://www.pinterest.com/pin/tim-doyle-coachella-poster-release--700380179519930927/",
+        "title": "Tim Doyle Coachella Poster Release | Coachella poster, Music festival poster, Coachella",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://soldoutposters.com/products/coachella-2016-tim-doyle-poster-ap-signed-empire-polo-indio-ca"
+      ],
+      "year": [
+        "https://soldoutposters.com/products/coachella-2016-tim-doyle-poster-ap-signed-empire-polo-indio-ca"
+      ]
+    },
+    "notes": "熊围篝火、紫色晶体和蓝色标题，构图与 2016 图一致。",
+    "detail_image": null
+  },
+  "poster-009": {
+    "id": "poster-009",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Coachella",
+    "year": 2017,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.jojosposters.com/products/2017-coachella-indio-silkscreen-concert-poster-by-tim-doyle",
+        "title": "2017 Coachella - Indio Silkscreen Concert Poster by Tim Doyle | JoJo's Posters",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0727/6555/products/coachella2017_doyle_web_2048x2048.jpg?v=1493828006"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://www.jojosposters.com/products/2017-coachella-indio-silkscreen-concert-poster-by-tim-doyle"
+      ],
+      "year": [
+        "https://www.jojosposters.com/products/2017-coachella-indio-silkscreen-concert-poster-by-tim-doyle"
+      ]
+    },
+    "notes": "粉色天空、棕榈树、大碗和熊对应 2017 印刷版。",
+    "detail_image": null
+  },
+  "poster-010": {
+    "id": "poster-010",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Coachella",
+    "year": 2018,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://soldoutposters.com/products/coachella-2018-tim-doyle-poster",
+        "title": "Coachella - 2018 Tim Doyle Poster Day Version – Sold Out Posters",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://soldoutposters.com/cdn/shop/products/image_ac1172db-4446-4189-ace6-65fd0756357b_3024x.jpg?v=1571270472"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://soldoutposters.com/products/coachella-2018-tim-doyle-poster"
+      ],
+      "year": [
+        "https://soldoutposters.com/products/coachella-2018-tim-doyle-poster"
+      ]
+    },
+    "notes": "卡车正前方、熊、红伞和蓝天与日景版吻合。",
+    "detail_image": null
+  },
+  "poster-015": {
+    "id": "poster-015",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "HIROSHI NAGAI × HELLO KITTY",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000001930.000009848.html",
+        "title": "蔦屋書店 「HIROSHI NAGAI × HELLO KITTY」を8/1(土)より先行販売 | カルチュア・コンビニエンス・クラブ株式会社のプレスリリース",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://prcdn.freetls.fastly.net/release_image/9848/1930/9848-1930-e2325fc5c627d86f54ea89a6a79c4b4f-1218x1513.jpg?auto=webp&bg-color=fff&fit=bounds&format=jpeg&height=1350&quality=85%2C65&width=1950"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://prtimes.jp/main/html/rd/p/000001930.000009848.html"
+      ],
+      "year": [
+        "https://prtimes.jp/main/html/rd/p/000001930.000009848.html"
+      ]
+    },
+    "notes": "三棵棕榈树、粉色店招、黑色敞篷车及车内角色与发布图相符。",
+    "detail_image": null
+  },
+  "poster-016": {
+    "id": "poster-016",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "HIROSHI NAGAI × HELLO KITTY",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://prtimes.com/main/html/rd/p/000001930.000009848.html",
+        "title": "【蔦屋書店】「HIROSHI NAGAI × HELLO KITTY」を8/1(土)より先行販売 | カルチュア・コンビニエンス・クラブ株式会社のプレスリリース",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://prcdn.freetls.fastly.net/release_image/9848/1930/9848-1930-747e5bb32581f261578ee59ed77b45e9-2000x2458.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://prtimes.com/main/html/rd/p/000001930.000009848.html"
+      ],
+      "year": [
+        "https://prtimes.com/main/html/rd/p/000001930.000009848.html"
+      ]
+    },
+    "notes": "发布图右上作品的单棵棕榈树、浪花及红色敞篷车完全对应。",
+    "detail_image": null
+  },
+  "poster-017": {
+    "id": "poster-017",
+    "status": "verified",
+    "brand": "",
+    "officialName": "Rocket Factory Poster",
+    "series": "Tom Sachs Rocket Factory",
+    "year": 2021,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.artsy.net/artwork/tom-sachs-rocket-factory-poster",
+        "title": "Tom Sachs | Rocket Factory Poster (2021) | Artsy",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://d7hftxdivxxvm.cloudfront.net/?height=1920&quality=80&resize_to=fit&src=https%3A%2F%2Fd32dm0rphc51dk.cloudfront.net%2FND0bamVNifu9ESfnTxu14Q%2Flarge.jpg&width=1920"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://www.artsy.net/artwork/tom-sachs-rocket-factory-poster"
+      ],
+      "series": [
+        "https://www.artsy.net/artwork/tom-sachs-rocket-factory-poster"
+      ],
+      "year": [
+        "https://www.artsy.net/artwork/tom-sachs-rocket-factory-poster"
+      ]
+    },
+    "notes": "多色火箭矩阵和底部标记的布局一致。",
+    "detail_image": null
+  },
+  "poster-018": {
+    "id": "poster-018",
+    "status": "verified",
+    "brand": "Flensted Mobiles",
+    "officialName": "Life & Thread",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.finnishdesignshop.com/en-us/product/life-thread-mobile-large-colourful",
+        "title": "Flensted Mobiles Life & Thread mobile, large, colourful | Finnish Design Shop",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.fds.fi/product_additional/2000/FHA-124_Life-Thread-Colourful_CHAIR.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.finnishdesignshop.com/en-us/product/life-thread-mobile-large-colourful"
+      ],
+      "officialName": [
+        "https://www.finnishdesignshop.com/en-us/product/life-thread-mobile-large-colourful"
+      ]
+    },
+    "notes": "红蓝弧形、黑色大叶片、小黄块与绿色球的组合对应。未据图推定吊饰尺寸。",
+    "detail_image": null
+  },
+  "poster-025": {
+    "id": "poster-025",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Isamu Noguchi AKARI 1AV",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://tokyo-recycle.net/products/rc_itmg68ey05e6_ve1n",
+        "title": "イサム・ノグチ Isamu Noguchi アカリ AKARI 絵紙 1AV 棒 グリーン 和紙ポスター アート フレーム付き ◇ | 中古家具を探すならTOKYO RECYCLE imption",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://tokyo-recycle.net/cdn/shop/files/C5wJ38yuNRkrNFtc8kwwZNNPrO4Hazn3YFEgxMNU.jpg?v=1756030740"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://tokyo-recycle.net/products/rc_itmg68ey05e6_ve1n"
+      ]
+    },
+    "notes": "绿底、三道白色横纹、圆点和右下蝴蝶结对应印刷品。",
+    "detail_image": null
+  },
   "poster-026": {
     "id": "poster-026",
     "status": "verified",
@@ -2740,6 +3066,80 @@
       ]
     },
     "notes": "长方形绿色长绒地毯，白色带引号 WET GRASS 字样位于中央。",
+    "detail_image": null
+  },
+  "poster-028": {
+    "id": "poster-028",
+    "status": "verified",
+    "brand": "Hermès",
+    "officialName": "Space Derby scarf 90",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.hermes.com/sg/en/product/space-derby-scarf-90-H003573Sv03/",
+        "title": "Space Derby scarf 90 | Hermès Singapore",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://assets.hermes.com/is/image/hermesproduct/space-derby-scarf-90--003573S%2003-flat-1-300-0-1000-1000_g.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.hermes.com/sg/en/product/space-derby-scarf-90-H003573Sv03/"
+      ],
+      "officialName": [
+        "https://www.hermes.com/sg/en/product/space-derby-scarf-90-H003573Sv03/"
+      ]
+    },
+    "notes": "黑色星空、彩色飞马与对角线构图对应。尺寸不含画框。",
+    "detail_image": null
+  },
+  "poster-030": {
+    "id": "poster-030",
+    "status": "verified",
+    "brand": "Louis Vuitton",
+    "officialName": "",
+    "series": "Volez, Voguez, Voyagez",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.behance.net/gallery/76096039/Illustrations-for-Louis-Vuitton-ShangHai-exhibition",
+        "title": "Illustrations for Louis Vuitton ShangHai exhibition :: Behance",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/68665976096039.5c5fb7d0874a7.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.behance.net/gallery/76096039/Illustrations-for-Louis-Vuitton-ShangHai-exhibition"
+      ],
+      "series": [
+        "https://www.behance.net/gallery/76096039/Illustrations-for-Louis-Vuitton-ShangHai-exhibition"
+      ]
+    },
+    "notes": "上海展览电车、街角树木及下方题字构图一致。只核对原画，未确认装裱批次。",
+    "detail_image": null
+  },
+  "poster-032": {
+    "id": "poster-032",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.carousell.sg/p/louis-vuitton-volez-voguez-voyagez-shanghai-exhibition-tote-bag-orange-1130098635/",
+        "title": "Louis Vuitton Volez Voguez Voyagez ShangHai Exhibition Tote Bag - Orange, Women's Fashion, Bags & Wallets, Tote Bags on Carousell",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.karousell.com/media/photos/products/2021/12/7/louis_vuitton_volez_voguez_voy_1638854438_9f357b27_progressive.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "双翼飞机构图接近，但商品为手提袋，无法核对印刷版。",
     "detail_image": null
   },
   "shoes-n001": {
@@ -3308,6 +3708,230 @@
     "notes": "黑色多层曲线鞋面、亮面黑饰片、鞋侧 1000 与联名款 M1000AD1 对应。",
     "detail_image": null
   },
+  "toys-001": {
+    "id": "toys-001",
+    "status": "verified",
+    "brand": "KAWS",
+    "officialName": "",
+    "series": "Companion (Flayed)",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://madkicks.com/products/kaws-companion-flayed-open-edition-vinyl-figure-blush",
+        "title": "KAWS Companion Flayed Open Edition Vinyl Figure Blush - Mad Kicks",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0640/3846/9846/files/70453222-c21d-4969-8db0-0e04f57e2589.png?v=1723288886"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://madkicks.com/products/kaws-companion-flayed-open-edition-vinyl-figure-blush"
+      ],
+      "series": [
+        "https://madkicks.com/products/kaws-companion-flayed-open-edition-vinyl-figure-blush"
+      ]
+    },
+    "notes": "Blush 配色、半剖面、骨骼及器官分区与站姿一致。同组普通版未作为依据。",
+    "detail_image": null
+  },
+  "toys-002": {
+    "id": "toys-002",
+    "status": "verified",
+    "brand": "KAWS",
+    "officialName": "",
+    "series": "Companion (Flayed)",
+    "year": 2016,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.artsy.net/artwork/kaws-companion-brown-slash-flayed",
+        "title": "KAWS | 'Companion' (brown/flayed) (2016) | Artsy",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://d7hftxdivxxvm.cloudfront.net/?height=800&quality=85&resize_to=fit&src=https%3A%2F%2Fd32dm0rphc51dk.cloudfront.net%2FCn1RPFGXP9MLJgH8Fl2jEw%2Fnormalized.jpg&width=582"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.artsy.net/artwork/kaws-companion-brown-slash-flayed"
+      ],
+      "series": [
+        "https://www.artsy.net/artwork/kaws-companion-brown-slash-flayed"
+      ],
+      "year": [
+        "https://www.artsy.net/artwork/kaws-companion-brown-slash-flayed"
+      ]
+    },
+    "notes": "Brown 配色、半剖面、骨骼及器官分区与站姿一致。同组普通版未作为依据。",
+    "detail_image": null
+  },
+  "toys-003": {
+    "id": "toys-003",
+    "status": "verified",
+    "brand": "KAWS",
+    "officialName": "",
+    "series": "Companion (Flayed)",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/kaws-companion-flayed-open-edition-vinyl-black",
+        "title": "KAWS Companion Flayed Open Edition Vinyl Figure Black - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Kaws-Companion-Flayed-Open-Edition-Vinyl-Black.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1606325091&w=700"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/kaws-companion-flayed-open-edition-vinyl-black"
+      ],
+      "series": [
+        "https://stockx.com/kaws-companion-flayed-open-edition-vinyl-black"
+      ]
+    },
+    "notes": "Black 配色、半剖面、骨骼及器官分区与站姿一致。同组普通版未作为依据。",
+    "detail_image": null
+  },
+  "toys-004": {
+    "id": "toys-004",
+    "status": "verified",
+    "brand": "KAWS",
+    "officialName": "",
+    "series": "Companion (Flayed)",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/en-ca/apparel/kaws-companion-flayed-companion-open-edition-vinyl-figure-grey-03929-1fw1641kcfcoe-grey",
+        "title": "Buy KAWS Companion Flayed & Companion Open Edition Vinyl Figure 'Grey' - 03929 1FW1641KCFCOE GREY | GOAT CA",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/112/705/330/original/1671857_01.jpg.jpeg?action=crop&width=750"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/en-ca/apparel/kaws-companion-flayed-companion-open-edition-vinyl-figure-grey-03929-1fw1641kcfcoe-grey"
+      ],
+      "series": [
+        "https://www.goat.com/en-ca/apparel/kaws-companion-flayed-companion-open-edition-vinyl-figure-grey-03929-1fw1641kcfcoe-grey"
+      ]
+    },
+    "notes": "Grey 配色、半剖面、骨骼及器官分区与站姿一致。同组普通版未作为依据。",
+    "detail_image": null
+  },
+  "toys-005": {
+    "id": "toys-005",
+    "status": "verified",
+    "brand": "Supreme × SIGG",
+    "officialName": "Traveller Water Bottle",
+    "series": "",
+    "year": "",
+    "size": "0.6 L",
+    "sources": [
+      {
+        "url": "https://noboxlogo.com/products/sigg-traveller-06l-water-bottle/",
+        "title": "Supreme x SIGG Traveller Water Bottle 0.6L | No Box Logo",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://noboxlogo.com/img/supreme-sigg-traveller-06l-water-bottle.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://noboxlogo.com/products/sigg-traveller-06l-water-bottle/"
+      ],
+      "officialName": [
+        "https://noboxlogo.com/products/sigg-traveller-06l-water-bottle/"
+      ],
+      "size": [
+        "https://noboxlogo.com/products/sigg-traveller-06l-water-bottle/"
+      ]
+    },
+    "notes": "红色细长瓶、环形瓶塞及纵向白字吻合。",
+    "detail_image": null
+  },
+  "toys-006": {
+    "id": "toys-006",
+    "status": "verified",
+    "brand": "Supreme × Thermos",
+    "officialName": "",
+    "series": "",
+    "year": 2018,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/155767257844",
+        "title": "Supreme X Thermos FW18 Insulated Food Jar New Authentic | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/iK4AAOSwk-1k~4OE/s-l400.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/155767257844"
+      ],
+      "year": [
+        "https://www.ebay.com/itm/155767257844"
+      ]
+    },
+    "notes": "白色广口罐中部为通栏红底白字，非小标款。",
+    "detail_image": null
+  },
+  "toys-008": {
+    "id": "toys-008",
+    "status": "verified",
+    "brand": "Travis Scott × McDonald’s",
+    "officialName": "",
+    "series": "Cactus Pack",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.hypeclothinga.com/en/shop/travis-scott-x-mcdonalds-cactus-pack-vintage-metal-lunchbox",
+        "title": "Travis Scott x McDonalds Cactus Pack Vintage Metal Lunchbox",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://storage.googleapis.com/hypeclothinga-media/__sized__/products/Travis_Scott_x_McDonalds_Cactus_Pack_Vintage_Metal_Lunchbox_Hype_Clothinga_Limited_Edition.4jpg-thumbnail-1080x1080-70.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.hypeclothinga.com/en/shop/travis-scott-x-mcdonalds-cactus-pack-vintage-metal-lunchbox"
+      ],
+      "series": [
+        "https://www.hypeclothinga.com/en/shop/travis-scott-x-mcdonalds-cactus-pack-vintage-metal-lunchbox"
+      ]
+    },
+    "notes": "套装中保温瓶的红盖、黄色人物海报和侧面红色提手吻合。只引用套装系列。",
+    "detail_image": null
+  },
+  "toys-011": {
+    "id": "toys-011",
+    "status": "verified",
+    "brand": "Travis Scott × McDonald’s",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/376589746834",
+        "title": "Travis Scott Cactus Jack X McDonalds Chicken Nugget Pillow 36” & Xmas stocking | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/ogYAAeSw245o3VQj/s-l500.jpg"
+      },
+      {
+        "url": "https://www.grailed.com/listings/50879523-travis-scott-travis-scott-x-cactus-jack-mcdonald-s-nugget-body-pillow",
+        "title": "Travis Scott Travis Scott x Cactus Jack McDonald’s nugget body pillow | Grailed",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/376589746834"
+      ]
+    },
+    "notes": "棕色仿鸡块抱枕轮廓、纹理和侧边红黄织标一致。",
+    "detail_image": null
+  },
   "toys-013": {
     "id": "toys-013",
     "status": "verified",
@@ -3543,6 +4167,41 @@
     "notes": "红色八角壶、银色壶盖、竖排白字跨越上下壶身。",
     "detail_image": null
   },
+  "toys-022": {
+    "id": "toys-022",
+    "status": "verified",
+    "brand": "Supreme × Lucano",
+    "officialName": "Supreme Lucano Step Ladder",
+    "series": "",
+    "year": 2018,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.kickscrew.com/products/supreme-lucano-step-ladder-fw18-red-sup-fw18-ld",
+        "title": "Supreme Lucano Step Ladder FW18 'Red' SUP-FW18-LD",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0603/3031/1875/files/Supreme-Lucano-Step-Ladder-Red-square_1080x.jpg?=75&v=1744265460"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/romanyu/8200658kz/",
+        "title": "楽天市場 Supreme シュプリーム Lucano Step Ladder 脚立 18AW 中古 アクセサリー 金沢本店 併売品 8200658Kz ：浪漫遊 楽天市場店",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.kickscrew.com/products/supreme-lucano-step-ladder-fw18-red-sup-fw18-ld"
+      ],
+      "officialName": [
+        "https://www.kickscrew.com/products/supreme-lucano-step-ladder-fw18-red-sup-fw18-ld"
+      ],
+      "year": [
+        "https://www.kickscrew.com/products/supreme-lucano-step-ladder-fw18-red-sup-fw18-ld"
+      ]
+    },
+    "notes": "红色 A 字梯、横跨梯腿的白色大字和侧面标志相符。",
+    "detail_image": null
+  },
   "toys-029": {
     "id": "toys-029",
     "status": "verified",
@@ -3615,6 +4274,56 @@
     "notes": "同系列笔筒，蓝色框架内为粗网孔，与废纸篓有别。",
     "detail_image": null
   },
+  "toys-031": {
+    "id": "toys-031",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.latiendadewoody.com.ar/productos/figura-darth-vader-star-wars-original-de-hasbro-hyperreal-28-puntos-de-articulacion/",
+        "title": "Figura Darth Vader Star Wars original de Hasbro - Hyperreal",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://dcdn.mitiendanube.com/stores/875/324/products/darth-vader-21-fce07c385b4a6a8ce316831511590481-1024-1024.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "未找到与绿色 Kith 吸塑卡纸包装相同的实拍。",
+    "detail_image": null
+  },
+  "toys-032": {
+    "id": "toys-032",
+    "status": "verified",
+    "brand": "Lecturis",
+    "officialName": "Faces of Ecstasy",
+    "series": "",
+    "year": "",
+    "size": "24 × 30 cm",
+    "sources": [
+      {
+        "url": "https://www.dutchcandy.art/book",
+        "title": "Explore the Dutch Candy Book | Limited Edition Ecstasy Pill Design Art",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://static.wixstatic.com/media/dcc956_4ecdebeed51d4a5cab5b04f787772ae7~mv2.jpg/v1/fill/w_515%2Ch_501%2Cq_90%2Cenc_avif%2Cquality_auto/dcc956_4ecdebeed51d4a5cab5b04f787772ae7~mv2.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.dutchcandy.art/book"
+      ],
+      "officialName": [
+        "https://www.dutchcandy.art/book"
+      ],
+      "size": [
+        "https://www.dutchcandy.art/book"
+      ]
+    },
+    "notes": "书封白底、彩色小图案矩阵及每列图形顺序与出版项目页一致。尺寸按项目页标注。",
+    "detail_image": null
+  },
   "toys-033": {
     "id": "toys-033",
     "status": "verified",
@@ -3640,6 +4349,317 @@
       ]
     },
     "notes": "棕色精装、点阵、竖向黑字和右下蓝色修订版标识对应。尺寸为书本裁切尺寸。",
+    "detail_image": null
+  },
+  "toys-034": {
+    "id": "toys-034",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "マクドナルドのおみせ",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39473/file.png?20261106123827"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "红色斜顶、黄色拱门和绿色底板与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-035": {
+    "id": "toys-035",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "マックフライポテト",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39474/file.png?20261106124054"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "红色薯条盒、黄色圆柱积木和拱门图标与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-036": {
+    "id": "toys-036",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "チキンマックナゲット",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39475/file.png?20261106160152"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "白色梯形盒盖、黄色拱门和盖侧层次与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-037": {
+    "id": "toys-037",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "マクドナルドトラック",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39476/file.png?20261106124534"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "红车头、蓝风挡、白货厢和三轴底盘与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-038": {
+    "id": "toys-038",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "ハンバーガー",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39478/file.png?20261106112312"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "面包上盖四个凸点及红黄夹层与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-039": {
+    "id": "toys-039",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "ハッピーセットボックス",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39479/file.png?20261106124751"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "红色礼盒、拱门提手与黄色笑脸与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-040": {
+    "id": "toys-040",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "オーダーカウンター",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39480/file.png?20261106112417"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "黄墙菜单、白色台面和灰色收银机与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-041": {
+    "id": "toys-041",
+    "status": "verified",
+    "brand": "McDonald’s Japan",
+    "officialName": "ドライブスルー",
+    "series": "ハッピーセット「マクドナルドブロック」",
+    "year": 2026,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mcdonalds.co.jp/company/news/2026/1106a/",
+        "title": "ニュースリリース | マクドナルド公式",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mcdonalds.co.jp/media_library/39481/file.png?20261106124938"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "officialName": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "series": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ],
+      "year": [
+        "https://www.mcdonalds.co.jp/company/news/2026/1106a/"
+      ]
+    },
+    "notes": "黄色雨棚、红色立柱与灰色车道底座与日本官方发布逐项核对。",
+    "detail_image": null
+  },
+  "toys-042": {
+    "id": "toys-042",
+    "status": "verified",
+    "brand": "",
+    "officialName": "GODZILLA ・SANRIO CHARACTERS マスコット（Ａ）",
+    "series": "GODZILLA × Sanrio Characters",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://tohoentertainmentonline.com/shop/g/gGSG1331217/",
+        "title": "公式オンラインストアGODZILLA ・SANRIO CHARACTERS マスコット（Ａ）(（Ａ）ハローキティ): 雑貨",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://tohoentertainmentonline.com/img/goods/L/GSG1331217.jpg"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://tohoentertainmentonline.com/shop/g/gGSG1331217/"
+      ],
+      "series": [
+        "https://tohoentertainmentonline.com/shop/g/gGSG1331217/"
+      ]
+    },
+    "notes": "灰色怪兽连体帽、白色牙齿、红蝴蝶结与金色珠链相符。",
+    "detail_image": null
+  },
+  "toys-043": {
+    "id": "toys-043",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/820035873338",
+        "title": "Sanrio Hello Kitty Godzilla Mini Sofubi Mascot Character Figure Japan Official | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/dEYAAeSwM89qiiOR/s-l960.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "侧面小图不足以比对色号及表情。",
     "detail_image": null
   },
   "toys-044": {
@@ -3670,6 +4690,147 @@
       ]
     },
     "notes": "六个不同角色的套娃，尺寸顺序、肖像和衣着一致。高度按官方页面标示。",
+    "detail_image": null
+  },
+  "toys-048": {
+    "id": "toys-048",
+    "status": "verified",
+    "brand": "Astier de Villatte",
+    "officialName": "A dozen roses Vase",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.astierdevillatte.com/en/ceramics/2557-a-dozen-roses-vase.html",
+        "title": "A dozen roses Vase",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.astierdevillatte.com/5069-thickbox_default/a-dozen-roses-vase.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.astierdevillatte.com/en/ceramics/2557-a-dozen-roses-vase.html"
+      ],
+      "officialName": [
+        "https://www.astierdevillatte.com/en/ceramics/2557-a-dozen-roses-vase.html"
+      ]
+    },
+    "notes": "细颈白釉、外翻口与 A dozen roses 正面题字一致。",
+    "detail_image": null
+  },
+  "toys-053": {
+    "id": "toys-053",
+    "status": "verified",
+    "brand": "Le Labo",
+    "officialName": "SHIU 25",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://aromo.ru/fragrance/le-labo-shiu-25-perfume-water-eau-de-parfum-2515678/",
+        "title": "Le Labo Shiu 25 туалетная вода унисекс — где купить, цены, отзывы и описание аромата | энциклопедия духов Aromo",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.aromo.ru/upload/resize_cache/iblock/707/ppghotxd9vg4cjf184m33qprttorkwla/450_450_040cd750bba9870f18aada2478b24840a/3.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://aromo.ru/fragrance/le-labo-shiu-25-perfume-water-eau-de-parfum-2515678/"
+      ],
+      "officialName": [
+        "https://aromo.ru/fragrance/le-labo-shiu-25-perfume-water-eau-de-parfum-2515678/"
+      ]
+    },
+    "notes": "透明香水瓶、银色圆盖及白签 SHIU 25 对应，不据此推断规格。",
+    "detail_image": null
+  },
+  "toys-056": {
+    "id": "toys-056",
+    "status": "verified",
+    "brand": "Prada",
+    "officialName": "",
+    "series": "Prada Touch",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://jp.pradabeauty.com/makeup/face/cheek/prada-touch/MPL01850.html",
+        "title": "プラダ タッチ｜チーク｜プラダ ビューティ公式オンラインストア",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://jp.pradabeauty.com/dw/image/v2/BCKQ_PRD/on/demandware.static/-/Sites-prada-master-catalog/default/dwb0a14a9e/images/pdp/MPL01850/Touch_Blush_Packshot_add%20logo.jpg?q=70&sfrm=jpg&sh=1080&sm=cut&sw=1080"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://jp.pradabeauty.com/makeup/face/cheek/prada-touch/MPL01850.html"
+      ],
+      "series": [
+        "https://jp.pradabeauty.com/makeup/face/cheek/prada-touch/MPL01850.html"
+      ]
+    },
+    "notes": "浅粉色圆角三角形盒与上盖压印标志相符。不推断腮红色号。",
+    "detail_image": null
+  },
+  "toys-059": {
+    "id": "toys-059",
+    "status": "verified",
+    "brand": "Hender Scheme",
+    "officialName": "daruma 2go",
+    "series": "",
+    "year": "",
+    "size": "H 17 cm",
+    "sources": [
+      {
+        "url": "https://online.henderscheme.com/item/detail/1_1_vs-rc-dr2_1/black",
+        "title": "daruma 2go｜スキマ Hender Scheme Official Online Shop",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://online.henderscheme.com/photo/photo/vs-rc-dr2/z-vs-rc-dr2_black-1.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://online.henderscheme.com/item/detail/1_1_vs-rc-dr2_1/black"
+      ],
+      "officialName": [
+        "https://online.henderscheme.com/item/detail/1_1_vs-rc-dr2_1/black"
+      ],
+      "size": [
+        "https://online.henderscheme.com/item/detail/1_1_vs-rc-dr2_1/black"
+      ]
+    },
+    "notes": "黑色皮制达摩、周缘缝线与凸起的鼻梁形状相符。",
+    "detail_image": null
+  },
+  "toys-061": {
+    "id": "toys-061",
+    "status": "verified",
+    "brand": "Yoshitomo Nara",
+    "officialName": "Too Young to Die Ashtray",
+    "series": "",
+    "year": 2002,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.incollect.com/listings/decorative-arts/objects/yoshitomo-nara-yoshitomo-nara-too-young-to-die-ashtray-2002-626696",
+        "title": "Yoshitomo Nara - Yoshitomo Nara: “Too Young to Die” Ashtray, 2002",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.incollect.com/sites/default/files/large/Yoshitomo-Nara-Yoshitomo-Nara-Too-Young-to-Die-Ashtray-2002-626696-2993189.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.incollect.com/listings/decorative-arts/objects/yoshitomo-nara-yoshitomo-nara-too-young-to-die-ashtray-2002-626696"
+      ],
+      "officialName": [
+        "https://www.incollect.com/listings/decorative-arts/objects/yoshitomo-nara-yoshitomo-nara-too-young-to-die-ashtray-2002-626696"
+      ],
+      "year": [
+        "https://www.incollect.com/listings/decorative-arts/objects/yoshitomo-nara-yoshitomo-nara-too-young-to-die-ashtray-2002-626696"
+      ]
+    },
+    "notes": "浅蓝烟灰缸内黄裙女孩、香烟和边缘红字相符。",
     "detail_image": null
   },
   "toys-064": {
@@ -3703,6 +4864,30 @@
       ]
     },
     "notes": "数字 1、2、3 的尖帽、服色及击鼓姿势相符。尺寸为拍卖行所列最大一件。",
+    "detail_image": null
+  },
+  "toys-065": {
+    "id": "toys-065",
+    "status": "verified",
+    "brand": "UNDERCOVER",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://news.gamme.com.tw/1216788",
+        "title": "UNDERCOVER《漢堡檯燈》關了燈以後就是另一種風景... | 宅宅新聞",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image1.gamme.com.tw/news2/2015/67/88/p56ZoaaYkaaW.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://news.gamme.com.tw/1216788"
+      ]
+    },
+    "notes": "汉堡造型、尖牙、圆眼及黄铜色底座相符。仅确认品牌，无法区分批次。",
     "detail_image": null
   },
   "toys-068": {
@@ -3741,6 +4926,26 @@
       ]
     },
     "notes": "白色坐姿，手举灯泡、另一手撑地与弯曲长尾相符。尺寸来自同款零售页。",
+    "detail_image": null
+  },
+  "toys-071": {
+    "id": "toys-071",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.seletti.it/products/hybrid-salad-bowl-ersilia",
+        "title": "Hybrid Salad Bowl Ersilia – SELETTI",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.seletti.it/cdn/shop/files/Seletti_HYBRID-Art-de-la-Table-Ersilia-09769-1.jpg?v=1728425618&width=1920"
+      }
+    ],
+    "evidence": {},
+    "notes": "器皿拼接纹样不符。",
     "detail_image": null
   },
   "toys-072": {
@@ -3793,6 +4998,89 @@
     "notes": "一对白色不规则锥形调味瓶，正面两列黑色手写字均相符。",
     "detail_image": null
   },
+  "toys-077": {
+    "id": "toys-077",
+    "status": "verified",
+    "brand": "",
+    "officialName": "Walk On",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shopee.tw/%E6%97%A5%E6%9C%AC%E6%AD%A3%E7%89%88-%E5%A5%88%E8%89%AF%E7%BE%8E%E6%99%BA-Yoshitomo-Nara-Walk-on-%E6%AF%9B%E7%B7%9A%E5%B8%BD-%E5%B0%8F%E5%A5%B3%E5%AD%A9-%E5%A8%83%E5%A8%83-i.364265.14298390191",
+        "title": "日本正版 奈良美智 Yoshitomo Nara Walk on 毛線帽 小女孩 娃娃 | 蝦皮購物",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://down-tw.img.susercontent.com/file/tw-11134207-7r98z-lnebv8q9lovt73"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://shopee.tw/%E6%97%A5%E6%9C%AC%E6%AD%A3%E7%89%88-%E5%A5%88%E8%89%AF%E7%BE%8E%E6%99%BA-Yoshitomo-Nara-Walk-on-%E6%AF%9B%E7%B7%9A%E5%B8%BD-%E5%B0%8F%E5%A5%B3%E5%AD%A9-%E5%A8%83%E5%A8%83-i.364265.14298390191"
+      ]
+    },
+    "notes": "白色针织帽、蓝裙白领和绿色圆牌相符。",
+    "detail_image": null
+  },
+  "toys-078": {
+    "id": "toys-078",
+    "status": "verified",
+    "brand": "Supreme × 八幡屋礒五郎",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fashionsnap.com/article/2024-06-13/supreme-week18-spice/",
+        "title": "シュプリームが280年続く老舗唐辛子メーカー「八幡屋礒五郎」とコラボ、限定デザインの一味・七味・ゆず七味を発売",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://fashionsnap-assets.com/asset/format%3Dauto%2Cwidth%3D1200/article/images/2024/06/supreme-week18-spice-001-3a748339-453d-429d-a6f9-e6eee7261a4a.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.fashionsnap.com/article/2024-06-13/supreme-week18-spice/"
+      ]
+    },
+    "notes": "三罐金色罐盖、绿红黄图案和白色包装内页相符。",
+    "detail_image": null
+  },
+  "toys-080": {
+    "id": "toys-080",
+    "status": "verified",
+    "brand": "八幡屋礒五郎",
+    "officialName": "Suicaのペンギン七味缶",
+    "series": "",
+    "year": 2024,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.orangepage.net/shop/suica-penguin-goods/28887",
+        "title": "Suicaのペンギン×長野の老舗七味店「根元 八幡屋礒五郎」のコラボ七味缶が新登場！ | Suicaのペンギングッズ byオレンジページ | オレンジページnet",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images2.orangepage.net/media/article/11796/images/b4231501d61c7eb4f8e77b7f8d08a27fb3a361c4.jpg?d=1200x900"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000601.000082978.html",
+        "title": "長野の老舗七味店、根元 八幡屋礒五郎とコラボレーションした「Suicaのペンギン七味缶」を2024年７月１日（月）に発売！ | 株式会社JR東日本クロスステーションのプレスリリース",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.orangepage.net/shop/suica-penguin-goods/28887"
+      ],
+      "officialName": [
+        "https://prtimes.jp/main/html/rd/p/000000601.000082978.html"
+      ],
+      "year": [
+        "https://prtimes.jp/main/html/rd/p/000000601.000082978.html"
+      ]
+    },
+    "notes": "绿底金盖，企鹅与同伴在蓝色水池中的图案一致。",
+    "detail_image": null
+  },
   "toys-081": {
     "id": "toys-081",
     "status": "verified",
@@ -3821,6 +5109,26 @@
       ]
     },
     "notes": "乳白色纸灯笼、红色方标、钢丝提手及支架相符。",
+    "detail_image": null
+  },
+  "toys-087": {
+    "id": "toys-087",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/en-gb/apparel/human-made-coffee-mug-white-hm28gd075-whit",
+        "title": "Buy Human Made Coffee Mug 'White' - HM28GD075 WHIT | GOAT UK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/105/647/449/original/1518977_01.jpg.jpeg?action=crop&width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "杯身造型与鸭子朝向不同。",
     "detail_image": null
   },
   "toys-091": {
@@ -3880,6 +5188,88 @@
       ]
     },
     "notes": "蓝紫渐变瓶、圆顶黑盖和白色手写字一致。未以转售规格推断馆藏容量。",
+    "detail_image": null
+  },
+  "toys-096": {
+    "id": "toys-096",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poetry-reading.com/en-us/products/simple-chocolate-cup",
+        "title": "ASTIER DE VILLATTE / アスティエ・ド・ヴィラット / Simple Chocolate Cup – POETRY READING",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://poetry-reading.com/cdn/shop/products/SimpleChocolateCupTSSSMP3-_W_2020-10-20_720x_d37e53c7-7344-4a10-b858-ec4539fbfa03_1200x1200.jpg?v=1682049775"
+      }
+    ],
+    "evidence": {},
+    "notes": "同系列有多个容量和把手款，照片不足以确定。",
+    "detail_image": null
+  },
+  "toys-101": {
+    "id": "toys-101",
+    "status": "verified",
+    "brand": "",
+    "officialName": "The Tea Is Alive",
+    "series": "",
+    "year": "",
+    "size": "800 ml, H 13 cm × W 15 cm",
+    "sources": [
+      {
+        "url": "https://shrigshop.com/products/david-shrigley-limited-edition-handmade-bone-china-teapot",
+        "title": "David Shrigley Limited Edition - The Tea Is Alive - Fine Bone China Teapot – Shrig Shop",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shrigshop.com/cdn/shop/files/David-Shrigley-limited-edition-teapot-front-web-free-shipping_1200x1200.jpg?v=1758807513"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://shrigshop.com/products/david-shrigley-limited-edition-handmade-bone-china-teapot"
+      ],
+      "size": [
+        "https://shrigshop.com/products/david-shrigley-limited-edition-handmade-bone-china-teapot"
+      ]
+    },
+    "notes": "壶身不规则白釉、拱形盖钮、侧面五行手写字相符。",
+    "detail_image": null
+  },
+  "toys-103": {
+    "id": "toys-103",
+    "status": "verified",
+    "brand": "Astier de Villatte × John Derian",
+    "officialName": "Gold Cup Plate",
+    "series": "",
+    "year": "",
+    "size": "approx. 7.25 × 6.5 × 1 in",
+    "sources": [
+      {
+        "url": "https://patchnyc.com/products/copy-of-astier-de-villatte-x-john-derian-flowers-soap-plate?variant=40105643475002",
+        "title": "Astier de Villatte x John Derian Gold Cup Plate – PATCH NYC",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://patchnyc.com/cdn/shop/files/ASPJHN77_1200x1200.jpg?v=1697750672"
+      },
+      {
+        "url": "https://heimcph.dk/products/gold-cup-plate",
+        "title": "Gold Cup Plate – Heim CPH",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://patchnyc.com/products/copy-of-astier-de-villatte-x-john-derian-flowers-soap-plate?variant=40105643475002"
+      ],
+      "officialName": [
+        "https://patchnyc.com/products/copy-of-astier-de-villatte-x-john-derian-flowers-soap-plate?variant=40105643475002"
+      ],
+      "size": [
+        "https://patchnyc.com/products/copy-of-astier-de-villatte-x-john-derian-flowers-soap-plate?variant=40105643475002"
+      ]
+    },
+    "notes": "白色花瓣形盘、黄色高脚杯图案一致。尺寸为商店约数。",
     "detail_image": null
   },
   "toys-111": {
