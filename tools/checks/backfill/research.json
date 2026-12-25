@@ -37,6 +37,66 @@
     "notes": "侧面章与刺绣配色无法完整核对。",
     "detail_image": null
   },
+  "batch2-007": {
+    "id": "batch2-007",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.eatdustclothing.com/products/m-z-a-nos-010-qn-607-type-2-frostbite-quilted-nylon-khaki",
+        "title": "QN Type 2 Frostbite Quilted Nylon Khaki – Eat Dust",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.eatdustclothing.com/cdn/shop/products/FROSTBITEkhakifront_e0781b91-2db2-4ce2-9866-c3cb0faf0599.png?v=1738407895&width=1080"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为深绿菱形绗缝、圆领，没有馆藏的方格和黄色胸章。",
+    "detail_image": null
+  },
+  "batch2-009": {
+    "id": "batch2-009",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.farfetch.com/hk/shopping/women/american-vintage/items.aspx",
+        "title": "American Vintage | Designer Fashion | FARFETCH HK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn-images.farfetch-contents.com/31/16/83/84/31168384_62498089_480.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为亮粉色，领口和包边与灰粉色背心不同。",
+    "detail_image": null
+  },
+  "batch2-010": {
+    "id": "batch2-010",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/en-gb/apparel/supreme-aoi-glow-in-the-dark-track-jacket-white-ss22j51-white",
+        "title": "Buy Supreme AOI Glow-In-The-Dark Track Jacket 'White' - SS22J51 WHITE | GOAT UK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/102/921/986/original/911430_01.jpg.jpeg?width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "白粉色块面积和走线不同，候选有帽。",
+    "detail_image": null
+  },
   "batch2-017": {
     "id": "batch2-017",
     "status": "unresolved",
@@ -394,6 +454,26 @@
     ],
     "evidence": {},
     "notes": "竖条纹与徽章不符。",
+    "detail_image": null
+  },
+  "batch2-037": {
+    "id": "batch2-037",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://thehambledon.com/en-us/products/ellison-solid-tank-midi-dress-black",
+        "title": "Sea New York Ellison Solid Tank Midi Dress Black – The Hambledon",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://thehambledon.com/cdn/shop/files/Sea-New-York-Ellison-Solid-Tank-Midi-Dress-Black-6.jpg?v=1767195363"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色无袖裙有零星浅色花朵，和竖排镶边及刺绣不同。",
     "detail_image": null
   },
   "batch2-041": {
@@ -866,7 +946,8 @@
       {
         "url": "https://www.supremecommunity.com/season/spring-summer2015/springsummer15preview-supreme-white-castle-r-beanie/",
         "title": "Supreme/White Castle® Beanie - SupremeCommunity",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.supremecommunity.com/supremecommunity/prod/season/spring-summer2015/hats/4489bba0267047a383289f545383ade9_sqr_768px.jpg"
       }
     ],
     "evidence": {
@@ -1076,6 +1157,26 @@
     "notes": "没有米色编织装饰带。",
     "detail_image": null
   },
+  "batch2-074": {
+    "id": "batch2-074",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://gem.app/product/acne-studios-wool-coat-vestiaire-collective-98523",
+        "title": "Acne Studios Wool coat - Gem",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img.gem.app/1236659810/2f/1726229837/acne-studios-wool-coat-designer-jonny-johansson.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色系带大衣接近，但未能核实侧扣与门襟。",
+    "detail_image": null
+  },
   "batch2-077": {
     "id": "batch2-077",
     "status": "verified",
@@ -1103,6 +1204,106 @@
     "notes": "棕色短款、领口拼接与胸部上下排列的白色联名标相符。",
     "detail_image": null
   },
+  "batch2-078": {
+    "id": "batch2-078",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://kokko.myallvalue.com/products/lemaire-%E6%A3%95%E8%89%B2%E4%B8%8D%E5%AF%B9%E7%A7%B0%E6%B5%B4%E8%A2%8D%E5%A4%96%E5%A5%97-co1064-lf504-br475",
+        "title": "Lemaire 棕色不对称浴袍外套 CO1064 LF504-BR475",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://intl-image.yzcdn.cn/images/2024/10/03/9323ec58048b313f8c1773304533508b.jpeg?mediaId=7033429117"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为棕色非对称大衣，侧面没能核实纽扣、袖笼和弧形下摆。",
+    "detail_image": null
+  },
+  "batch2-081": {
+    "id": "batch2-081",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shop.yonetomistore.jp/?pid=181687319",
+        "title": "FUR MOLE DUFFLE COAT - Yonetomi STORE ONLINE｜ヨネトミストアオンライン",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img07.shop-pro.jp/PA01447/521/product/181687319_o2.jpg?cmsp_timestamp=20241024134427"
+      }
+    ],
+    "evidence": {},
+    "notes": "毛绒短外套的材质和长度不符。",
+    "detail_image": null
+  },
+  "batch2-083": {
+    "id": "batch2-083",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/275679626782",
+        "title": "Self Portrait Flower Mesh Tiered Midi Dress | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/PMQAAOSwTIlj5w-~/s-l1200.png"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选的袖子、肩带和领口不同，无法核实黑色系带款。",
+    "detail_image": null
+  },
+  "batch2-085": {
+    "id": "batch2-085",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://currentboutique.com/products/self-portrait-size-2-dress-3",
+        "title": "Self-Portrait - Yellow & Blue Floral Off The Shoulder Pleated Maxi Dress Sz 2 | Current Boutique",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://currentboutique.com/cdn/shop/files/CB44871-666_view1_1080x.jpg?v=1743002963"
+      }
+    ],
+    "evidence": {},
+    "notes": "黄色印花配斜下摆相近，但宽蓝条及露肩版型不符。",
+    "detail_image": null
+  },
+  "batch2-087": {
+    "id": "batch2-087",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://loladre.com/products/white-contrast-trim-knit-mini-dress-ss26-053s-w-color",
+        "title": "White Contrast Trim Ruffled Pointelle Knit Mini Dress",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://loladre.com/cdn/shop/files/230000049306_0000932-1771443733155-614952142.jpg?v=1771450899&width=1000"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑白配色相近，候选为荷叶边露肩款，缺少颈圈和腰部黑条纹。",
+    "detail_image": null
+  },
   "batch2-088": {
     "id": "batch2-088",
     "status": "verified",
@@ -1128,6 +1329,46 @@
       ]
     },
     "notes": "品牌图中的肩部绒球、前中一排六颗黑绒球、米白衣身及低腰黑裙摆一致。",
+    "detail_image": null
+  },
+  "batch2-096": {
+    "id": "batch2-096",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hypebeast.com/jp/2022/9/acne-studios-personalised-denim-service-info",
+        "title": "アクネストゥディオズがデニムのパーソナライゼーションサービスを開始 | Hypebeast.JP",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A/jp.hypebeast.com/files/2022/09/acne-studios-personalised-denim-service-info-017.jpg?cbr=1&q=90"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅蓝水洗牛仔相似，无法核实粉色领标及胸袋做旧位置。",
+    "detail_image": null
+  },
+  "batch2-097": {
+    "id": "batch2-097",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/19228c40_acne-studios-plaid-cropped-hooded-shirt_acne-studios",
+        "title": "Acne Studios Plaid cropped hooded shirt Acne Studios",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/baf70182-8d69-4b72-a208-27e852db58a9/wb_P01073564.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "格纹短款有系带，候选为连帽款且格纹色不同。",
     "detail_image": null
   },
   "batch2-105": {
@@ -1266,6 +1507,126 @@
     "notes": "配色、圆章与拼接均不同。",
     "detail_image": null
   },
+  "batch2-116": {
+    "id": "batch2-116",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.etsy.com/listing/4447163149/vintage-hand-painted-duck-tie",
+        "title": "Corbata de pato vintage pintada a mano - Etsy España",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.etsystatic.com/8518212/r/il/9f7a20/7688759705/il_1080xN.7688759705_jt9h.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "酒红色手绘鸭与浅粉底红鸟图案不符。",
+    "detail_image": null
+  },
+  "batch2-117": {
+    "id": "batch2-117",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.beams.tw/item/beamsf/suit/21552605380/",
+        "title": "BEAMS F Holliday & Brown / 男裝 BIRD 花紋 領帶（西裝・領帶 領帶）網購｜BEAMS",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.beams.co.jp/img/goods/21552605380/O/21552605380_D_1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "红褐色候选来自不同品牌，飞鸟排列也不对应。",
+    "detail_image": null
+  },
+  "batch2-118": {
+    "id": "batch2-118",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.alexandermcqueen.com/en-gb/pr/classic-skull-scarf-8078894943Q3373.html",
+        "title": "Men's Classic Skull Scarf in Green | McQueen GB",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://amq-mcq.dam.kering.com/asset/884c7c75-aa9c-4144-9e97-4664ef369ab8/eCom/8078894943Q3373_E.jpg?v=2"
+      }
+    ],
+    "evidence": {},
+    "notes": "官网绿色版本为散布骷髅，馆藏为成对组合的绿骷髅花纹。",
+    "detail_image": null
+  },
+  "batch2-119": {
+    "id": "batch2-119",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.1stdibs.com/fashion/accessories/scarves/alexander-mcqueen-c2008-marilyn-monroe-skull-print-pop-art-silk-scarf-rare/id-v_2787783/",
+        "title": "ALEXANDER McQUEEN c.2008 Marilyn Monroe Skull Print Pop Art Silk Scarf RARE at 1stDibs | alexander mcqueen skull art, marilyn monroe scarf, skull silk scarf factory",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://a.1stdibscdn.com/alexander-mcqueen-pale-pink-silk-chiffon-skull-scarf-for-sale/22569652/v_141091321638803033887/v_14109132_1638803034149_bg_processed.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色丝巾的蓝色花纹与馆藏桃色底、青色骷髅不符。",
+    "detail_image": null
+  },
+  "batch2-124": {
+    "id": "batch2-124",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.popchill.com/zh-TW/product/25082262456508",
+        "title": "MIU MIU Logo 格紋 羊毛流蘇 圍巾 藍色 5FS094｜PopChill 拍拍圈",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.popchill.com/products/25082262456508/17558544566003_5400.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为拼色流苏款，馆藏毛边和字标形式不同。",
+    "detail_image": null
+  },
+  "batch2-129": {
+    "id": "batch2-129",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/e6cd0c2c_jacquemus-red-le-chouchou-le-bandana-capullo-scarf_jacquemus",
+        "title": "Jacquemus Red Le Chouchou 'Le Bandana Capullo' Scarf Jacquemus",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/eeb64a9f-831d-45ee-af88-6ed470cbbe5f/red-le-chouchou-le-bandana-capullo-scarf.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "红格三角围巾的垂角和布标相似，但参考图缺少清晰黑色横纹，不能确认同一配色。",
+    "detail_image": null
+  },
   "batch2-130": {
     "id": "batch2-130",
     "status": "probable",
@@ -1287,22 +1648,46 @@
   },
   "batch2-131": {
     "id": "batch2-131",
-    "status": "probable",
-    "brand": "",
-    "officialName": "",
+    "status": "verified",
+    "brand": "Amundsen Sports",
+    "officialName": "Boiled Headband",
     "series": "",
     "year": "",
     "size": "",
     "sources": [
+      {
+        "url": "https://bruun.no/amundsen-sports-boiled-headband-590faded-navy",
+        "title": "Amundsen Sports BOILED HEADBAND | Se vårt utvalg i nettbutikken | Bruun.no",
+        "accessed": "2026-12-25"
+      },
       {
         "url": "https://www.olympiasport.no/amundsen-headband-faded-navy-2",
         "title": "Amundsen Headband Faded Navy",
         "accessed": "2026-12-25"
       }
     ],
-    "evidence": {},
-    "notes": "藏青色与条带接近，实拍条带仅到接缝且缺少图中的宽罗纹。",
-    "detail_image": null
+    "evidence": {
+      "brand": [
+        "https://bruun.no/amundsen-sports-boiled-headband-590faded-navy"
+      ],
+      "officialName": [
+        "https://bruun.no/amundsen-sports-boiled-headband-590faded-navy"
+      ]
+    },
+    "notes": "挪威零售页标明 Faded Navy。背面实拍与馆藏图层同为深蓝色，宽罗纹片中央的红白蓝竖条贯穿上下边，左右为平整毛面。只裁掉上下空白。零售页有两个尺码，不取其一。",
+    "detail_image": {
+      "source_url": "https://webshopstorage.hkbits.no/axelbruun-pictures/0023676_boiled-headband_1200.jpeg",
+      "source_page": "https://bruun.no/amundsen-sports-boiled-headband-590faded-navy",
+      "sha256": "911d459fd304891e8ef5a7b3cf1adf58b9f4bbff2d7b52de1ebc143be0f6f643",
+      "local_files": [
+        "assets/items/detail/batch2-131-800.webp",
+        "assets/items/detail/batch2-131-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-131-800.webp": "c60bdfeebecd3df5a3eebe2d8cd2e016ff4b931cddfdab35dcce6a7223f7ab0f",
+        "assets/items/detail/batch2-131-400.webp": "6a3235fb1220ae71962975d0b715180f2eb974fa94ea66f0b98d21ba2326fcfe"
+      }
+    }
   },
   "batch2-132": {
     "id": "batch2-132",
@@ -1779,7 +2164,8 @@
       {
         "url": "https://clothbase.com/items/bca952c2_misbhv-black-signature-beret_misbhv",
         "title": "MISBHV Black Signature Beret MISBHV",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/9a30502e-0183-41ea-9649-0fc77720ed91/black-signature-beret.jpg"
       }
     ],
     "evidence": {
@@ -1862,6 +2248,38 @@
     ],
     "evidence": {},
     "notes": "同有 Kalshi 标志，但号码和袖口等均不符。",
+    "detail_image": null
+  },
+  "batch2-170": {
+    "id": "batch2-170",
+    "status": "verified",
+    "brand": "Montbell",
+    "officialName": "サーマラップ スカート",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://webshop.montbell.jp/goods/disp.php?product_id=1105598",
+        "title": "モンベル ｜ オンラインストア ｜ サーマラップ スカート",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://webshop.montbell.jp/common/images/product/prod_c/c_1105598_kh.jpg"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/asahisports/rmon1105598/",
+        "title": "楽天市場 モンベル mont-bellサーマラップスカート Women's 1105598：スポーツアサヒ",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://webshop.montbell.jp/goods/disp.php?product_id=1105598"
+      ],
+      "officialName": [
+        "https://webshop.montbell.jp/goods/disp.php?product_id=1105598"
+      ]
+    },
+    "notes": "对照品牌卡其色款的菱形绗缝、裹裙侧边和窄腰头，形状与配色吻合。未推断内衬或尺码。",
     "detail_image": null
   },
   "batch2-172": {
@@ -2181,6 +2599,46 @@
     "notes": "同类夹克候选为黑色，未核到藏蓝同款。",
     "detail_image": null
   },
+  "batch2-199": {
+    "id": "batch2-199",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.thecollateral.ch/products/stussy-cruize-coach-jacket-stone",
+        "title": "STÜSSY CRUIZE COACH JACKET // STONE – Collateral",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.thecollateral.ch/cdn/shop/products/stussy-115394-cruize-coach-jacket-stone-03.jpg?v=1739969235&width=992"
+      }
+    ],
+    "evidence": {},
+    "notes": "背面大字图无法判定正面小字标、面料与米色是否完全对应。",
+    "detail_image": null
+  },
+  "batch2-210": {
+    "id": "batch2-210",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://maplestore.com.au/products/original-check-gathered-skirt-brown-check",
+        "title": "Original Check Gathered Skirt Brown Check | Maplestore",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://maplestore.com.au/cdn/shop/files/ORSLOW_00_4003_C53K_ORIGINAL_CHECK_GATHERED_BROWN_FREE2.jpg?v=1776828087&width=2048"
+      }
+    ],
+    "evidence": {},
+    "notes": "格纹、裙长及腰头均不同，缺少馆藏小刺绣。",
+    "detail_image": null
+  },
   "batch2-212": {
     "id": "batch2-212",
     "status": "verified",
@@ -2241,7 +2699,8 @@
       {
         "url": "https://mpost.io/gmoneys-web3-brand-9dcc-is-set-to-drop-iteration-03-featuring-baseball-caps/",
         "title": "Gmoney’s Web3 Brand 9dcc Is Set to Drop ITERATION-03, Featuring Baseball Caps | Metaverse Post",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://mpost.io/wp-content/uploads/gmoneys-web3-brand-9dcc-is-set-to-drop-Iteration-03.jpg"
       }
     ],
     "evidence": {
@@ -2667,6 +3126,53 @@
     "notes": "相似小字款有多种绿色，无法确定季节及色号。",
     "detail_image": null
   },
+  "batch2-241": {
+    "id": "batch2-241",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/f07fd2dc_studio-nicholson-black-padded-scarf_studio-nicholson",
+        "title": "Studio Nicholson Black Padded Scarf Studio Nicholson",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/9c859398-b1d4-45b4-a370-70ecfbaaf636/black-padded-scarf.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "造型接近，但仅找到黑色款，非馆藏的灰绿色。",
+    "detail_image": null
+  },
+  "batch2-242": {
+    "id": "batch2-242",
+    "status": "verified",
+    "brand": "Our Legacy",
+    "officialName": "Estate Scarf",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.tomorrowland.co.jp/item/our-legacy/53045404001.html",
+        "title": "OUR LEGACY ESTATE SCARF｜トゥモローランド 公式サイト",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://store.tomorrowland.co.jp/on/demandware.static/-/Sites-tomorrowland-master-catalog/default/dw83c1633b/images/medium/53045404001/itemc8c4f4dc91cc11f081c30242ac110003.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://store.tomorrowland.co.jp/item/our-legacy/53045404001.html"
+      ],
+      "officialName": [
+        "https://store.tomorrowland.co.jp/item/our-legacy/53045404001.html"
+      ]
+    },
+    "notes": "深褐毛面、数条细长浅色条纹、细流苏与矩形织标在相同位置。",
+    "detail_image": null
+  },
   "batch2-244": {
     "id": "batch2-244",
     "status": "unresolved",
@@ -2705,6 +3211,78 @@
     ],
     "evidence": {},
     "notes": "黑色短版卫衣，但正面没有刺绣龙图案。",
+    "detail_image": null
+  },
+  "batch2-253": {
+    "id": "batch2-253",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.rallyhouse.com/Hype-and-Vice-Michigan-State-Spartans-Womens-Green-Cut-Off-Crop-Tank-Top-33970106",
+        "title": "Michigan State Spartans Hype and Vice Womens HUNTER Cut Off Crop Tank Top - 33970106",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://assets.rallyhouse.com/image/upload/t_product_display/f_auto%2Cq_auto/33970106-1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "学校及品牌相符，候选不是纵向拼色 V 领针织款。",
+    "detail_image": null
+  },
+  "batch2-255": {
+    "id": "batch2-255",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shop.bigtenstore.com/Nebraska-Cornhuskers-Womens-Red-Cypress-Long-Sleeve-Sweater-43640120?variant_id=1980435",
+        "title": "Womens Red Nebraska Cornhuskers Cypress Long Sleeve Sweater - 43640120",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.rallyhouse.com/homepage/43640120-1.jpg?tx=f_auto%2Cc_fit%2Cw_730%2Ch_730"
+      }
+    ],
+    "evidence": {},
+    "notes": "红底白 N 接近，候选为 V 领，未见字母下方两条短横线。",
+    "detail_image": null
+  },
+  "batch2-257": {
+    "id": "batch2-257",
+    "status": "verified",
+    "brand": "Beams Plus",
+    "officialName": "Stripe Knitted Polo Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/9b180c7f_beams-plus-men-s-stripe-knitted-polo-shirt-in-black_beams-plus",
+        "title": "Beams Plus Men's Stripe Knitted Polo Shirt in Black Beams Plus",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/56044093-2ba0-44c2-81ca-e68d58488af6/19_04_2023_jd_38120017156-19_7.jpg"
+      },
+      {
+        "url": "https://stagprovisions.com/products/striped-knit-polo-black-pink-white",
+        "title": "Striped Knit Polo - Black/Pink/White – STAG Provisions",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/9b180c7f_beams-plus-men-s-stripe-knitted-polo-shirt-in-black_beams-plus"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/9b180c7f_beams-plus-men-s-stripe-knitted-polo-shirt-in-black_beams-plus"
+      ]
+    },
+    "notes": "黑底、粉色和米白色对称竖条、三粒白扣与黑色罗纹边相符。",
     "detail_image": null
   },
   "batch2-267": {
@@ -2774,6 +3352,26 @@
     "notes": "乳白圆领、红色小写 cherry、下方小标和红色侧缝标相符。",
     "detail_image": null
   },
+  "batch2-304": {
+    "id": "batch2-304",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.houseoferrors.org/products/ski-jeans",
+        "title": "SKI JEANS – HOUSE OF ERRORS",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.houseoferrors.org/cdn/shop/files/SKIJEANSFRONT4X5.jpg?v=1769606621"
+      }
+    ],
+    "evidence": {},
+    "notes": "有滑雪人图案，裤腿大面积白色拼接与品牌均不符。",
+    "detail_image": null
+  },
   "batch2-312": {
     "id": "batch2-312",
     "status": "unresolved",
@@ -2831,6 +3429,30 @@
         "assets/items/detail/batch2-313-400.webp": "e1e31da534fa194347e001f41f525a5e96c2c04fe8b06c2ac4ce74d48b6914c2"
       }
     }
+  },
+  "batch2-314": {
+    "id": "batch2-314",
+    "status": "verified",
+    "brand": "Acne Studios",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://palaceofnowhere.co.uk/products/acne-studios-oversized-mauve-blazer-uk10-uk14",
+        "title": "Acne Studios oversized mauve blazer UK10 - UK14 – Palace of Nowhere",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://palaceofnowhere.co.uk/cdn/shop/files/Screenshot2025-10-15at12.34.36.png?v=1760811956&width=900"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://palaceofnowhere.co.uk/products/acne-studios-oversized-mauve-blazer-uk10-uk14"
+      ]
+    },
+    "notes": "灰紫色宽松西装、三粒深色纽扣、缺口领与翻盖袋位置一致。仅记录品牌，不取转售尺码。",
+    "detail_image": null
   },
   "batch2-326": {
     "id": "batch2-326",
@@ -2998,6 +3620,73 @@
     "notes": "橄榄绿卷边领、异色立体绣字及最后一行 ME 相符。零售页使用 Bugging 款名，请所有者核对旧名中的 Snoozing。",
     "detail_image": null
   },
+  "batch2-342": {
+    "id": "batch2-342",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/37d736c9_thom-browne-striped-wool-half-zip-sweater-blue_thom-browne",
+        "title": "Thom Browne - Striped Wool Half-Zip Sweater - Blue Thom Browne",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/769f94a8-af03-4375-a668-2af8e37e5cd5/image.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同品牌半拉链毛衣，袖口四道白条与馆藏纯蓝袖不同。",
+    "detail_image": null
+  },
+  "batch2-343": {
+    "id": "batch2-343",
+    "status": "verified",
+    "brand": "Nanushka",
+    "officialName": "Eria Zip-Up Sweater",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/3f2f86cd_nanushka-pink-eria-zip-up-sweater_nanushka",
+        "title": "Nanushka Pink Eria Zip-Up Sweater Nanushka",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/a5ead953-55a5-47aa-9188-4d8de5f1eb7b/192845F097002_2.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/3f2f86cd_nanushka-pink-eria-zip-up-sweater_nanushka"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/3f2f86cd_nanushka-pink-eria-zip-up-sweater_nanushka"
+      ]
+    },
+    "notes": "粉色短款、中央单条绞花、立领半拉链和拉环、袖子编织纹路一致。",
+    "detail_image": null
+  },
+  "batch2-344": {
+    "id": "batch2-344",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.depop.com/products/ethanpthompson-ader-error-intarsia-knit-wool/",
+        "title": "ADER ERROR Intarsia Knit Wool Blend Jumper RRP:... | Depop",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-photos.depop.com/b1/14562708/1381947916_5af7141adf634d51896dde2997a96a80/P0.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白色和蓝色小标相近，缺少多块异形贴绣。",
+    "detail_image": null
+  },
   "batch2-345": {
     "id": "batch2-345",
     "status": "verified",
@@ -3048,6 +3737,58 @@
     ],
     "evidence": {},
     "notes": "拼色和盘扣有相似设计，但袖子颜色和前襟不同。",
+    "detail_image": null
+  },
+  "batch2-350": {
+    "id": "batch2-350",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/stussy-striped-wool-sweater-blue-117283-blue",
+        "title": "Buy Stussy Striped Wool Sweater 'Blue' - 117283 BLUE | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/115/264/155/original/1734224_01.jpg.jpeg?width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "条纹从肩部开始，与馆藏仅在下半部的两条横纹不符。",
+    "detail_image": null
+  },
+  "batch2-351": {
+    "id": "batch2-351",
+    "status": "verified",
+    "brand": "CABaN",
+    "officialName": "コットンカシミヤ フラワーエンブロイダリーカーディガン",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.magaseek.com/commodity/STOM1995D/TO5473EW001189/",
+        "title": "キャバン CABaN CABaN コットンカシミヤ フラワーエンブロイダリーカーディガン （18 ブラック系） - ファッション通販 MAGASEEK(マガシーク)",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://sc3.locondo.jp/contents/commodity_image/TO/TO5473EW001189_1_l.jpg"
+      },
+      {
+        "url": "https://store.tomorrowland.co.jp/item/caban/39024402002.html",
+        "title": "コットンカシミヤ エンブロイダリークルーネックカーディガン｜トゥモローランド 公式サイト",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.magaseek.com/commodity/STOM1995D/TO5473EW001189/"
+      ],
+      "officialName": [
+        "https://www.magaseek.com/commodity/STOM1995D/TO5473EW001189/"
+      ]
+    },
+    "notes": "圆领、黑色衣身、两个贴袋、零散小花及下摆配色相符。",
     "detail_image": null
   },
   "batch2-354": {
@@ -3829,7 +4570,8 @@
       {
         "url": "https://www.ebay.com/itm/224446908441",
         "title": "Virgil Abloh x Ikea Markerad Wet Grass Rug Green OFF White Limited Edition | eBay",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/GOEAAOSwTPBhrW1N/s-l1200.jpg"
       }
     ],
     "evidence": {
@@ -3953,7 +4695,8 @@
       {
         "url": "https://www.goat.com/sneakers/sacai-x-vaporwaffle-tan-navy-dd1875-200",
         "title": "Buy sacai x Nike VaporWaffle 'Sesame Blue Void' - DD1875 200 | GOAT",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/101/336/736/original/705370_01.jpg.jpeg?action=crop&width=3000"
       }
     ],
     "evidence": {
@@ -4235,7 +4978,8 @@
       {
         "url": "https://houseofheat.co/jordan/where-to-buy-air-jordan-1-crimson-tint-555088-081-release-date/",
         "title": "Where to Buy the Air Jordan 1 “Crimson Tint” | House of Heat°",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.sanity.io/images/pu5wtzfc/production/f328b9dd6bbefa81241abde838362e96f69b1c37-1200x750.jpg/where-to-buy-air-jordan-1-crimson-tint-555088-081-release-date-3-1.jpg"
       }
     ],
     "evidence": {
@@ -6556,7 +7300,8 @@
       {
         "url": "https://sidekicks.co.uk/products/supreme-bialetti-moka-express-red",
         "title": "Supreme Bialetti Moka Express Red – Side Kicks",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://sidekicks.co.uk/cdn/shop/files/Supreme-Bialetti-Moka-Express-Red.webp?v=1739382438"
       }
     ],
     "evidence": {
@@ -7443,7 +8188,8 @@
       {
         "url": "https://www.arielleshoshana.com/products/pasta-water-candle",
         "title": "D.S. & Durga Pasta Water Candle – Arielle Shoshana",
-        "accessed": "2026-12-25"
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.arielleshoshana.com/cdn/shop/files/D.S._DurgaPastaWaterCandle.png?v=1741382955"
       }
     ],
     "evidence": {

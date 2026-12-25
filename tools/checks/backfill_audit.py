@@ -25,11 +25,25 @@ def items(before=False):
     path = "data/catalog.json"
     raw = (subprocess.check_output(["git", "show", f"{START}:{path}"], cwd=ROOT)
            if before else (ROOT / path).read_bytes())
-    return {row["id"]: row for row in json.loads(raw)["items"]}
+    rows = json.loads(raw)["items"]
+    by_id = {row["id"]: row for row in rows}
+    if len(rows) != len(by_id):
+        raise ValueError("Duplicate catalog ID")
+    return by_id
+
+
+def unique_keys(pairs):
+    result = {}
+    for name, value in pairs:
+        if name in result:
+            raise ValueError(f"Duplicate key in research.json: {name!r}")
+        result[name] = value
+    return result
 
 
 def research():
-    return json.loads((DATA / "research.json").read_text(encoding="utf-8"))
+    return json.loads((DATA / "research.json").read_text(encoding="utf-8"),
+                      object_pairs_hook=unique_keys)
 
 
 def present(value):

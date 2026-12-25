@@ -221031,7 +221031,19 @@
         "motion": "lift",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-131-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-131-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-132",

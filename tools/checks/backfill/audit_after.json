@@ -1,15 +1,15 @@
 {
   "all": {
     "items": 848,
-    "researched": 245,
-    "unresearched": 603,
-    "sourced": 159,
-    "unsourced": 689,
-    "verified_web": 159,
-    "with_details": 744,
-    "missing_details": 104,
+    "researched": 252,
+    "unresearched": 596,
+    "sourced": 166,
+    "unsourced": 682,
+    "verified_web": 166,
+    "with_details": 745,
+    "missing_details": 103,
     "missing_by_category": {
-      "accessories": 4,
+      "accessories": 3,
       "hats": 71,
       "jackets": 1,
       "records": 24,
@@ -21,15 +21,15 @@
   },
   "non_records": {
     "items": 824,
-    "researched": 245,
-    "unresearched": 579,
-    "sourced": 159,
-    "unsourced": 665,
-    "verified_web": 159,
-    "with_details": 744,
-    "missing_details": 80,
+    "researched": 252,
+    "unresearched": 572,
+    "sourced": 166,
+    "unsourced": 658,
+    "verified_web": 166,
+    "with_details": 745,
+    "missing_details": 79,
     "missing_by_category": {
-      "accessories": 4,
+      "accessories": 3,
       "hats": 71,
       "jackets": 1,
       "shirts": 1,
@@ -39,8 +39,8 @@
     }
   },
   "sidecar": {
-    "probable": 64,
-    "unresolved": 99,
-    "verified": 159
+    "probable": 70,
+    "unresolved": 119,
+    "verified": 166
   }
 }
