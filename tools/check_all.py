@@ -5,7 +5,7 @@ from contextlib import nullcontext
 import subprocess
 import sys
 
-from checks import browser, catalog, cutouts, images, scope, shoes, subcollections
+from checks import browser, catalog, cutouts, images, scope, shoes, standalone
 from checks.common import BASE, Context, Result, git, local_server, result
 
 CHECKS = {
@@ -20,7 +20,7 @@ CHECKS = {
     "layer_metadata": (images.layer_metadata, ""),
     "stories": (catalog.stories, ""),
     "catalog_schema": (catalog.catalog_schema, ""),
-    "subcollections": (subcollections.subcollections, "http"),
+    "standalone": (standalone.standalone, ""),
     "zone_references": (catalog.zone_references, ""),
     "placement_geometry": (catalog.placement_geometry, ""),
     "hotspot_overlap": (catalog.hotspot_overlap, ""),
@@ -34,7 +34,7 @@ CHECKS = {
     "color_sort": (catalog.color_sort, ""),
     "atlas": (browser.atlas, "slow"),
     "record_spines": (browser.record_spines, "slow"),
-    "collection_locators": (browser.collection_locators, "slow"),
+    "standalone_zones": (browser.standalone_zones, "slow"),
     "modals": (browser.modals, "slow"),
 }
 MAX_OFFENDERS = 8
@@ -74,7 +74,7 @@ def run(selected, base, origin, slow):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", metavar="REF", help=f"diff reference (default: merge-base with {BASE})")
-    parser.add_argument("--slow", action="store_true", help="also check the Atlas, Records shelf, collection locators and item modals in Chromium")
+    parser.add_argument("--slow", action="store_true", help="also check the Atlas, Records shelf, standalone zones and item modals in Chromium")
     parser.add_argument("--port", type=int, default=0, help="start the local test server on this port (default: free port)")
     parser.add_argument("--only", choices=CHECKS, metavar="NAME", help="run just one named check")
     parser.add_argument("--list", action="store_true", help="list check names")

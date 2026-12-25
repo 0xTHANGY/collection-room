@@ -99,6 +99,7 @@ footer{font-size:var(--type-small)}
 }
 .zone-nav h1{font-size:var(--type-section)}
 .zone-count{
+  white-space:nowrap;
   font-size:var(--type-body);
   color:var(--muted);
   font-weight:400;
@@ -299,6 +300,8 @@ html[lang="zh-TW"] { --cjk: var(--cjk-tc), var(--cjk-sc), var(--cjk-ja), var(--c
   #room-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .room-tile span { font-size: var(--type-small); }
   #zone-view .zone-nav { gap: 8px; }
+  #zone-view[data-category="magnets"] .zone-nav h1 { letter-spacing: normal; }
+  #zone-view[data-category="magnets"] .zone-count { font-size: var(--type-small); margin-left: 8px; }
   #zone-view .zone-nav h1 { font-size: clamp(var(--type-large), 6vw, var(--type-subhead)); min-width: 0; overflow-wrap: anywhere; }
   #item-dialog[open] { grid-template-rows: repeat(3, max-content); }
   .detail-copy { padding: 16px; }
@@ -799,15 +802,15 @@ body:has(#zone-view[data-category="main-room"]:not([hidden])) .collection-motto 
 }
 
 /* Resting objects use the same directional light as the gallery walls. */
-#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"], [data-zone-id="posters-c"]) .layer-wrap {
+#zone-view:is([data-category="objects"], [data-category="magnets"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"], [data-zone-id="posters-c"]) .layer-wrap {
   filter: drop-shadow(4px 6px 5px #32271a42);
 }
-#zone-view:is([data-category="objects"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"], [data-zone-id="posters-c"]) .layer-wrap.is-glow {
+#zone-view:is([data-category="objects"], [data-category="magnets"], [data-category="rugs"], [data-category="toys"], [data-zone-id="posters-b"], [data-zone-id="posters-c"]) .layer-wrap.is-glow {
   filter: drop-shadow(4px 6px 5px #32271a42) drop-shadow(0 0 7px #fff4dfa6) drop-shadow(0 0 16px #fff4df8c);
 }
-#zone-view:is([data-category="objects"], [data-category="rugs"]) .layer-rest { transform: none; }
-#zone-view:is([data-category="objects"], [data-category="rugs"]) .list-item:hover { background: #fff4df; }
-#zone-view:is([data-category="objects"], [data-category="rugs"]) .hotspot-indicator::after { background: #fff4df; }
+#zone-view:is([data-category="objects"], [data-category="magnets"], [data-category="rugs"]) .layer-rest { transform: none; }
+#zone-view:is([data-category="objects"], [data-category="magnets"], [data-category="rugs"]) .list-item:hover { background: #fff4df; }
+#zone-view:is([data-category="objects"], [data-category="magnets"], [data-category="rugs"]) .hotspot-indicator::after { background: #fff4df; }
 
 #zone-view[data-category="rugs"] [data-layer-item-id="toys-058"]:not(.is-glow) {
   filter: drop-shadow(1px 1px 2px #32271a42);

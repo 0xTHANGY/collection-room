@@ -52,6 +52,8 @@ const I18N = {
   closeMark: { ja: '✕', en: '✕', ko: '✕', 'zh-Hans': '✕', 'zh-Hant': '✕' },
   prevZoneLabel: { ja: '前のエリア', en: 'Previous zone', ko: '이전 구역', 'zh-Hans': '上一区', 'zh-Hant': '上一區' },
   nextZoneLabel: { ja: '次のエリア', en: 'Next zone', ko: '다음 구역', 'zh-Hans': '下一区', 'zh-Hant': '下一區' },
+  itemCode: { ja: '商品番号', en: 'Item code', ko: '상품 코드', 'zh-Hans': '商品编号', 'zh-Hant': '商品編號' },
+  likelyMatch: { ja: '推定', en: 'Likely match', ko: '추정', 'zh-Hans': '可能款式', 'zh-Hant': '可能款式' },
   objectCount: { ja: n => `${n}点`, en: n => `${n} ${n === 1 ? 'object' : 'objects'}`, ko: n => `${n}개`, 'zh-Hans': n => `${n} 件`, 'zh-Hant': n => `${n} 件` },
   roomCount: { ja: n => `${n}室`, en: n => `${n} ${n === 1 ? 'room' : 'rooms'}`, ko: n => `${n}개 방`, 'zh-Hans': n => `${n} 间`, 'zh-Hant': n => `${n} 間` },
   searchResultCount: { ja: (q, count) => `「${q}」 · ${count}`, en: (q, count) => `“${q}” · ${count}`, ko: (q, count) => `“${q}” · ${count}`, 'zh-Hans': (q, count) => `“${q}” · ${count}`, 'zh-Hant': (q, count) => `「${q}」 · ${count}` },
@@ -660,7 +662,6 @@ function openItem(item, trigger) {
   openFlip(origin);
 }
 function fillDetail(item) {
-  subcollections.attach(item);
   const isRecord = item.category === 'records';
   const isMainRoom = item.category === 'main-room';
   const detailText = isMainRoom ? translate.bind(null, 'en') : t;
@@ -672,7 +673,7 @@ function fillDetail(item) {
   const unknownBrand = !isRecord && (!item.brand || item.brand === 'Unknown');
   const brandText = isRecord
     ? [item.artist, item.year, item.label, item.format].filter(Boolean).join(' · ')
-    : unknownBrand ? detailText('brand') : item.brand;
+    : unknownBrand ? (item.product ? '' : detailText('brand')) : item.brand;
   $('detail-brand').textContent = brandText;
   $('detail-brand').hidden = !brandText;
   $('detail-brand').lang = unknownBrand ? dialog.lang : contentLanguage(brandText);
@@ -681,6 +682,7 @@ function fillDetail(item) {
     [detailText('series'), item.series],
     [detailText('year'), isRecord ? null : item.year],
     [detailText('size'), item.size],
+    [detailText('itemCode'), item.product?.item_code],
   ]) {
     if (!value) continue;
     const detail = document.createElement('span');
@@ -689,16 +691,22 @@ function fillDetail(item) {
     const caption = document.createElement('span');
     caption.lang = dialog.lang;
     caption.textContent = `${label} · `;
-    $('detail-brand').append(document.createElement('br'), caption, detail);
+    if (!$('detail-brand').hidden) $('detail-brand').append(document.createElement('br'));
+    $('detail-brand').append(caption, detail);
     $('detail-brand').hidden = false;
   }
   const toysRoom = item.zone === 'toys-a' ? catalog?.zones.find(zone => zone.id === item.zone) : null;
   const detailNumber = toysRoom ? String(toysRoom.items.length).padStart(3, '0') : item.number;
-  $('detail-id').textContent = `${item.id} / ${detailNumber}`;
-  const detailName = item.display_name || item.name || item.id;
+  const tentative = item.product?.confidence === 'likely' ? ' · ' + t('likelyMatch') : '';
+  $('detail-id').textContent = `${item.id} / ${detailNumber}${tentative}`;
+  $('detail-id').lang = tentative ? dialog.lang : 'en';
+  const detailName = itemName(item);
   $('detail-name').textContent = detailName;
-  $('detail-name').lang = contentLanguage(detailName);
-  $('detail-category').textContent = categoryLabel(item.category);
+  $('detail-name').lang = item.names ? root.lang : contentLanguage(detailName);
+  const categoryText = categoryLabel(item.category);
+  const description = item.descriptions?.[lang];
+  $('detail-category').textContent = description && description !== categoryText
+    ? categoryText + ' · ' + description : categoryText;
   $('detail-category').lang = categoryLanguage();
   const pendingStory = typeof item.story !== 'string' || item.story === translate('zh-Hans', 'storyPending');
   $('detail-story').textContent = pendingStory ? detailText('storyPending') : item.story;
@@ -724,13 +732,13 @@ function fillDetail(item) {
     }
   }
   photo.hidden = true;
-  photo.alt = item.display_name || item.id;
+  photo.alt = itemName(item);
   status.hidden = false;
   const details = item.detail_images;
   const cards = item.card_images;
   const sources = details?.length ? details : cards;
   const source = details?.find(image => image.width === 800)?.src || details?.[0]?.src || cards?.[1]?.src || cards?.[0]?.src || item.image;
-  const unavailable = detailText('unavailableForItem', detailText('unavailable'), item.display_name || item.id);
+  const unavailable = detailText('unavailableForItem', detailText('unavailable'), itemName(item));
   status.textContent = isRecord && !source ? t('coming') : unavailable;
   if (source) {
     status.textContent = detailText('loading');
@@ -792,7 +800,7 @@ function renderRelated(item) {
       $('detail-name').focus({preventScroll:true});
     }, 'related-item');
     button.dataset.itemId = entry.id;
-    button.setAttribute('aria-label', cleanDisplayName(entry.name || entry.display_name || entry.id));
+    button.setAttribute('aria-label', cleanDisplayName(entry.names?.[lang] || entry.name || entry.display_name || entry.id));
     const image = document.createElement('img');
     image.alt = '';
     image.loading = 'lazy';
@@ -875,7 +883,6 @@ dialog.addEventListener('cancel', (event) => {
 });
 let cardReturnHash = null, flipGen = 0;
 function settleClose(restoreFocus = true) {
-  subcollections.close();
   if (flipState === 'idle' && !currentItem) return;  // already settled (idempotent)
   flipGen++;  // invalidate any pending open/close animation callbacks
   // Synchronous URL restore (no history.back()): the zone URL comes back before any later click runs.
@@ -897,7 +904,7 @@ function settleClose(restoreFocus = true) {
 }
 // A 'close' event that arrives after the card was already settled and a new card opened is stale.
 dialog.addEventListener('close', () => { if (!dialog.open) settleClose(true); });
-const ASSET_V = '20261225-collections';
+const ASSET_V = '20261225-standalone';
 function withV(url) {
   if (typeof url !== 'string' || !url) return url;
   if (/[?&]v=/.test(url)) return url;
@@ -1120,7 +1127,11 @@ const traditionalCategoryLabels = {
   objects: '擺件',
 };
 const categoryLanguage = () => root.lang;
+function itemName(item) {
+  return item.names?.[lang] || item.display_name || item.name || item.id;
+}
 function localizedCategoryLabel(category) {
+  if (category.labels?.[lang]) return category.labels[lang];
   if (lang === 'zh-Hans') return category.label;
   if (lang === 'zh-Hant') return traditionalCategoryLabels[category.id] || category.label;
   return roomLabels[category.id]?.[lang] || category.label_en;
@@ -1177,10 +1188,10 @@ function fillListButton(button, item) {
   button.className = 'list-item';
   button.setAttribute('aria-haspopup', 'dialog');
   button.dataset.itemId = item.id;
-  const name = item.display_name || item.name || item.id;
+  const name = itemName(item);
   const rows = [
     ['number', item.number, null],
-    ['item-name', name, contentLanguage(name)],
+    ['item-name', name, item.names ? root.lang : contentLanguage(name)],
   ];
   if (item.category !== 'main-room') rows.push(['item-category', itemCategoryLabel(item), categoryLanguage()]);
   for (const [className, text, lang] of rows) {
@@ -1450,7 +1461,7 @@ function renderZone(zone, selected) {
     const item = catalog.items.find(i => i.id === id); let hotspot = null;
     const layer = layers && item.layer ? createLayer(item, layers) : null;
     if (hotspots && item.hotspot) {
-      hotspot = makeButton('', () => openItem(item, hotspot), 'hotspot'); hotspot.dataset.itemId = id; hotspot.setAttribute('aria-label', isMainRoom && id === 'poster-019' ? t('pendantDetail') : item.name); hotspot.setAttribute('aria-haspopup','dialog');
+      hotspot = makeButton('', () => openItem(item, hotspot), 'hotspot'); hotspot.dataset.itemId = id; hotspot.setAttribute('aria-label', isMainRoom && id === 'poster-019' ? t('pendantDetail') : itemName(item)); hotspot.setAttribute('aria-haspopup','dialog');
       for (const key of ['left','top','width','height']) hotspot.style[key] = `${item.hotspot[key]}%`;
       if (item.hotspot.clip) Object.assign(hotspot.style, { borderRadius: '0', clipPath: `polygon(${item.hotspot.clip.map(([x, y]) => `${x}% ${y}%`).join(', ')})` });
       if (Number.isFinite(item.layer?.zIndex)) hotspot.style.zIndex = item.layer.zIndex;
@@ -1517,8 +1528,15 @@ function appendGalleryEntry(grid, href, label, images, sizes, item) {
     link.setAttribute('aria-label', label);
   } else {
     const caption = document.createElement('span');
-    caption.textContent = label;
-    caption.lang = contentLanguage(label);
+    if (item?.names && grid.classList.contains('atlas-grid')) {
+      bindLabel(caption, () => {
+        caption.lang = root.lang;
+        return itemName(item);
+      });
+    } else {
+      caption.textContent = item?.names ? itemName(item) : label;
+      caption.lang = item?.names ? root.lang : contentLanguage(label);
+    }
     link.append(caption);
   }
   entry.append(link);
@@ -1555,11 +1573,16 @@ function renderSearch(q) {
   if (!q) return;
 
   const needle = q.toLowerCase();
+  const exactCategory = catalog.categories.find(c =>
+    Object.values(c.labels || {}).some(label => label.toLowerCase() === needle));
   for (const item of catalog.items) {
+    if (exactCategory && item.category !== exactCategory.id) continue;
     const category = catalog.categories.find(c => c.id === item.category);
-    const fields = [item.display_name, item.name, item.brand === 'Unknown' ? '' : item.brand,
+    const fields = [item.id, item.display_name, item.name, ...Object.values(item.names || {}),
+      ...Object.values(item.descriptions || {}), ...Object.values(category?.labels || {}),
+      item.series, item.product?.item_code, item.brand === 'Unknown' ? '' : item.brand,
       category?.label, category?.label_en, traditionalCategoryLabels[category?.id], category?.id];
-    if (!fields.some(field => field?.toLowerCase().includes(needle))) continue;
+    if (!fields.some(field => String(field || "").toLowerCase().includes(needle))) continue;
     const images = item.detail_images?.length ? item.detail_images : (item.card_images || []);
     const label = cleanDisplayName(item.display_name || item.name || item.id);
     appendGalleryEntry(grid, '#/item/' + item.id, label, images, '(max-width: 650px) 46vw, 31vw', item);
@@ -1588,7 +1611,7 @@ document.addEventListener('click', (event) => {
   keyboardRoomLink = event.detail === 0 && link?.matches('#hub-view .room-tile, #zone-view .zone-back, .room-switcher a, .home-room-link, .home-wardrobe, .wordmark, .browse-nav a, .browse-view a') ? link : null;
 });
 const atlasOrder = ['tshirts', 'shirts', 'sweaters', 'hoodies', 'jackets', 'bottoms',
-  'dresses', 'shoes', 'hats', 'bags', 'totes', 'accessories', 'objects', 'toys',
+  'dresses', 'shoes', 'hats', 'bags', 'totes', 'accessories', 'objects', 'toys', 'magnets',
   'records', 'posters', 'rugs', 'main-room'];
 let atlasReady;
 
@@ -1776,7 +1799,7 @@ function route(event) {
 const OVERVIEW_GROUPS = [
   { label: 'clothing', ids: ['jackets','shirts','tshirts','bottoms','dresses','sweaters','hoodies','hats','shoes'] },
   { label: 'bags', ids: ['bags','totes','accessories'] },
-  { label: 'objects', ids: ['main-room','objects','toys','posters','records','rugs'] },
+  { label: 'objects', ids: ['main-room','objects','toys','magnets','posters','records','rugs'] },
 ];
 
 function overviewPhotoPath(photo) {

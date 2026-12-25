@@ -9,11 +9,8 @@ from .common import ROOT, result
 # Coordinates on the 1536 x 1024 room plates. Hook centres match the row above.
 HOOKS = {"batch2-388": (1384.30, 580.5), "batch2-389": (1352.81, 608.5)}
 # Lowest visible point in each half of the cutout, in room coordinates.
-# A magnet projects below the door on the right. The basket rests at an angle.
 SUPPORT_Y = {
     "toys-113": (889, 889), "toys-114": (537, 537),
-    "toys-115": (280, 280), "toys-116": (280, 280),
-    "toys-117": (278, 280), "toys-118": (791, 796),
     "toys-119": (795, 795),
 }
 RECT_KEYS = ("left", "top", "width", "height")
@@ -116,8 +113,6 @@ def cutout_quality(ctx):
                     problems.extend(f"{iid}: {msg}" for msg in contact_errors(item, zones[zid], alpha))
                 elif max(pads) > max(im.size) * .04:
                     problems.append(f"{path}: excessive card insets {pads}")
-                if iid == "toys-116" and np.any(alpha[y:y2, x:x2] != 255):
-                    problems.append(f"{path}: pin shadow box must be a solid rectangle")
                 if iid.startswith("poster-"):
                     if np.any(alpha[y:y2, x:x2] != 255):
                         problems.append(f"{path}: poster must be a solid rectangle")

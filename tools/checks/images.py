@@ -82,7 +82,7 @@ def detail_images(ctx):
             issue = check_decoded(url, (entry["width"], entry["height"]), modes)
             if issue:
                 problems.append(f"{iid}/{url}: {issue}")
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=3) as pool:
         for url, issue in zip(urls, pool.map(lambda url: get_status(ctx.origin, url), urls)):
             if issue:
                 problems.append(f"{','.join(sorted(urls[url]))}/{url}: {issue}")

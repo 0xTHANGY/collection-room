@@ -19,17 +19,11 @@ including those with polygon clips.
 
 Diff checks default to the merge base of HEAD and `live-port`. Use `--base REF` to compare directly with a specified commit. Both modes include staged, unstaged and untracked changes.
 
-When a detail asset changes, `detail-diff` permits detail WebPs, item `detail_images`, cache-token edits in `app.js` and `index.html`, and check tooling under `tools/checks/` or `tools/check_all.py`. The cache check expects a common version for the favicons, stylesheet, scripts and ASSET_V.
-
-The December 22 import builds on Atlas commit `2009827`. When the diff includes these additions and the selected base predates Atlas, the detail check uses that commit to separate the import from earlier frontend work. It permits the five new entries, their cards and layers, counts, room membership, placement changes in the four rooms, covers, hat rails, two cap tags and regenerated colors. Existing item metadata, clips, other tags and the order of existing entries remain protected.
-
-Batch A adds `poster-028` in B and `poster-029` through `poster-035` in C. The check expects C to use B's empty wall at each resolution and the same layout descriptors. It allows the two zone redirects to B to be removed and B's shadow selectors to include C. The older item redirects remain protected.
-
-Batch B adds four whole displays. The ID and story snapshots include one entry per display. The case and basket share `toys-b` and the pin box and magnet door share `objects-d`. The import allows geometry changes for the shelf neighbors listed in `DISPLAY_NEIGHBORS`. The case (`toys-115`) uses `Unknown` because markings on the figures do not identify the case maker.
+The standalone import is compared against `05f1e4b` when the requested base predates it. The check preserves old item metadata, membership, ordering and redirects. Rooms Toys B and Objects D regain their exact pre-display geometry from `4efabab`. Only reviewed entries, their assets, new zone covers, the two restored covers, retired files, frontend integration, catalog, regenerated colors and check tooling can change.
 
 ## Cutouts
 
-Run `python3 tools/check_all.py --only cutout_quality` to check the five December additions, `poster-028` through `poster-035` and `toys-115` through `toys-118`. It decodes both cards and the layer for each item. It checks for one connected subject at alpha thresholds 1 and 128, compares edge brightness to nearby opaque pixels, and verifies alpha bounds, hook contact, shelf and floor contact, and solid rectangular coverage for posters and the pin box. Check the composites visually as well. A background remnant close in color to the subject can pass the brightness test.
+Run `python3 tools/check_all.py --only cutout_quality` to check the five December additions, `poster-028` through `poster-037` and `toys-119`. It decodes both cards and the layer for each item. It checks for one connected subject at alpha thresholds 1 and 128, compares edge brightness to nearby opaque pixels, and verifies alpha bounds, hook contact, shelf and floor contact, and solid rectangular coverage for posters. Check the composites visually as well. A background remnant close in color to the subject can pass the brightness test.
 
 The live catalog includes the Main Room. Its two items participate in the same story, image, hotspot and geometry checks as all other catalog items. The historical hub entries in the story snapshot belong to retired sprites.
 
@@ -41,8 +35,6 @@ Each entry stores hue in degrees, HSV saturation, HSL lightness as a percentage,
 
 Run `python3 tools/check_all.py --slow --only atlas` to check the localized gallery, image decoding, ordering, desktop and mobile grids, filters and modal history in Chromium.
 
-## Subcollections and December 25 additions
+## Standalone imports
 
-The `subcollections` check verifies parent links, local images, confidence counts, source link formats, the two lower-door detail views and the excluded badge area on the upper door. The browser check `--slow --only collection_locators` tests all numbered markers at desktop and mobile widths. See [the data schema](../../data/README.md).
-
-The new cutouts are `poster-036` and `poster-037` in Posters C and `toys-119` in Objects B. The diff check allows the subcollection dialog block, two item hooks, new JS and CSS, linked data and assets, plus the shelf positions listed for `toys-119`.
+The `standalone` check pins the [product evidence](../../data/README.md), translations and delivered WebPs to a reviewed digest per item in `baseline/products.json`. Compare any proposed change with the original photos before updating that digest. The check also protects the military insignia in Objects, the exclusion of the fridge cap badge and the retired item routes. Use `--slow --only standalone_zones` for hotspot, navigation and translation checks at desktop and mobile widths.

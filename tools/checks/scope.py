@@ -5,7 +5,7 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
-from .catalog import DECEMBER_ADDITIONS
+from .standalone import LEGACY, RETIRED
 from .common import (
     ASSET_SUFFIXES, CACHE_FILES, DETAIL_DIR, ROOT, changed_paths, git, json_from_git, json_file,
     looks_like_asset, result, site_path, walk_strings,
@@ -45,7 +45,7 @@ class Page(HTMLParser):
 
 
 def frontend_references():
-    for name in ("index.html", "app.js", "styles.css", "subcollections.js", "subcollections.css"):
+    for name in ("index.html", "app.js", "styles.css"):
         source = (ROOT / name).read_text()
         if name.endswith(".html"):
             yield from ((name, value) for value in Page(source).references)
@@ -70,6 +70,9 @@ def data_references(ctx):
         data = json_file(path)
         for key, value in walk_strings(data):
             field = re.sub(r"\[\d+\]", "", key.rsplit(".", 1)[-1])
+            # Product evidence is never requested by the browser.
+            if path.name == "catalog.json" and re.fullmatch(r"items\[\d+\]\.product\.(source_url|image_url|photo_page|series_source_url)", key):
+                continue
             is_asset = field in asset_keys and not (path.name == "outfit-tags.json" and field == "layer")
             if value and (is_asset or looks_like_asset(value)):
                 yield f"{name}:{key}", value
@@ -110,147 +113,60 @@ def private_source(ctx):
     return result(f"GET and HEAD /{OWNER_SOURCE} checked for HTTP 404", problems)
 
 
-def only_cache_tokens(text):
-    text = ASSET_V.sub(r"\1<VERSION>\3", text)
-    return URL_VERSION.sub(r"\1<VERSION>", text)
-
-
-# The Atlas changes preceded this import but are not yet on live-port.
-ATLAS_BASE = "2009827a3c48749fd7e76dc02041ae2ce2bd0e5f"
-
-# The four displays share existing shelves. Limit their geometry exceptions to
-# the neighbors on each affected row, preserving the order of all existing IDs.
-DISPLAY_NEIGHBORS = {
-    "toys-115": (42, 43, 44, 59, 62, 63, 64, 55),
-    "toys-116": (5, 6, 7),
-    "toys-117": (9, 10, 89),
-    "toys-118": (18, 19, 90, 91, 108, 109, 112),
-    "toys-119": (74, 87, 88, 21),
-}
-
-
-def stable_catalog(data, added):
-    """Exclude only imported rows, their membership/counts and neighbor geometry."""
-    rooms = {DECEMBER_ADDITIONS[iid] for iid in added if iid not in DISPLAY_NEIGHBORS}
-    neighbors = {f"toys-{n:03d}" for iid in added for n in DISPLAY_NEIGHBORS.get(iid, ())}
-    counts = Counter(row["category"] for row in data["items"] if row["id"] in added)
-    items = []
-    for row in data["items"]:
-        if row["id"] in added:
-            continue
-        item = {k: v for k, v in row.items() if k != "detail_images"}
-        if item.get("subcollection") == f"data/subcollections/{row['id']}.json":
-            del item["subcollection"]
-        if item["zone"] in rooms or item["id"] in neighbors:
-            for field in ("layer", "hotspot"):
-                item[field] = {k: v for k, v in row[field].items()
-                               if k not in {"left", "top", "width", "height", "rect"}}
-        items.append(item)
-    return {
-        **data, "items": items,
-        "categories": [{**c, "count": c["count"] - counts[c["id"]]} for c in data["categories"]],
-        "zones": [{**z, "items": [i for i in z["items"] if i not in added]} for z in data["zones"]],
-    }
-
-
-def add_poster_room(data):
-    """Expect a copy of B's layout descriptors and only the two obsolete zone redirects gone."""
-    zones = data["zones"].copy()
-    index = next(i for i, zone in enumerate(zones) if zone["id"] == "posters-b")
-    room = zones[index]
-
-    def variant(image):
-        return {**image, "src": image["src"].replace("posters-b-", "posters-c-")}
-
-    zones.insert(index + 1, {
-        **room, "id": "posters-c", "letter": "c", "items": [],
-        "images": [variant(image) for image in room["images"]],
-        "cover": variant(room["cover"]),
-    })
-    redirects = data["redirects"].copy()
-    for route in ("posters/c", "posters/posters-c"):
-        if redirects.get(route) == "#/posters/b":
-            del redirects[route]
-    return {**data, "zones": zones, "redirects": redirects}
-
-
-def frontend_without_collections(source):
-    """Allow only the dialog markup, its stylesheet, script and two detail hooks."""
-    source = only_cache_tokens(source)
-    source = re.sub(r"<!-- Subcollections -->\n.*?<!-- /Subcollections -->\n", "", source, flags=re.S)
-    for line in ('<script src="subcollections.js?v=<VERSION>" defer></script>',
-                 '<link rel="stylesheet" href="subcollections.css?v=<VERSION>">',
-                 '  subcollections.attach(item);', '  subcollections.close();'):
-        source = source.replace(line + "\n", "")
-    return source
+IMPORT_BASE = "05f1e4b11203ff37315a70dbd1435880c8499955"
 
 
 def detail_diff(ctx):
     if not any(path.startswith(DETAIL_DIR) for path in ctx.changes):
         return result(f"no detail asset changed vs {ctx.base[:7]}", [])
-
-    base, paths = ctx.base, ctx.changes
+    base = ctx.base
+    # Separate this batch from previous imports on the same development branch.
+    if git("merge-base", base, IMPORT_BASE).decode().strip() == base:
+        base = IMPORT_BASE
     old = json_from_git(base, "data/catalog.json")
-    current = {i["id"] for i in ctx.catalog["items"]}
-    added = (DECEMBER_ADDITIONS.keys() & current) - {i["id"] for i in old["items"]}
-    allowed = set()
-    caps = {iid for iid in added if DECEMBER_ADDITIONS[iid].startswith("hats-")}
-    if added:
-        if git("merge-base", base, ATLAS_BASE).decode().strip() == base:
-            base = ATLAS_BASE
-            paths = changed_paths(base)
-            old = json_from_git(base, "data/catalog.json")
-        allowed.add("data/color-sort.json")  # color_sort checks exact regeneration
-        for iid in added:
-            room = DECEMBER_ADDITIONS[iid]
-            allowed.add(f"assets/zones/{room}-cover-640.webp")
-            allowed.add(f"assets/zones/layers/{iid}.webp")
-            allowed.update(f"assets/items/v2/{iid}-{n}.webp" for n in (400, 600))
-            if iid in caps:
-                allowed.update(f"assets/zones/{room}-{n}.webp" for n in (640, 1024, 1600))
-
+    current = ctx.catalog
     problems = []
-    new_wall = (any(DECEMBER_ADDITIONS[iid] == "posters-c" for iid in added)
-                and not any(z["id"] == "posters-c" for z in old["zones"]))
-    if new_wall:
-        old = add_poster_room(old)
-        for size in (640, 1024, 1600):
-            path = f"assets/zones/posters-c-{size}.webp"
-            source = ROOT / f"assets/zones/posters-b-{size}.webp"
-            if (ROOT / path).read_bytes() != source.read_bytes():
-                problems.append(f"{path}: expected the empty wall from posters-b")
-            allowed.add(path)
-    # Subcollection JSON and WebPs are checked for membership, schema and orphans separately.
-    allowed.update({"data/README.md", "subcollections.js", "subcollections.css"})
-    for path in paths:
-        if re.fullmatch(r"(?:data/subcollections/[\w-]+\.json|assets/subcollections/[\w-]+/[\w-]+\.webp)", path):
+    allowed = {"data/README.md", "data/catalog.json", "data/color-sort.json", "tools/check_all.py"}
+    if base == IMPORT_BASE:
+        allowed.update({"index.html", "styles.css", "app.js"})
+        # Restore the shelf positions before the four retired entries were introduced.
+        shelf = json_from_git("4efabab", "data/catalog.json")
+        original = {i["id"]: i for i in shelf["items"] if i["zone"] in {"toys-b", "objects-d"}}
+        old["items"] = [original.get(i["id"], i) for i in old["items"] if i["id"] not in RETIRED]
+        for zone in old["zones"]:
+            zone["items"] = [i for i in zone["items"] if i not in RETIRED]
+            if zone["id"] in {"toys-b", "objects-d"}:
+                allowed.add(zone["cover"]["src"])
+    counts = Counter(i["category"] for i in current["items"])
+    for category in old["categories"]:
+        category["count"] = counts[category["id"]]
+    for section in ("items", "categories", "zones"):
+        if current[section][:len(old[section])] != old[section]:
+            problems.append(f"unexpected change to existing {section} or order")
+    if not old["redirects"].items() <= current["redirects"].items():
+        problems.append("changed historical redirects")
+    if old["version"] != current["version"]:
+        problems.append("changed catalog version")
+    for item in current["items"][len(old["items"]):]:
+        if "product" not in item:
+            problems.append(f"{item['id']}: unexpected item")
             continue
-        if path in allowed or (path.startswith(DETAIL_DIR) and path.endswith(".webp")):
+        allowed.add(item["layer"]["image"])
+        allowed.update(v["src"] for v in item["card_images"] + item["detail_images"])
+    for zone in current["zones"][len(old["zones"]):]:
+        allowed.add(zone["cover"]["src"])
+    for path in changed_paths(base):
+        if path in allowed or path.startswith("tools/checks/"):
             continue
-        if path == "data/catalog.json":
-            # Normalize the new counts only on the side containing the additions.
-            if stable_catalog(old, added) == stable_catalog(ctx.catalog, added):
+        if base == IMPORT_BASE and not (ROOT / path).exists():
+            if path in (LEGACY + ".js", LEGACY + ".css") or path.startswith(
+                    ("assets/" + LEGACY + "/", "data/" + LEGACY + "/")):
                 continue
-        if path == "data/outfit-tags.json" and caps:
-            tags = json_file(ROOT / path)
-            if (all(tags.get(i, {}).get("layer") == "帽" for i in caps)
-                    and {k: v for k, v in tags.items() if k not in caps} == json_from_git(base, path)):
+            if any(path.startswith(prefix + iid) for iid in RETIRED
+                   for prefix in (DETAIL_DIR, "assets/items/v2/", "assets/zones/layers/")):
                 continue
-        if path == "styles.css" and new_wall:
-            # Only extend B's two existing shadow selectors to C.
-            before = git("show", f"{base}:{path}").decode()
-            selector = '[data-zone-id="posters-b"]'
-            expected = before.replace(selector, selector + ', [data-zone-id="posters-c"]')
-            if (ROOT / path).read_text() == expected:
-                continue
-        if path in CACHE_FILES and (ROOT / path).is_file():
-            before = git("show", f"{base}:{path}").decode()
-            if frontend_without_collections(before) == frontend_without_collections((ROOT / path).read_text()):
-                continue
-        if path.startswith("tools/checks/") or path == "tools/check_all.py":
-            continue
         problems.append(path)
-    return result(f"detail assets, approved additions and cache tokens vs {base[:7]}", problems)
+    return result(f"approved product assets and existing catalog vs {base[:7]}", problems)
 
 
 def asset_version(source):
@@ -263,7 +179,7 @@ def cache_version(ctx):
     problems = []
     if not current:
         problems.append("app.js: expected one ASSET_V assignment")
-    for name in ("index.html", "app.js", "styles.css", "subcollections.js", "subcollections.css", "favicon.svg"):
+    for name in ("index.html", "app.js", "styles.css", "favicon.svg"):
         source = (ROOT / name).read_text()
         for match in URL_VERSION.finditer(source):
             version = match[2]
