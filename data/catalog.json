@@ -221259,7 +221259,19 @@
         "motion": "lift",
         "fallback": false,
         "zIndex": 6
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-133-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-133-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-238",
@@ -226188,7 +226200,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 13
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-023-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-023-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-024",
@@ -228361,7 +228385,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-107-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-107-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-109",
@@ -229576,7 +229612,19 @@
       },
       "officialName": "MoMA NY Yankees Adjustable Baseball Cap – Navy",
       "series": "MoMA × New York Yankees",
-      "year": 2017
+      "year": 2017,
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-217-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-217-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-218",
@@ -230233,7 +230281,19 @@
         "fallback": false,
         "zIndex": 2
       },
-      "officialName": "Wordmark Cap (Black)"
+      "officialName": "Wordmark Cap (Black)",
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-313-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-313-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-327",
@@ -232952,7 +233012,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 18
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-141-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-141-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-142",
@@ -233738,7 +233810,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-045-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-045-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-046",
@@ -234864,7 +234948,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 16
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-135-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-135-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-139",
@@ -235059,7 +235155,19 @@
         "fallback": false,
         "zIndex": 14
       },
-      "officialName": "Alpaca Knit Polka Dot Ear Flap Beanie – Olive"
+      "officialName": "Alpaca Knit Polka Dot Ear Flap Beanie – Olive",
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-139-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-139-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-041",

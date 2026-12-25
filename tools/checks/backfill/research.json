@@ -1,0 +1,616 @@
+{
+  "batch2-023": {
+    "id": "batch2-023",
+    "status": "verified",
+    "brand": "Kith × TaylorMade",
+    "officialName": "Silk Leggero Cap Fairway",
+    "series": "Kith × TaylorMade",
+    "year": 2024,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/kith-taylormade-silk-leggero-cap-fairway",
+        "title": "Kith TaylorMade Silk Leggero Cap Fairway - SS24 - US",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/kith-taylormade-silk-leggero-cap-fairway"
+      ],
+      "officialName": [
+        "https://stockx.com/kith-taylormade-silk-leggero-cap-fairway"
+      ],
+      "series": [
+        "https://stockx.com/kith-taylormade-silk-leggero-cap-fairway"
+      ],
+      "year": [
+        "https://stockx.com/kith-taylormade-silk-leggero-cap-fairway"
+      ]
+    },
+    "notes": "绿色棋盘纹延伸到帽檐，白色 TaylorMade 手写体及浅色帽檐滚边均一致。",
+    "detail_image": {
+      "source_url": "https://images.stockx.com/images/Kith-TaylorMade-Silk-Leggero-Cap-Fairway.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1717775970&w=700",
+      "source_page": "https://stockx.com/kith-taylormade-silk-leggero-cap-fairway",
+      "sha256": "3768cdca88cb38c45597f706cf0e25e94d8b5320163f31936ef08a29c837209a",
+      "local_files": [
+        "assets/items/detail/batch2-023-800.webp",
+        "assets/items/detail/batch2-023-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-023-800.webp": "82a7285c16f9a0c2f1f4ad6e9e342830b45cd757a84dbe5334368fa85ac94005",
+        "assets/items/detail/batch2-023-400.webp": "3bd1e808de7a1ed1a1275168077ec42fe1542763495baedf6a676da115e63a1d"
+      }
+    }
+  },
+  "batch2-045": {
+    "id": "batch2-045",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "Embossed Logo Velvet Bucket Hat",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ln-cc.com/en-ie/women/accessories/hats/miu-miu-embossed-logo-velvet-bucket-hat-in-brown-miu0255025brn.html",
+        "title": "Miu Miu Women's' Embossed Logo Velvet Bucket Hat in Brown | LN-CC®",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ln-cc.com/en-ie/women/accessories/hats/miu-miu-embossed-logo-velvet-bucket-hat-in-brown-miu0255025brn.html"
+      ],
+      "officialName": [
+        "https://www.ln-cc.com/en-ie/women/accessories/hats/miu-miu-embossed-logo-velvet-bucket-hat-in-brown-miu0255025brn.html"
+      ]
+    },
+    "notes": "棕色灯芯绒、同色凸起双行标、向下的帽檐与插画一致。使用零售商近景图。",
+    "detail_image": {
+      "source_url": "https://www.ln-cc.com/dw/image/v2/BGDG_PRD/on/demandware.static/-/Sites-09/default/dwb19bbb90/images/zoom/miu0255025_brn_04.jpg?sw=750&sh=1032",
+      "source_page": "https://www.ln-cc.com/en-ie/women/accessories/hats/miu-miu-embossed-logo-velvet-bucket-hat-in-brown-miu0255025brn.html",
+      "sha256": "fe8eda8861c1c1c168fb6b6d37316fd96daee63c1325c692d86a81e0d117afde",
+      "local_files": [
+        "assets/items/detail/batch2-045-800.webp",
+        "assets/items/detail/batch2-045-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-045-800.webp": "f570f2b2ded9a6bfe145dc530585f1dacaf224fa3828045362ce4b869b3675c3",
+        "assets/items/detail/batch2-045-400.webp": "c214cd3271f903d7cb8a60e95f40be21f9df0584326270d8c69f83a377715759"
+      }
+    }
+  },
+  "batch2-107": {
+    "id": "batch2-107",
+    "status": "verified",
+    "brand": "Noma Projects",
+    "officialName": "Noma Projects Cap",
+    "series": "",
+    "year": "",
+    "size": "One size",
+    "sources": [
+      {
+        "url": "https://nomaprojects.com/products/noma-projects-cap?variant=50784626377044",
+        "title": "Noma Projects Cap | Noma Projects",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://nomaprojects.com/products/noma-projects-cap?variant=50784626377044"
+      ],
+      "officialName": [
+        "https://nomaprojects.com/products/noma-projects-cap?variant=50784626377044"
+      ],
+      "size": [
+        "https://nomaprojects.com/products/noma-projects-cap?variant=50784626377044"
+      ]
+    },
+    "notes": "蓝色水洗棉、居中单行小号白色 NOMA PROJECTS 刺绣、弧形帽檐相符。",
+    "detail_image": {
+      "source_url": "https://nomaprojects.com/cdn/shop/files/NP_P_Merch_Cap_01_V2.jpg?v=1772702229&width=900",
+      "source_page": "https://nomaprojects.com/products/noma-projects-cap?variant=50784626377044",
+      "sha256": "22de7a177eb575dcec8d0072e4f548a3ee7475562377e0a6f9bfdbeb96e93a17",
+      "local_files": [
+        "assets/items/detail/batch2-107-800.webp",
+        "assets/items/detail/batch2-107-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-107-800.webp": "484ac95b124b9289b81f144e8198e10f0499e234ba25e98d1a878b9fd9c7f485",
+        "assets/items/detail/batch2-107-400.webp": "ffda1c8379d3e23ea6b2efc24ae6e726b799377ff1424ca8b702647174b46f05"
+      }
+    }
+  },
+  "batch2-131": {
+    "id": "batch2-131",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.olympiasport.no/amundsen-headband-faded-navy-2",
+        "title": "Amundsen Headband Faded Navy",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏青色与条带接近，实拍条带仅到接缝且缺少图中的宽罗纹。",
+    "detail_image": null
+  },
+  "batch2-132": {
+    "id": "batch2-132",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.varma.is/en/products/fanney-headband-white",
+        "title": "Varma Fanney Headband",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为 Fanney 式锯齿图案，品牌图中粉色位于深色内侧，配色与条纹顺序不能完全对上。",
+    "detail_image": null
+  },
+  "batch2-133": {
+    "id": "batch2-133",
+    "status": "verified",
+    "brand": "UGG",
+    "officialName": "Atherson Embroidered Headband",
+    "series": "",
+    "year": "",
+    "size": "One Size",
+    "sources": [
+      {
+        "url": "https://www.6pm.com/p/ugg-atherson-embroidered-hb-chestnut/product/9996734/color/278",
+        "title": "UGG Atherson Embroidered Hb | 6pm",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.6pm.com/p/ugg-atherson-embroidered-hb-chestnut/product/9996734/color/278"
+      ],
+      "officialName": [
+        "https://www.6pm.com/p/ugg-atherson-embroidered-hb-chestnut/product/9996734/color/278"
+      ],
+      "size": [
+        "https://www.6pm.com/p/ugg-atherson-embroidered-hb-chestnut/product/9996734/color/278"
+      ]
+    },
+    "notes": "栗色麂皮、上下羊羔毛边和中间双行白色锯齿刺绣一致，区别于织带款。",
+    "detail_image": {
+      "source_url": "https://m.media-amazon.com/images/I/71jcyWCQ7+L._AC_SR736,920_.jpg",
+      "source_page": "https://www.6pm.com/p/ugg-atherson-embroidered-hb-chestnut/product/9996734/color/278",
+      "sha256": "1260d056fd8369c34bf9924073a7b76808b528b9fae20ef3d25757ca1ca515d0",
+      "local_files": [
+        "assets/items/detail/batch2-133-800.webp",
+        "assets/items/detail/batch2-133-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-133-800.webp": "529ce12cf91eae84e197b45a47305eb6b499bf338d7b42854c7f4321684cedca",
+        "assets/items/detail/batch2-133-400.webp": "a91706903061d8f82e7ba294a5ee3be1d6a37edff10b3b25c2a2c2030c734277"
+      }
+    }
+  },
+  "batch2-135": {
+    "id": "batch2-135",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.shopping.yahoo.co.jp/gallery-rare/10996164.html",
+        "title": "ミュウミュウ ニット帽 トラッパーハット ヴァージンウール 5HC385 Miu 帽子 安心保証 : GALLERY-RARE - 通販 - Yahoo!ショッピング",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://store.shopping.yahoo.co.jp/gallery-rare/10996164.html"
+      ]
+    },
+    "notes": "藏蓝粗针织、白色双行标、长辫流苏耳带均相同。页面标注 5HC385。",
+    "detail_image": {
+      "source_url": "https://item-shopping.c.yimg.jp/i/n/gallery-rare_10996164",
+      "source_page": "https://store.shopping.yahoo.co.jp/gallery-rare/10996164.html",
+      "sha256": "934614fe3ca406df1332a3b96af78cff93babed23ac13ee28aecf7936e0880de",
+      "local_files": [
+        "assets/items/detail/batch2-135-800.webp",
+        "assets/items/detail/batch2-135-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-135-800.webp": "610168f372adc7672b3b4662ede173266259a00ab7788b50951e476057ace25b",
+        "assets/items/detail/batch2-135-400.webp": "2cdfd326dc9d45dc8407ec2d6ba5e6a18d8799a427a3261991a00efc8076e921"
+      }
+    }
+  },
+  "batch2-139": {
+    "id": "batch2-139",
+    "status": "verified",
+    "brand": "Brain Dead",
+    "officialName": "Alpaca Knit Polka Dot Ear Flap Beanie - Olive",
+    "series": "",
+    "year": "",
+    "size": "One Size",
+    "sources": [
+      {
+        "url": "https://goodhoodstore.com/en-jp/products/brain-dead-alpaca-knit-polka-dot-ear-flap-beanie-olive",
+        "title": "Brain Dead Alpaca Knit Polka Dot Ear Flap Beanie - Olive – Goodhood",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://goodhoodstore.com/en-jp/products/brain-dead-alpaca-knit-polka-dot-ear-flap-beanie-olive"
+      ],
+      "officialName": [
+        "https://goodhoodstore.com/en-jp/products/brain-dead-alpaca-knit-polka-dot-ear-flap-beanie-olive"
+      ],
+      "size": [
+        "https://goodhoodstore.com/en-jp/products/brain-dead-alpaca-knit-polka-dot-ear-flap-beanie-olive"
+      ]
+    },
+    "notes": "商品页明确为 Olive。帽顶结、深绿圆点、荧光方标、护耳系带与图中对应。实拍底色比插画偏灰。",
+    "detail_image": {
+      "source_url": "https://goodhoodstore.com/cdn/shop/files/BRAINDEAD-ALPACA-KNIT-POLKA-DOT-EAT-FLAP-BEANIE---OLIVE-OS.jpg?v=1742996223",
+      "source_page": "https://goodhoodstore.com/en-jp/products/brain-dead-alpaca-knit-polka-dot-ear-flap-beanie-olive",
+      "sha256": "9f34c2fde750182014463e62ae3105998255ca20a20bf4602d9bfeebdd95993f",
+      "local_files": [
+        "assets/items/detail/batch2-139-800.webp",
+        "assets/items/detail/batch2-139-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-139-800.webp": "233f0cb30e326bdbc5816555c7e71a008d741f1b7d42d41b91436e88f79890c7",
+        "assets/items/detail/batch2-139-400.webp": "05ea9da9d94c27377229b041527978ab1cbcfe52027bfe8a84a57192bd5d5794"
+      }
+    }
+  },
+  "batch2-141": {
+    "id": "batch2-141",
+    "status": "verified",
+    "brand": "Prada",
+    "officialName": "Black Ribbed Logo Beanie",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/a8195a43_prada-black-ribbed-logo-beanie_prada",
+        "title": "Prada Black Ribbed Logo Beanie Prada",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/a8195a43_prada-black-ribbed-logo-beanie_prada"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/a8195a43_prada-black-ribbed-logo-beanie_prada"
+      ]
+    },
+    "notes": "黑色竖罗纹、宽翻边，橙白黑叠字 PRADA 橡胶标和字母错位细节一致。",
+    "detail_image": {
+      "source_url": "https://clothbase.s3.amazonaws.com/uploads/714c420c-c60b-4e8b-9555-c9c7bf92f8bc/191962F014001_1.jpg",
+      "source_page": "https://clothbase.com/items/a8195a43_prada-black-ribbed-logo-beanie_prada",
+      "sha256": "002fcf1b746a34f88d96d2cc5180a7e93442c8ebf2b459baef61a37d770adb76",
+      "local_files": [
+        "assets/items/detail/batch2-141-800.webp",
+        "assets/items/detail/batch2-141-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-141-800.webp": "88e8c666813d5ed659261f22372f4732bfe9382066f9d70e34fce2e514e3ab39",
+        "assets/items/detail/batch2-141-400.webp": "9bf5c929cfbf60118b1815527f971a4b57251f4eb8530634607134a05703d8ca"
+      }
+    }
+  },
+  "batch2-150": {
+    "id": "batch2-150",
+    "status": "verified",
+    "brand": "MISBHV",
+    "officialName": "Black Signature Beret",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/bca952c2_misbhv-black-signature-beret_misbhv",
+        "title": "MISBHV Black Signature Beret MISBHV",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/bca952c2_misbhv-black-signature-beret_misbhv"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/bca952c2_misbhv-black-signature-beret_misbhv"
+      ]
+    },
+    "notes": "黑色帽身、光面窄帽边及浅金色哥特体 M 一致。未采用五金呈银色的其他版本。",
+    "detail_image": null
+  },
+  "batch2-173": {
+    "id": "batch2-173",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/17ebd37f_loewe-paula-s-ibiza-oversized-logo-print-tie-dyed-cotton-jersey-t-shirt-green_loewe",
+        "title": "Loewe - Paula's Ibiza Oversized Logo-Print Tie-Dyed Cotton-Jersey T-Shirt - Green Loewe",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "中心为橘粉色、白字，馆藏为黄色中心、黑字。",
+    "detail_image": null
+  },
+  "batch2-217": {
+    "id": "batch2-217",
+    "status": "verified",
+    "brand": "New Era",
+    "officialName": "MoMA NY Yankees Adjustable Baseball Cap - Navy",
+    "series": "MoMA × New York Yankees",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.moma.org/products/moma-ny-yankees-adjustable-baseball-cap-navy",
+        "title": "MoMA NY Yankees Adjustable Baseball Cap - Navy – MoMA Design Store",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://store.moma.org/products/moma-ny-yankees-adjustable-baseball-cap-navy"
+      ],
+      "officialName": [
+        "https://store.moma.org/products/moma-ny-yankees-adjustable-baseball-cap-navy"
+      ],
+      "series": [
+        "https://store.moma.org/products/moma-ny-yankees-adjustable-baseball-cap-navy"
+      ]
+    },
+    "notes": "深蓝非灯芯绒面料、白色 NY 与侧面 MoMA 字样一致，馆藏图可见 9TWENTY 贴纸。",
+    "detail_image": {
+      "source_url": "https://store.moma.org/cdn/shop/files/c78c7878-e285-4313-ad2a-743ee4385b8d_0665591c-4bd2-4059-bf53-cae2a348bf3f.jpg?v=1704758108",
+      "source_page": "https://store.moma.org/products/moma-ny-yankees-adjustable-baseball-cap-navy",
+      "sha256": "e901f2dc6aeda9f4d96eebafab58b82938c00175c0f2beb038bfba89446ba254",
+      "local_files": [
+        "assets/items/detail/batch2-217-800.webp",
+        "assets/items/detail/batch2-217-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-217-800.webp": "a3e28ab47140f61fe92e967e658bc52058e957ed3194b5d5eab2281b54f6ee82",
+        "assets/items/detail/batch2-217-400.webp": "542b89939c6bf0e638ea07956214bc5a21304920c77fcd910360e094dcee25bd"
+      }
+    }
+  },
+  "batch2-238": {
+    "id": "batch2-238",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/3490ded9_acne-studios-logo-appliqued-ribbed-wool-blend-headband_acne-studios",
+        "title": "Acne Studios - Logo-Appliquéd Ribbed Wool-Blend Headband Acne Studios",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色贴标与馆藏白色贴标不符。",
+    "detail_image": null
+  },
+  "batch2-313": {
+    "id": "batch2-313",
+    "status": "verified",
+    "brand": "Museum of Peace and Quiet",
+    "officialName": "Wordmark Cap",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/ac6af96d_museum-of-peace-and-quiet-men-s-wordmark-cap-in-black_museum-of-peace-and-quiet",
+        "title": "Museum of Peace and Quiet Men's Wordmark Cap in Black Museum of Peace and Quiet",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/ac6af96d_museum-of-peace-and-quiet-men-s-wordmark-cap-in-black_museum-of-peace-and-quiet"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/ac6af96d_museum-of-peace-and-quiet-men-s-wordmark-cap-in-black_museum-of-peace-and-quiet"
+      ]
+    },
+    "notes": "水洗黑六片帽、不对称波浪形单行白色 Peace & Quiet 字样与无破洞帽檐相符。",
+    "detail_image": {
+      "source_url": "https://cdn.clothbase.com/uploads/77a17530-a602-477c-bb21-e54134120ecb/01-11-2023-SI_MOPQ-FW23-21-BLK_m1_1.jpg",
+      "source_page": "https://clothbase.com/items/ac6af96d_museum-of-peace-and-quiet-men-s-wordmark-cap-in-black_museum-of-peace-and-quiet",
+      "sha256": "5028c9fd8391e0ce7d74b26a81e1c3ea00e95768a0def4eda36224d160cf9021",
+      "local_files": [
+        "assets/items/detail/batch2-313-800.webp",
+        "assets/items/detail/batch2-313-400.webp"
+      ],
+      "local_sha256": {
+        "assets/items/detail/batch2-313-800.webp": "81f1e35ee24ade44679872ff3283c77abea9c15047fa5df72ac718e2faa81e12",
+        "assets/items/detail/batch2-313-400.webp": "e1e31da534fa194347e001f41f525a5e96c2c04fe8b06c2ac4ce74d48b6914c2"
+      }
+    }
+  },
+  "cr-008": {
+    "id": "cr-008",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/stussy-shaggy-cardigan-fucshia-117094-fucs",
+        "title": "Buy Stussy Shaggy Cardigan 'Fucshia' - 117094 FUCS | GOAT",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为玫红毛绒开衫，但纽扣数量与颜色无法对上，未采用。",
+    "detail_image": null
+  },
+  "poster-026": {
+    "id": "poster-026",
+    "status": "verified",
+    "brand": "IKEA × Virgil Abloh",
+    "officialName": "",
+    "series": "MARKERAD",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/224446908441",
+        "title": "Virgil Abloh x Ikea Markerad Wet Grass Rug Green OFF White Limited Edition | eBay",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/224446908441"
+      ],
+      "series": [
+        "https://www.ebay.com/itm/224446908441"
+      ]
+    },
+    "notes": "长方形绿色长绒地毯，白色带引号 WET GRASS 字样位于中央。",
+    "detail_image": null
+  },
+  "shoes-n001": {
+    "id": "shoes-n001",
+    "status": "verified",
+    "brand": "Nike × sacai",
+    "officialName": "VaporWaffle 'Sesame Blue Void'",
+    "series": "VaporWaffle",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/sneakers/sacai-x-vaporwaffle-tan-navy-dd1875-200",
+        "title": "Buy sacai x Nike VaporWaffle 'Sesame Blue Void' - DD1875 200 | GOAT",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/sneakers/sacai-x-vaporwaffle-tan-navy-dd1875-200"
+      ],
+      "officialName": [
+        "https://www.goat.com/sneakers/sacai-x-vaporwaffle-tan-navy-dd1875-200"
+      ],
+      "series": [
+        "https://www.goat.com/sneakers/sacai-x-vaporwaffle-tan-navy-dd1875-200"
+      ]
+    },
+    "notes": "芝麻色鞋面、深蓝与白色双鞋带及双鞋舌对应 DD1875 200。",
+    "detail_image": null
+  },
+  "shoes-n015": {
+    "id": "shoes-n015",
+    "status": "verified",
+    "brand": "Jordan",
+    "officialName": "Air Jordan 1 “Crimson Tint”",
+    "series": "Air Jordan 1",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://houseofheat.co/jordan/where-to-buy-air-jordan-1-crimson-tint-555088-081-release-date/",
+        "title": "Where to Buy the Air Jordan 1 “Crimson Tint” | House of Heat°",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://houseofheat.co/jordan/where-to-buy-air-jordan-1-crimson-tint-555088-081-release-date/"
+      ],
+      "officialName": [
+        "https://houseofheat.co/jordan/where-to-buy-air-jordan-1-crimson-tint-555088-081-release-date/"
+      ],
+      "series": [
+        "https://houseofheat.co/jordan/where-to-buy-air-jordan-1-crimson-tint-555088-081-release-date/"
+      ]
+    },
+    "notes": "粉色打孔鞋头、黑色覆片与粉色鞋舌标相符。",
+    "detail_image": null
+  },
+  "toys-021": {
+    "id": "toys-021",
+    "status": "verified",
+    "brand": "Supreme × Bialetti",
+    "officialName": "Supreme Bialetti Moka Express Red",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://sidekicks.co.uk/products/supreme-bialetti-moka-express-red",
+        "title": "Supreme Bialetti Moka Express Red – Side Kicks",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://sidekicks.co.uk/products/supreme-bialetti-moka-express-red"
+      ],
+      "officialName": [
+        "https://sidekicks.co.uk/products/supreme-bialetti-moka-express-red"
+      ]
+    },
+    "notes": "红色八角壶、银色壶盖、竖排白字跨越上下壶身。",
+    "detail_image": null
+  },
+  "toys-072": {
+    "id": "toys-072",
+    "status": "verified",
+    "brand": "D.S. & Durga",
+    "officialName": "Pasta Water Candle",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.arielleshoshana.com/products/pasta-water-candle",
+        "title": "D.S. & Durga Pasta Water Candle – Arielle Shoshana",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.arielleshoshana.com/products/pasta-water-candle"
+      ],
+      "officialName": [
+        "https://www.arielleshoshana.com/products/pasta-water-candle"
+      ]
+    },
+    "notes": "琥珀色玻璃杯上是黑色面锅图案，标签印有 Jupiter 与 D.S. & Durga。",
+    "detail_image": null
+  }
+}

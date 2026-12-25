@@ -1,0 +1,48 @@
+{
+  "all": {
+    "items": 848,
+    "researched": 201,
+    "unresearched": 647,
+    "sourced": 15,
+    "unsourced": 833,
+    "verified_web": 15,
+    "with_details": 724,
+    "missing_details": 124,
+    "missing_by_category": {
+      "accessories": 4,
+      "bottoms": 1,
+      "hats": 90,
+      "jackets": 1,
+      "records": 24,
+      "shirts": 1,
+      "sweaters": 1,
+      "totes": 1,
+      "tshirts": 1
+    }
+  },
+  "non_records": {
+    "items": 824,
+    "researched": 201,
+    "unresearched": 623,
+    "sourced": 15,
+    "unsourced": 809,
+    "verified_web": 15,
+    "with_details": 724,
+    "missing_details": 100,
+    "missing_by_category": {
+      "accessories": 4,
+      "bottoms": 1,
+      "hats": 90,
+      "jackets": 1,
+      "shirts": 1,
+      "sweaters": 1,
+      "totes": 1,
+      "tshirts": 1
+    }
+  },
+  "sidecar": {
+    "verified": 15,
+    "probable": 3,
+    "unresolved": 2
+  }
+}
