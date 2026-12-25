@@ -1103,6 +1103,33 @@
     "notes": "棕色短款、领口拼接与胸部上下排列的白色联名标相符。",
     "detail_image": null
   },
+  "batch2-088": {
+    "id": "batch2-088",
+    "status": "verified",
+    "brand": "Bode",
+    "officialName": "Cirque Dress",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://bode.com/products/cirque-dress-black-cream",
+        "title": "Cirque Dress – BODE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://bode.com/cdn/shop/files/CIRQUEDRESS_BLACKCREAM_04.jpg?crop=center&height=826&v=1691615516&width=660"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://bode.com/products/cirque-dress-black-cream"
+      ],
+      "officialName": [
+        "https://bode.com/products/cirque-dress-black-cream"
+      ]
+    },
+    "notes": "品牌图中的肩部绒球、前中一排六颗黑绒球、米白衣身及低腰黑裙摆一致。",
+    "detail_image": null
+  },
   "batch2-105": {
     "id": "batch2-105",
     "status": "unresolved",
@@ -1766,6 +1793,33 @@
     "notes": "黑色帽身、光面窄帽边及浅金色哥特体 M 一致。未采用五金呈银色的其他版本。",
     "detail_image": null
   },
+  "batch2-151": {
+    "id": "batch2-151",
+    "status": "verified",
+    "brand": "Champion",
+    "officialName": "",
+    "series": "Orlando Magic",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/274442782429",
+        "title": "Shaquille O'Neal Shaq Orlando Magic 32 Champion NBA Jersey Black Size 36 | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/5~QAAOSw8gVfIToH/s-l1200.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/274442782429"
+      ],
+      "series": [
+        "https://www.ebay.com/itm/274442782429"
+      ]
+    },
+    "notes": "黑色无条纹球衣、Orlando 星标、蓝色 32 和上下两枚 Champion 标志位置相符。不同尺码标签不用于推算馆藏尺码。",
+    "detail_image": null
+  },
   "batch2-153": {
     "id": "batch2-153",
     "status": "verified",
@@ -1790,6 +1844,46 @@
     "notes": "品牌页白红棋盘球衣、蓝领、10 号和盾形章吻合。",
     "detail_image": null
   },
+  "batch2-154": {
+    "id": "batch2-154",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://kalshi.com/jersey-giveaway",
+        "title": "Win the game-worn Messi jersey from the match where he scored his 800th career goal. | Kalshi",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://d112yanpcc6n0c.cloudfront.net/world-cup/jersey5.webp"
+      }
+    ],
+    "evidence": {},
+    "notes": "同有 Kalshi 标志，但号码和袖口等均不符。",
+    "detail_image": null
+  },
+  "batch2-172": {
+    "id": "batch2-172",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/supreme-buju-banton-wake-the-world-tee-white",
+        "title": "Supreme Buju Banton Wake The World Tee White Men's - SS19 - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Supreme-Buju-Banton-Wake-The-World-Tee-White.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1634914969&w=700"
+      }
+    ],
+    "evidence": {},
+    "notes": "有相同手写字，但来源为纯白色，未核实米色版本。",
+    "detail_image": null
+  },
   "batch2-173": {
     "id": "batch2-173",
     "status": "unresolved",
@@ -1807,6 +1901,76 @@
     ],
     "evidence": {},
     "notes": "中心为橘粉色、白字，馆藏为黄色中心、黑字。",
+    "detail_image": null
+  },
+  "batch2-174": {
+    "id": "batch2-174",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.buyma.com/item/116314609/",
+        "title": "ACNE STUDIOS｜ハート プリント Tシャツ CL0344 (Acne Studios/Tシャツ・カットソー) CL0344BUYMA",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn-images.buyma.com/imgdata/item/250308/0116314609/689289353/org.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为单个黑色手绘心形，馆藏为六枚红色解剖心图。",
+    "detail_image": null
+  },
+  "batch2-181": {
+    "id": "batch2-181",
+    "status": "verified",
+    "brand": "Supreme",
+    "officialName": "Nasty Nas S/S Tee",
+    "series": "",
+    "year": 2017,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.shopping.yahoo.co.jp/shopbring/3524e040011.html",
+        "title": "Supreme（シュプリーム） 17AW Nasty Nas S/S Tee ナスティーナズ フォトプリント 半袖Tシャツ カットソー ブラック : BRING Yahoo!ショップ - 通販 - Yahoo!ショッピング",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/shopbring_3524e040011"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://store.shopping.yahoo.co.jp/shopbring/3524e040011.html"
+      ],
+      "officialName": [
+        "https://store.shopping.yahoo.co.jp/shopbring/3524e040011.html"
+      ],
+      "year": [
+        "https://store.shopping.yahoo.co.jp/shopbring/3524e040011.html"
+      ]
+    },
+    "notes": "黑色底、白色相框内人物的帽子、内搭和签字均一致。零售标题标明 17AW。",
+    "detail_image": null
+  },
+  "batch2-187": {
+    "id": "batch2-187",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://supreme.cmtyone.com/season/fall-winter2014/fallwinter2014preview-dragon-football-top/",
+        "title": "Dragon Football Top - fall/winter 2014 - SupremeCommunity",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.supremecommunity.com/supremecommunity/prod/season/fall-winter2014/tops-sweaters/d75a686b4539421b94c9d6c6b73b60db.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "档案的组合图中白色版只有局部，未能核对其龙和号码。",
     "detail_image": null
   },
   "batch2-190": {
@@ -2426,6 +2590,26 @@
     "notes": "候选为软贝雷帽，不符圆筒帽身和短帽檐。",
     "detail_image": null
   },
+  "batch2-231": {
+    "id": "batch2-231",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/0721fa1f_story-mfg-eden-dress_story-mfg",
+        "title": "STORY mfg. Eden Dress Story Mfg.",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/0a248b92-897f-4eff-b8d0-23dac89c658f/eden-dress.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "印花、分色与裙摆版型均不符。",
+    "detail_image": null
+  },
   "batch2-233": {
     "id": "batch2-233",
     "status": "unresolved",
@@ -2481,6 +2665,133 @@
     ],
     "evidence": {},
     "notes": "相似小字款有多种绿色，无法确定季节及色号。",
+    "detail_image": null
+  },
+  "batch2-244": {
+    "id": "batch2-244",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.flannels.com/casablanca-larche-tennis-club-sweatshirt-524688",
+        "title": "Casablanca Larche Tennis Club Sweatshirt | Flannels",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.flannels.com/images/imgzoom/52/52468803_xxl_a10.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选正面图案较大，无法核实小胸标款。",
+    "detail_image": null
+  },
+  "batch2-250": {
+    "id": "batch2-250",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/acda33b8_opening-ceremony-black-word-torch-cropped-sweatshirt_opening-ceremony",
+        "title": "Opening Ceremony Black Word Torch Cropped Sweatshirt Opening Ceremony",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/8bc6378b-5f1b-45ae-a2e9-b525dcee286f/black-word-torch-cropped-sweatshirt.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色短版卫衣，但正面没有刺绣龙图案。",
+    "detail_image": null
+  },
+  "batch2-267": {
+    "id": "batch2-267",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/2989ddae_palm-angels-i-love-pa-classic-cotton-t-shirt_palm-angels",
+        "title": "PALM ANGELS I Love Pa Classic Cotton T-shirt Palm Angels",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/ee89dadc-b0c0-4aff-b406-760be733bb0e/d7564c99-3c85-4dc7-abea-806b6dd6463c20230915110938.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为 I Love PA 字样，没有馆藏的红色圆章及 Hideaway 字样。",
+    "detail_image": null
+  },
+  "batch2-273": {
+    "id": "batch2-273",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.co.uk/itm/167507961914",
+        "title": "CASABLANCA Knit Jumper Fruit Pattern | Blue | Size Small / Medium | CASA | eBay UK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/toIAAOSwtLVjyqhE/s-l1200.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏蓝色水果图案上衣，但候选为多枚果实，未见相同橙子与白色波浪纹。",
+    "detail_image": null
+  },
+  "batch2-299": {
+    "id": "batch2-299",
+    "status": "verified",
+    "brand": "Kith",
+    "officialName": "",
+    "series": "Kith × Cherry Coke",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/Kith-Cherry-Coke-Sweatshirt-White-Small-6b0730de1b613a28bc743e00",
+        "title": "Kith | Tops | Kith Cherry Coke Sweatshirt White Small | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/11/25/6b0730de1b613a28bc743e00/m_6b0730e3e625d23d4c3c6ca5.jpeg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://poshmark.com/listing/Kith-Cherry-Coke-Sweatshirt-White-Small-6b0730de1b613a28bc743e00"
+      ],
+      "series": [
+        "https://poshmark.com/listing/Kith-Cherry-Coke-Sweatshirt-White-Small-6b0730de1b613a28bc743e00"
+      ]
+    },
+    "notes": "乳白圆领、红色小写 cherry、下方小标和红色侧缝标相符。",
+    "detail_image": null
+  },
+  "batch2-312": {
+    "id": "batch2-312",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hypebae.com/2022/2/opening-ceremony-dickies-fall-winter-collaboration-20th-anniversary-lookbook-release-info",
+        "title": "Opening Ceremony x Dickies FW22 Capsule Launch | Hypebae",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A%2F%2Fbae.hypebeast.com%2Ffiles%2F2022%2F02%2Fopening-ceremony-dickies-fall-winter-collaborations-20th-anniversary-11.jpg?cbr=1&fit=max&q=75&w=800"
+      }
+    ],
+    "evidence": {},
+    "notes": "同季发布图无法核对绿色拉链外套及花边立领。",
     "detail_image": null
   },
   "batch2-313": {
@@ -2583,6 +2894,38 @@
       }
     }
   },
+  "batch2-329": {
+    "id": "batch2-329",
+    "status": "verified",
+    "brand": "The North Face × SKIMS",
+    "officialName": "1995 Denali Fleece Jacket",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://kith.com/products/tnfa82z9-t7x",
+        "title": "The North Face x SKIMS 1995 Denali Fleece Jacket - Phoenix – Kith",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://kith.com/cdn/shop/files/TNFA82Z9-T7X-FRONT_6740c0fb-02fb-4c03-bd36-1ee7b6f9aba8.jpg?v=1765213075"
+      },
+      {
+        "url": "https://www.fwrd.com/product-the-north-face-x-skims-1995-denali-fleece-jacket-in-sk-phoenix/TACF-WO94/",
+        "title": "The North Face x SKIMS 1995 Denali Fleece Jacket in SK Phoenix | FWRD",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://kith.com/products/tnfa82z9-t7x"
+      ],
+      "officialName": [
+        "https://kith.com/products/tnfa82z9-t7x"
+      ]
+    },
+    "notes": "深棕绒面、肩胸拼接、左右胸袋拉链方向和叠排联名标一致。",
+    "detail_image": null
+  },
   "batch2-331": {
     "id": "batch2-331",
     "status": "probable",
@@ -2601,6 +2944,134 @@
     ],
     "evidence": {},
     "notes": "多口袋轮廓相似，候选色调和正面细节仍需核对。",
+    "detail_image": null
+  },
+  "batch2-336": {
+    "id": "batch2-336",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/135680818803",
+        "title": "Vintage Michigan State Spartans Starter Jacket Size Large | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/BqwAAOSwdkhl2~IK/%24_57.JPG?set_id=880000500F"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选胸前为大号 SPARTANS，馆藏为单侧小号 State。",
+    "detail_image": null
+  },
+  "batch2-340": {
+    "id": "batch2-340",
+    "status": "verified",
+    "brand": "Story mfg.",
+    "officialName": "Twinsun Bugging Rollneck",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/f98246f2_story-mfg-men-s-twinsun-bugging-rollneck-in-olive-bugging_story-mfg",
+        "title": "Story mfg. Men's Twinsun Bugging Rollneck in Olive Bugging Story Mfg.",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/f501873f-cfd8-4887-9056-ca709e047be0/25-09-2024-JW_SAW24JUMTWRHANKBU_6_1.jpg"
+      },
+      {
+        "url": "https://www.storymfg.com/collections/knitwear",
+        "title": "Knitwear – Story mfg.",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/f98246f2_story-mfg-men-s-twinsun-bugging-rollneck-in-olive-bugging_story-mfg"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/f98246f2_story-mfg-men-s-twinsun-bugging-rollneck-in-olive-bugging_story-mfg"
+      ]
+    },
+    "notes": "橄榄绿卷边领、异色立体绣字及最后一行 ME 相符。零售页使用 Bugging 款名，请所有者核对旧名中的 Snoozing。",
+    "detail_image": null
+  },
+  "batch2-345": {
+    "id": "batch2-345",
+    "status": "verified",
+    "brand": "ADER error",
+    "officialName": "Off-White Embroidered Stain Sweater",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/7d48b442_ader-error-off-white-embroidered-stain-sweater_ader-error",
+        "title": "ADER error Off-White Embroidered Stain Sweater ADER error",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/886a92a9-78f1-4e16-8fae-66113012e71f/202039F096074_1.jpg"
+      },
+      {
+        "url": "https://poshmark.com/listing/Ader-Error-Embroidered-Patch-Jumper-Size-3-Large-6713ba6f896c38cf9e33aa9f",
+        "title": "Ader Error | Shirts | Ader Error Embroidered Patch Jumper Size 3 Large | Poshmark",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/7d48b442_ader-error-off-white-embroidered-stain-sweater_ader-error"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/7d48b442_ader-error-off-white-embroidered-stain-sweater_ader-error"
+      ]
+    },
+    "notes": "米色绞花与多色不规则刺绣的位置均相同。转售实拍同样可见左上橙色及下摆粉色图案。",
+    "detail_image": null
+  },
+  "batch2-348": {
+    "id": "batch2-348",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://wowma.jp/item/755346114",
+        "title": "YanYan ヤンヤン ワンピース レディース 古着 中古 の通販はau PAY マーケット - RAGTAG Online | au PAY マーケット－通販サイト",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://ic4-a.wowma.net/mis/gr/135/image.wowma.jp/43808526/itemA0090/a009025g0001_1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "拼色和盘扣有相似设计，但袖子颜色和前襟不同。",
+    "detail_image": null
+  },
+  "batch2-354": {
+    "id": "batch2-354",
+    "status": "verified",
+    "brand": "adidas",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/adidas-Beige-Crewneck-Sweater-with-Blue-Green-Red-Graphics-6ad9568924cc876176ccea43",
+        "title": "adidas | Sweaters | Adidas Beige Crewneck Sweater With Blue Green Red Graphics | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/10/21/6ad9568924cc876176ccea43/m_6ad95695b3acdeb6b4db1e95.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://poshmark.com/listing/adidas-Beige-Crewneck-Sweater-with-Blue-Green-Red-Graphics-6ad9568924cc876176ccea43"
+      ]
+    },
+    "notes": "浅褐底上的蓝色雪山、两袖红菱形与三叶草以及底部徽章位置相符。",
     "detail_image": null
   },
   "batch2-356": {
@@ -2668,6 +3139,33 @@
     "notes": "品牌图中的深蓝星空、亮色斜带、飞马和左下文字一致。90 为官网名称一部分，不另推定实际尺寸。",
     "detail_image": null
   },
+  "batch2-365": {
+    "id": "batch2-365",
+    "status": "verified",
+    "brand": "Strand",
+    "officialName": "John Waters Quote Canvas Tote Bag",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/John-Waters-Strand-Books-Quote-Canvas-Tote-Bag-6a1223132326c8d677af746c",
+        "title": "strand | Bags | John Waters Strand Books Quote Canvas Tote Bag | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/05/23/6a1223132326c8d677af746c/m_6a1223494206445d42147455.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://poshmark.com/listing/John-Waters-Strand-Books-Quote-Canvas-Tote-Bag-6a1223132326c8d677af746c"
+      ],
+      "officialName": [
+        "https://poshmark.com/listing/John-Waters-Strand-Books-Quote-Canvas-Tote-Bag-6a1223132326c8d677af746c"
+      ]
+    },
+    "notes": "藏蓝色、白字引语的分行与署名、左下红侧标一致。",
+    "detail_image": null
+  },
   "batch2-366": {
     "id": "batch2-366",
     "status": "verified",
@@ -2693,6 +3191,50 @@
       ]
     },
     "notes": "红色卷口袋、黑色气阀、白色纵排字标与黑肩带一致。缺少比例参照，仅录联名系列。",
+    "detail_image": null
+  },
+  "batch2-371": {
+    "id": "batch2-371",
+    "status": "verified",
+    "brand": "Acne Studios",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.therealreal.com/products/men/bags/totes/acne-studios-canvas-printed-tote-bag-j5hgp",
+        "title": "Acne Studios Canvas Printed Tote Bag - White Totes, Bags - ACN122351 | The RealReal",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://product-images.therealreal.com/ACN122351_2_enlarged.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.therealreal.com/products/men/bags/totes/acne-studios-canvas-printed-tote-bag-j5hgp"
+      ]
+    },
+    "notes": "白色长柄包的居中小字、橙蓝色人物与环状线条对应。只填品牌。",
+    "detail_image": null
+  },
+  "batch2-372": {
+    "id": "batch2-372",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://nomaprojects.com/products/david-shrigley-frog-tote-bag",
+        "title": "David Shrigley Frog Tote Bag · Noma Projects",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://nomaprojects.com/cdn/shop/files/NP_P_Merch_Tote_Frog_01.jpg?v=1763661739&width=1920"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌在售款为蓝色线条和另一行题字，馆藏为黑色图案、三行 NOMA PROJECTS COPENHAGEN。旧名称待复核。",
     "detail_image": null
   },
   "batch2-375": {
@@ -2760,6 +3302,38 @@
       ]
     },
     "notes": "透明包的黄色蒲公英、绿色花店字样及其下的地址行对应。",
+    "detail_image": null
+  },
+  "batch2-384": {
+    "id": "batch2-384",
+    "status": "verified",
+    "brand": "Brigitte Tanaka",
+    "officialName": "Organza Baguette Fine",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://brigittetanaka.com/en/products/organza-baguette-bag",
+        "title": "Organza Baguette Fine – Brigitte Tanaka",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://brigittetanaka.com/cdn/shop/files/sac_baguette_fine_1024x.png?v=1790605978"
+      },
+      {
+        "url": "https://thefrankieshop.com/products/brigitte-tanaka-organza-baguette-fine-bag-white",
+        "title": "Brigitte Tanaka Organza Baguette Fine Bag - White – The Frankie Shop",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://brigittetanaka.com/en/products/organza-baguette-bag"
+      ],
+      "officialName": [
+        "https://brigittetanaka.com/en/products/organza-baguette-bag"
+      ]
+    },
+    "notes": "品牌图中的长条透明袋、左侧系带与蓝红文字相符。",
     "detail_image": null
   },
   "batch2-385": {
@@ -2975,7 +3549,7 @@
   },
   "cr-009": {
     "id": "cr-009",
-    "status": "unresolved",
+    "status": "probable",
     "brand": "",
     "officialName": "",
     "series": "",
@@ -2983,13 +3557,19 @@
     "size": "",
     "sources": [
       {
+        "url": "https://warehouse.garmentory.com/sale/sea-ny/tops-blouses/3255463-sea-ny-odessa-top-blue",
+        "title": "Sea NY Odessa Top - Blue | Garmentory",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.garmentory.com/images/14968763/xxl/Odessa-Top-20260529175107.webp?1780077069"
+      },
+      {
         "url": "https://www.therealreal.com/products/women/clothing/tops/sea-new-york-striped-three-quarter-sleeve-blouse-u4tsg",
         "title": "Sea New York Striped Three-Quarter Sleeve Blouse - Blue Tops, Clothing - WSSEA99847 | The RealReal",
         "accessed": "2026-12-25"
       }
     ],
     "evidence": {},
-    "notes": "候选为蕾丝领，不是馆藏的浅色水手领。",
+    "notes": "浅蓝细条纹、宽水手领和蓬袖接近，但零售实拍为四扣，馆藏卡片和图层均绘有六扣且领边弧度不同。暂不采用。",
     "detail_image": null
   },
   "poster-008": {
@@ -4697,6 +5277,56 @@
     "notes": "海军蓝圆领、领下三角线、飞象和小老鼠的姿态及配色吻合。",
     "detail_image": null
   },
+  "today-122": {
+    "id": "today-122",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/21f889f6_martine-rose-blue-floral-woven-shirt_martine-rose",
+        "title": "Martine Rose Blue Floral Woven Shirt Martine Rose",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/8ab6a7e1-e7fe-40d0-98c1-55a071b12f52/192892F109007_4.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为蓝色提花，候选没有馆藏的大幅人像图案。",
+    "detail_image": null
+  },
+  "today-139": {
+    "id": "today-139",
+    "status": "verified",
+    "brand": "Tombolo",
+    "officialName": "FIFA World Cup 2026™ Stars and Stripes (Navy)",
+    "series": "FIFA World Cup 2026™",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://tombolocompany.com/products/fifa-world-cup-2026%E2%84%A2-stars-and-stripes-navy",
+        "title": "'FIFA World Cup 2026™' Stars and Stripes (Navy) – Tombolo Company",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://tombolocompany.com/cdn/shop/files/StarsandStripes-Front.jpg?v=1776185509"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://tombolocompany.com/products/fifa-world-cup-2026%E2%84%A2-stars-and-stripes-navy"
+      ],
+      "officialName": [
+        "https://tombolocompany.com/products/fifa-world-cup-2026%E2%84%A2-stars-and-stripes-navy"
+      ],
+      "series": [
+        "https://tombolocompany.com/products/fifa-world-cup-2026%E2%84%A2-stars-and-stripes-navy"
+      ]
+    },
+    "notes": "品牌原图的自由女神、星条曲线与双袖图案对应。2026 属于系列名。",
+    "detail_image": null
+  },
   "today-236": {
     "id": "today-236",
     "status": "verified",
@@ -4722,6 +5352,46 @@
       ]
     },
     "notes": "黑色连帽硬壳，左胸标、胸袋拉链与左袖袋的相对位置一致。",
+    "detail_image": null
+  },
+  "today-239": {
+    "id": "today-239",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://bode.com/products/embroidered-buttercup-jacket-ecru-multi",
+        "title": "Embroidered Buttercup Jacket – BODE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://bode.com/cdn/shop/files/EMBROIDEREDBUTTERCUPJACKET-SIZEM_05.jpg?v=1694727741"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选绣花配色及袖面花枝均不符。",
+    "detail_image": null
+  },
+  "today-246": {
+    "id": "today-246",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://spartanspiritshop.msu.edu/products/mens-colosseum-half-zip-hooded-jacket",
+        "title": "Spartans Colosseum Half-zip Rain Jacket",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://spartanspiritshop.msu.edu/cdn/shop/files/US-640-front_80b4cdb9-b7c6-4138-8b86-099fddbec6fd.png?v=1756303967&width=2048"
+      }
+    ],
+    "evidence": {},
+    "notes": "校队标志相近，绿白拼色方向和袖部文字不一致。",
     "detail_image": null
   },
   "today-248": {
@@ -4801,6 +5471,78 @@
       ]
     },
     "notes": "品牌图的棕色领、藏蓝底与两侧鹿、鱼线绣分布吻合。",
+    "detail_image": null
+  },
+  "today-266": {
+    "id": "today-266",
+    "status": "verified",
+    "brand": "The North Face × CDG",
+    "officialName": "North Dome Wind Jacket",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.croket.co.kr/seller/product/66ebf250f529a1cbe57d589b",
+        "title": "노스페이스 x CDG 노스 돔 윈드 자켓 블랙 The North Face x CDG North Dome Wind Jacket 24FW | 크로켓",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://before-images-item.croketglobal.net/item/thumbnail/67995159257052a333dd5dbb5a4a8a7f.webp"
+      },
+      {
+        "url": "https://store.shopping.yahoo.co.jp/nextamerican/9764214141.html",
+        "title": "THE NORTH FACE（ザ ノースフェイス） The North Face X CDG North Dome Wind Jacket ノースフェイス TNF × CDG ノースドームウインドジャケット9764214141 : ネクストアメリカンショップ - 通販 - Yahoo!ショッピング",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.croket.co.kr/seller/product/66ebf250f529a1cbe57d589b"
+      ],
+      "officialName": [
+        "https://www.croket.co.kr/seller/product/66ebf250f529a1cbe57d589b"
+      ]
+    },
+    "notes": "黑色立领、通身拉链、左袖口白色联名标和落肩位置相同。与缺图的藏蓝色 batch2-198 分开处理。",
+    "detail_image": null
+  },
+  "today-269": {
+    "id": "today-269",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://simple-caracters.gr/en/products/baziszt-valero-jacket-262-0973-003-0481",
+        "title": "BAZISZT VALERO JACKET KHAKI – Simple Caracters",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://simple-caracters.gr/cdn/shop/files/baziszt_bzfw26ja02055_khaki_valero_suede_jacket_horse_appliques.webp?v=1791182997"
+      }
+    ],
+    "evidence": {},
+    "notes": "马匹位置接近，但皮面颜色与绣马颜色不同。",
+    "detail_image": null
+  },
+  "today-313": {
+    "id": "today-313",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.aloyoga.com/products/w6472rg-accolade-short-black?%243p=e_et&_branch_match_id=1472374785581137077&_branch_referrer=H4sIAAAAAAAAAy2NwWrDMBBEv8a%2BWW5st4aCCKUlvyHW0kYSkbRiJeG0h357nVCYw%2FCGx7hac3kfRwgkIGcRfLqNcz530zJniQprf1Rib32CoBoH6R5KN3900%2BXIvu%2FikL%2FJgtAUD5KZTNO1PMa3ZZ3YDqA1BTA4FEdchy2AvnXzJXjTzV%2B7125ZMWqrTd9qVIUaa5Qbww8%2BQUTjW5QYwYcn0BAzeJtkvFU7WEwqUcqH5dRVVWj5%2F6kMTC2ZlhUmCxaNWsXpJKaX6VXd1b3%2FZbwis09WbUx7QZafjiniHyhaUugXAQAA&bvstate=pg%3A4%2Fct%3Ar&lid=wich47emcgcd",
+        "title": "Accolade Short - Black | ALO",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.aloyoga.com/cdn/shop/files/W6472RG_01_b1_s1_a1_dFA26_m191_1024x1024.jpg?v=1789614384"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌展示为短款，不能确认裤长、抽绳与馆藏相同。",
     "detail_image": null
   },
   "today-392": {
@@ -6932,13 +7674,24 @@
   },
   "toys-084": {
     "id": "toys-084",
-    "status": "unresolved",
-    "brand": "",
-    "officialName": "",
+    "status": "verified",
+    "brand": "Loewe",
+    "officialName": "Small Oregano candle",
     "series": "",
     "year": "",
     "size": "",
     "sources": [
+      {
+        "url": "https://www.loewe.com/usa/en/women/home/small-oregano-candle/P000250X21-2100.html",
+        "title": "Small Oregano candle White - LOEWE USA Official Website",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwa7ad6407/images_rd/P000250X21/P000250X21-2100/P000250X21_2100_1P.jpg?sw=750&q=100"
+      },
+      {
+        "url": "https://www.harrods.com/en-gh/p/loewe-small-oregano-scented-candle-000000000007260248",
+        "title": "LOEWE Small Oregano Scented Candle | Harrods GH",
+        "accessed": "2026-12-25"
+      },
       {
         "url": "https://www.loewe.com/usa/es/mujer/home/scented-candles/vela-mediana-honeysuckle/P000250X27-8100.html",
         "title": "Vela mediana Honeysuckle Amarillo - Web oficial de LOEWE Estados Unidos",
@@ -6946,19 +7699,32 @@
         "review_image_url": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwa2889532/images_rd/P000250X27/P000250X27-8100/P000250X27_8100_3F.jpg?q=75&sfrm=jpg&sm=fit&sw=1500"
       }
     ],
-    "evidence": {},
-    "notes": "外盒为另一种彩色植物印花，尚无法确认香型。",
+    "evidence": {
+      "brand": [
+        "https://www.loewe.com/usa/en/women/home/small-oregano-candle/P000250X21-2100.html"
+      ],
+      "officialName": [
+        "https://www.loewe.com/usa/en/women/home/small-oregano-candle/P000250X21-2100.html"
+      ]
+    },
+    "notes": "品牌商品图的粉色盒面、草叶分布与小号白色横纹罐相同，另有百货正面实拍。",
     "detail_image": null
   },
   "toys-085": {
     "id": "toys-085",
     "status": "verified",
     "brand": "Loewe",
-    "officialName": "",
+    "officialName": "Small Scent of Marihuana candle",
     "series": "",
     "year": "",
     "size": "",
     "sources": [
+      {
+        "url": "https://www.loewe.com/usa/en/women/home/scented-candles/small-scent-of-marihuana-candle/P000250X15-4110.html",
+        "title": "Small Scent of Marihuana candle Green - LOEWE USA Official Website",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwfe196db7/images_rd/P000250X15/P000250X15-4110/P000250X15_4110_1P.jpg?sw=750&q=100"
+      },
       {
         "url": "https://nowre.com/fashion/497576/loewe-tuichuquanxinxiangxunlazhuxilie/",
         "title": "LOEWE 推出全新香薰蜡烛系列 – NOWRE现客",
@@ -6968,10 +7734,13 @@
     ],
     "evidence": {
       "brand": [
-        "https://nowre.com/fashion/497576/loewe-tuichuquanxinxiangxunlazhuxilie/"
+        "https://www.loewe.com/usa/en/women/home/scented-candles/small-scent-of-marihuana-candle/P000250X15-4110.html"
+      ],
+      "officialName": [
+        "https://www.loewe.com/usa/en/women/home/scented-candles/small-scent-of-marihuana-candle/P000250X15-4110.html"
       ]
     },
-    "notes": "绿釉横纹、浅绿方盒、深色掌状叶及盒底白色横带吻合。未依据外观推测容量和香型。",
+    "notes": "官网绿色横纹罐、浅绿包装的掌状叶及盒底白色横带对应。新闻产品图亦与现有详情图吻合。",
     "detail_image": null
   },
   "toys-087": {
@@ -7069,6 +7838,33 @@
       ]
     },
     "notes": "蓝紫渐变瓶、圆顶黑盖和白色手写字一致。未以转售规格推断馆藏容量。",
+    "detail_image": null
+  },
+  "toys-093": {
+    "id": "toys-093",
+    "status": "verified",
+    "brand": "Celine",
+    "officialName": "Reptile Eau de Parfum",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.tradeling.com/ae-en/product-details/celine-reptile-edp-100ml-unisex-6888c043579405ce87ff503e-67f6cd4c72fea7c1cb79ae47",
+        "title": "Buy Celine Reptile EDP 100ml Unisex Online in UAE | Tradeling",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://c8n.tradeling.com/img/plain/pim/rs%3Aauto%3A1600%3A%3A0/f%3Awebp/q%3A90/up/69126f8bfafee055e1e1735e/af6bcc2ebe3ec19d0c056f1d309fb112.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.tradeling.com/ae-en/product-details/celine-reptile-edp-100ml-unisex-6888c043579405ce87ff503e-67f6cd4c72fea7c1cb79ae47"
+      ],
+      "officialName": [
+        "https://www.tradeling.com/ae-en/product-details/celine-reptile-edp-100ml-unisex-6888c043579405ce87ff503e-67f6cd4c72fea7c1cb79ae47"
+      ]
+    },
+    "notes": "放大看清白标上的 REPTILE，黑色圆盖、琥珀色瓶液和厚底一致。未抄录商家容量。",
     "detail_image": null
   },
   "toys-096": {
