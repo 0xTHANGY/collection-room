@@ -7,10 +7,12 @@ import sys
 
 from checks import browser, catalog, cutouts, images, scope, shoes
 from checks.common import BASE, Context, Result, git, local_server, result
+from checks.verified import verified_metadata
 
 CHECKS = {
     "detail_images": (images.detail_images, "http"),
     "detail-diff": (scope.detail_diff, ""),
+    "verified_metadata": (verified_metadata, ""),
     "id_stability": (catalog.id_stability, ""),
     "missing_files": (scope.missing_files, ""),
     "cache_version": (scope.cache_version, ""),

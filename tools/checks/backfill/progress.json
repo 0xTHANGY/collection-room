@@ -2083,7 +2083,86 @@
         "PASS atlas — 848 items in 18 sections, 824 images, 0 console errors, 0 page errors, 0 broken images",
         "PASS record_spines — Records shelf endpoints checked at 320, 390, 768, 1024, 1440, 1920px",
         "PASS modals — 848/848 modals checked across 68 zones; 824 photos loaded and 24 Records photo placeholders displayed"
-      ]
+      ],
+      "commit": "bbf751f1c8454459b5669192bc60c5fe886ea618"
     }
-  ]
+  ],
+  "catalog_write": {
+    "before": "764af902e336dd35712cb4d66b7ca7926dab7e81",
+    "items": 165,
+    "from_previous_batch": 115,
+    "this_round": 50,
+    "fields": {
+      "series": 31,
+      "year": 16,
+      "officialName": 122,
+      "brand": 27,
+      "size": 9
+    },
+    "fills": 205,
+    "matched": {
+      "brand": 120,
+      "year": 33,
+      "officialName": 24,
+      "size": 4,
+      "series": 14
+    },
+    "kept_conflicts": 166,
+    "conflict_items": 128,
+    "unchanged": 94,
+    "already_matching": 26,
+    "unchanged_with_conflicts": 68,
+    "checks": [
+      "PASS detail_images — 746 items with details; 1492 URLs fetched and decoded",
+      "PASS detail-diff — detail assets, approved additions and cache tokens vs 2009827",
+      "PASS verified_metadata — 205 evidenced fields on 165 items vs 764af90",
+      "PASS id_stability — 848 baseline IDs; 848 current IDs; 24 fixed records IDs",
+      "PASS missing_files — 5066 static and catalog references checked",
+      "PASS cache_version — ASSET_V=20261225-backfill11; 168 served file(s) changed vs base",
+      "PASS shoe_supports — legacy verifier exit 0; 63 pairs tested",
+      "PASS no_ai_metadata — detail: 1492 file(s), 0 flagged, 0 unreadable",
+      "PASS card_metadata — card: 1648 file(s), 0 flagged, 0 unreadable",
+      "PASS layer_metadata — layer: 824 file(s), 0 flagged, 0 unreadable",
+      "PASS stories — 848 story-like fields compared with owner-approved snapshots; 809 explicit placeholders",
+      "PASS catalog_schema — required catalog sections, fields and descriptor types",
+      "PASS zone_references — 68 zones, 18 categories and 848 item memberships",
+      "PASS placement_geometry — finite percentage geometry, hotspot clips and layer pivots",
+      "PASS hotspot_overlap — 1619 hotspot pairs compared, including clipped neighbors of the reviewed additions",
+      "PASS card_images — 1648 decoded card and Records WebP variants",
+      "PASS layer_images — 824 decoded layer WebPs; alpha required for moving and reviewed cutouts",
+      "PASS cutout_quality — 51 cutouts checked for specks, fringe, alpha bounds and room contact",
+      "PASS zone_images — 268 zone and cover WebPs decoded and checked for metadata",
+      "PASS orphan_details — 1492 files under assets/items/detail/",
+      "PASS csp — same-origin CSP and no inline script/style",
+      "PASS private_source — GET and HEAD /data/source/owner-items-20261207b.json checked for HTTP 404",
+      "PASS color_sort — 848 Atlas entries checked against catalog",
+      "PASS atlas — 848 items in 18 sections, 824 images, 0 console errors, 0 page errors, 0 broken images",
+      "PASS record_spines — Records shelf endpoints checked at 320, 390, 768, 1024, 1440, 1920px",
+      "PASS modals — 848/848 modals checked across 68 zones; 824 photos loaded and 24 Records photo placeholders displayed"
+    ],
+    "playwright_1440x900": {
+      "pages": 235,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_errors": 0,
+      "broken_images": 0,
+      "metadata_errors": 0,
+      "updated_items": 165
+    },
+    "negative_cases_rejected": 5
+  },
+  "round2": {
+    "non_records": 824,
+    "prior_reviews": 492,
+    "reviews": 332,
+    "status": {
+      "verified": 50,
+      "probable": 141,
+      "unresolved": 141
+    },
+    "skipped": 0,
+    "new_photos": 0,
+    "unreviewed": 0,
+    "pending": 568
+  }
 }

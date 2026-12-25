@@ -13,6 +13,7 @@ from backfill_audit import DATA, FIELDS, ROOT, items, present, research, url
 
 sys.path.insert(0, str(ROOT / "tools"))
 from checks.images import TRANSPARENT_DETAILS
+from checks.verified import approved_changes, verify
 
 
 def csv_copy(entries):
@@ -33,7 +34,9 @@ def variants(iid):
 
 def check():
     entries, rows, base = research(), items(), items(True)
-    problems = []
+    changes = approved_changes()
+    catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
+    problems = list(verify(catalog, entries).problems)
     photos = set()
     hashes = defaultdict(set)
     seen = set()
@@ -90,7 +93,7 @@ def check():
 
     for iid, row in rows.items():
         old = base[iid]
-        expected = dict(old)
+        expected = {**old, **changes.get(iid, {})}
         if iid in photos:
             if old.get("detail_images") or old["category"] == "records":
                 problems.append(f"{iid}: outside photo backlog")

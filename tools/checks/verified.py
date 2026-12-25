@@ -1,0 +1,72 @@
+"""Pin the owner-approved metadata delta and check provenance against the pre-write catalog."""
+import hashlib
+import json
+
+from .backfill_audit import DATA, FIELDS, pending, present, research, url
+from .common import ROOT, json_from_git, result
+
+PRE_WRITE = "764af902e336dd35712cb4d66b7ca7926dab7e81"
+BASELINE = ROOT / "tools/checks/baseline/verified_metadata.json"
+DIGEST = "d2e1f060fc52e441c482a741e5af3b4f129c873413c81e65d0aabcc7b39e1f9d"
+
+
+def approved_changes():
+    raw = BASELINE.read_bytes()
+    if hashlib.sha256(raw).hexdigest() != DIGEST:
+        raise ValueError("verified metadata baseline differs from the reviewed delta")
+    return json.loads(raw)
+
+
+def apply_changes(catalog, changes):
+    """Return a copy, updating only the enumerated fields on existing IDs."""
+    return {**catalog, "items": [{**row, **changes.get(row["id"], {})}
+                                 for row in catalog["items"]]}
+
+
+def same_json(left, right):
+    # Python equality conflates booleans, integers and floats.
+    return json.dumps(left, sort_keys=True) == json.dumps(right, sort_keys=True)
+
+
+def verify(catalog, entries):
+    before = json_from_git(PRE_WRITE, "data/catalog.json")
+    non_records = {r["id"] for r in before["items"] if r["category"] != "records"}
+    problems = []
+    if entries.keys() != non_records:
+        problems.append("research IDs differ from non-record catalog IDs")
+    rows = {r["id"]: r for r in catalog["items"]}
+    if json.loads((DATA / "pending.json").read_text()) != pending(rows, entries):
+        problems.append("stale pending.json")
+    changes = approved_changes()
+    supported = {}
+    for row in before["items"]:
+        iid = row["id"]
+        entry = entries.get(iid, {})
+        if entry.get("status") != "verified":
+            continue
+        refs = {s["url"] for s in entry["sources"]
+                if url(s.get("url")) and s.get("title") and s.get("accessed")}
+        for field in FIELDS:
+            if not present(entry.get(field)):
+                continue
+            evidence = entry["evidence"].get(field)
+            if not evidence or not set(evidence) <= refs:
+                problems.append(f"{iid}.{field}: missing field evidence")
+            elif not present(row.get(field)):
+                supported.setdefault(iid, {})[field] = entry[field]
+    problems.extend(f"{iid}: verified fills differ from approved baseline"
+                    for iid in sorted(set(changes) | set(supported))
+                    if not same_json(supported.get(iid), changes.get(iid)))
+    expected = apply_changes(before, changes)
+    if not same_json(catalog, expected):
+        problems.append(f"catalog differs from {PRE_WRITE[:7]} + approved metadata")
+        for old, new in zip(expected["items"], catalog["items"]):
+            for key in old.keys() | new.keys():
+                if key not in old or key not in new or old[key] != new[key]:
+                    problems.append(f"{old['id']}.{key}: unexpected change")
+    count = sum(map(len, changes.values()))
+    return result(f"{count} evidenced fields on {len(changes)} items vs {PRE_WRITE[:7]}", problems)
+
+
+def verified_metadata(ctx):
+    return verify(ctx.catalog, research())

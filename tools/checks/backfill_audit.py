@@ -71,6 +71,18 @@ def summarize(rows, entries):
                 missing_by_category=dict(sorted(missing.items())))
 
 
+def pending(rows, entries):
+    result = {}
+    for iid, row in rows.items():
+        if row["category"] == "records":
+            continue
+        researched, sourced, _ = coverage(row, entries.get(iid, {}))
+        tasks = {"research": researched, "source": sourced, "photo": row.get("detail_images")}
+        if not all(tasks.values()):
+            result[iid] = [task for task, done in tasks.items() if not done]
+    return result
+
+
 def audit(before=False, backlog=False):
     rows = items(before)
     entries = {} if before else research()
@@ -78,11 +90,7 @@ def audit(before=False, backlog=False):
     result = {"all": summarize(rows, entries), "non_records": summarize(scope, entries),
               "sidecar": dict(Counter(e["status"] for e in entries.values()))}
     if backlog:
-        result["pending"] = {
-            iid: [task for task, done in zip(("research", "source", "photo"), flags) if not done]
-            for iid, row in scope.items()
-            if not all(flags := (*coverage(row, entries.get(iid, {}))[:2], bool(row.get("detail_images"))))
-        }
+        result["pending"] = pending(scope, entries)
     return result
 
 

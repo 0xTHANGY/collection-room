@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
 from .catalog import DECEMBER_ADDITIONS
+from .verified import apply_changes, approved_changes
 from .common import (
     ASSET_SUFFIXES, CACHE_FILES, DETAIL_DIR, ROOT, changed_paths, git, json_from_git, json_file,
     looks_like_asset, result, site_path, walk_strings,
@@ -210,7 +211,8 @@ def detail_diff(ctx):
             continue
         if path == "data/catalog.json":
             # Normalize the new counts only on the side containing the additions.
-            if stable_catalog(old, added) == stable_catalog(ctx.catalog, added):
+            expected = apply_changes(old, approved_changes())
+            if stable_catalog(expected, added) == stable_catalog(ctx.catalog, added):
                 continue
         if path == "data/outfit-tags.json" and caps:
             tags = json_file(ROOT / path)

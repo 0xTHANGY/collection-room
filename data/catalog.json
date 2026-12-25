@@ -21480,7 +21480,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "series": "Coachella"
     },
     {
       "id": "batch2-094",
@@ -27036,7 +27037,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 3
-      }
+      },
+      "year": 2017
     },
     {
       "id": "batch2-197",
@@ -33939,7 +33941,8 @@
         "fallback": false,
         "zIndex": 7
       },
-      "series": "The North Face × SKIMS"
+      "series": "The North Face × SKIMS",
+      "officialName": "1995 Denali Fleece Jacket"
     },
     {
       "id": "batch2-330",
@@ -34633,7 +34636,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "series": "IPFU"
     },
     {
       "id": "batch2-331",
@@ -43108,7 +43112,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 10
-      }
+      },
+      "officialName": "Michigan State Spartans Happy Hour Long Sleeve Polo Shirt"
     },
     {
       "id": "batch2-328",
@@ -45660,7 +45665,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 10
-      }
+      },
+      "officialName": "Soublera Layered Stripe Button-Up Shirt"
     },
     {
       "id": "batch2-333",
@@ -49410,7 +49416,8 @@
         "fallback": false,
         "zIndex": 4
       },
-      "officialName": "Shaquille O’Neal Orlando Magic No. 32 Jersey"
+      "officialName": "Shaquille O’Neal Orlando Magic No. 32 Jersey",
+      "series": "Orlando Magic"
     },
     {
       "id": "batch2-152",
@@ -53516,7 +53523,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 9
-      }
+      },
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "batch2-158",
@@ -63091,7 +63100,8 @@
         "fallback": false,
         "zIndex": 12
       },
-      "year": 2017
+      "year": 2017,
+      "officialName": "Nasty Nas S/S Tee"
     },
     {
       "id": "batch2-182",
@@ -63100,7 +63110,7 @@
       "number": "182",
       "name": "“Biggie Smalls / Mo Money Mo Problems” tee (brand not labeled)",
       "display_name": "“Biggie Smalls / Mo Money Mo Problems” tee (brand not labeled)",
-      "brand": "Unknown",
+      "brand": "Brooklyn Mint",
       "type": "tee",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-182-600.webp",
@@ -67205,7 +67215,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 3
-      }
+      },
+      "officialName": "Venus Tee"
     },
     {
       "id": "batch2-187",
@@ -69007,7 +69018,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 6
-      }
+      },
+      "officialName": "Light Grey Cotton Jersey Pocket T-Shirt"
     },
     {
       "id": "batch2-189",
@@ -81819,7 +81831,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "officialName": "Women's trousers Gybay"
     },
     {
       "id": "batch2-004",
@@ -109625,7 +109638,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Core Nylon Short"
     },
     {
       "id": "batch2-016",
@@ -125205,7 +125219,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "officialName": "Cirque Dress"
     },
     {
       "id": "batch2-089",
@@ -136923,7 +136938,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 6
-      }
+      },
+      "officialName": "サーマラップ スカート"
     },
     {
       "id": "batch2-171",
@@ -141055,7 +141071,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "officialName": "シャミース ラップスカート"
     },
     {
       "id": "batch2-210",
@@ -148821,7 +148838,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "officialName": "Geneva Waffle Polo"
     },
     {
       "id": "batch2-082",
@@ -149943,7 +149961,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "officialName": "Omato Turtleneck"
     },
     {
       "id": "batch2-253",
@@ -154125,7 +154144,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "officialName": "Stripe Knitted Polo Shirt"
     },
     {
       "id": "batch2-259",
@@ -155909,7 +155929,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 10
-      }
+      },
+      "officialName": "Kalm Intarsia Wool-Blend Sweater"
     },
     {
       "id": "batch2-272",
@@ -162965,7 +162986,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "series": "East"
     },
     {
       "id": "batch2-281",
@@ -163663,7 +163685,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "series": "East"
     },
     {
       "id": "batch2-287",
@@ -168845,7 +168868,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "officialName": "Twinsun Bugging Rollneck"
     },
     {
       "id": "batch2-341",
@@ -171535,7 +171559,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 8
-      }
+      },
+      "officialName": "Eria Zip-Up Sweater"
     },
     {
       "id": "batch2-344",
@@ -173211,7 +173236,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "officialName": "Off-White Embroidered Stain Sweater"
     },
     {
       "id": "batch2-346",
@@ -177901,7 +177927,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 13
-      }
+      },
+      "officialName": "コットンカシミヤ フラワーエンブロイダリーカーディガン"
     },
     {
       "id": "batch2-352",
@@ -182759,7 +182786,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "officialName": "Sideline Sweatshirt"
     },
     {
       "id": "batch2-011",
@@ -185059,7 +185087,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "series": "Faraz"
     },
     {
       "id": "batch2-159",
@@ -185941,7 +185970,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "series": "4-Bar"
     },
     {
       "id": "batch2-243",
@@ -188747,7 +188777,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "officialName": "Striped Crewneck",
+      "year": 2017
     },
     {
       "id": "batch2-246",
@@ -190927,7 +190959,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "officialName": "Quarter Zip"
     },
     {
       "id": "batch2-249",
@@ -206411,7 +206444,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 11
-      }
+      },
+      "series": "Kith × Cherry Coke"
     },
     {
       "id": "cr-006",
@@ -208718,7 +208752,9 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 3
-      }
+      },
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "batch2-323",
@@ -209590,7 +209626,8 @@
         "fallback": false,
         "zIndex": 8
       },
-      "series": "70th Anniversary of the People’s Republic of China"
+      "series": "70th Anniversary of the People’s Republic of China",
+      "year": 2019
     },
     {
       "id": "batch2-362",
@@ -210771,7 +210808,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 16
-      }
+      },
+      "series": "Supreme × SealLine Discovery Dry Bag"
     },
     {
       "id": "batch2-367",
@@ -210889,7 +210927,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "year": 2020
     },
     {
       "id": "batch2-368",
@@ -214816,7 +214855,8 @@
         "motion": "lift",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "officialName": "Nappa Leather Belt"
     },
     {
       "id": "batch2-113",
@@ -220403,7 +220443,8 @@
         "motion": "lift",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "officialName": "Estate Scarf"
     },
     {
       "id": "batch2-278",
@@ -220549,7 +220590,8 @@
         "motion": "lift",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "officialName": "Open-Side Mohair Vest"
     },
     {
       "id": "batch2-361",
@@ -221043,7 +221085,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Boiled Headband"
     },
     {
       "id": "batch2-132",
@@ -221295,7 +221338,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Atherson Embroidered Headband",
+      "size": "One Size"
     },
     {
       "id": "batch2-238",
@@ -221445,7 +221490,8 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "series": "Light Training"
     },
     {
       "id": "batch2-057",
@@ -221509,7 +221555,8 @@
         "motion": "rest",
         "fallback": false,
         "zIndex": 10
-      }
+      },
+      "officialName": "Mary Jane Ballet Flats"
     },
     {
       "id": "shoes-n001",
@@ -221575,7 +221622,8 @@
         }
       ],
       "series": "Nike × sacai",
-      "year": 2021
+      "year": 2021,
+      "officialName": "VaporWaffle 'Sesame Blue Void'"
     },
     {
       "id": "shoes-n002",
@@ -222028,7 +222076,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Chelsea"
     },
     {
       "id": "shoes-n009",
@@ -222284,7 +222333,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Plume Suede Sneakers"
     },
     {
       "id": "shoes-n013",
@@ -222481,7 +222531,8 @@
         }
       ],
       "series": "Air Jordan 1",
-      "year": 2019
+      "year": 2019,
+      "officialName": "Air Jordan 1 “Crimson Tint”"
     },
     {
       "id": "shoes-n016",
@@ -222739,7 +222790,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Pesca"
     },
     {
       "id": "shoes-n020",
@@ -222803,7 +222855,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Althea Boot"
     },
     {
       "id": "shoes-n021",
@@ -223323,7 +223376,8 @@
         }
       ],
       "series": "adidas × Hello Kitty",
-      "year": 2024
+      "year": 2024,
+      "officialName": "Hello Kitty x adidas Gazelle Indoor “White/Red”"
     },
     {
       "id": "shoes-n029",
@@ -223708,7 +223762,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Gathered Square-Toe Leather Loafers"
     },
     {
       "id": "shoes-n035",
@@ -224160,7 +224215,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "327"
     },
     {
       "id": "shoes-n042",
@@ -224419,7 +224475,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Perforated Leather Slingback Penny Loafers"
     },
     {
       "id": "shoes-n046",
@@ -225798,7 +225855,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "US Open American Needle 2026 Washed Slouch Hat- Navy"
     },
     {
       "id": "batch2-021",
@@ -226146,7 +226204,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Fine Wale Corduroy S Logo 6-Panel 'Olive'"
     },
     {
       "id": "batch2-023",
@@ -226260,7 +226319,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Silk Leggero Cap Fairway",
+      "series": "Kith × TaylorMade",
+      "year": 2024
     },
     {
       "id": "batch2-024",
@@ -227738,7 +227800,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Washed Chino Twill Camp Cap 'Navy'"
     },
     {
       "id": "batch2-050",
@@ -228052,7 +228115,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "ESPN Promo Cap",
+      "size": "One Size (Adjustable)"
     },
     {
       "id": "batch2-067",
@@ -228469,7 +228534,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Noma Projects Cap",
+      "size": "One size"
     },
     {
       "id": "batch2-109",
@@ -228761,7 +228828,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "2014 Michigan State Rose Bowl Champions Snapback Hat"
     },
     {
       "id": "batch2-111",
@@ -229083,7 +229151,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Heritage86 Michigan State Spartans Cap"
     },
     {
       "id": "batch2-193",
@@ -229205,7 +229274,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Parsons Baseball Cap"
     },
     {
       "id": "batch2-213",
@@ -229423,7 +229493,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "BAYC Contract Address Dad Hat"
     },
     {
       "id": "batch2-215",
@@ -229957,7 +230028,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Denim Baseball Cap"
     },
     {
       "id": "batch2-220",
@@ -230282,7 +230354,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "58 cm"
     },
     {
       "id": "batch2-313",
@@ -230551,7 +230624,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Tennis Club"
     },
     {
       "id": "batch2-356",
@@ -231118,7 +231192,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Unisphere Hat Cream/Green"
     },
     {
       "id": "cr-004",
@@ -231626,7 +231701,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Twist Stripe Beanie"
     },
     {
       "id": "batch2-061",
@@ -231928,7 +232004,8 @@
         "zIndex": 11
       },
       "series": "Supreme × White Castle",
-      "year": 2015
+      "year": 2015,
+      "officialName": "Supreme/White Castle® Beanie"
     },
     {
       "id": "batch2-064",
@@ -233216,7 +233293,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Black Ribbed Logo Beanie"
     },
     {
       "id": "batch2-142",
@@ -234026,7 +234104,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Embossed Logo Velvet Bucket Hat"
     },
     {
       "id": "batch2-046",
@@ -234542,7 +234621,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Script Knit Bucket Hat"
     },
     {
       "id": "batch2-066",
@@ -234676,7 +234756,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest 2022",
+      "year": 2022
     },
     {
       "id": "batch2-146",
@@ -234944,7 +235026,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Washed Knit Bucket"
     },
     {
       "id": "batch2-049",
@@ -235407,7 +235490,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "size": "One Size"
     },
     {
       "id": "batch2-041",
@@ -236149,7 +236233,8 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "officialName": "Black Signature Beret"
     },
     {
       "id": "batch2-149",
@@ -236445,7 +236530,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Sinsola Hat 24K Black"
     },
     {
       "id": "batch2-226",
@@ -241837,7 +241923,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Women's Crop Zip Polo Shirt, Night Sky"
     },
     {
       "id": "today-077",
@@ -241845,7 +241932,7 @@
       "zone": "hoodies-b",
       "number": "451",
       "name": "AIME LEON DORE | All Season | Sweatshirt/Pullover",
-      "brand": "Unknown",
+      "brand": "Aimé Leon Dore × New York Mets",
       "type": "sweatshirt",
       "display_name": "AIME LEON DORE | All Season | Sweatshirt/Pullover",
       "story": "故事待补充",
@@ -242899,7 +242986,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Nylon V-Neck Pullover",
+      "year": 2024
     },
     {
       "id": "today-078",
@@ -251281,7 +251370,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "1996 Logo T-Shirt"
     },
     {
       "id": "today-085",
@@ -258415,7 +258505,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Bored Ape Yacht Club Cropped Tank"
     },
     {
       "id": "today-092",
@@ -262199,7 +262290,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Calder Carte d'Identite Tee"
     },
     {
       "id": "today-096",
@@ -262207,7 +262299,7 @@
       "zone": "tshirts-e",
       "number": "470",
       "name": "Brain Dead | Spring/Summer | Top",
-      "brand": "Unknown",
+      "brand": "Brain Dead",
       "type": "top",
       "display_name": "Brain Dead | Spring/Summer | Top",
       "story": "故事待补充",
@@ -263101,7 +263193,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Mini Waffle T-Shirt"
     },
     {
       "id": "today-097",
@@ -264083,7 +264176,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "White Peter Pan Collar Shirt"
     },
     {
       "id": "today-098",
@@ -270213,7 +270307,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Cocoon Hoodie"
     },
     {
       "id": "today-103",
@@ -282635,7 +282730,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Paula’s Ibiza"
     },
     {
       "id": "today-115",
@@ -287659,7 +287755,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Peter Pan-Collar Striped Shirt"
     },
     {
       "id": "today-120",
@@ -301854,7 +301951,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Odessa Top"
     },
     {
       "id": "today-134",
@@ -303774,7 +303872,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Classics Collection"
     },
     {
       "id": "today-136",
@@ -304661,7 +304760,8 @@
           "height": 400
         }
       ],
-      "series": "Purple Label"
+      "series": "Purple Label",
+      "officialName": "7oz H/S Pocket Tee"
     },
     {
       "id": "today-137",
@@ -307246,7 +307346,7 @@
       "zone": "shirts-a",
       "number": "513",
       "name": "Tombolo | Spring/Summer | Shirt",
-      "brand": "Unknown",
+      "brand": "Ana Leovy × Tombolo",
       "type": "shirt",
       "display_name": "Tombolo | Spring/Summer | Shirt",
       "story": "故事待补充",
@@ -312882,7 +312982,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Marianne Shirt L/S"
     },
     {
       "id": "today-146",
@@ -313696,7 +313797,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "EQT Equipment Vest Sweater",
+      "series": "EQT"
     },
     {
       "id": "today-147",
@@ -316092,7 +316195,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Tinees Floral-Embroidered Shirt"
     },
     {
       "id": "today-149",
@@ -317350,7 +317454,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Beauly Shirt"
     },
     {
       "id": "today-150",
@@ -326548,7 +326653,7 @@
       "zone": "jackets-c",
       "number": "532",
       "name": "AIMELEONDORE | EmbroideredWoolShirtJacket",
-      "brand": "Unknown",
+      "brand": "Aimé Leon Dore",
       "type": "jacket",
       "display_name": "AIMELEONDORE | EmbroideredWoolShirtJacket",
       "story": "故事待补充",
@@ -327782,7 +327887,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Village Chore Shirt",
+      "year": 2023
     },
     {
       "id": "today-231",
@@ -331746,7 +331853,7 @@
       "zone": "jackets-e",
       "number": "537",
       "name": "American Vintage | Autumn/Winter | Fleece Vest",
-      "brand": "Unknown",
+      "brand": "American Vintage",
       "type": "vest",
       "display_name": "American Vintage | Autumn/Winter | Fleece Vest",
       "story": "故事待补充",
@@ -332388,7 +332495,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Hoktown"
     },
     {
       "id": "today-236",
@@ -333199,7 +333307,8 @@
           "height": 400
         }
       ],
-      "series": "Alpha"
+      "series": "Alpha",
+      "officialName": "Alpha Lightweight Jacket"
     },
     {
       "id": "today-237",
@@ -341467,7 +341576,7 @@
       "zone": "jackets-b",
       "number": "546",
       "name": "Fritur and handcrafts | Autumn/Winter | EmbroideredJacket",
-      "brand": "Unknown",
+      "brand": "Fritur",
       "type": "jacket",
       "display_name": "Fritur and handcrafts | Autumn/Winter | EmbroideredJacket",
       "story": "故事待补充",
@@ -342289,7 +342398,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Embroidery Western Windbreaker - Navy"
     },
     {
       "id": "today-245",
@@ -343107,7 +343217,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Short Quilted Vest"
     },
     {
       "id": "today-246",
@@ -347939,7 +348050,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Puffer Vest"
     },
     {
       "id": "today-251",
@@ -350067,7 +350179,7 @@
       "zone": "jackets-f",
       "number": "555",
       "name": "Nahmias | Autumn/Winter | Windbreaker",
-      "brand": "Unknown",
+      "brand": "Nahmias",
       "type": "windbreaker",
       "display_name": "Nahmias | Autumn/Winter | Windbreaker",
       "story": "故事待补充",
@@ -351049,7 +351161,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Marty Supreme"
     },
     {
       "id": "today-254",
@@ -351057,7 +351170,7 @@
       "zone": "jackets-d",
       "number": "556",
       "name": "PLEATSPLEASE | ISSEYMIYAKE | PleatedJacket",
-      "brand": "Unknown",
+      "brand": "Issey Miyake",
       "type": "jacket",
       "display_name": "PLEATSPLEASE | ISSEYMIYAKE | PleatedJacket",
       "story": "故事待补充",
@@ -352215,7 +352328,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Pleats Please"
     },
     {
       "id": "today-255",
@@ -356772,7 +356886,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Adeline"
     },
     {
       "id": "today-259",
@@ -356780,7 +356895,7 @@
       "zone": "jackets-e",
       "number": "561",
       "name": "STUSSY | Sherpa Reversible Vest",
-      "brand": "Unknown",
+      "brand": "Stüssy",
       "type": "vest",
       "display_name": "STUSSY | Sherpa Reversible Vest",
       "story": "故事待补充",
@@ -357470,7 +357585,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Jacquard Dye Reversible Sherpa Vest"
     },
     {
       "id": "today-260",
@@ -359927,7 +360043,7 @@
       "zone": "jackets-e",
       "number": "564",
       "name": "Stissy | Fall/Winter | Vest/Fleece Vest",
-      "brand": "Unknown",
+      "brand": "Stüssy",
       "type": "vest",
       "display_name": "Stissy | Fall/Winter | Vest/Fleece Vest",
       "story": "故事待补充",
@@ -360653,7 +360769,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Colorblock Reversible Mixed Sherpa Vest Khaki"
     },
     {
       "id": "today-264",
@@ -364140,7 +364257,8 @@
           "height": 400
         }
       ],
-      "series": "The North Face × CDG"
+      "series": "The North Face × CDG",
+      "officialName": "North Dome Wind Jacket"
     },
     {
       "id": "today-267",
@@ -370916,7 +371034,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Agatha Jacket"
     },
     {
       "id": "today-273",
@@ -382671,7 +382790,7 @@
       "zone": "bottoms-b",
       "number": "586",
       "name": "DRIESVANNOTEN | Skirt",
-      "brand": "Unknown",
+      "brand": "Dries Van Noten",
       "type": "skirt",
       "display_name": "DRIESVANNOTEN | Skirt",
       "story": "故事待补充",
@@ -382949,7 +383068,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Rose Print Velvet Long Skirt"
     },
     {
       "id": "today-323",
@@ -387915,7 +388035,7 @@
       "zone": "bottoms-c",
       "number": "592",
       "name": "ON | SweatPants",
-      "brand": "Unknown",
+      "brand": "On",
       "type": "pants",
       "display_name": "ON | SweatPants",
       "story": "故事待补充",
@@ -413732,7 +413852,7 @@
       "zone": "bags-a",
       "number": "623",
       "name": "Chanel Heart Mini Flap Bag",
-      "brand": "Unknown",
+      "brand": "Chanel",
       "type": "bag",
       "display_name": "Chanel Heart Mini Flap Bag",
       "story": "故事待补充",
@@ -414066,7 +414186,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Heart Mini Flap Bag"
     },
     {
       "id": "today-400",
@@ -414460,7 +414581,7 @@
       "zone": "bags-a",
       "number": "625",
       "name": "Chanel Vanity Case Bag",
-      "brand": "Unknown",
+      "brand": "Chanel",
       "type": "bag",
       "display_name": "Chanel Vanity Case Bag",
       "story": "故事待补充",
@@ -414786,7 +414907,7 @@
       "zone": "bags-b",
       "number": "626",
       "name": "Call It By Your Name Bandana Shoulder Bag",
-      "brand": "Unknown",
+      "brand": "Call It By Your Name",
       "type": "bag",
       "display_name": "Call It By Your Name Bandana Shoulder Bag",
       "story": "故事待补充",
@@ -415224,7 +415345,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Seau bandana-print cotton tote"
     },
     {
       "id": "today-403",
@@ -417515,7 +417637,7 @@
       "zone": "bags-d",
       "number": "632",
       "name": "Chanel 22 Hobo Bag",
-      "brand": "Unknown",
+      "brand": "Chanel",
       "type": "bag",
       "display_name": "Chanel 22 Hobo Bag",
       "story": "故事待补充",
@@ -417779,7 +417901,7 @@
       "zone": "bags-d",
       "number": "633",
       "name": "Gucci GG monogram duffle bag",
-      "brand": "Unknown",
+      "brand": "Gucci",
       "type": "bag",
       "display_name": "Gucci GG monogram duffle bag",
       "story": "故事待补充",
@@ -419182,7 +419304,7 @@
       "zone": "bags-a",
       "number": "636",
       "name": "Louis Vuitton Petite Malle Souple",
-      "brand": "Unknown",
+      "brand": "Louis Vuitton",
       "type": "bag",
       "display_name": "Louis Vuitton Petite Malle Souple",
       "story": "故事待补充",
@@ -421309,7 +421431,7 @@
       "zone": "bags-b",
       "number": "640",
       "name": "Lemaire Crochet Small Bag",
-      "brand": "Unknown",
+      "brand": "Lemaire",
       "type": "bag",
       "display_name": "Lemaire Crochet Small Bag",
       "story": "故事待补充",
@@ -421667,7 +421789,7 @@
       "zone": "bags-b",
       "number": "641",
       "name": "Loewe navy top-handle bag",
-      "brand": "Unknown",
+      "brand": "Loewe",
       "type": "bag",
       "display_name": "Loewe navy top-handle bag",
       "story": "故事待补充",
@@ -422293,7 +422415,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "x Suna Fujita Leather and Wool Hammock Top-Handle Bag",
+      "series": "Loewe × Suna Fujita"
     },
     {
       "id": "today-418",
@@ -424836,7 +424960,7 @@
       "zone": "bags-d",
       "number": "647",
       "name": "Thom Browne black sculptural handbag",
-      "brand": "Unknown",
+      "brand": "Thom Browne",
       "type": "bag",
       "display_name": "Thom Browne black sculptural handbag",
       "story": "故事待补充",
@@ -425570,7 +425694,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Black Penguin Bag"
     },
     {
       "id": "today-424",
@@ -426418,7 +426543,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Beau"
     },
     {
       "id": "today-426",
@@ -428044,7 +428170,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Marsh Beaded Crochet Tote"
     },
     {
       "id": "today-458",
@@ -428394,7 +428521,7 @@
       "zone": "bags-c",
       "number": "658",
       "name": "Chanel Denim Tote Bag",
-      "brand": "Unknown",
+      "brand": "Chanel",
       "type": "tote",
       "display_name": "Chanel Denim Tote Bag",
       "story": "故事待补充",
@@ -430128,7 +430255,7 @@
       "zone": "totes-c",
       "number": "663",
       "name": "Brigitte Tanaka Maison de Café organza tote",
-      "brand": "Unknown",
+      "brand": "Verlet × Brigitte Tanaka",
       "type": "tote",
       "display_name": "Brigitte Tanaka Maison de Café organza tote",
       "story": "故事待补充",
@@ -430246,7 +430373,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Verlet x Brigitte Tanaka organza tote bag"
     },
     {
       "id": "today-467",
@@ -431317,7 +431445,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "LV x The Darjeeling Limited Mini Trunk Pouch",
+      "series": "Louis Vuitton x The Darjeeling Limited",
+      "year": 2026
     },
     {
       "id": "today-497",
@@ -432301,7 +432432,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "ApeFest Hong Kong",
+      "year": 2023
     },
     {
       "id": "toys-010",
@@ -432827,7 +432960,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "190 Bowery Skateboard Deck",
+      "year": 2021
     },
     {
       "id": "toys-018",
@@ -432957,7 +433092,9 @@
           "height": 400
         }
       ],
-      "series": "Bored Ape Yacht Club × Round21"
+      "series": "Bored Ape Yacht Club × Round21",
+      "officialName": "round21 x Bored Ape Yacht Club Basketball",
+      "year": 2021
     },
     {
       "id": "toys-020",
@@ -433022,7 +433159,8 @@
           "height": 400
         }
       ],
-      "size": "242 × 140 × 140 mm"
+      "size": "242 × 140 × 140 mm",
+      "officialName": "Kilburn"
     },
     {
       "id": "toys-021",
@@ -433089,7 +433227,8 @@
       ],
       "series": "Supreme Spring/Summer 2019",
       "year": 2019,
-      "size": "3 espresso cups"
+      "size": "3 espresso cups",
+      "officialName": "Supreme Bialetti Moka Express Red"
     },
     {
       "id": "toys-022",
@@ -433221,7 +433360,8 @@
           "height": 400
         }
       ],
-      "series": "Mutant Ape Yacht Club merchandise"
+      "series": "Mutant Ape Yacht Club merchandise",
+      "officialName": "Mutant Ape Yacht Club Skate Deck"
     },
     {
       "id": "toys-025",
@@ -433505,7 +433645,8 @@
         }
       ],
       "series": "Aimé Leon Dore × New Balance",
-      "year": 2024
+      "year": 2024,
+      "officialName": "Aimé Leon Dore x New Balance 1000 “Black”"
     },
     {
       "id": "poster-001",
@@ -433635,7 +433776,8 @@
         }
       ],
       "series": "ApeFest 2022",
-      "year": 2022
+      "year": 2022,
+      "officialName": "ApeFest 2022 New York - Day 1 Poster"
     },
     {
       "id": "poster-003",
@@ -433961,7 +434103,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "MAYC Poster Black"
     },
     {
       "id": "poster-008",
@@ -434226,7 +434369,9 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Astro-Pandas in Trouble",
+      "series": "Pandas at Coachella"
     },
     {
       "id": "poster-012",
@@ -434902,7 +435047,9 @@
         "height": 19.7265625
       },
       "year": 2026,
-      "series": "2026 Champions Collection"
+      "series": "2026 Champions Collection",
+      "officialName": "DSNY Home Waste Basket 2026 Champions Edition",
+      "size": "15 in H × 11.5 in W"
     },
     {
       "id": "toys-030",
@@ -434968,7 +435115,9 @@
         "height": 5.6640625
       },
       "year": 2026,
-      "series": "2026 Champions Collection"
+      "series": "2026 Champions Collection",
+      "officialName": "DSNY Trash Can Pen Holder 2026 Champions Edition",
+      "size": "3.5 in W × 4.25 in H"
     },
     {
       "id": "toys-031",
@@ -435101,7 +435250,8 @@
         "height": 13.96484375
       },
       "year": 2026,
-      "size": "240 × 300 mm"
+      "size": "240 × 300 mm",
+      "officialName": "Faces of Ecstasy"
     },
     {
       "id": "toys-033",
@@ -435167,7 +435317,8 @@
         "height": 14.94140625
       },
       "size": "8.25 × 11.5 in",
-      "year": 2026
+      "year": 2026,
+      "officialName": "McAtlas Revised Edition"
     },
     {
       "id": "toys-034",
@@ -435770,7 +435921,8 @@
       ],
       "series": "GODZILLA × SANRIO CHARACTERS",
       "year": 2026,
-      "size": "Approx. 100 × 125 × 70 mm (W × H × D)"
+      "size": "Approx. 100 × 125 × 70 mm (W × H × D)",
+      "officialName": "GODZILLA ・SANRIO CHARACTERS マスコット（Ａ）"
     },
     {
       "id": "toys-043",
@@ -435903,7 +436055,8 @@
         }
       ],
       "officialName": "Robert Pattinson Nesting Dolls",
-      "year": 2026
+      "year": 2026,
+      "size": "5.75 in tall"
     },
     {
       "id": "toys-045",
@@ -436032,7 +436185,8 @@
           "height": 400
         }
       ],
-      "size": "125 × 105 × 55 mm"
+      "size": "125 × 105 × 55 mm",
+      "officialName": "Mon Cher Cup"
     },
     {
       "id": "toys-047",
@@ -436162,7 +436316,8 @@
         }
       ],
       "size": "140 × 140 × 255 mm",
-      "series": "Astier de Villatte × John Derian"
+      "series": "Astier de Villatte × John Derian",
+      "officialName": "A dozen roses Vase"
     },
     {
       "id": "toys-049",
@@ -436419,7 +436574,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Simple"
     },
     {
       "id": "toys-053",
@@ -436486,7 +436642,8 @@
       ],
       "series": "City Exclusive Collection",
       "year": 2026,
-      "size": "50 mL"
+      "size": "50 mL",
+      "officialName": "SHIU 25"
     },
     {
       "id": "toys-054",
@@ -436679,7 +436836,8 @@
           "height": 400
         }
       ],
-      "officialName": "Prada Touch Cream-to-Powder Blush"
+      "officialName": "Prada Touch Cream-to-Powder Blush",
+      "series": "Prada Touch"
     },
     {
       "id": "toys-057",
@@ -436752,7 +436910,7 @@
       "number": "058",
       "name": "I’m Special rug",
       "display_name": "I’m Special rug",
-      "brand": "Unknown",
+      "brand": "Shrig Shop",
       "type": "rug",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-058-600.webp",
@@ -436808,7 +436966,8 @@
           "height": 400
         }
       ],
-      "size": "200 × 140 cm (H × W)"
+      "size": "200 × 140 cm (H × W)",
+      "officialName": "David Shrigley Limited Edition Rug - I'm Special"
     },
     {
       "id": "toys-059",
@@ -436873,7 +437032,8 @@
           "height": 400
         }
       ],
-      "size": "17 cm H"
+      "size": "17 cm H",
+      "officialName": "daruma 2go"
     },
     {
       "id": "toys-060",
@@ -437004,7 +437164,8 @@
         }
       ],
       "year": 2002,
-      "size": "250 × 250 × 35 mm"
+      "size": "250 × 250 × 35 mm",
+      "officialName": "Too Young to Die Ashtray"
     },
     {
       "id": "poster-014",
@@ -437331,7 +437492,8 @@
       ],
       "officialName": "HIROSHI NAGAI × HELLO KITTY CANVAS PRINT / KTHN-CP Untitled 1",
       "series": "Hiroshi Nagai × Hello Kitty",
-      "size": "455 × 380 × 18 mm"
+      "size": "455 × 380 × 18 mm",
+      "year": 2026
     },
     {
       "id": "poster-016",
@@ -437872,7 +438034,7 @@
       "number": "069",
       "name": "Two illustrated-character snow globes",
       "display_name": "Two illustrated-character snow globes",
-      "brand": "Unknown",
+      "brand": "Yoshitomo Nara",
       "type": "collectible set",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-069-600.webp",
@@ -438252,7 +438414,8 @@
         }
       ],
       "series": "Jupiter × D.S. & Durga",
-      "size": "7 oz"
+      "size": "7 oz",
+      "officialName": "Pasta Water Candle"
     },
     {
       "id": "toys-073",
@@ -438975,7 +439138,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Robot K Hello Kitty"
     },
     {
       "id": "toys-083",
@@ -439103,7 +439267,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Small Oregano candle"
     },
     {
       "id": "toys-085",
@@ -439167,7 +439332,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Small Scent of Marihuana candle"
     },
     {
       "id": "toys-086",
@@ -439176,7 +439342,7 @@
       "number": "086",
       "name": "White vase with multicolored lettering",
       "display_name": "White vase with multicolored lettering",
-      "brand": "Unknown",
+      "brand": "Supreme",
       "type": "ceramic",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-086-600.webp",
@@ -439231,7 +439397,10 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Alphabet Vase",
+      "year": 2018,
+      "size": "21 × 15 cm (H × W)"
     },
     {
       "id": "toys-087",
@@ -439622,7 +439791,8 @@
       ],
       "series": "Byredo × Travis Scott",
       "year": 2020,
-      "size": "100 mL"
+      "size": "100 mL",
+      "officialName": "Space Rage"
     },
     {
       "id": "toys-093",
@@ -439687,7 +439857,8 @@
           "height": 400
         }
       ],
-      "series": "Celine Haute Parfumerie"
+      "series": "Celine Haute Parfumerie",
+      "officialName": "Reptile Eau de Parfum"
     },
     {
       "id": "toys-094",
@@ -439943,7 +440114,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Petulla Salad Bowl"
     },
     {
       "id": "toys-096",
@@ -440333,7 +440505,8 @@
           "height": 400
         }
       ],
-      "size": "13 cm H × 15 cm W"
+      "size": "13 cm H × 15 cm W",
+      "officialName": "The Tea Is Alive"
     },
     {
       "id": "toys-102",
@@ -440462,7 +440635,8 @@
           "height": 400
         }
       ],
-      "size": "160 × 160 × 45 mm"
+      "size": "160 × 160 × 45 mm",
+      "officialName": "Gold Cup Plate"
     },
     {
       "id": "toys-104",
@@ -441629,7 +441803,8 @@
         }
       ],
       "year": 2026,
-      "series": "Virgil Abloh: The Codes"
+      "series": "Virgil Abloh: The Codes",
+      "officialName": "“ARTWORK” Cap"
     },
     {
       "id": "poster-027",
@@ -441760,7 +441935,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Space Derby scarf 90"
     },
     {
       "id": "poster-029",
@@ -441824,7 +442000,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "officialName": "Poster for the first art exhibition (after censorship)"
     },
     {
       "id": "poster-030",
@@ -442083,7 +442260,8 @@
           "width": 400,
           "height": 400
         }
-      ]
+      ],
+      "series": "Bad Meets Evil"
     },
     {
       "id": "poster-034",
