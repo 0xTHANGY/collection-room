@@ -171,6 +171,41 @@
     "notes": "候选为深绿菱形绗缝、圆领，没有馆藏的方格和黄色胸章。",
     "detail_image": null
   },
+  "batch2-008": {
+    "id": "batch2-008",
+    "status": "verified",
+    "brand": "Bode",
+    "officialName": "Sideline Sweatshirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Sideline Sweatshirt – BODE",
+        "url": "https://bode.com/products/sideline-sweatshirt-black",
+        "review_image_url": "https://bode.com/cdn/shop/files/SIDELINESWEATSHIRT_019-994.jpg?crop=center&height=826&v=1739476108&width=660",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Sideline Sweatshirt – BODE",
+        "url": "https://bode.com/products/sideline-sweatshirt-black",
+        "review_image_url": "https://bode.com/cdn/shop/files/SIDELINESWEATSHIRT_013-992.jpg?v=1739476108",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://bode.com/products/sideline-sweatshirt-black",
+        "https://bode.com/products/sideline-sweatshirt-black"
+      ],
+      "officialName": [
+        "https://bode.com/products/sideline-sweatshirt-black",
+        "https://bode.com/products/sideline-sweatshirt-black"
+      ]
+    },
+    "notes": "三角拼缝胸片、黄铜色拉环、分体圆弧袋及宽袖与品牌实拍一致。",
+    "detail_image": null
+  },
   "batch2-009": {
     "id": "batch2-009",
     "status": "probable",
@@ -1774,6 +1809,33 @@
     "notes": "毛绒短外套的材质和长度不符。",
     "detail_image": null
   },
+  "batch2-082": {
+    "id": "batch2-082",
+    "status": "verified",
+    "brand": "Baserange",
+    "officialName": "Omato Turtleneck",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Baserange Burgundy Omato Turtleneck Baserange",
+        "url": "https://clothbase.com/items/420bdf17_baserange-burgundy-omato-turtleneck_baserange",
+        "review_image_url": "https://cdn.clothbase.com/uploads/46eb1170-af73-44b6-86cf-4590c7b0554d/burgundy-omato-turtleneck.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/420bdf17_baserange-burgundy-omato-turtleneck_baserange"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/420bdf17_baserange-burgundy-omato-turtleneck_baserange"
+      ]
+    },
+    "notes": "酒红高领、肩头折角至下摆的撞色锁边与波浪袖口符合 Omato 版型，未区分染色批次。",
+    "detail_image": null
+  },
   "batch2-083": {
     "id": "batch2-083",
     "status": "unresolved",
@@ -2159,6 +2221,86 @@
     ],
     "evidence": {},
     "notes": "绿白横条背心拼接裙，未找到同配色无袖款。",
+    "detail_image": null
+  },
+  "batch2-101": {
+    "id": "batch2-101",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "AS KNOW AS de base（アズノゥアズドゥバズ） 美品 AS KNOW AS アズノウアズ ドゥバズ パネル切替 半袖 ロングワンピース サイズF マルチカラー レディース 古着 中古 : ブランド古着のリュクス - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/kigaeru/23778909003.html",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/kigaeru_23778909003_1_d_20260116083156",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "红白拼块、短袖翻领，与深色拼接长袖不同。",
+    "detail_image": null
+  },
+  "batch2-102": {
+    "id": "batch2-102",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Everlane Womens The Satin Square Neck Slip Dress Cream Size 0 NWT | eBay",
+        "url": "https://www.ebay.com/itm/166815584493",
+        "review_image_url": "https://i.ebayimg.com/images/g/9F8AAOSw1i5mZ2Kd/s-l1200.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅色细带裙近似，领深及面料版本不明。",
+    "detail_image": null
+  },
+  "batch2-103": {
+    "id": "batch2-103",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Dresses | Reformation Gaia Velvet Slip Dress Gold 2 | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-Gaia-Velvet-Slip-Dress-Gold-2-6460f815253a8c38f54d2abf",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2023/05/14/6460f815253a8c38f54d2abf/m_6460f829a0e6c662b8ce90a3.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "金色丝绒细带接近 Gaia，未核实裙长和胸口线条。",
+    "detail_image": null
+  },
+  "batch2-104": {
+    "id": "batch2-104",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Kimchi Blue Harper Off-The-Shoulder Ruffle Mini Dress | Urban Outfitters",
+        "url": "https://www.urbanoutfitters.com/shop/kimchi-blue-harper-off-the-shoulder-ruffle-mini-dress2",
+        "review_image_url": "https://images.urbndata.com/is/image/UrbanOutfitters/88033196_001_b?%24xlarge%24=&fit=constrain&qlt=80&wid=640",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色露肩但候选为大荷叶边短裙，藏品为收腰长裙。",
     "detail_image": null
   },
   "batch2-105": {
@@ -3263,6 +3405,33 @@
     "notes": "官方黑色短袖有大幅红字图案，无法对应小白头骨及下方 New Balance 标志。",
     "detail_image": null
   },
+  "batch2-159": {
+    "id": "batch2-159",
+    "status": "verified",
+    "brand": "Thom Browne",
+    "officialName": "",
+    "series": "4-Bar",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Thom Browne Sudadera Con Cuello Redondo | Blanco | FARFETCH AR",
+        "url": "https://www.farfetch.com/shopping/men/thom-browne-crew-neck-sweatshirt-item-24037917.aspx",
+        "review_image_url": "https://cdn-images.farfetch-contents.com/24/03/79/17/24037917_57474434_1000.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.farfetch.com/shopping/men/thom-browne-crew-neck-sweatshirt-item-24037917.aspx"
+      ],
+      "series": [
+        "https://www.farfetch.com/shopping/men/thom-browne-crew-neck-sweatshirt-item-24037917.aspx"
+      ]
+    },
+    "notes": "浅色圆领、左袖同色四条杠和下摆白标相符，商品页明列 signature 4-Bar stripe，仅填系列。",
+    "detail_image": null
+  },
   "batch2-160": {
     "id": "batch2-160",
     "status": "probable",
@@ -3281,6 +3450,26 @@
     ],
     "evidence": {},
     "notes": "米白及裤长相似，未核同色四道杠和抽绳组合。",
+    "detail_image": null
+  },
+  "batch2-161": {
+    "id": "batch2-161",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ビスチェライン フレアシルエットワンピース – Sirin Online Store",
+        "url": "https://sirin.jp/products/79408304",
+        "review_image_url": "https://sirin.jp/cdn/shop/files/MG_2152_1500x.jpg?v=1706347873",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品深蓝蓬袖多层裙不同于直袖纯色裙。",
     "detail_image": null
   },
   "batch2-162": {
@@ -3403,6 +3592,26 @@
     "notes": "粉白细条相似，但宽边裤脚和 ALL 标不明。",
     "detail_image": null
   },
+  "batch2-168": {
+    "id": "batch2-168",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Brandy Melville | Skirts | Brandy Melville Navy Corduroy Juliette Skirt | Poshmark",
+        "url": "https://poshmark.com/listing/Brandy-Melville-Navy-Corduroy-Juliette-Skirt-64f0e051b635f8a39d34a2ff",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2023/08/31/64f0e051b635f8a39d34a2ff/m_64f0e0fd8634cb35972e0829.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝灯芯绒相近，正面整排纽扣及下摆宽度不同。",
+    "detail_image": null
+  },
   "batch2-169": {
     "id": "batch2-169",
     "status": "unresolved",
@@ -3453,6 +3662,26 @@
       ]
     },
     "notes": "对照品牌卡其色款的菱形绗缝、裹裙侧边和窄腰头，形状与配色吻合。未推断内衬或尺码。",
+    "detail_image": null
+  },
+  "batch2-171": {
+    "id": "batch2-171",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "モンベル ｜ オンラインストア ｜ 直営店在庫検索 ｜ シャミース ラップスカート",
+        "url": "https://webshop.montbell.jp/goods/store_stock.php?pid=1105493",
+        "review_image_url": "https://webshop.montbell.jp/common/images/product/prod_c/c_1105493_lgy25.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色侧系流苏相似，黄色流苏、弧形下摆与网页紫绳直摆不同。",
     "detail_image": null
   },
   "batch2-172": {
@@ -4135,6 +4364,46 @@
     "notes": "背面大字图无法判定正面小字标、面料与米色是否完全对应。",
     "detail_image": null
   },
+  "batch2-203": {
+    "id": "batch2-203",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Petite Striped Pull-On Jumpsuit | Madewell",
+        "url": "https://www.madewell.com/p/womens/more-sizes/petite/dresses-jumpsuits/petite-striped-pull-on-jumpsuit/L3391/",
+        "review_image_url": "https://www.madewell.com/images/H5684_WQ3571_m?fit=crop&fmt=jpeg&hei=712&qlt=75&wid=560",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅底竖条宽腿连身裤接近，领口与腰带难辨，不推定 Petite。",
+    "detail_image": null
+  },
+  "batch2-204": {
+    "id": "batch2-204",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Blue Monki Jumpsuits and rompers for Women | Lyst",
+        "url": "https://www.lyst.com/shop/monki-jumpsuits/blue/",
+        "review_image_url": "https://cdna.lystit.com/400/500/tr/photos/asos/8acef9f5/monki-Multi-Jumpsuit.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "海军蓝大幅白花配短袖，候选小花长袖。",
+    "detail_image": null
+  },
   "batch2-205": {
     "id": "batch2-205",
     "status": "probable",
@@ -4213,6 +4482,33 @@
     ],
     "evidence": {},
     "notes": "黑白纹样不同于深蓝黄褐宽条。",
+    "detail_image": null
+  },
+  "batch2-209": {
+    "id": "batch2-209",
+    "status": "verified",
+    "brand": "Montbell",
+    "officialName": "シャミース ラップスカート",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "モンベル ｜ オンラインストア ｜ シャミース ラップスカート",
+        "url": "https://webshop.montbell.jp/goods/disp_fo.php?product_id=1105493",
+        "review_image_url": "https://webshop.montbell.jp/common/images/product/prod_c/c_1105493_db-pi.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://webshop.montbell.jp/goods/disp_fo.php?product_id=1105493"
+      ],
+      "officialName": [
+        "https://webshop.montbell.jp/goods/disp_fo.php?product_id=1105493"
+      ]
+    },
+    "notes": "棕色绒面直边、蓝色内层与侧绳、右上方小标符合官网 1105493。",
     "detail_image": null
   },
   "batch2-210": {
@@ -4724,6 +5020,46 @@
     "notes": "实拍为多股细链，馆藏为单股粗链。",
     "detail_image": null
   },
+  "batch2-234": {
+    "id": "batch2-234",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Opening Ceremony | Dresses | Opening Ceremony Black Mini Dress With Stud Accents | Poshmark",
+        "url": "https://poshmark.com/listing/Opening-Ceremony-Black-Mini-Dress-with-Stud-Accents-68f454d7bedd347641e016f8",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2025/10/18/68f454d7bedd347641e016f8/m_68f4550d2981af0dea882bac.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色 T 裙有撞色领圈及中心小标，候选无此装饰。",
+    "detail_image": null
+  },
+  "batch2-235": {
+    "id": "batch2-235",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MAISON KITSUNE | Dresses | Maison Kitsune Iris Open Back Midi Dress In Navy Size 36 | Poshmark",
+        "url": "https://poshmark.com/listing/Maison-Kitsune-iris-open-back-midi-dress-in-navy-size-36-64af6fb4fed51f04fceef69f",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2023/07/12/64af6fb4fed51f04fceef69f/m_64af6ff4a0e6c6880e191270.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品为长袖双肩荷叶边，候选无袖。",
+    "detail_image": null
+  },
   "batch2-236": {
     "id": "batch2-236",
     "status": "probable",
@@ -4847,6 +5183,26 @@
       ]
     },
     "notes": "深褐毛面、数条细长浅色条纹、细流苏与矩形织标在相同位置。",
+    "detail_image": null
+  },
+  "batch2-243": {
+    "id": "batch2-243",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ACNE STUDIOS HOODIE",
+        "url": "https://www.a-ma-maniere.com/products/acne-studios-hoodie",
+        "review_image_url": "https://www.a-ma-maniere.com/cdn/shop/files/CI0138-ADF_1.jpg?crop=center&height=1200&v=1722371255&width=1200",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰褐连帽短衣轮廓相似，缺口袋及标志近照。",
     "detail_image": null
   },
   "batch2-244": {
@@ -5016,6 +5372,26 @@
     "notes": "候选为全身宇航员印花，未找到同款紫色短版及两行黄色字样。",
     "detail_image": null
   },
+  "batch2-252": {
+    "id": "batch2-252",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "KITH- beige cropped crewneck #kith #kithwomen | Depop",
+        "url": "https://www.depop.com/products/lorenoutfits-kith-beige-cropped-crewneck-kith/",
+        "review_image_url": "https://media-photos.depop.com/b1/17509404/1528188611_e825d967030a4faeb0fb9c79eba63d9b/P0.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米色白字、宽罗纹下摆近似，无法确认商品型号。",
+    "detail_image": null
+  },
   "batch2-253": {
     "id": "batch2-253",
     "status": "unresolved",
@@ -5036,6 +5412,26 @@
     "notes": "学校及品牌相符，候选不是纵向拼色 V 领针织款。",
     "detail_image": null
   },
+  "batch2-254": {
+    "id": "batch2-254",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "KHAITE Landen Oversized Brushed Cashmere Turtleneck Sweater | endource",
+        "url": "https://www.endource.com/product/khaite-landen-oversized-brushed-cashmere-turtleneck-sweater/Zyyu0XsOOgAB5L1Y",
+        "review_image_url": "https://cdn.endource.com/image/direct/b306fda8319c15c8a50f3f5613301338ab0e6fae/default.jpg?class=1600&optimizer=image",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "奶白高领宽身接近 Landen，罗纹宽度和短下摆未核。",
+    "detail_image": null
+  },
   "batch2-255": {
     "id": "batch2-255",
     "status": "unresolved",
@@ -5054,6 +5450,26 @@
     ],
     "evidence": {},
     "notes": "红底白 N 接近，候选为 V 领，未见字母下方两条短横线。",
+    "detail_image": null
+  },
+  "batch2-256": {
+    "id": "batch2-256",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "[메종키츠네][메종키츠네] 가디건 PM00510KT1180 0335 FW25 6674880 [관부가세포함] : 롯데ON",
+        "url": "https://www.lotteon.com/p/product/LO2565911368",
+        "review_image_url": "https://contents.lotteon.com/itemimage/20260413225654/LO/25/65/91/13/68/_2/56/59/11/37/0/LO2565911368_2565911370_1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品为圆领米色胸前狐狸，候选深 V 领，贴章不同。",
     "detail_image": null
   },
   "batch2-257": {
@@ -5106,6 +5522,26 @@
     ],
     "evidence": {},
     "notes": "检索到的联名球衣为蓝色火焰数字款，与黑色猿头骨球衣不是同一产品。",
+    "detail_image": null
+  },
+  "batch2-259": {
+    "id": "batch2-259",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chevron Stripe Knit Tank - Women's Top | Sussan",
+        "url": "https://www.sussan.com.au/stripe-knit-tank",
+        "review_image_url": "https://www.sussan.com.au/media/catalog/product/0/4/041850_097_01.jpg?bg-color=255%2C255%2C255&canvas=908%3A1081&fit=bounds&height=1081&optimize=low&width=908",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品仅上部单个棕黑 V 形分区，候选全幅锯齿纹。",
     "detail_image": null
   },
   "batch2-260": {
@@ -5379,6 +5815,168 @@
     "notes": "藏蓝色水果图案上衣，但候选为多枚果实，未见相同橙子与白色波浪纹。",
     "detail_image": null
   },
+  "batch2-274": {
+    "id": "batch2-274",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Vintage BYMI - Trui - rose/roze - Zalando.be",
+        "url": "https://www.zalando.be/american-vintage-bymi-trui-rose-am221i0e2-j11.html",
+        "review_image_url": "https://img01.ztat.net/article/spp-media-p1/ef78d50d68c84892ad239fbb8b8e6c98/01ec05af2890455d9e538ae3dd26732a.jpg?imwidth=762",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "艳粉圆领绒面近似 Bymi，肩线与短摆难确认。",
+    "detail_image": null
+  },
+  "batch2-275": {
+    "id": "batch2-275",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "V Mango so prišli pravi jesenski popusti: Izbrali smo več kot 10 favoritov po ugodnih cenah - Elle.si",
+        "url": "https://elle.metropolitan.si/moda/novice3/mango-popusti-trendi-jesen/",
+        "review_image_url": "https://elle.metropolitan.si/media/cache/upload/Photo/2024/10/07/77064021_94_b_biggalleryimage.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "无袖灰色翻领，实物领口带开襟扣，资料品牌不合。",
+    "detail_image": null
+  },
+  "batch2-276": {
+    "id": "batch2-276",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ハイネックジップベスト（ベスト）｜JOURNAL STANDARD relume（ジャーナルスタンダード レリューム）の通販｜BAYCREW’S STORE",
+        "url": "https://baycrews.jp/item/detail/js-relume/cutsew/25080462702030",
+        "review_image_url": "https://images.baycrews.jp/itemimages/i/25/080/462/25080462702030_dt_N_029_org.jpg?resize=780%3A936",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏蓝高领拉链相似，未找到相同侧带和下摆开口。",
+    "detail_image": null
+  },
+  "batch2-277": {
+    "id": "batch2-277",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "楽天市場 ｺﾞｰﾙﾄﾞ釦Vﾈｯｸﾌﾚﾝﾁｽﾘｰﾌﾞﾆｯﾄ／ユアーズ（ur's）：丸井（マルイ）楽天市場店",
+        "url": "https://item.rakuten.co.jp/0101marui/ce016026630101/",
+        "review_image_url": "https://image.rakuten.co.jp/0101marui/cabinet/ce016/026/63nv.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "V 领深色背心实为套头，候选开衫带扣。",
+    "detail_image": null
+  },
+  "batch2-279": {
+    "id": "batch2-279",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "AMERICAN VINTAGE GILET | XS/S | 323000-1200-XS-S | Rinsma Modeplein",
+        "url": "https://www.rinsmamodeplein.nl/american-vintage-gilet-323000-1200-xs-s.html",
+        "review_image_url": "https://rinsma.xcdn.nl/images/323000_1200_1.jpg?f=rs%3Afit%3A3000%3A3000",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色 V 领无袖近似，但胸章和扣数不合。",
+    "detail_image": null
+  },
+  "batch2-280": {
+    "id": "batch2-280",
+    "status": "verified",
+    "brand": "American Vintage",
+    "officialName": "",
+    "series": "East",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Women's cardigan East - ORCHID MELANGE 0 Sleeveless Pink - E26 | American Vintage United States",
+        "url": "https://www.americanvintage-store.com/us/en/EAST19ME26-ORCHCHI.html",
+        "review_image_url": "https://www.americanvintage-store.com/dw/image/v2/BGNV_PRD/on/demandware.static/-/Sites-master-catalog/default/dw60b9e329/images/productPictures/E26/EAST19ME26/EAST19ME26-ORCHCHI-MODEL-1-large.jpg?sh=1125&sw=720",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.americanvintage-store.com/us/en/EAST19ME26-ORCHCHI.html"
+      ],
+      "series": [
+        "https://www.americanvintage-store.com/us/en/EAST19ME26-ORCHCHI.html"
+      ]
+    },
+    "notes": "粉色圆领背心、罗纹门襟及白方标位置吻合品牌 East 系列，未断定具体色号或季度。",
+    "detail_image": null
+  },
+  "batch2-281": {
+    "id": "batch2-281",
+    "status": "verified",
+    "brand": "American Vintage",
+    "officialName": "",
+    "series": "East",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Vintage East Ribbed Brushed-Knit Vest in Purple | Lyst",
+        "url": "https://www.lyst.com/clothing/american-vintage-ribbed-knitted-vest-2/",
+        "review_image_url": "https://cdna.lystit.com/1200/630/tr/photos/harveynichols/bad5ab7d/american-vintage-Purple-East-Ribbed-Brushed-Knit-Vest.jpeg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Γιλέκο από μείγμα μαλλιού American Vintage χρώμα: μοβ, EAST19MC | Answear.gr",
+        "url": "https://answear.gr/p/gileko-apo-meigma-malliou-american-vintage-hroma-mob-east19mc-1426877",
+        "review_image_url": "https://img2.ans-media.com/i/840x1260/AA00-SWD0M8-04X_F1.webp?v=1753803745",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.lyst.com/clothing/american-vintage-ribbed-knitted-vest-2/",
+        "https://answear.gr/p/gileko-apo-meigma-malliou-american-vintage-hroma-mob-east19mc-1426877"
+      ],
+      "series": [
+        "https://www.lyst.com/clothing/american-vintage-ribbed-knitted-vest-2/",
+        "https://answear.gr/p/gileko-apo-meigma-malliou-american-vintage-hroma-mob-east19mc-1426877"
+      ]
+    },
+    "notes": "紫色无袖、贴颈圆领、浅扣及深色方章对应 East，款号线索 EAST19MC，仅核系列。",
+    "detail_image": null
+  },
   "batch2-283": {
     "id": "batch2-283",
     "status": "unresolved",
@@ -5437,6 +6035,26 @@
     ],
     "evidence": {},
     "notes": "红黑双色抽绳和串珠接近，参考款缺少末端大号红色流苏，胸前标志也不同。",
+    "detail_image": null
+  },
+  "batch2-287": {
+    "id": "batch2-287",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Draped silk satin top in pink - Dries Van Noten | Mytheresa",
+        "url": "https://www.mytheresa.com/kr/en/women/dries-van-noten-draped-silk-satin-top-pink-p00968861",
+        "review_image_url": "https://img.mytheresa.com/1094/1238/100/jpeg/catalog/product/be/P00968861_d2.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "实物长袖带抽褶，候选披肩领短袖。",
     "detail_image": null
   },
   "batch2-290": {
@@ -6254,6 +6872,66 @@
     "notes": "候选胸前为大号 SPARTANS，馆藏为单侧小号 State。",
     "detail_image": null
   },
+  "batch2-337": {
+    "id": "batch2-337",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "フェイクレイヤードプルオーバー ATSURO TAYAMA｜クロスプラス公式通販サイト",
+        "url": "https://www.crossplus.jp/Form/Product/ProductDetail.aspx?bid=atsurotayama&cat=APPTOPKNT&pid=373321003&shop=0",
+        "review_image_url": "https://www.crossplus.jp/Contents/ProductImages/0/373321003_color_375_LL.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为不对称拼接，下摆为蓝白条纹且单侧斜裁，候选为深色褶边。",
+    "detail_image": null
+  },
+  "batch2-338": {
+    "id": "batch2-338",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Anne Fontaine Claire Striped Cutout Pullover | Neiman Marcus",
+        "url": "https://www.neimanmarcus.com/p/anne-fontaine-claire-striped-cutout-pullover-prod265730197",
+        "review_image_url": "https://media.neimanmarcus.com/f_auto%2Cq_auto%3Alow%2Car_4%3A5%2Cc_fill%2Cdpr_2.0%2Cw_456/01/nm_4652584_100404_m",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑白细横条与单侧露肩领口，候选胸前开孔。",
+    "detail_image": null
+  },
+  "batch2-339": {
+    "id": "batch2-339",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Vintage - Gensere - Damsville - Heather Grey Grisch - Villoid",
+        "url": "https://villoid.no/products/damsville-heather-grey-grisch",
+        "review_image_url": "https://villoid.no/cdn/shop/files/p2785663_246633_1_66f3e570132d7.jpg?v=1740658603",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "花灰船领落肩似 Damsville，难凭素色正面确认货号。",
+    "detail_image": null
+  },
   "batch2-340": {
     "id": "batch2-340",
     "status": "verified",
@@ -6405,6 +7083,46 @@
     "notes": "米色绞花与多色不规则刺绣的位置均相同。转售实拍同样可见左上橙色及下摆粉色图案。",
     "detail_image": null
   },
+  "batch2-346": {
+    "id": "batch2-346",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MANGO Short Sleeve Wool Sweater | Nordstrom",
+        "url": "https://www.nordstrom.com/s/mango-short-sleeve-wool-sweater/8043918",
+        "review_image_url": "https://n.nordstrommedia.com/it/916b6d2d-0da8-4831-bd5f-e2c17e82a78c.jpeg?crop=pad&h=1196&w=780",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅灰短袖针织相似，领高及袖长有出入。",
+    "detail_image": null
+  },
+  "batch2-347": {
+    "id": "batch2-347",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ACNE STUDIOS アクネストゥディオズ 19A173 DISA L-WOOL PAW17 タートルネック ウール セーター ニット – ブランド古着 LIFE",
+        "url": "https://life-shop.jp/products/6a11533fg0009ma11",
+        "review_image_url": "https://life-shop.jp/cdn/shop/files/6a11533fg0009ma11-1.jpg?v=1772093334",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色罗纹高领接近 Disa，但下摆弧度和肩缝未对上。",
+    "detail_image": null
+  },
   "batch2-348": {
     "id": "batch2-348",
     "status": "probable",
@@ -6423,6 +7141,26 @@
     ],
     "evidence": {},
     "notes": "拼色和盘扣有相似设计，但袖子颜色和前襟不同。",
+    "detail_image": null
+  },
+  "batch2-349": {
+    "id": "batch2-349",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Shop YanYan Online | Nordstrom",
+        "url": "https://www.nordstrom.com/brands/yanyan--22391",
+        "review_image_url": "https://n.nordstrommedia.com/it/ceb58fa7-bd46-446a-bbe2-7504e2f52687.jpeg?dpr=2&h=368&w=240",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄针织有异形肩带和红边，检索款为翻领。",
     "detail_image": null
   },
   "batch2-350": {
@@ -6475,6 +7213,46 @@
       ]
     },
     "notes": "圆领、黑色衣身、两个贴袋、零散小花及下摆配色相符。",
+    "detail_image": null
+  },
+  "batch2-352": {
+    "id": "batch2-352",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "A.P.C. PULL TYLER SWEAT pink Mens Pullover A.P.C.",
+        "url": "https://clothbase.com/items/b9a0998c_a-p-c-pull-tyler-sweat-pink-mens-pullover_a-p-c",
+        "review_image_url": "https://cdn.clothbase.com/uploads/68ce24e5-9de2-48b4-9c00-4d5785ac6052/clothbase_a-p-c_wpabe-h23243-faa_0319524_1733089148819.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅粉罗纹圆领近似 Tyler，实物领口较高且为插肩。",
+    "detail_image": null
+  },
+  "batch2-353": {
+    "id": "batch2-353",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "XP | Sessun pull maille rayures Ness sandblack – matieresareflexion",
+        "url": "https://shop.matieresareflexion.com/products/sessun-pull-maille-rayures-ness-sandblack",
+        "review_image_url": "https://shop.matieresareflexion.com/cdn/shop/files/SESSUN-PULL-NESS-RAYURE-SANDBLACK-1.jpg?v=1696864730",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米底棕色竖纹与候选横条纹不符。",
     "detail_image": null
   },
   "batch2-354": {
@@ -7334,6 +8112,26 @@
     ],
     "evidence": {},
     "notes": "浅蓝细条纹、宽水手领和蓬袖接近，但零售实拍为四扣，馆藏卡片和图层均绘有六扣且领边弧度不同。暂不采用。",
+    "detail_image": null
+  },
+  "cr-010": {
+    "id": "cr-010",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation | Dresses | Reformation Madeline Print Cassandra Dress Size 8 | Poshmark",
+        "url": "https://poshmark.com/listing/Reformation-madeline-print-Cassandra-dress-size-8-62b8b57260fded22372ca421",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2022/06/26/62b8b57260fded22372ca421/m_62b8b5e87ec30c8544e88c40.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "方领浅色肩结短裙与检索到的细肩带长花裙不同。",
     "detail_image": null
   },
   "poster-001": {

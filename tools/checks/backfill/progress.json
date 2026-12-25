@@ -1337,6 +1337,127 @@
         "PASS atlas — 848 items in 18 sections, 824 images, 0 console errors, 0 page errors, 0 broken images",
         "PASS record_spines — Records shelf endpoints checked at 320, 390, 768, 1024, 1440, 1920px",
         "PASS modals — 848/848 modals checked across 68 zones; 824 photos loaded and 24 Records photo placeholders displayed"
+      ],
+      "commit": "bc631946ddf73eb8ae7e20e766d9772be32098af"
+    },
+    {
+      "batch": 16,
+      "reviewed": [
+        "batch2-101",
+        "batch2-102",
+        "batch2-103",
+        "batch2-104",
+        "batch2-161",
+        "batch2-168",
+        "batch2-171",
+        "batch2-203",
+        "batch2-204",
+        "batch2-209",
+        "batch2-234",
+        "batch2-235",
+        "cr-010",
+        "batch2-082",
+        "batch2-254",
+        "batch2-256",
+        "batch2-259",
+        "batch2-274",
+        "batch2-275",
+        "batch2-276",
+        "batch2-277",
+        "batch2-279",
+        "batch2-280",
+        "batch2-281",
+        "batch2-287",
+        "batch2-337",
+        "batch2-338",
+        "batch2-339",
+        "batch2-346",
+        "batch2-347",
+        "batch2-349",
+        "batch2-352",
+        "batch2-353",
+        "batch2-008",
+        "batch2-159",
+        "batch2-243",
+        "batch2-252"
+      ],
+      "cumulative": {
+        "all": {
+          "items": 848,
+          "researched": 291,
+          "unresearched": 557,
+          "sourced": 221,
+          "unsourced": 627,
+          "verified_web": 221,
+          "with_details": 746,
+          "missing_details": 102,
+          "missing_by_category": {
+            "accessories": 3,
+            "hats": 70,
+            "jackets": 1,
+            "records": 24,
+            "shirts": 1,
+            "sweaters": 1,
+            "totes": 1,
+            "tshirts": 1
+          }
+        },
+        "non_records": {
+          "items": 824,
+          "researched": 291,
+          "unresearched": 533,
+          "sourced": 221,
+          "unsourced": 603,
+          "verified_web": 221,
+          "with_details": 746,
+          "missing_details": 78,
+          "missing_by_category": {
+            "accessories": 3,
+            "hats": 70,
+            "jackets": 1,
+            "shirts": 1,
+            "sweaters": 1,
+            "totes": 1,
+            "tshirts": 1
+          }
+        },
+        "sidecar": {
+          "probable": 153,
+          "verified": 221,
+          "unresolved": 245
+        }
+      },
+      "photos_added_cumulative": {
+        "accessories": 2,
+        "bottoms": 1,
+        "hats": 28
+      },
+      "checks": [
+        "PASS detail_images — 746 items with details; 1492 URLs fetched and decoded",
+        "PASS detail-diff — detail assets, approved additions and cache tokens vs 2009827",
+        "PASS id_stability — 848 baseline IDs; 848 current IDs; 24 fixed records IDs",
+        "PASS missing_files — 5066 static and catalog references checked",
+        "PASS cache_version — ASSET_V=20261225-backfill10; 168 served file(s) changed vs base",
+        "PASS shoe_supports — legacy verifier exit 0; 63 pairs tested",
+        "PASS no_ai_metadata — detail: 1492 file(s), 0 flagged, 0 unreadable",
+        "PASS card_metadata — card: 1648 file(s), 0 flagged, 0 unreadable",
+        "PASS layer_metadata — layer: 824 file(s), 0 flagged, 0 unreadable",
+        "PASS stories — 848 story-like fields compared with owner-approved snapshots; 809 explicit placeholders",
+        "PASS catalog_schema — required catalog sections, fields and descriptor types",
+        "PASS zone_references — 68 zones, 18 categories and 848 item memberships",
+        "PASS placement_geometry — finite percentage geometry, hotspot clips and layer pivots",
+        "PASS hotspot_overlap — 1619 hotspot pairs compared, including clipped neighbors of the reviewed additions",
+        "PASS card_images — 1648 decoded card and Records WebP variants",
+        "PASS layer_images — 824 decoded layer WebPs; alpha required for moving and reviewed cutouts",
+        "PASS cutout_quality — 51 cutouts checked for specks, fringe, alpha bounds and room contact",
+        "PASS zone_images — 268 zone and cover WebPs decoded and checked for metadata",
+        "PASS orphan_details — 1492 files under assets/items/detail/",
+        "PASS csp — same-origin CSP and no inline script/style",
+        "PASS private_source — GET and HEAD /data/source/owner-items-20261207b.json checked for HTTP 404",
+        "PASS color_sort — 848 Atlas entries checked against catalog",
+        "PASS atlas — 848 items in 18 sections, 824 images, 0 console errors, 0 page errors, 0 broken images",
+        "PASS record_spines — Records shelf endpoints checked at 320, 390, 768, 1024, 1440, 1920px",
+        "PASS modals — 848/848 modals checked across 68 zones; 824 photos loaded and 24 Records photo placeholders displayed"
       ]
     }
   ]
