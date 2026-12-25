@@ -4095,7 +4095,7 @@
     "size": "",
     "sources": [
       {
-        "title": "THE NORTH FACE S/S Bandana Square Logo Tee | BEAVER（ビーバー） ｜cite公式 通販mix.tokyo（ミックスドットトウキョウ）",
+        "title": "THE NORTH FACE S/S Bandana Square Logo Tee | BEAVER（ビーバー） ｜公式 通販mix.tokyo（ミックスドットトウキョウ）",
         "url": "https://mix.tokyo/products/7815934208",
         "review_image_url": "https://mix.tokyo/cdn/shop/files/7815934208-026_SUB.jpg?v=1775646187&width=1280",
         "accessed": "2026-12-25"
@@ -9099,6 +9099,50 @@
     "notes": "第四天海报的白船长帽、探出水面的猿、天际线与水面波纹与当日拍品实拍一致。只核实图案和活动，不沿用拍品编号或装框信息。",
     "detail_image": null
   },
+  "poster-006": {
+    "id": "poster-006",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Bored Ape Yacht Club - Welcome to the BAYC Clubhouse",
+        "url": "https://boredapeyachtclub.com/about",
+        "review_image_url": "https://images.ctfassets.net/bgy6hnbo9i0l/4ssc1KFrQOE1NxvoTmghMN/2ccba7e08236b065ba3b63fc3683b7b3/2021_ApeFest2021.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "2021 活动资料可查，但三根香蕉和斜线穿字版海报未核到。",
+    "detail_image": null
+  },
+  "poster-007": {
+    "id": "poster-007",
+    "status": "verified",
+    "brand": "",
+    "officialName": "MAYC Poster Black",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MAYC Poster Black | Bored Ape Wear",
+        "url": "https://www.boredapewear.com/product-page/mayc-poster-black",
+        "review_image_url": "https://static.wixstatic.com/media/6d2e36_fdd9c9c5297042cf825f7a7e5b596154~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "officialName": [
+        "https://www.boredapewear.com/product-page/mayc-poster-black"
+      ]
+    },
+    "notes": "黑底黄绿四行字、两侧人形与中央变异猿头骨完全对应，未采用出售版本的规格。",
+    "detail_image": null
+  },
   "poster-008": {
     "id": "poster-008",
     "status": "verified",
@@ -9424,6 +9468,46 @@
     "notes": "镜面球灯下半部有白色扩散罩，不能确认现有灯具的品牌和款名。",
     "detail_image": null
   },
+  "poster-020": {
+    "id": "poster-020",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Lifeguard In Chair by Microgen Images / Science Photo Library",
+        "url": "https://sciencephotogallery.com/featured/lifeguard-in-chair-microgen-imagesscience-photo-library.html",
+        "review_image_url": "https://images.imagerenderer.com/images/artworkimages/mediumlarge/2/lifeguard-in-chair-microgen-imagesscience-photo-library.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色横向色块背景和中央高椅不符泳池俯拍构图。",
+    "detail_image": null
+  },
+  "poster-021": {
+    "id": "poster-021",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Sato Kei – Evoked",
+        "url": "https://evoked.ca/collections/sato-kei",
+        "review_image_url": "https://evoked.ca/cdn/shop/files/5902_1880x.jpg?v=1725049925",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "红黑人物持物动作及白色留白与候选剪影不同。",
+    "detail_image": null
+  },
   "poster-022": {
     "id": "poster-022",
     "status": "unresolved",
@@ -9442,6 +9526,46 @@
     ],
     "evidence": {},
     "notes": "同部舞台剧的宣传画面有两个人像，未确认同款红色几何花形上半幅及下方建筑剪影。",
+    "detail_image": null
+  },
+  "poster-023": {
+    "id": "poster-023",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Mclaren MP4/4 Blueprint Poster: Senna Formula 1 Car Art (digital Download) - Etsy",
+        "url": "https://www.etsy.com/listing/4340740139/mclaren-mp44-blueprint-poster-senna",
+        "review_image_url": "https://i.etsystatic.com/60313632/r/il/8ea3de/7051023980/il_fullxfull.7051023980_fhyq.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝色车身与黄色 FAREWELL 镜像字未在检索到的赛车印刷品中出现。",
+    "detail_image": null
+  },
+  "poster-024": {
+    "id": "poster-024",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Gum Forest Pink Green Abstract Bush Landscape Painting Digital Download Art Print - Etsy",
+        "url": "https://www.etsy.com/listing/4485015494/gum-forest-pink-green-abstract-bush",
+        "review_image_url": "https://i.etsystatic.com/32097633/r/il/e8a362/7889509044/il_fullxfull.7889509044_b2dr.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉绿竖向笔触与候选的树木分布和画幅不符。",
     "detail_image": null
   },
   "poster-025": {
@@ -9658,6 +9782,46 @@
       ]
     },
     "notes": "黄色圆形背光、左右手臂和话筒、中央轮廓、上方白色叠字与拍品对应。只记录画面文字，不把拍品签名或版数视为藏品信息。",
+    "detail_image": null
+  },
+  "poster-034": {
+    "id": "poster-034",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Tsukioka Yoshitoshi 17x24 Black Modern Framed Museum Art Print Titled - Otomo No Sadehiko Leaving Sayohime to Invade Korea (1879) - Walmart.com",
+        "url": "https://www.walmart.com/ip/1400884612",
+        "review_image_url": "https://i5.walmartimages.com/seo/Tsukioka-Yoshitoshi-17x24-Black-Modern-Framed-Museum-Art-Print-Titled-Otomo-No-Sadehiko-Leaving-Sayohime-to-Invade-Korea-1879_084662f8-ca77-4d82-ab4c-d162de54e743.526c403b768edc2bb283bd33f45fda2e.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "红日和两人构图相近，但人物姿势、粉色背景不同。",
+    "detail_image": null
+  },
+  "poster-035": {
+    "id": "poster-035",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Morning Reverie Plakatas | Aliejiniai paveikslai | Gallerix.lt",
+        "url": "https://gallerix.lt/plakatas/10975-morning-reverie",
+        "review_image_url": "https://img.gallerix.com/product/10975_77307.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "窗前低头阅读与候选相近，实物为横幅暗色内景，桌面不同。",
     "detail_image": null
   },
   "shoes-n001": {
@@ -14741,6 +14905,26 @@
     "notes": "黑色立领及袖口相似，转售图有后颈开衩，未能从同角度确认胸前褶皱和领型。",
     "detail_image": null
   },
+  "today-388": {
+    "id": "today-388",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "TOTES – AESTHER EKME",
+        "url": "https://aestherekme.com/collections/totes",
+        "review_image_url": "https://aestherekme.com/cdn/shop/files/lune_tote_suede_deep_cocoa_1_1200x.jpg?v=1770905351",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "酒红色肩背袋接近，实物宽带一体，候选为细带。",
+    "detail_image": null
+  },
   "today-389": {
     "id": "today-389",
     "status": "probable",
@@ -14759,6 +14943,26 @@
     ],
     "evidence": {},
     "notes": "粉色小号同系列相近，候选的提手、肩带和五金无法完全对应。",
+    "detail_image": null
+  },
+  "today-390": {
+    "id": "today-390",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Bags ︱Baziszt",
+        "url": "https://baziszt.com/collections/bag",
+        "review_image_url": "https://baziszt.com/cdn/shop/collections/Lookbook-SS24___Jumpsuit_Short_Khaki___81223_19_0734-1_2073536f-1dfe-47d0-b49d-14c476eb938c.jpg?v=1793615556",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "目录图中有格纹袋，未确认木把、袋身字样及配色。",
     "detail_image": null
   },
   "today-391": {
@@ -14907,6 +15111,26 @@
     "notes": "棕色菱格相似，但列表图的锁片、皮面光泽和翻盖比例不足以确认版本。",
     "detail_image": null
   },
+  "today-397": {
+    "id": "today-397",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Denim CC Bucket Bag - Blue Bucket Bags, Handbags - CHA1146554 | The RealReal",
+        "url": "https://www.therealreal.com/products/women/handbags/bucket-bags/chanel-denim-cc-bucket-bag-nmhh3",
+        "review_image_url": "https://product-images.therealreal.com/CHA1146554_1_enlarged.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "牛仔蓝色相近，实物为短带白链、满版双 C，不同于候选。",
+    "detail_image": null
+  },
   "today-398": {
     "id": "today-398",
     "status": "unresolved",
@@ -14954,6 +15178,50 @@
     "notes": "黑色菱格小翻盖、皮穿链及心形双 C 扣一致。",
     "detail_image": null
   },
+  "today-400": {
+    "id": "today-400",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "マトラッセ CHANEL シャネル スモール ホーボー ショルダーバッグ ラムスキン ブラック ゴールド金具 AS3917 B10551 94305 : ブランドショップ山本 - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/yamamoto7887/20616-00.html",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/yamamoto7887_20616-00_5_d_20230706101819",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色菱格、弧形短链和双 C 近似，弧度及拉链位置难核。",
+    "detail_image": null
+  },
+  "today-401": {
+    "id": "today-401",
+    "status": "verified",
+    "brand": "Chanel",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Black Quilted Caviar Long Vanity Pale Gold Hardware Available For Immediate Sale At Sotheby’s",
+        "url": "https://www.sothebys.com/en/buy/_chanel-black-quilted-caviar-long-vanity-pale-gold-hardware-c902",
+        "review_image_url": "https://sothebys-md.brightspotcdn.com/dims4/default/3c4496e/2147483647/strip/true/crop/2000x2000%2B0%2B0/resize/800x800%21/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Fa6%2Fa0%2F67c5b24c49278a9bdaebf1c18f1d%2Fhkmrkt-d72fj-t3-01.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.sothebys.com/en/buy/_chanel-black-quilted-caviar-long-vanity-pale-gold-hardware-c902"
+      ]
+    },
+    "notes": "扁长箱体、黑色斜菱格、上沿拉链及金属双 C 对应，仅核品牌，不推定皮料。",
+    "detail_image": null
+  },
   "today-402": {
     "id": "today-402",
     "status": "verified",
@@ -14984,6 +15252,86 @@
       ]
     },
     "notes": "棕底、桶形、浅色单肩带、腰果花与下部半朵花的位置对应。聚合页标题色名有误，棕色及款名以零售页为准。",
+    "detail_image": null
+  },
+  "today-403": {
+    "id": "today-403",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "2022秋冬精品「毛毛包」推薦！Chanel 22、Celine凱旋包有夠美，YSL拼接包別錯過",
+        "url": "https://www.womenshealthmag.com/tw/fashion/style/g42304133/bag-brands-fall-winter/?slide=9",
+        "review_image_url": "https://hips.hearstapps.com/hmg-prod/images/chanel-22-handbag-black-white-mu-1-1669200418.jpg?crop=0.951xw%3A0.958xh%3B0.0243xw%2C0.0313xh&resize=980%3A%2A",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色毛边桶包为散布的彩色字母，候选有白格及大字。",
+    "detail_image": null
+  },
+  "today-404": {
+    "id": "today-404",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Shop Pre-Owned Authentic Chanel Mini Flap Bag In Raffia Effect Braided Tweed – Confidential Couture",
+        "url": "https://confidentialcouture.com/products/chanel-mini-flap-bag-in-raffia-effect-braided-tweed",
+        "review_image_url": "https://confidentialcouture.com/cdn/shop/files/ARGU2892.jpg?v=1744615757",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "奶白黑格金链近似，藏品为实线格及粗金短链。",
+    "detail_image": null
+  },
+  "today-405": {
+    "id": "today-405",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Brown Medium Bicolor Quilted Lambskin Elegant CC Flap Leather ref.JC2190574 (Sold) - Joli Closet",
+        "url": "https://www.jolicloset.com/en/designers-women/chanel/womens-bags/handbags/chanel-brown-medium-bicolor-quilted-lambskin-elegant-cc-flap--2190574",
+        "review_image_url": "https://cdn1.jolicloset.com/imgr/full/2025/05/2190574-1/leather-chanel-brown-medium-bicolor-quilted-lambskin-elegant-cc-flap-handbags.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "上黑下米拼色，候选为中间竖条与滚边。",
+    "detail_image": null
+  },
+  "today-406": {
+    "id": "today-406",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Sports Line Gray Nylon Boston Bag at 1stDibs",
+        "url": "https://www.1stdibs.com/fashion/handbags-purses-bags/top-handle-bags/chanel-sports-line-gray-nylon-boston-bag/id-v_2752413/",
+        "review_image_url": "https://a.1stdibscdn.com/archivesE/upload/1121189/v_27524131494572508146/2752413_l.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "方框双 C 标志近似，灰黑拼接与手柄配色不同。",
     "detail_image": null
   },
   "today-407": {
@@ -15031,6 +15379,37 @@
       ]
     },
     "notes": "黑色软袋、斜菱纹、正面金色字母和穿皮链位置一致。",
+    "detail_image": null
+  },
+  "today-409": {
+    "id": "today-409",
+    "status": "verified",
+    "brand": "Gucci",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "古馳 GUCCI Savoy 大型 旅行袋 724567 GG紋行李袋 防塵袋/背帶/鎖組/行李吊牌 二手精品 - BRAND楓月官方購物網站",
+        "url": "https://www.brandfugetsu.com/Form/Product/ProductDetail.aspx?cat=1001&pid=11718956127188&shop=0",
+        "review_image_url": "https://www.brandfugetsu.com/Contents/ProductSubImages/0/11718956127188_sub02_LL.jpg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Gucci Beige Soft GG Supreme Web Large Duffle Bag 760152 154847620 [P] – trenbe",
+        "url": "https://global.trenbe.com/ja-jp/products/gucci-beige-soft-gg-supreme-web-large-duffle-bag-760152-154847620",
+        "review_image_url": "https://global.trenbe.com/cdn/shop/files/1775796939414-faac2868-af31-4ee2-8f8e-09a9bf89e6f4.jpg?v=1775797880&width=1946",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.brandfugetsu.com/Form/Product/ProductDetail.aspx?cat=1001&pid=11718956127188&shop=0",
+        "https://global.trenbe.com/ja-jp/products/gucci-beige-soft-gg-supreme-web-large-duffle-bag-760152-154847620"
+      ]
+    },
+    "notes": "GG 连续图案、双红绿条带和棕皮提手相符，两处货号不同，仅核品牌。",
     "detail_image": null
   },
   "today-410": {
@@ -15160,6 +15539,76 @@
     "notes": "相近的绗缝轮廓，候选标注为中号，未核实小号及同色。",
     "detail_image": null
   },
+  "today-416": {
+    "id": "today-416",
+    "status": "verified",
+    "brand": "Lemaire",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Lemaire for Women | REVERSIBLE",
+        "url": "https://www.reversible.com/shopping/women/item/lemaire-mini-crossbody-filt-net-bag-870306500",
+        "review_image_url": "https://image-raw.reversible.com/raw_images/d7bf8e090b24cd583271286e0bcd8e353e70f4fdd36cc07e3d5eafebef0aa0e9",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Lemaire for Women | REVERSIBLE",
+        "url": "https://www.reversible.com/shopping/women/item/lemaire-mini-crossbody-filt-net-bag-870306500",
+        "review_image_url": "https://image-raw.reversible.com/raw_images/2159578047f660120418bde271ff828188c4560490380b4df0f2654fddea4ed1",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.reversible.com/shopping/women/item/lemaire-mini-crossbody-filt-net-bag-870306500",
+        "https://www.reversible.com/shopping/women/item/lemaire-mini-crossbody-filt-net-bag-870306500"
+      ]
+    },
+    "notes": "鲜黄色网眼、底部密织、拉链开口及深色皮带与小款对应，仅核品牌。",
+    "detail_image": null
+  },
+  "today-417": {
+    "id": "today-417",
+    "status": "verified",
+    "brand": "Loewe",
+    "officialName": "x Suna Fujita Leather and Wool Hammock Top-Handle Bag",
+    "series": "Loewe × Suna Fujita",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "LOEWE Navy x Suna Fujita Leather and Wool Hammock Top-Handle Bag | Harrods US",
+        "url": "https://www.harrods.com/en-us/p/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag-000000000007718107",
+        "review_image_url": "https://hrd-live.cdn.scayle.cloud/images/a31ad2be9c599770b20182476aeafe9c.jpg?bg=ffffff&brightness=1&height=1230&quality=75&width=922",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Loewe X Suna Fujita Leather And Wool Hammock Top-Handle Bag in Blue | Lyst",
+        "url": "https://www.lyst.com/bags/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/harrods/d8ae1aad/loewe-Navy-X-Suna-Fujita-Leather-And-Wool-Hammock-Top-Handle-Bag.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.harrods.com/en-us/p/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag-000000000007718107",
+        "https://www.lyst.com/bags/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag/"
+      ],
+      "officialName": [
+        "https://www.harrods.com/en-us/p/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag-000000000007718107",
+        "https://www.lyst.com/bags/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag/"
+      ],
+      "series": [
+        "https://www.harrods.com/en-us/p/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag-000000000007718107",
+        "https://www.lyst.com/bags/loewe-x-suna-fujita-leather-and-wool-hammock-top-handle-bag/"
+      ]
+    },
+    "notes": "深蓝吊床包、格纹毛料侧片上黄色花簇、提手和外接带对应联名款。",
+    "detail_image": null
+  },
   "today-418": {
     "id": "today-418",
     "status": "probable",
@@ -15218,6 +15667,26 @@
     ],
     "evidence": {},
     "notes": "参考款袋口抽绳，三角标志在下方。藏品是平直宽口沿、链节手柄、上方三角标志。",
+    "detail_image": null
+  },
+  "today-421": {
+    "id": "today-421",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Prada | Bags | Vintage Prada Mini Bag | Poshmark",
+        "url": "https://poshmark.com/listing/Vintage-Prada-mini-bag-5f34001a045e391d818a5248",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2020/08/12/5f34001a045e391d818a5248/m_5f340044163df413ac8291e1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色方形包有金属搭扣，候选为平直前片，未见同样的贯穿竖带。",
     "detail_image": null
   },
   "today-422": {
@@ -15360,6 +15829,26 @@
     "notes": "同为深蓝白边，候选正面是金色小字，未见馆藏的同色大字。",
     "detail_image": null
   },
+  "today-455": {
+    "id": "today-455",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Another Aspect Another Tote Bag 1.0 » jetzt online kaufen!",
+        "url": "https://www.asphaltgold.com/products/another-aspect-another-tote-bag-10-brown",
+        "review_image_url": "https://www.asphaltgold.com/cdn/shop/files/ZuAdHeWpt2rdjY9zizxl_anasp063-Another-Aspect-Another-Tote-Bag-1.0-Brown-os-1_768x768.jpg?v=1733904239",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄绿粗织圆底包与棕色平纹候选不同。",
+    "detail_image": null
+  },
   "today-456": {
     "id": "today-456",
     "status": "probable",
@@ -15470,6 +15959,57 @@
     ],
     "evidence": {},
     "notes": "白标及包形相似，候选格纹版不能佐证黄绿白竖条及红白格提手。",
+    "detail_image": null
+  },
+  "today-461": {
+    "id": "today-461",
+    "status": "verified",
+    "brand": "Chanel",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Denim Tortoise Shell Handle Tote Bag Handbag Blue Classic | eBay",
+        "url": "https://www.ebay.com/itm/406882274485",
+        "review_image_url": "https://i.ebayimg.com/images/g/HfwAAeSwn8tp6yCZ/s-l1200.jpg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "CHANEL Vintage Blue Denim Tortoiseshell Tote Bag｜PopChill 拍拍圈",
+        "url": "https://www.popchill.com/zh-TW/product/24052372412437",
+        "review_image_url": "https://images.popchill.com/products/24052372412437/17164660123341_1801.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.com/itm/406882274485",
+        "https://www.popchill.com/zh-TW/product/24052372412437"
+      ]
+    },
+    "notes": "牛仔布压线双 C、挖空袋口与玳瑁纹硬提柄对应，仅核品牌。",
+    "detail_image": null
+  },
+  "today-462": {
+    "id": "today-462",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Chanel Vintage Denim and Leather Tote For Sale at 1stDibs",
+        "url": "https://www.1stdibs.com/fashion/handbags-purses-bags/tote-bags/chanel-vintage-denim-leather-tote/id-v_796062/",
+        "review_image_url": "https://a.1stdibscdn.com/archivesE/upload/v_1892/32_15/org_cha57708_1_enlarged0/CHA57708_1_enlarged_l.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "牛仔布与棕皮拼接接近，皮片和肩带固定方式未对上。",
     "detail_image": null
   },
   "today-463": {
@@ -15583,6 +16123,66 @@
     ],
     "evidence": {},
     "notes": "候选为对比明显的大格面料与白色竖带，未找到灰色小格底、三色提带及右下方白色织标同时对应的版本。",
+    "detail_image": null
+  },
+  "today-468": {
+    "id": "today-468",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Thom Browne Gray Tartan Tote Thom Browne",
+        "url": "https://clothbase.com/items/bcd3982f_thom-browne-gray-tartan-tote_thom-browne",
+        "review_image_url": "https://cdn.clothbase.com/uploads/caba0965-7ba8-4081-af55-9164b09bc337/gray-tartan-tote.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深色格纹近似，未找到相同顶边横织带和右下白标。",
+    "detail_image": null
+  },
+  "today-469": {
+    "id": "today-469",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Hand Embroidered Scenery Tote Bags – Artful Landscapes – Madhues",
+        "url": "https://madhues.in/products/my-little-house-tote?srsltid=AfmBOorqC_GN36bNfMQCS_cQ7jMVs-0w1CZuMeLlakn9r7kc7fsCK2ON",
+        "review_image_url": "https://madhues.in/cdn/shop/files/3_a14efc45-aafc-4030-8eb1-ee3c81820696.jpg?v=1764084488&width=3840",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄绿袋有大幅黄色屋顶刺绣，候选为米色及不同房屋线条。",
+    "detail_image": null
+  },
+  "today-486": {
+    "id": "today-486",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Dries Van Noten Wool scarf Dries Van Noten",
+        "url": "https://clothbase.com/items/cc0910c5_dries-van-noten-wool-scarf_dries-van-noten",
+        "review_image_url": "https://cdn.clothbase.com/uploads/f5f9d4ec-3d44-4f79-9928-043bbbf38ec1/P00950584_b2.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "紫色印花近似，候选为几何格，实物呈不规则晕染。",
     "detail_image": null
   },
   "today-495": {
@@ -16378,6 +16978,26 @@
     "notes": "深色圆形底座和长袍相近，但手部球体、姿态与藏品不完全相同。无法确认人物及底座是否同一版本。",
     "detail_image": null
   },
+  "toys-027": {
+    "id": "toys-027",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "BE@RBRICK Series 22 Basic 100% | MyBearBrick",
+        "url": "https://www.mybearbrick.co.uk/products/bearbrick-series-22-basic-100",
+        "review_image_url": "https://www.mybearbrick.co.uk/cdn/shop/files/bearbrick-series-22-basic-100-herstellerbild.webp?crop=center&height=630&v=1789660563&width=1200",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "金色镜面熊形相似，但未见胸前 B 标，不能推定系列及比例。",
+    "detail_image": null
+  },
   "toys-028": {
     "id": "toys-028",
     "status": "unresolved",
@@ -16938,6 +17558,26 @@
     "notes": "品牌图中手写 Mon cher、浅直杯身、卷形把手及薄边相符。尺寸照录自品牌页。",
     "detail_image": null
   },
+  "toys-047": {
+    "id": "toys-047",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Coupe moyenne Marguerite",
+        "url": "https://www.astierdevillatte.com/fr/plats-saladiers-coupes/879-product.html",
+        "review_image_url": "https://www.astierdevillatte.com/2842-thickbox_default/product.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色花瓣碗相近，花瓣数和深度无法确定，未核底部。",
+    "detail_image": null
+  },
   "toys-048": {
     "id": "toys-048",
     "status": "verified",
@@ -16963,6 +17603,26 @@
       ]
     },
     "notes": "细颈白釉、外翻口与 A dozen roses 正面题字一致。",
+    "detail_image": null
+  },
+  "toys-049": {
+    "id": "toys-049",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Rectangular Daisy Platter",
+        "url": "https://www.astierdevillatte.com/en/platters-salad-bowls-stands/2293-rectangular-daisy-platter.html",
+        "review_image_url": "https://www.astierdevillatte.com/4866-thickbox_default/rectangular-daisy-platter.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "方盘实物为四角波折，候选为密集细齿边。",
     "detail_image": null
   },
   "toys-050": {
@@ -17003,6 +17663,37 @@
     ],
     "evidence": {},
     "notes": "候选有波浪口沿，不符合直口浮雕碗。",
+    "detail_image": null
+  },
+  "toys-052": {
+    "id": "toys-052",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Simple",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Petit plat rond Simple",
+        "url": "https://www.astierdevillatte.com/fr/plats-saladiers-coupes/2427-petit-sous-pot-simple.html",
+        "review_image_url": "https://www.astierdevillatte.com/7017-thickbox_default/petit-sous-pot-simple.jpg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Astier de Villatte Large Simple Round Platter – A'MAREE'S",
+        "url": "https://www.amarees.com/products/large-round-simple-platter",
+        "review_image_url": "https://www.amarees.com/cdn/shop/files/ASTIER__0034_LargeRoundSimplePlatter.jpg?v=1699925817",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://www.astierdevillatte.com/fr/plats-saladiers-coupes/2427-petit-sous-pot-simple.html",
+        "https://www.amarees.com/products/large-round-simple-platter"
+      ]
+    },
+    "notes": "白色平底、无外翻边、直立圆壁与 Simple 多种尺寸一致，只核系列。",
     "detail_image": null
   },
   "toys-053": {
@@ -17050,6 +17741,26 @@
     ],
     "evidence": {},
     "notes": "检索所得饼干罐为方形。未找到藏品中凸字、黄色圆筒、旋盖和下方开口同时对应的罐子。",
+    "detail_image": null
+  },
+  "toys-055": {
+    "id": "toys-055",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "九周年，打个九折庆祝一下 - 多抓鱼",
+        "url": "https://www.duozhuayu.com/posts/1133?td_dcm=0-1778637600143-1022.10.15&td_ext-std-source=manual&td_featureId=0-1778637600143-1022",
+        "review_image_url": "https://asset.duozhuayu.com/logo.png",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "检索多抓鱼会员礼，未见相同的彩色异形拼图套组，周年活动仅供背景。",
     "detail_image": null
   },
   "toys-056": {
@@ -17209,6 +17920,46 @@
     "notes": "浅蓝烟灰缸内黄裙女孩、香烟和边缘红字相符。",
     "detail_image": null
   },
+  "toys-062": {
+    "id": "toys-062",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "中村萌 ぬいぐるみ「inside us」 | ギャラリー椿 / GALLERY TSUBAKI",
+        "url": "https://gtsubaki.official.ec/items/140340391",
+        "review_image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/cd6849c09bec5b9588d9974baf5b5890.jpg?im=Resize%2Cwidth%3D1200%2Ctype%3Dnormal&imformat=generic&q=90",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "青蓝垂耳、闭眼、手持粉色方卡，候选为尖帽针织形象。",
+    "detail_image": null
+  },
+  "toys-063": {
+    "id": "toys-063",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "奈良美智特展：那些“天真有邪”的小女孩，来上海了_艺术评论_澎湃新闻-The Paper",
+        "url": "https://www.thepaper.cn/newsDetail_forward_16953487",
+        "review_image_url": "https://imagecloud.thepaper.cn/thepaper/image/182/315/113.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "眼神与发型类似奈良美智作品，未找到红棕黄三色头形器物组合。",
+    "detail_image": null
+  },
   "toys-064": {
     "id": "toys-064",
     "status": "verified",
@@ -17286,6 +18037,26 @@
     "notes": "同类西装人物的头部造型和双手姿势不同，无法核实双膝破损、红领带及灰白色面部的版本。",
     "detail_image": null
   },
+  "toys-067": {
+    "id": "toys-067",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "William Sweetlove - Cloned Alligator with sneakers black at 1stDibs | alligator cloned, william alligator",
+        "url": "https://www.1stdibs.com/art/sculptures/figurative-sculptures/william-sweetlove-cloned-alligator-sneakers-black/id-a_2233083/",
+        "review_image_url": "https://a.1stdibscdn.com/archivesE/upload/a_328/1508512921299/Cloned_Alligator_with_sneakers_2013_Bla_master.jpg?auto=webp&disable=upscale&quality=60&width=1318",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色四足造型有平尾与露齿，候选鳄鱼的腿和背部形状不同。",
+    "detail_image": null
+  },
   "toys-068": {
     "id": "toys-068",
     "status": "verified",
@@ -17322,6 +18093,57 @@
       ]
     },
     "notes": "白色坐姿，手举灯泡、另一手撑地与弯曲长尾相符。尺寸来自同款零售页。",
+    "detail_image": null
+  },
+  "toys-069": {
+    "id": "toys-069",
+    "status": "verified",
+    "brand": "Yoshitomo Nara",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Yoshitomo Nara snow dome Aomori dog Miss Forest Prefectural Museum of Art goods | eBay UK",
+        "url": "https://www.ebay.co.uk/itm/176900783659",
+        "review_image_url": "https://i.ebayimg.com/images/g/nHwAAOSwaHpnymUQ/s-l1200.png",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "((現貨)) 日本正版 奈良美智 Yoshitomo Nara 青森犬 森之子 水晶球雪球 | 蝦皮購物",
+        "url": "https://shopee.tw/%28%28%E7%8F%BE%E8%B2%A8%29%29-%E6%97%A5%E6%9C%AC%E6%AD%A3%E7%89%88-%E5%A5%88%E8%89%AF%E7%BE%8E%E6%99%BA-Yoshitomo-Nara-%E9%9D%92%E6%A3%AE%E7%8A%AC-%E6%A3%AE%E4%B9%8B%E5%AD%90-%E6%B0%B4%E6%99%B6%E7%90%83%E9%9B%AA%E7%90%83-i.3480225.17196859979",
+        "review_image_url": "https://down-tw.img.susercontent.com/file/tw-11134207-7r98p-loxpe4utytrr60",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.ebay.co.uk/itm/176900783659",
+        "https://shopee.tw/%28%28%E7%8F%BE%E8%B2%A8%29%29-%E6%97%A5%E6%9C%AC%E6%AD%A3%E7%89%88-%E5%A5%88%E8%89%AF%E7%BE%8E%E6%99%BA-Yoshitomo-Nara-%E9%9D%92%E6%A3%AE%E7%8A%AC-%E6%A3%AE%E4%B9%8B%E5%AD%90-%E6%B0%B4%E6%99%B6%E7%90%83%E9%9B%AA%E7%90%83-i.3480225.17196859979"
+      ]
+    },
+    "notes": "青森犬与树形女孩两款、黄绿与浅蓝底座均对应，前景小犬不另命名，仅核雪景球作者品牌。",
+    "detail_image": null
+  },
+  "toys-070": {
+    "id": "toys-070",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Yoshitomo Nara Shinning Doggy (White) 2015, Limited Edition Figure - Dope! Gallery",
+        "url": "https://dope.gallery/shop/p/shinning-doggy-white-nara",
+        "review_image_url": "https://static1.squarespace.com/static/624c7514b33b0168ade16519/6250453e33969c59b4c0102c/62a6e95cc28e630a44559173/1655105888143/yoshitomo-nara-shinning-doggy-white-1.jpg?format=1500w",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白犬造型部分接近，整组另有碗中人物和多只玩偶，不能统一归属。",
     "detail_image": null
   },
   "toys-071": {
@@ -17626,6 +18448,26 @@
     "notes": "白色机器猫、红蝴蝶结、额头及两颊拼缝和腹部圆形零件相符。仅取转售款名。",
     "detail_image": null
   },
+  "toys-083": {
+    "id": "toys-083",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Kasing Lung - Soy Milk (Labubu Exciting Macarons, Pop Mart) – Toyol Toys",
+        "url": "https://toyoltoys.com/products/kasing-lung-soy-milk-labubu-exciting-macarons-pop-mart",
+        "review_image_url": "https://toyoltoys.com/cdn/shop/files/7C7B7CC0-4EA7-418B-86ED-45845724561A_530x%402x.jpg?v=1748423146",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白绒套人偶为圆耳笑脸，不符候选尖耳齿形。",
+    "detail_image": null
+  },
   "toys-084": {
     "id": "toys-084",
     "status": "verified",
@@ -17697,6 +18539,54 @@
     "notes": "官网绿色横纹罐、浅绿包装的掌状叶及盒底白色横带对应。新闻产品图亦与现有详情图吻合。",
     "detail_image": null
   },
+  "toys-086": {
+    "id": "toys-086",
+    "status": "verified",
+    "brand": "Supreme",
+    "officialName": "Alphabet Vase",
+    "series": "",
+    "year": 2018,
+    "size": "21 × 15 cm (H × W)",
+    "sources": [
+      {
+        "title": "Supreme Alphabet Vase White - SS18 - CN",
+        "url": "https://stockx.com/zh-cn/supreme-alphabet-vase-white",
+        "review_image_url": "https://images.stockx.com/images/Supreme-Alphabet-Vase-White.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=857&q=75&trim=color&updated_at=1623271271&w=1200",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "SUPREME Alphabet F-Word White Ceramic Printed Vase SS'18 | eBay",
+        "url": "https://www.ebay.com/itm/205760572460",
+        "review_image_url": "https://i.ebayimg.com/images/g/C7oAAeSwUIZo3v8U/s-l400.jpg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Ravenel – Lot 096, Supreme x Alphabet Vase",
+        "url": "https://ravenel.com/ravenel-backend/res/userfiles/files/HO1903.pdf#page=94",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/zh-cn/supreme-alphabet-vase-white",
+        "https://www.ebay.com/itm/205760572460",
+        "https://ravenel.com/ravenel-backend/res/userfiles/files/HO1903.pdf#page=94"
+      ],
+      "officialName": [
+        "https://stockx.com/zh-cn/supreme-alphabet-vase-white",
+        "https://www.ebay.com/itm/205760572460",
+        "https://ravenel.com/ravenel-backend/res/userfiles/files/HO1903.pdf#page=94"
+      ],
+      "year": [
+        "https://ravenel.com/ravenel-backend/res/userfiles/files/HO1903.pdf#page=94"
+      ],
+      "size": [
+        "https://ravenel.com/ravenel-backend/res/userfiles/files/HO1903.pdf#page=94"
+      ]
+    },
+    "notes": "白釉外撇口，彩色人物字母及排列与实拍一致，年份与高宽据罗芙奥图录第 096 拍品。",
+    "detail_image": null
+  },
   "toys-087": {
     "id": "toys-087",
     "status": "verified",
@@ -17733,6 +18623,66 @@
       ]
     },
     "notes": "补查到正面绿鸭头、两行字、奶白玻璃与短脚杯座均对应的零售图。原候选普通杯不采用。",
+    "detail_image": null
+  },
+  "toys-088": {
+    "id": "toys-088",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Japan Starbucks Mug Cup NEW EAST WEST 12 lot Hokkaido Kyoto Osaka Okinawa Tokyo | eBay",
+        "url": "https://www.ebay.com/itm/353868175906",
+        "review_image_url": "https://i.ebayimg.com/images/g/JtwAAOSwreVh6hG7/s-l400.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "九杯透明架为独立小插图混排，未见同款杯组。",
+    "detail_image": null
+  },
+  "toys-089": {
+    "id": "toys-089",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Some updates: Mobile Game Leaderboard, APE FEST 2022 Dates, and More | by Bored Ape Yacht Club | Medium",
+        "url": "https://boredapeyachtclub.medium.com/some-updates-mobile-game-leaderboard-ape-fest-2022-dates-and-more-37f4d7302e82",
+        "review_image_url": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2ATCXDuWNvhpp3QZlgTun_IQ.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "纽约活动黄色图形相近，未核到同版水瓶及球套装。",
+    "detail_image": null
+  },
+  "toys-090": {
+    "id": "toys-090",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Action Bronson — TRAP TOYS",
+        "url": "https://www.traptoys.com/water",
+        "review_image_url": "https://images.squarespace-cdn.com/content/v1/56b5bacb01dbae7a44099ad9/1693690291653-I884K1990FBYHWHYVEDF/traptoys_actionbronson_toy_web23.jpg?format=1500w",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "胡须、墨镜等线索不足，未找到相同三人造型及服装。",
     "detail_image": null
   },
   "toys-091": {
@@ -17841,6 +18791,33 @@
     "notes": "同为琥珀色和黑盖，候选瓶体向下收窄，与馆藏下方变宽的圆润分层外形不同。",
     "detail_image": null
   },
+  "toys-095": {
+    "id": "toys-095",
+    "status": "verified",
+    "brand": "Astier de Villatte",
+    "officialName": "Petulla Salad Bowl",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Astier de Villatte Petulla Salad Bowl | Jayson Home",
+        "url": "https://www.jaysonhome.com/products/astier-de-villatte-petulla-salad-bowl",
+        "review_image_url": "https://www.jaysonhome.com/cdn/shop/products/HG157850.jpg?v=1605428727",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.jaysonhome.com/products/astier-de-villatte-petulla-salad-bowl"
+      ],
+      "officialName": [
+        "https://www.jaysonhome.com/products/astier-de-villatte-petulla-salad-bowl"
+      ]
+    },
+    "notes": "细密直棱、小波浪口、浅圈足及碗体曲线吻合 Petulla，未推尺寸。",
+    "detail_image": null
+  },
   "toys-096": {
     "id": "toys-096",
     "status": "probable",
@@ -17879,6 +18856,26 @@
     ],
     "evidence": {},
     "notes": "柱体与手工浮雕不同。",
+    "detail_image": null
+  },
+  "toys-098": {
+    "id": "toys-098",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Astier de Villatte Marguerite／プレート｜皿・器｜オルネ ド フォイユ公式オンラインショップ – Orné de Feuilles",
+        "url": "https://www.ornedefeuilles.com/products/astier-de-villatte-marguerite-assiettes-plates",
+        "review_image_url": "https://www.ornedefeuilles.com/cdn/shop/products/oav3001.jpg?v=1701220069",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "外轮廓近似 Marguerite，实物每瓣内另有细槽，未确定盘型。",
     "detail_image": null
   },
   "toys-099": {
@@ -18054,6 +19051,26 @@
     "notes": "仅核实到大盒的 00:00 包装，缺少同一组合中的 Mojave Ghost 小盒及瓶身依据。",
     "detail_image": null
   },
+  "toys-106": {
+    "id": "toys-106",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "辛党も喜ぶギフト・手土産 “甘くない”お菓子、プロ御用達有名店のお取り寄せ名品を厳選SPURおやつ部トピックス - #SPURおやつ部 | SPUR",
+        "url": "https://spur.hpplus.jp/lifestyle/oyatsu/2024-05-31-pxPX6A/",
+        "review_image_url": "https://img-spur.hpplus.jp/article/parts/image/db/db572eaa-a384-42cb-a95a-ab2188e48970-899x899.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深青圆盒内页有 IMPROVISÉ 及 SPONTANEOUS MORE OR LESS，未匹配同款包装。",
+    "detail_image": null
+  },
   "toys-107": {
     "id": "toys-107",
     "status": "probable",
@@ -18114,6 +19131,26 @@
     "notes": "上层三只与 BFF 相近，来源未包括下方两只，不能覆盖整组。",
     "detail_image": null
   },
+  "toys-110": {
+    "id": "toys-110",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Toys | Ty Beanie Baby Vintage Hello Kitty The Striped Hello Kitty Plush 55 Inch | Poshmark",
+        "url": "https://poshmark.ca/listing/Ty-Beanie-Baby-Vintage-Hello-Kitty-the-Striped-Hello-Kitty-Plush-55-inch-6aa5e92a18ac602d6b850146",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/09/12/6aa5e92a18ac602d6b850146/l_6aa5e92aa1bf20783581e224.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "红白条纹、围裙与小圆帽不符候选彩虹蝴蝶结。",
+    "detail_image": null
+  },
   "toys-111": {
     "id": "toys-111",
     "status": "verified",
@@ -18147,6 +19184,26 @@
       ]
     },
     "notes": "五层红色旋转抽屉、脚轮和纵向白色标志跨层分布相符。",
+    "detail_image": null
+  },
+  "toys-112": {
+    "id": "toys-112",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Fisher-Price x André Saraiva 4-Figure Collection | Mattel Creations",
+        "url": "https://creations.mattel.com/pages/fisher-price-andre-saraiva-4-figure-collection",
+        "review_image_url": "https://creations.mattel.com/cdn/shop/files/FPxAndreSaraiva_Drop_Image-08_JGP24_D.jpg?v=1770232067",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "两个坐姿人偶加彩绘球瓶，检索未核到相同组合。",
     "detail_image": null
   },
   "toys-113": {
@@ -18197,6 +19254,66 @@
     ],
     "evidence": {},
     "notes": "同为双座书挡，但品牌页为白色，无法确认灰色版本。",
+    "detail_image": null
+  },
+  "toys-115": {
+    "id": "toys-115",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Wall Mounted Display Case for 100 LEGO Minifigures – Clear Acrylic — iDisplayit.com",
+        "url": "https://www.idisplayit.com/collections/display-cases-for-lego/products/100-lego-minifigures-wall-display-case?country=JP",
+        "review_image_url": "https://www.idisplayit.com/cdn/shop/files/lego-100-minifigure-wall-display-case-01_1200x1200.jpg?v=1758561834",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "五层白色陈列盒与候选黑色挂架不同，不能由人物标志推定盒子品牌。",
+    "detail_image": null
+  },
+  "toys-116": {
+    "id": "toys-116",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Silhouette Pin Display Case | Americanflat",
+        "url": "https://americanflat.com/products/silhouette-pin-display-case-copy",
+        "review_image_url": "https://americanflat.com/cdn/shop/files/MP-MDF-PIN-1585-BLACK.png?v=1781579704&width=1200",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深木框内密集旅行徽章为个人组合，没有同框同排列的商品。",
+    "detail_image": null
+  },
+  "toys-117": {
+    "id": "toys-117",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "International Collectors Association | Collectible Magnets",
+        "url": "https://www.internationalcollectorsassociation.com/pages/categories/magnets.php",
+        "review_image_url": "https://internationalcollectorsassociation.com/ms-icon-150x150.png",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "旅行磁贴为跨地区混合集合，协会资料仅作背景，未能核到整组商品。",
     "detail_image": null
   },
   "toys-118": {
