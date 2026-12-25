@@ -2583,6 +2583,26 @@
       }
     }
   },
+  "batch2-331": {
+    "id": "batch2-331",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.2ndstreet.jp/goods/detail/goodsId/2337013633900/shopsId/31184",
+        "title": "STUSSY(ステューシー) / 24SS/GORE TEX M-65 JACKET/ナイロンジャケット/S/ナイロン/PNK | 古着の販売・通販ならセカンドストリート",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn2.2ndstreet.jp/img/pc/goods/233701/36/33900/1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "多口袋轮廓相似，候选色调和正面细节仍需核对。",
+    "detail_image": null
+  },
   "batch2-356": {
     "id": "batch2-356",
     "status": "unresolved",
@@ -2619,6 +2639,157 @@
     ],
     "evidence": {},
     "notes": "棕色灯芯绒候选为球队标。",
+    "detail_image": null
+  },
+  "batch2-361": {
+    "id": "batch2-361",
+    "status": "verified",
+    "brand": "Hermès",
+    "officialName": "Space Derby scarf 90",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.hermes.com/sg/en/product/space-derby-scarf-90-H003573Sv03/",
+        "title": "Space Derby scarf 90 | Hermès Singapore",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://assets.hermes.com/is/image/hermesproduct/space-derby-scarf-90--003573S%2003-flat-1-300-0-1000-1000_g.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.hermes.com/sg/en/product/space-derby-scarf-90-H003573Sv03/"
+      ],
+      "officialName": [
+        "https://www.hermes.com/sg/en/product/space-derby-scarf-90-H003573Sv03/"
+      ]
+    },
+    "notes": "品牌图中的深蓝星空、亮色斜带、飞马和左下文字一致。90 为官网名称一部分，不另推定实际尺寸。",
+    "detail_image": null
+  },
+  "batch2-366": {
+    "id": "batch2-366",
+    "status": "verified",
+    "brand": "Supreme",
+    "officialName": "",
+    "series": "Supreme × SealLine Discovery Dry Bag",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/supreme-sealline-discovery-dry-bag-20l-red",
+        "title": "Supreme SealLine Discovery Dry Bag 20L Red - SS19 - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Supreme-SealLine-Discovery-Dry-Bag-20L-Red.jpg?bg=FFFFFF&dpr=2&fit=fill&h=384&q=57&trim=color&updated_at=1626309971&w=576"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://stockx.com/supreme-sealline-discovery-dry-bag-20l-red"
+      ],
+      "series": [
+        "https://stockx.com/supreme-sealline-discovery-dry-bag-20l-red"
+      ]
+    },
+    "notes": "红色卷口袋、黑色气阀、白色纵排字标与黑肩带一致。缺少比例参照，仅录联名系列。",
+    "detail_image": null
+  },
+  "batch2-375": {
+    "id": "batch2-375",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ikea.com/jp/en/p/eftertraeda-bag-pink-40608355/",
+        "title": "EFTERTRÄDA bag, pink - IKEA",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.ikea.com/jp/en/images/products/eftertraeda-bag-pink__1391222_pe965725_s5.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "官网粉色 EFTERTRÄDA 是同色长柄、大字标。馆藏是黑短柄并有标签，原款名需复核。",
+    "detail_image": null
+  },
+  "batch2-381": {
+    "id": "batch2-381",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.shopping.yahoo.co.jp/lifecoorde/pc-ikea031.html",
+        "title": "イケア（IKEA） トートバッグ EFTERTRADA エフテルトレーダ 1袋 綿ホワイトバッグ エコバッグ : Life Coorde - 通販 - Yahoo!ショッピング",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/lifecoorde_pc-ikea031_3"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色候选是白色提手，和馆藏的黑色提手及小黑标不符。",
+    "detail_image": null
+  },
+  "batch2-383": {
+    "id": "batch2-383",
+    "status": "verified",
+    "brand": "Brigitte Tanaka",
+    "officialName": "Dandelion Florist Organza Bag",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://kyojournal.com/products/brigitte-tanaka-dandelion-florist-organza-bag",
+        "title": "Brigitte Tanaka DANDELION FLORIST ORGANZA BAG – kyo journal",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://kyojournal.com/cdn/shop/files/fleuriste-vert_1000x_e69f2689-b541-4a00-9089-9631a5c05305_1200x1200.webp?v=1718897863"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://kyojournal.com/products/brigitte-tanaka-dandelion-florist-organza-bag"
+      ],
+      "officialName": [
+        "https://kyojournal.com/products/brigitte-tanaka-dandelion-florist-organza-bag"
+      ]
+    },
+    "notes": "透明包的黄色蒲公英、绿色花店字样及其下的地址行对应。",
+    "detail_image": null
+  },
+  "batch2-385": {
+    "id": "batch2-385",
+    "status": "verified",
+    "brand": "Klättermusen",
+    "officialName": "Hrid WP Accessory Bag 1.5L",
+    "series": "",
+    "year": "",
+    "size": "1.5 L",
+    "sources": [
+      {
+        "url": "https://www.outsidersstore.com/products/klattermusen-hrid-wp-accessory-bag-1-5l-882154-monkshood-blue",
+        "title": "Klattermusen Hrid Wp Accessory Bag 1.5L - Monkshood Blue – Outsiders Store UK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.outsidersstore.com/cdn/shop/files/882154940_OS.jpg?v=1694690353"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.outsidersstore.com/products/klattermusen-hrid-wp-accessory-bag-1-5l-882154-monkshood-blue"
+      ],
+      "officialName": [
+        "https://www.outsidersstore.com/products/klattermusen-hrid-wp-accessory-bag-1-5l-882154-monkshood-blue"
+      ],
+      "size": [
+        "https://www.outsidersstore.com/products/klattermusen-hrid-wp-accessory-bag-1-5l-882154-monkshood-blue"
+      ]
+    },
+    "notes": "深蓝斜盖、黑色网袋、亮色绳带与红色提环相符。零售标题拼作 Hrid，与目录 name 的 HRUD 有别。",
     "detail_image": null
   },
   "cr-001": {
@@ -3706,6 +3877,730 @@
       ]
     },
     "notes": "黑色多层曲线鞋面、亮面黑饰片、鞋侧 1000 与联名款 M1000AD1 对应。",
+    "detail_image": null
+  },
+  "today-109": {
+    "id": "today-109",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/itm/165323486898",
+        "title": "Disney X Junk Food Lakers 2020 NBA Finals Champions Mickey T-Shirt Sz Womens M | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/YEwAAOSwTT5iAeSK/s-l1200.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为夺冠主题，候选领口与底部年份排字有别，无法确认同一版型。",
+    "detail_image": null
+  },
+  "today-117": {
+    "id": "today-117",
+    "status": "verified",
+    "brand": "Loewe",
+    "officialName": "",
+    "series": "Loewe × Disney Dumbo",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/LOEWE-x-Disney-Dumbo-the-Flying-Elephant-Crewneck-Sweatshirt-in-Navy-Womens-L-680960dd4206440e24cd4d85",
+        "title": "Loewe | Tops | Loewe X Disney Dumbo The Flying Elephant Crewneck Sweatshirt In Navy Womens L | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2025/04/23/680960dd4206440e24cd4d85/m_wp_6809612ab9449168e45ac6a2.webp"
+      },
+      {
+        "url": "https://www.vogue.fr/fashion/galerie/loewe-dumbo-inspired-capsule-collection",
+        "title": "Loewe Dumbo-inspired capsule collection | Vogue France",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://poshmark.com/listing/LOEWE-x-Disney-Dumbo-the-Flying-Elephant-Crewneck-Sweatshirt-in-Navy-Womens-L-680960dd4206440e24cd4d85"
+      ],
+      "series": [
+        "https://poshmark.com/listing/LOEWE-x-Disney-Dumbo-the-Flying-Elephant-Crewneck-Sweatshirt-in-Navy-Womens-L-680960dd4206440e24cd4d85"
+      ]
+    },
+    "notes": "海军蓝圆领、领下三角线、飞象和小老鼠的姿态及配色吻合。",
+    "detail_image": null
+  },
+  "today-236": {
+    "id": "today-236",
+    "status": "verified",
+    "brand": "Arc’teryx",
+    "officialName": "Alpha Lightweight Jacket",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shop.refalt.com/items/99608482",
+        "title": "ARC'TERYX [アークテリクス正規代理店] Alpha Lightweight Jacket Men's [X000007728] アルファ ライトウェイト ジャケット メンズ・雪山・クライミング・防水・防風・GORE-TEX・スキー・スノーボード・アウトドア・MEN'S [2025SS] | refalt online store",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/4588ee2ca73827087eb35201cee2ace2.jpg?im=Resize%2Cwidth%3D640%2Ctype%3Dnormal&imformat=generic&q=90"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://shop.refalt.com/items/99608482"
+      ],
+      "officialName": [
+        "https://shop.refalt.com/items/99608482"
+      ]
+    },
+    "notes": "黑色连帽硬壳，左胸标、胸袋拉链与左袖袋的相对位置一致。",
+    "detail_image": null
+  },
+  "today-248": {
+    "id": "today-248",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mytheresa.com/ca/en/women/jacquemus-la-veste-dhomme-blazer-pink-p00768981",
+        "title": "La Veste d’Homme blazer in pink - Jacquemus | Mytheresa",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mytheresa.com/image/1094/1238/100/92/P00768981.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色条纹近似，但门襟、袖口和衣袋排布无法对应。",
+    "detail_image": null
+  },
+  "today-257": {
+    "id": "today-257",
+    "status": "verified",
+    "brand": "Saint Laurent",
+    "officialName": "Teddy Jacket",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/90561404-saint-laurent-paris-saint-laurent-teddy-jacket-black",
+        "title": "Saint Laurent Paris Saint Laurent Teddy Jacket - Black | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/temp/48751c2e64b040978dc30834f6c9999c?auto=format"
+      },
+      {
+        "url": "https://fetching.co.kr/product/42782906",
+        "title": "생 로랑 테디 자켓 울 24P354718Y180W1070 | 생로랑 | 페칭 FETCHING",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.grailed.com/listings/90561404-saint-laurent-paris-saint-laurent-teddy-jacket-black"
+      ],
+      "officialName": [
+        "https://www.grailed.com/listings/90561404-saint-laurent-paris-saint-laurent-teddy-jacket-black"
+      ]
+    },
+    "notes": "黑色棒球领、双肩弧形白条、白色斜袋口和下摆条纹相符。",
+    "detail_image": null
+  },
+  "today-260": {
+    "id": "today-260",
+    "status": "verified",
+    "brand": "Sea, New York",
+    "officialName": "Demi Jacket",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://sea-ny.com/products/demi-jacket",
+        "title": "Demi Jacket – Sea, New York",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://sea-ny.com/cdn/shop/files/PF24-096-BLUE-12.jpg?v=1768864695&width=2000"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://sea-ny.com/products/demi-jacket"
+      ],
+      "officialName": [
+        "https://sea-ny.com/products/demi-jacket"
+      ]
+    },
+    "notes": "品牌图的棕色领、藏蓝底与两侧鹿、鱼线绣分布吻合。",
+    "detail_image": null
+  },
+  "today-392": {
+    "id": "today-392",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://imissyouvintage.com/products/celine-brown-leather-medium-box-bag-1",
+        "title": "Celine Brown Leather Medium Box Bag – I MISS YOU VINTAGE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://imissyouvintage.com/cdn/shop/files/celineboxbrown3_1100x.jpg?v=1745375113"
+      }
+    ],
+    "evidence": {},
+    "notes": "同色翻盖但锁扣形制与馆藏横杆扣不同。",
+    "detail_image": null
+  },
+  "today-393": {
+    "id": "today-393",
+    "status": "verified",
+    "brand": "Celine",
+    "officialName": "",
+    "series": "Classic Box",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://luxeitfwd.com.au/products/celine-classic-box-bag-medium181021",
+        "title": "Celine Classic Box Bag Medium – Luxe.It.Fwd",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://luxeitfwd.com.au/cdn/shop/files/c10174ce_celine_classic_box_bag_medium_front_strap.jpg?v=1756663036"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://luxeitfwd.com.au/products/celine-classic-box-bag-medium181021"
+      ],
+      "series": [
+        "https://luxeitfwd.com.au/products/celine-classic-box-bag-medium181021"
+      ]
+    },
+    "notes": "黑色平滑翻盖、分段金色长方扣与细肩带一致。没有比例参照，未取尺寸。",
+    "detail_image": null
+  },
+  "today-394": {
+    "id": "today-394",
+    "status": "verified",
+    "brand": "Celine",
+    "officialName": "",
+    "series": "Frame",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fashionphile.com/p/celine-shiny-smooth-calfskin-medium-frame-shoulder-bag-grege-storm-1130383",
+        "title": "Celine Shiny Smooth Calfskin Medium Frame Shoulder Bag Grege Storm 1130383 – FASHIONPHILE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.fashionphile.com/cdn/shop/files/750662e7ce78781f544f36fcb62e293b.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.fashionphile.com/p/celine-shiny-smooth-calfskin-medium-frame-shoulder-bag-grege-storm-1130383"
+      ],
+      "series": [
+        "https://www.fashionphile.com/p/celine-shiny-smooth-calfskin-medium-frame-shoulder-bag-grege-storm-1130383"
+      ]
+    },
+    "notes": "浅米色框、灰色长方形翻盖、下方居中的小字标和宽背带吻合。未推定尺寸。",
+    "detail_image": null
+  },
+  "today-395": {
+    "id": "today-395",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.therealreal.com/products/women/handbags/handle-bags/celine-cartable-pillow-bag-w-slash-tags",
+        "title": "Celine Céline Cartable Pillow Bag w/ Tags - Grey Handle Bags, Handbags - CEL38056 | The RealReal",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://product-images.therealreal.com/CEL38056_1_enlarged.jpg?auto=webp&width=3840"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰褐软包有相近的中央包扣，但候选多出 V 形皮带。",
+    "detail_image": null
+  },
+  "today-396": {
+    "id": "today-396",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.ebay.com/b/CHANEL-Classic-Flap-Bags-Handbags-for-Women/169291/bn_97735329",
+        "title": "CHANEL Classic Flap Bags & Handbags for Women for sale | eBay",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://i.ebayimg.com/images/g/5bkAAeSwCBZppPDe/s-l1200.webp"
+      }
+    ],
+    "evidence": {},
+    "notes": "棕色菱格相似，但列表图的锁片、皮面光泽和翻盖比例不足以确认版本。",
+    "detail_image": null
+  },
+  "today-398": {
+    "id": "today-398",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.yoogiscloset.com/631949-chanel-white-quilted-leather-small-gabrielle-bucket-bag.html",
+        "title": "Chanel White Quilted Leather Small Gabrielle Bucket Bag | Yoogi's Closet",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://backend.yoogiscloset.com/media/catalog/product/6/3/631949_01.jpg?bg-color=255%2C255%2C255&fit=bounds&height=840&quality=80&width=630"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为黑白拼接，候选的绗缝在下方且配金色扣，与馆藏相反。",
+    "detail_image": null
+  },
+  "today-399": {
+    "id": "today-399",
+    "status": "verified",
+    "brand": "Chanel",
+    "officialName": "Heart Mini Flap Bag",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://madisonavenuecouture.com/products/chanel-heart-mini-flap-bag-black-lambskin-antique-gold-hardware",
+        "title": "Chanel Heart Mini Flap Bag Black Lambskin Antique Gold Hardware",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://madisonavenuecouture.com/cdn/shop/files/C-M255-230406-1-02_9b39ee88-7bc0-4544-8f14-c07593f051ba_1024x1024.jpg?v=1738972838"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://madisonavenuecouture.com/products/chanel-heart-mini-flap-bag-black-lambskin-antique-gold-hardware"
+      ],
+      "officialName": [
+        "https://madisonavenuecouture.com/products/chanel-heart-mini-flap-bag-black-lambskin-antique-gold-hardware"
+      ]
+    },
+    "notes": "黑色菱格小翻盖、皮穿链及心形双 C 扣一致。",
+    "detail_image": null
+  },
+  "today-407": {
+    "id": "today-407",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://lovedbags.fi/product/chanel-classic-mini-square-black-cghw/?srsltid=AfmBOorPTR4fjMH5QGZ3fIWjpYWAKa4NfQ3CRG4DIo3oUXZBTb4JOY6U",
+        "title": "Chanel Classic Mini Square Black Lambskin CGHW - LovedBags",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://lovedbags.fi/wp-content/uploads/2024/08/IMG_4413_jpg-scaled.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色菱格与扣形接近，候选为方形迷你款，绗缝行数和包形仍存疑。",
+    "detail_image": null
+  },
+  "today-408": {
+    "id": "today-408",
+    "status": "verified",
+    "brand": "Chanel",
+    "officialName": "",
+    "series": "Chanel 22",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://precious.jp/articles/-/33983",
+        "title": "シャネルから待望の新アイコンバッグがデビュー！クリエイションの年を冠した記念すべき「シャネル 22」をチェック | Precious.jp（プレシャス）",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://precious.ismcdn.jp/mwimgs/f/8/1440mw/img_f8daa954aa6f7fcaef518895c0436ffa384070.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://precious.jp/articles/-/33983"
+      ],
+      "series": [
+        "https://precious.jp/articles/-/33983"
+      ]
+    },
+    "notes": "黑色软袋、斜菱纹、正面金色字母和穿皮链位置一致。",
+    "detail_image": null
+  },
+  "today-411": {
+    "id": "today-411",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lyst.com/bags/loewe-cylinder-pocket/",
+        "title": "Loewe Shoulder bags for Women | Online Sale up to 30% off | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/1200/630/tr/photos/marais/56381f7f/loewe-NATURAL-Cylinder-Pocket.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "编织和皮革拼接比例、肩带连接位置不符。",
+    "detail_image": null
+  },
+  "today-412": {
+    "id": "today-412",
+    "status": "verified",
+    "brand": "Louis Vuitton",
+    "officialName": "Petite Malle Monogram",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://luxeitfwd.com.au/products/louis-vuitton-petite-malle-monogram04032024",
+        "title": "Louis Vuitton Petite Malle Monogram – Luxe.It.Fwd",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://luxeitfwd.com.au/cdn/shop/files/img_2226-photoroom_2.jpg?v=1757211804"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://luxeitfwd.com.au/products/louis-vuitton-petite-malle-monogram04032024"
+      ],
+      "officialName": [
+        "https://luxeitfwd.com.au/products/louis-vuitton-petite-malle-monogram04032024"
+      ]
+    },
+    "notes": "硬箱包角、横排三锁、中央皮袢和右下红叉与 Monogram Petite Malle 相符。目录 name 含 Souple，与图和原 officialName 有出入，待所有者复核。",
+    "detail_image": null
+  },
+  "today-413": {
+    "id": "today-413",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/louis-vuitton-lv-ski-bumbag-cream-brown",
+        "title": "Louis Vuitton LV SKI Bumbag Cream/Brown in Shearling/Cowhide Leather with Gold-tone - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Louis-Vuitton-LV-SKI-Bumbag-Cream-Brown.jpg?bg=FFFFFF&dpr=3&fit=fill&h=384&q=41&trim=color&trimcolor=ffffff&updated_at=1698238157&w=576"
+      }
+    ],
+    "evidence": {},
+    "notes": "羊羔绒和图案相似，无法由这一面核对拉链、肩带与皮袢。",
+    "detail_image": null
+  },
+  "today-414": {
+    "id": "today-414",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lyst.com/shop/trends/mens-lemaire-croissant-bags/",
+        "title": "Lemaire Croissant Bags for Men - Up to 55% off | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/400/500/tr/photos/lvr/5f6ca62d/lemaire-designer-Sugar-Brown-Large-Croissant-Leather-Crossbody-Bag.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "有类似弯月分片，但缺少同款小标和拉绳的证据。",
+    "detail_image": null
+  },
+  "today-415": {
+    "id": "today-415",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://litselect.com/products/lemaire-medium-soft-game-bag-%E4%B8%AD%E8%99%9F-%E6%B5%81%E6%B5%AA%E5%8C%85-1",
+        "title": "Lemaire Medium Soft Game Bag 中號 流浪包 – LIT select",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://litselect.com/cdn/shop/files/IMG_9764.webp?v=1768540708&width=1946"
+      }
+    ],
+    "evidence": {},
+    "notes": "相近的绗缝轮廓，候选标注为中号，未核实小号及同色。",
+    "detail_image": null
+  },
+  "today-418": {
+    "id": "today-418",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hbx.com/women/brands/loewe/small-basket-bag-natural-tan",
+        "title": "Loewe - Small Basket Bag | HBX",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A/s3.store.hypebeast.com/media/image/3e/9a/bag_8_1-eb1218aab67ad6963f25fb2eb5ab.jpg?fit=max&q=90&w=1080"
+      }
+    ],
+    "evidence": {},
+    "notes": "草编与棕色皮牌相似，不能从角度判定皮牌所处位置和手柄固定方式。",
+    "detail_image": null
+  },
+  "today-422": {
+    "id": "today-422",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/92fcd1ef_story-mfg-peace-crochet-knit-cotton-messenger-bag_story-mfg",
+        "title": "Story Mfg. - Peace Crochet-Knit Cotton Messenger Bag Story Mfg.",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/256300f4-1209-426f-841a-696673648495/image.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "有相同的钩织图案元素，但横条配色与排列不符。",
+    "detail_image": null
+  },
+  "today-423": {
+    "id": "today-423",
+    "status": "verified",
+    "brand": "Thom Browne",
+    "officialName": "Black Penguin Bag",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.bonhams.com/auction/31485/lot/61/thom-browne-a-black-penguin-bag-autumnwinter-2017-runway-look-35-includes-luggage-tag/",
+        "title": "Bonhams : Thom Browne: a Black Penguin Bag Autumn/Winter 2017, Runway Look 35 (includes luggage tag)",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images1.bonhams.com/image?src=Images%2Flive%2F2025-10%2F08%2F25770125-1-3.jpg&width=580"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.bonhams.com/auction/31485/lot/61/thom-browne-a-black-penguin-bag-autumnwinter-2017-runway-look-35-includes-luggage-tag/"
+      ],
+      "officialName": [
+        "https://www.bonhams.com/auction/31485/lot/61/thom-browne-a-black-penguin-bag-autumnwinter-2017-runway-look-35-includes-luggage-tag/"
+      ]
+    },
+    "notes": "拍卖图可见同一黑色立体企鹅、翅膀、脚和背带。没有据秀季推断藏品年份。",
+    "detail_image": null
+  },
+  "today-425": {
+    "id": "today-425",
+    "status": "verified",
+    "brand": "Miu Miu",
+    "officialName": "",
+    "series": "Beau",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/miu-miu-large-contrast-beau-bag-briarwood-white-5bb117-2ibp-f03xh",
+        "title": "Buy Miu Miu Large Contrast Beau Bag 'Briarwood/White' - 5BB117 2IBP F03XH | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/109/106/847/original/1595111_01.jpg.jpeg?action=crop&width=750"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/apparel/miu-miu-large-contrast-beau-bag-briarwood-white-5bb117-2ibp-f03xh"
+      ],
+      "series": [
+        "https://www.goat.com/apparel/miu-miu-large-contrast-beau-bag-briarwood-white-5bb117-2ibp-f03xh"
+      ]
+    },
+    "notes": "深棕矩形包、白色滚边与长提手、同色压字匹配。馆藏额外挂件不计入款名。",
+    "detail_image": null
+  },
+  "today-427": {
+    "id": "today-427",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://mashalyfootwear.com/products/miu-miu-logo-cylindrical-shoulder-bag-navy",
+        "title": "Miu Miu Logo Cylindrical Shoulder Bag - Navy – Mashaly Footwear",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://mashalyfootwear.com/cdn/shop/files/Gemini_Generated_Image_wredgowredgowred.png?v=1758417236"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为深蓝白边，候选正面是金色小字，未见馆藏的同色大字。",
+    "detail_image": null
+  },
+  "today-463": {
+    "id": "today-463",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.jolicloset.com/de/marken-damen/dior/taschen/handtaschen/groe-canvas-tote-tasche-christian-dior-oblique-in-marineblau--1591353",
+        "title": "Große Canvas-Tote-Tasche Christian Dior Oblique in Marineblau Leinwand ref.1591353 - Joli Closet",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn1.jolicloset.com/img4/full/2024/09/1591353-4.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "海军蓝印纹相近，但定制文字为 NAOMI，无法确认同尺寸同款。",
+    "detail_image": null
+  },
+  "today-464": {
+    "id": "today-464",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://puzzlesegypt.com/nl/products/dior-book-tote-medium-canvas-bag-2",
+        "title": "Dior Book Tote Medium Canvas Bag",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://puzzlesegypt.com/cdn/shop/files/524_22303316-8693-4c7d-8263-cf1e258822f4_702x.png?v=1702469537"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉色图案相近，文字带和挂饰不符，尺寸也未核实。",
+    "detail_image": null
+  },
+  "today-495": {
+    "id": "today-495",
+    "status": "verified",
+    "brand": "Louis Vuitton",
+    "officialName": "",
+    "series": "LV × The Darjeeling Limited",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://genicpress.com/1937320/",
+        "title": "ルイ・ヴィトン 2026春夏メンズコレクション「LV × ザ・ダージリン リミテッド」新作バッグ＆レザーグッズ全貌！野生動物モチーフの限定アイテム - GENIC PRESS(ジェニックプレス)",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.genicpress.com/2026/01/28/000002252.000060591/img/562fecf723e6c82a48051b615b26fbda8064af4556812bac084c0398f9f78376.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://genicpress.com/1937320/"
+      ],
+      "series": [
+        "https://genicpress.com/1937320/"
+      ]
+    },
+    "notes": "棕棋盘格、橙色横条和绿色疣猪图样逐一吻合。仅取发布资料标明的系列。",
+    "detail_image": null
+  },
+  "today-497": {
+    "id": "today-497",
+    "status": "verified",
+    "brand": "Louis Vuitton",
+    "officialName": "护照套",
+    "series": "LV × The Darjeeling Limited",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.louisvuitton.cn/zhs-cn/products/passport-cover-x-the-darjeeling-limited-damier-other-nvprod7260139v/N40872",
+        "title": "护照套 - LV X THE DARJEELING LIMITED 系列 - LVDamier Other | 路易威登LOUIS VUITTON官方线上旗舰店",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.louisvuitton.cn/images/is/image/lv/1/PP_VP_L/%E8%B7%AF%E6%98%93%E5%A8%81%E7%99%BB-%E6%8A%A4%E7%85%A7%E5%A5%97-lv-x-the-darjeeling-limited-%E7%B3%BB%E5%88%97-damier-other-%E6%97%85%E8%A1%8C%E7%94%A8%E5%93%81--N40872_PM1_Side%20view.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.louisvuitton.cn/zhs-cn/products/passport-cover-x-the-darjeeling-limited-damier-other-nvprod7260139v/N40872"
+      ],
+      "officialName": [
+        "https://www.louisvuitton.cn/zhs-cn/products/passport-cover-x-the-darjeeling-limited-damier-other-nvprod7260139v/N40872"
+      ],
+      "series": [
+        "https://www.louisvuitton.cn/zhs-cn/products/passport-cover-x-the-darjeeling-limited-damier-other-nvprod7260139v/N40872"
+      ]
+    },
+    "notes": "品牌图可对上棕棋盘格、四棵棕榈树、羚羊、象及底部 L.V. 字样。",
+    "detail_image": null
+  },
+  "today-498": {
+    "id": "today-498",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://stockx.com/louis-vuitton-by-tyler-the-creator-card-holder-chocolate-craggy-monogram",
+        "title": "Louis Vuitton by Tyler, the Creator Card Holder Chocolate Craggy Monogram in Coated Canvas - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Louis-Vuitton-by-Tyler-the-Creator-Card-Holder-Chocolate-Craggy-Monogram.jpg?bg=FFFFFF&dpr=1&fit=fill&h=857&q=60&trim=color&trimcolor=ffffff&updated_at=1711131055&w=1200"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选卡夹顶部为浅橙色且中央有 LV，馆藏黄边中央为小动物。可能只是正反面差异，暂缓。",
+    "detail_image": null
+  },
+  "today-499": {
+    "id": "today-499",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.thombrowne.com/products/pebble-grain-hector-single-card-holder-uaw085a-00198-250",
+        "title": "Pebble Grain Hector Single Card Holder | Thom Browne",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.thombrowne.com/cdn/shop/files/UAW085A-00198-250_V4.jpg?v=1761120691&width=600"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌页只见近似的象牙白皮面与织带细节，不能确认是否为 Hector 款。",
     "detail_image": null
   },
   "toys-001": {
@@ -5113,13 +6008,24 @@
   },
   "toys-087": {
     "id": "toys-087",
-    "status": "probable",
-    "brand": "",
-    "officialName": "",
+    "status": "verified",
+    "brand": "Human Made",
+    "officialName": "Milk Glass Pedestal Mug",
     "series": "",
     "year": "",
     "size": "",
     "sources": [
+      {
+        "url": "https://gangstamarket.com/?pid=164595559",
+        "title": "HUMAN MADE (ヒューマンメイド) / MILK GLASS PEDESTAL MUG - GANGSTA MARKET ギャングスタ マーケット",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://img08.shop-pro.jp/PA01202/301/product/164595559.jpg?cmsp_timestamp=20211105182523"
+      },
+      {
+        "url": "https://item.rakuten.co.jp/ec-union3/mh240802-6/",
+        "title": "楽天市場 HUMAN MADE MILK GLASS MUG ヒューマンメイド ミルクグラスマグカップ 南堀江店中古 ：union3 楽天市場店",
+        "accessed": "2026-12-25"
+      },
       {
         "url": "https://www.goat.com/en-gb/apparel/human-made-coffee-mug-white-hm28gd075-whit",
         "title": "Buy Human Made Coffee Mug 'White' - HM28GD075 WHIT | GOAT UK",
@@ -5127,8 +6033,15 @@
         "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/105/647/449/original/1518977_01.jpg.jpeg?action=crop&width=750"
       }
     ],
-    "evidence": {},
-    "notes": "杯身造型与鸭子朝向不同。",
+    "evidence": {
+      "brand": [
+        "https://gangstamarket.com/?pid=164595559"
+      ],
+      "officialName": [
+        "https://gangstamarket.com/?pid=164595559"
+      ]
+    },
+    "notes": "补查到正面绿鸭头、两行字、奶白玻璃与短脚杯座均对应的零售图。原候选普通杯不采用。",
     "detail_image": null
   },
   "toys-091": {
