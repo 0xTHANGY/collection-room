@@ -58,6 +58,80 @@
     "notes": "热狗与文字版式相近，但零售图为白底，未找到同一黑色版本。",
     "detail_image": null
   },
+  "batch2-003": {
+    "id": "batch2-003",
+    "status": "verified",
+    "brand": "American Vintage",
+    "officialName": "Women's trousers Gybay",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Vintage Women's trousers Gybay | King's Cross",
+        "url": "https://www.kingscross.co.uk/shop/product/womens-trousers-gybay-americanvintage-61d454",
+        "review_image_url": "https://www.americanvintage-store.com/dw/image/v2/BGNV_PRD/on/demandware.static/-/Sites-master-catalog/default/dw6437cf08/images/productPictures/E26/GYB10AE26/GYB10AE26-ODY-2-large.jpg",
+        "accessed": "2026-12-25"
+      },
+      {
+        "title": "Women's trousers Gybay - ODYSSEE Blue - E26 | American Vintage Belgium",
+        "url": "https://www.americanvintage-store.com/be/en/GYB10AE26-ODY.html",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.kingscross.co.uk/shop/product/womens-trousers-gybay-americanvintage-61d454",
+        "https://www.americanvintage-store.com/be/en/GYB10AE26-ODY.html"
+      ],
+      "officialName": [
+        "https://www.kingscross.co.uk/shop/product/womens-trousers-gybay-americanvintage-61d454",
+        "https://www.americanvintage-store.com/be/en/GYB10AE26-ODY.html"
+      ]
+    },
+    "notes": "深蓝技术面料、白色侧嵌条及蓝色双行标一致，图源货号 GYB10AE26 对应品牌页面。",
+    "detail_image": null
+  },
+  "batch2-004": {
+    "id": "batch2-004",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Vintage UGYNO PANT Black | BSTN Store",
+        "url": "https://www.bstn.com/dk_da/p/american-vintage-ugyno-pant-ugy10ah25-rayures-lierre-0340431",
+        "review_image_url": "https://img.bstn.com/eyJidWNrZXQiOiJic3RuLWltYWdlLXNlcnZlciIsImtleSI6ImNhdGFsb2cvcHJvZHVjdC9VR1kxMEFIMjUtUkFZVVJFUy1MSUVSUkUvVUdZMTBBSDI1LVJBWVVSRVMtTElFUlJFLTAzLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb250YWluIiwid2lkdGgiOjU4MCwiaGVpZ2h0Ijo3MjUsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深青宽腿轮廓接近，无法核对细条纹。",
+    "detail_image": null
+  },
+  "batch2-005": {
+    "id": "batch2-005",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Bottoms – Only NY",
+        "url": "https://onlyny.com/collections/bottoms",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0920/5284/collections/Screenshot_2023-09-12_at_2.47.55_PM.png?v=1725552798",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄色宽裤与棕色多袋款不同，缺可查货号。",
+    "detail_image": null
+  },
   "batch2-006": {
     "id": "batch2-006",
     "status": "probable",
@@ -253,6 +327,26 @@
     ],
     "evidence": {},
     "notes": "黑色平驳领单排扣相近，门襟遮挡，口袋及扣数难核。",
+    "detail_image": null
+  },
+  "batch2-016": {
+    "id": "batch2-016",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "中古・古着通販 CECILIE BAHNSEN (セシリーバンセン) Velvet dress ブラック サイズ:UK6｜ブランド・古着通販 トレファク公式TREFAC FASHION",
+        "url": "https://www.trefac.jp/store/3090054097559358/c2896930/",
+        "review_image_url": "https://www.trefac.jp/smartphone/image/item/3090054097559358/3090054097559915_01_4560w.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑丝绒泡袖接近，但实物露肩系带且高腰，候选连肩。",
     "detail_image": null
   },
   "batch2-017": {
@@ -614,6 +708,86 @@
     "notes": "竖条纹与徽章不符。",
     "detail_image": null
   },
+  "batch2-033": {
+    "id": "batch2-033",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "楽天市場 SALE／40%OFF レース付きノースリワンピース Samansa Mos2 サマンサモスモス ワンピース・ドレス その他のワンピース・ドレス ブラウン ブラック ベージュRBA_E 送料無料 [Rakuten Fashion]：SM２（サマンサモスモス）",
+        "url": "https://item.rakuten.co.jp/sm2-can/bc3545/",
+        "review_image_url": "https://shop.r10s.jp/sm2-can/cabinet/item/545/bc3545-01_1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白大领结无袖裙，细带款胸前结构不同。",
+    "detail_image": null
+  },
+  "batch2-034": {
+    "id": "batch2-034",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Skall Studio - Florentine Cotton Dress - White | Smallable",
+        "url": "https://www.smallable.com/en/product/florentine-cotton-dress-white-skall-studio-421869",
+        "review_image_url": "https://staticv3.smallable.com/gs_628066-2000x2000q80/florentine-cotton-dress.webp",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色长袖及荷叶边接近，斜向领边和裙摆未核清。",
+    "detail_image": null
+  },
+  "batch2-035": {
+    "id": "batch2-035",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Dahlia Mini Dress in Infinity Blue | Ghanda Clothing",
+        "url": "https://ghanda.com/product/dahlia-mini-dress_infinity-blue_21250",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0556/9232/9143/products/8534bd40e7ae0646b01a11e2c8e52f9e.jpg?v=1710481497",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "蓝色短袖衬衫裙多层不对称，候选为吊带短裙。",
+    "detail_image": null
+  },
+  "batch2-036": {
+    "id": "batch2-036",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation Floral Midi Dress by Reformation - Pickle",
+        "url": "https://www.shoponpickle.com/product/3ffa4af5-12e4-11ef-a44f-45681a19965f",
+        "review_image_url": "https://pickle2c0b74c7d9c04cb1b51c68623c1135b2151048-pickleprod.s3.amazonaws.com/productImages%2Fab4e6c26-994f-46e9-96ff-889752461ce1",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米色小花长袖翻领与吊带花裙不符。",
+    "detail_image": null
+  },
   "batch2-037": {
     "id": "batch2-037",
     "status": "unresolved",
@@ -632,6 +806,66 @@
     ],
     "evidence": {},
     "notes": "黑色无袖裙有零星浅色花朵，和竖排镶边及刺绣不同。",
+    "detail_image": null
+  },
+  "batch2-038": {
+    "id": "batch2-038",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios Silk Mini Dress - Dresses, Clothing - ACN173521 | The RealReal",
+        "url": "https://www.therealreal.com/products/women/clothing/dresses/acne-studios-silk-mini-dress-tq9x3",
+        "review_image_url": "https://product-images.therealreal.com/ACN173521_1_enlarged.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉白底几何色块位置独特，未找到相同图版。",
+    "detail_image": null
+  },
+  "batch2-039": {
+    "id": "batch2-039",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Simone Rocha Gathered Puff-Sleeve Midi Dress in Black | Lyst",
+        "url": "https://www.lyst.com/clothing/simone-rocha-gathered-puff-sleeve-midi-dress/",
+        "review_image_url": "https://cdna.lystit.com/1040/1300/n/photos/mytheresa/ef22afe9/simone-rocha-black-Gathered-Puff-Sleeve-Midi-Dress.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色薄纱泡袖相近，珍珠领及不对称下摆未对应。",
+    "detail_image": null
+  },
+  "batch2-040": {
+    "id": "batch2-040",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MUJI Labo カーゴパンツ 「MUJI Labo」紳士 コットン ライトキャンバス イージーカーゴパンツ メンズ レディース : ZOZOTOWN Yahoo!店 - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/zozo/102397099.html",
+        "review_image_url": "https://z-shopping.c.yimg.jp/099/103397099/103397099b_b_06_500.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色侧翻袋和腰头接近，脚口抽绳及褶线不同。",
     "detail_image": null
   },
   "batch2-041": {
@@ -1560,6 +1794,26 @@
     "notes": "候选的袖子、肩带和领口不同，无法核实黑色系带款。",
     "detail_image": null
   },
+  "batch2-084": {
+    "id": "batch2-084",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Reformation Floral Maxi Dress by Reformation - Pickle",
+        "url": "https://www.shoponpickle.com/product/d7c8f3a5-09c7-11f0-9888-f13ff458d90c",
+        "review_image_url": "https://pickle2c0b74c7d9c04cb1b51c68623c1135b2151048-pickleprod.s3.amazonaws.com/productImages%2Fbce03dc9-2f4b-4069-8f80-ff75895da413",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉花泡袖长裙，候选缺袖且领口不同。",
+    "detail_image": null
+  },
   "batch2-085": {
     "id": "batch2-085",
     "status": "unresolved",
@@ -1578,6 +1832,26 @@
     ],
     "evidence": {},
     "notes": "黄色印花配斜下摆相近，但宽蓝条及露肩版型不符。",
+    "detail_image": null
+  },
+  "batch2-086": {
+    "id": "batch2-086",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios（アクネストゥディオズ）の「Acne Studios Caprice Dress（ワンピース）」 - WEAR",
+        "url": "https://wear.jp/item/29709527/",
+        "review_image_url": "https://cdn.wimg.jp/item/29709527/72285b88dcf3f/20180401022327239_500.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "白色侧腰斜褶吻合，但裙长和叠层不同。",
     "detail_image": null
   },
   "batch2-087": {
@@ -1627,6 +1901,26 @@
     "notes": "品牌图中的肩部绒球、前中一排六颗黑绒球、米白衣身及低腰黑裙摆一致。",
     "detail_image": null
   },
+  "batch2-089": {
+    "id": "batch2-089",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Loewe Tank dress in viscose blend | REVERSIBLE",
+        "url": "https://www.reversible.com/shopping/women/item/loewe-tank-dress-in-viscose-blend-808725205",
+        "review_image_url": "https://image-raw.reversible.com/raw_images/96f6f19fad66cf060d10e8da4c5ea8831d2751f729f540f69a6c869197bdc00b",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品为低圆领大摆，检索款为紧身直筒高领口。",
+    "detail_image": null
+  },
   "batch2-090": {
     "id": "batch2-090",
     "status": "unresolved",
@@ -1645,6 +1939,46 @@
     ],
     "evidence": {},
     "notes": "紫标黑背心表面平整，非横向绗缝 Nuptse。",
+    "detail_image": null
+  },
+  "batch2-091": {
+    "id": "batch2-091",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Black Leather Midi Skirt – Mint Velvet",
+        "url": "https://mintvelvet.com/en-us/products/black-leather-midi-skirt-2",
+        "review_image_url": "https://mintvelvet.com/cdn/shop/files/black-leather-midi-skirt-2_012038820_7_202601291316.jpg?v=1769692586&width=1000",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑皮裙两列银扣及贴袋与单排扣直裙不同。",
+    "detail_image": null
+  },
+  "batch2-092": {
+    "id": "batch2-092",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Unikko Garrel Cotton Poplin Elastic Waist Skirt | MARIMEKKO",
+        "url": "https://marimekko.hk/products/92132-yewh",
+        "review_image_url": "https://marimekko.hk/cdn/shop/files/92132-2_7ccd4bd7-6a6e-446c-a418-08506ddb598b.jpg?v=1710496715&width=1984",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "密集黄绿小花，不是所见大幅 Unikko 印花。",
     "detail_image": null
   },
   "batch2-093": {
@@ -1805,6 +2139,26 @@
     ],
     "evidence": {},
     "notes": "浅上深下拼色配花纹帽里，候选仅边缘配色接近。",
+    "detail_image": null
+  },
+  "batch2-100": {
+    "id": "batch2-100",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MAXMARA WEEKEND LINE（マックスマーラウィークエンドライン） WEEKEND MAX MARA ウィークエンド マックスマーラ ワンピース PANTONE レディース ストライプ コットン ポプリン ドレス ベルト付き ロング丈 047 : インポートセレクトmusee - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/s-musee/650428664.html",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/s-musee_650428664_1_d_20230502130421",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "绿白横条背心拼接裙，未找到同配色无袖款。",
     "detail_image": null
   },
   "batch2-105": {
@@ -2812,6 +3166,26 @@
     "notes": "同有 Kalshi 标志，但号码和袖口等均不符。",
     "detail_image": null
   },
+  "batch2-155": {
+    "id": "batch2-155",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ザ・ノース・フェイス トレッカーパンツ（アジアサイズ）黒 NF0A5JWYJK3を購入 - Novelship",
+        "url": "https://novelship.com/the-north-face-trekker-pants-black-asia-size",
+        "review_image_url": "https://images.novelship.com/product/1673614079106_TheNorthFa0.png?auto=format%2Ccompress&bg=FFFFFF&fit=fill&q=75&trim=color",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品黑裤有紫标、膝部斜裁和收口，候选偏直筒。",
+    "detail_image": null
+  },
   "batch2-156": {
     "id": "batch2-156",
     "status": "probable",
@@ -2887,6 +3261,166 @@
     ],
     "evidence": {},
     "notes": "官方黑色短袖有大幅红字图案，无法对应小白头骨及下方 New Balance 标志。",
+    "detail_image": null
+  },
+  "batch2-160": {
+    "id": "batch2-160",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Thom Browne Ladies Natural White Sack Beltloop Shorts, Brand Size 38 (US Size 2)",
+        "url": "https://www.jomashop.com/thom-browne-ladies-natural-white-sack-beltloop-shorts-brand-size-38-us-size-6-ftc436u-f0175-113.html",
+        "review_image_url": "https://cdn2.jomashop.com/media/catalog/product/t/h/thom-browne-ladies-natural-white-sack-beltloop-shorts-brand-size-38-us-size-2-ftc436u-f0175-113_full-bleed.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "米白及裤长相似，未核同色四道杠和抽绳组合。",
+    "detail_image": null
+  },
+  "batch2-162": {
+    "id": "batch2-162",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Tanker Green Venice Wash Parachute Poplin Carry-On 6.5\" Short - Buck Mason- Modern American Classics",
+        "url": "https://www.buckmason.com/products/tanker-green-venice-wash-parachute-poplin-carry-on-6-5-short?srsltid=AfmBOoq7ad-P8w9jX3gloxfVIG2_oaoaCPXxvJYbXaw81mjUKE-Q1t17",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/PARACHUTE_POPLIN_CARRY-ON_6.5__SHORT_TANKER_GREEN_VENICE_WASH_1024x.jpg?v=1712952756",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄绿门襟接近，反折边和腰部松紧未能匹配。",
+    "detail_image": null
+  },
+  "batch2-163": {
+    "id": "batch2-163",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Шорты Savage, цвет: синий, MP002XW1CWY1 — купить в интернет-магазине Lamoda",
+        "url": "https://www.lamoda.ru/p/mp002xw1cwy1/clothes-savage-shorty/",
+        "review_image_url": "https://a.lmcdn.ru/img600x866/M/P/MP002XW1CWY1_31069970_1_v2_2x.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝中裤相似，未见同品牌前褶与腰袢组合。",
+    "detail_image": null
+  },
+  "batch2-164": {
+    "id": "batch2-164",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "NEEDLES / ニードルズ Cropped Sarouel Track Pant（ジャージ／トラックパンツ）｜JOINT WORKS（ジョイントワークス）の通販｜BAYCREW’S STORE",
+        "url": "https://baycrews.jp/item/detail/jointworks/pants/25030731003010",
+        "review_image_url": "https://images.baycrews.jp/itemimages/i/25/030/731/25030731003010_ma_001_N_org.jpg?resize=780%3A936",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "宽短裤有特殊白抽绳和大方袋，与蝴蝶标款不同。",
+    "detail_image": null
+  },
+  "batch2-165": {
+    "id": "batch2-165",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Lululemon Light Utilitech Cargo Pocket High-Rise Pant - Army Green - lulu fanatics",
+        "url": "https://www.lulufanatics.com/item/89208/lululemon-light-utilitech-cargo-pocket-high-rise-pant-army-green",
+        "review_image_url": "https://storage.googleapis.com/lulu-fanatics/product/89208/1280/lululemon-light-utilitech-cargo-pocket-high-rise-pant-army-green-045739-473823.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "橄榄色裤腿有内弧拼片及脚口绳，候选为侧袋直筒。",
+    "detail_image": null
+  },
+  "batch2-166": {
+    "id": "batch2-166",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Afaz Pants Ecru - Oscare",
+        "url": "https://www.oscare-official.com/afaz-pants-ecru.html",
+        "review_image_url": "https://cdn.webshopapp.com/shops/343458/files/490515410/american-vintage-afaz-pants-ecru.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅蓝灰松紧裤与米白褶腰款不符。",
+    "detail_image": null
+  },
+  "batch2-167": {
+    "id": "batch2-167",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Брюки из хлопка на резинке в полоску 0179, розовый — купить в интернет-магазине женской одежды Aim clo",
+        "url": "https://aimclo.ru/shop/bryuki/bryuki-iz-khlopka-na-rezinke-v-polosku-0179-rozovyy/",
+        "review_image_url": "https://aimclo.ru/upload/resize_cache/iblock/703/vbe2a3urlay3225z616d06b8qbcmjo04/1200_1600_1/20250331_SKUPRO_aimclo_1002-kopiya.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "粉白细条相似，但宽边裤脚和 ALL 标不明。",
+    "detail_image": null
+  },
+  "batch2-169": {
+    "id": "batch2-169",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Altar’d State wide leg pants small blue tan khaki striped cotton pockets | eBay",
+        "url": "https://www.ebay.com/itm/195470635828",
+        "review_image_url": "https://i.ebayimg.com/images/g/aNwAAOSwNKxjcW25/s-l500.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "宽窄橙、绿、白条纹配比不同。",
     "detail_image": null
   },
   "batch2-170": {
@@ -3601,6 +4135,86 @@
     "notes": "背面大字图无法判定正面小字标、面料与米色是否完全对应。",
     "detail_image": null
   },
+  "batch2-205": {
+    "id": "batch2-205",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Women's Bestsellers | American Vintage United States",
+        "url": "https://www.americanvintage-store.com/us/en/women-best-sellers/",
+        "review_image_url": "https://www.americanvintage-store.com/dw/image/v2/BGNV_PRD/on/demandware.static/-/Sites-master-catalog/default/dw02d1c0ed/images/productPictures/E25/JOY11LE25/JOY11LE25-STO-MODEL-1-large.jpg?sh=1125&sw=720",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝褪色接近，直筒宽度与裤脚磨边不明确。",
+    "detail_image": null
+  },
+  "batch2-206": {
+    "id": "batch2-206",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Soeur Pleated Belted Trousers in Gray | Lyst",
+        "url": "https://www.lyst.com/clothing/soeur-pleated-belted-trousers/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/farfetch/f82cad6a/soeur-grey-Pleated-Belted-Trousers.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色前褶接近，未核实外鼓裤腿及小脚口。",
+    "detail_image": null
+  },
+  "batch2-207": {
+    "id": "batch2-207",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Ganni Straight-leg trousers for Women | Online Sale up to 51% off | Lyst UK",
+        "url": "https://www.lyst.co.uk/clothing/ganni-drapey-pleated-trousers/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/ssense/dd549aa3/ganni-886-Shitake-Drapey-Pleated-Trousers.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "卡其前褶对应，未能比对外翻裤口。",
+    "detail_image": null
+  },
+  "batch2-208": {
+    "id": "batch2-208",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "CABaN(キャバン) / ボトム/S/コットン/WHT/ストライプ/39-04-54-04003 | 古着の販売・通販ならセカンドストリート",
+        "url": "https://www.2ndstreet.jp/goods/detail/goodsId/2319242059409/shopsId/30255",
+        "review_image_url": "https://cdn2.2ndstreet.jp/img/pc/goods/231924/20/59409/1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑白纹样不同于深蓝黄褐宽条。",
+    "detail_image": null
+  },
   "batch2-210": {
     "id": "batch2-210",
     "status": "unresolved",
@@ -3619,6 +4233,26 @@
     ],
     "evidence": {},
     "notes": "格纹、裙长及腰头均不同，缺少馆藏小刺绣。",
+    "detail_image": null
+  },
+  "batch2-211": {
+    "id": "batch2-211",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "MidiUmi ワイドスラックスパンツ｜ MARcourt ONLINE STORE - マーコートオンラインストア",
+        "url": "https://marcourt.jp/c/midiumi/3-769984",
+        "review_image_url": "https://marcourt.itembox.cloud/product/140/000000014097/000000014097-02.jpg?size=l&t=20250820174608&w=ODAw",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深灰高腰极宽扇形裤腿与检索到的直筒剪裁不同。",
     "detail_image": null
   },
   "batch2-212": {
@@ -4049,6 +4683,26 @@
     ],
     "evidence": {},
     "notes": "印花、分色与裙摆版型均不符。",
+    "detail_image": null
+  },
+  "batch2-232": {
+    "id": "batch2-232",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Carhartt(カーハート) / Zip To Thigh Bib Overall Unlined/R37/オーバーオール | 古着の販売・通販ならセカンドストリート",
+        "url": "https://www.2ndstreet.jp/goods/detail/goodsId/2334380428474/shopsId/31045",
+        "review_image_url": "https://cdn2.2ndstreet.jp/img/pc/goods/233438/04/28474/1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "棕色工装胸袋与方标相近，背带及拉链版型不明。",
     "detail_image": null
   },
   "batch2-233": {
@@ -4725,6 +5379,46 @@
     "notes": "藏蓝色水果图案上衣，但候选为多枚果实，未见相同橙子与白色波浪纹。",
     "detail_image": null
   },
+  "batch2-283": {
+    "id": "batch2-283",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "サカイ - sacai | Cotton Jersey L/S T-Shirt-Black-2の通販 | RESTIR リステア",
+        "url": "https://www.restir.com/i/23-03182M-13",
+        "review_image_url": "https://cdn.restir.com/g_images/23-03182M-13/23-03182M-13-13-pc2-l.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "袋位接近，缺口袋横向浅色图案。",
+    "detail_image": null
+  },
+  "batch2-284": {
+    "id": "batch2-284",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "THE NORTH FACE（ザ ノースフェイス） ロングスリーブウォームワッフルクルー NT62436 : KOBEYA SPORTS WEB SHOP - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/kobeya-sp/nt62436.html",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/kobeya-sp_nt62436_4_d_20241008174719",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "华夫格圆领类似，藏品另有带标胸袋及明显弧摆。",
+    "detail_image": null
+  },
   "batch2-286": {
     "id": "batch2-286",
     "status": "probable",
@@ -4743,6 +5437,26 @@
     ],
     "evidence": {},
     "notes": "红黑双色抽绳和串珠接近，参考款缺少末端大号红色流苏，胸前标志也不同。",
+    "detail_image": null
+  },
+  "batch2-290": {
+    "id": "batch2-290",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Basic L/S Tee - Black – Feature",
+        "url": "https://feature.com/products/stussy-basic-stussy-l-s-tee-black-fa20",
+        "review_image_url": "https://cdn.shopify.com/s/files/1/0408/9909/products/stussy-basic-stussy-ls-tee-black_acb7a32b-ef5e-46b7-8e25-6a80098607b9.jpg?v=1602902398",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑底白字长袖接近，胸字偏大且有第二行。",
     "detail_image": null
   },
   "batch2-292": {
@@ -4819,6 +5533,66 @@
     "notes": "乳白圆领、红色小写 cherry、下方小标和红色侧缝标相符。",
     "detail_image": null
   },
+  "batch2-301": {
+    "id": "batch2-301",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios 2021F Five-Pocket Jeans in Blue | Lyst UK",
+        "url": "https://www.lyst.co.uk/clothing/acne-2021f-five-pocket-jeans/",
+        "review_image_url": "https://cdna.lystit.com/520/650/n/photos/lncc/c252cb55/acne-Blue-2021F-Five-Pocket-Jeans.jpeg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "宽腿及大腿水洗位置接近，磨损与裤长不同。",
+    "detail_image": null
+  },
+  "batch2-302": {
+    "id": "batch2-302",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios 2021M Jeans 'Penicillin' - B00403-863-30 | Solesense",
+        "url": "https://www.solesense.com/en/acne-studios-2021m-jeans-penicillin-b00403-863-30",
+        "review_image_url": "https://assets.solesense.com/en/images/products/500/acne-studios-2021m-jeans-penicillin-b00403-863-30_1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑灰底有白色斑点，与浅蓝破洞 Penicillin 不符。",
+    "detail_image": null
+  },
+  "batch2-303": {
+    "id": "batch2-303",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "TWIST BARREL-LEG JEANS | Trousers women, Denim trends, Jean trends",
+        "url": "https://www.pinterest.com/pin/twist-barrelleg-jeans-light-blue--725009240043960167/",
+        "review_image_url": "https://i.pinimg.com/originals/03/e9/95/03e995ab999e48b95193565ed5394b06.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅洗弧形腿相似，侧缝扭转位置难核。",
+    "detail_image": null
+  },
   "batch2-304": {
     "id": "batch2-304",
     "status": "unresolved",
@@ -4837,6 +5611,146 @@
     ],
     "evidence": {},
     "notes": "有滑雪人图案，裤腿大面积白色拼接与品牌均不符。",
+    "detail_image": null
+  },
+  "batch2-305": {
+    "id": "batch2-305",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "GANNI double straight (baggier side) button jeans... | Depop",
+        "url": "https://www.depop.com/products/lilynick-ganni-double-straight-baggier-side/",
+        "review_image_url": "https://media-photos.depop.com/b1/9067593/1616915855_300c273d619b4e5e81a5f7f5dd08c85a/P0.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "多颗外露纽扣与双腰头相似，深蓝洗色和门襟不同。",
+    "detail_image": null
+  },
+  "batch2-306": {
+    "id": "batch2-306",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Isabel Marant Etoile Blue Oversize Corsy Jeans Isabel Marant Etoile",
+        "url": "https://clothbase.com/items/620bd627_isabel-marant-etoile-blue-oversize-corsy-jeans_isabel-marant-etoile",
+        "review_image_url": "https://cdn.clothbase.com/uploads/137a0271-20d1-4dd5-8a54-3e30efa5a2a8/191599F069005_1.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅洗高腰及小脚近似，侧拼线未确认。",
+    "detail_image": null
+  },
+  "batch2-307": {
+    "id": "batch2-307",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "LOEWE（ロエベ） ボタンフライジーンズ FISHERMAN TURN-UP JEANS ブルー レディース s359y11x68-2834 : モダンブルーYahoo!店 - 通販 - Yahoo!ショッピング",
+        "url": "https://store.shopping.yahoo.co.jp/mb-y/s359y11x68.html",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/mb-y_s359y11x68",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "翻边相似，腰间有多色装饰，与原色款不同。",
+    "detail_image": null
+  },
+  "batch2-308": {
+    "id": "batch2-308",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Rae Carpenter Pant - Indigo",
+        "url": "https://www.namu-shop.com/products/studio-nicholson-rae-carpenter-pant-indigo",
+        "review_image_url": "https://www.namu-shop.com/cdn/shop/products/namu-shop-studio-nicholson-rae-carpenter-pant-indigo-4.jpg?v=1670935622",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "靛蓝工具裤细节接近 Rae，背腰调节扣不可见。",
+    "detail_image": null
+  },
+  "batch2-309": {
+    "id": "batch2-309",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "The North Face ABUKUMA LOOSE PANT - Trousers - black - Zalando.co.uk",
+        "url": "https://www.zalando.co.uk/the-north-face-abukuma-loose-pant-trousers-black-th321a02j-q12.html",
+        "review_image_url": "https://img01.ztat.net/article/spp-media-p1/cd55b5ab51be4559980ba46799839f6f/82209faaadf24eecbb7234b01b086eb7.jpg?filter=packshot&imwidth=800",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深色五袋裤、金属门襟，检索款为白标户外长裤。",
+    "detail_image": null
+  },
+  "batch2-310": {
+    "id": "batch2-310",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "ジャーナルスタンダード JOURNAL STANDARD デニム タブ キャノン （ネイビー B） - ファッション通販 MAGASEEK(マガシーク)",
+        "url": "https://www.magaseek.com/commodity/SBYC2026D/JO4405EM022679/",
+        "review_image_url": "https://sc3.locondo.jp/contents/commodity_image/JO/JO4405EM022679_1_l.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "深蓝宽腿相似，前腰高拼接及袋线缺乏近照。",
+    "detail_image": null
+  },
+  "batch2-311": {
+    "id": "batch2-311",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "American Vintage Men's trousers Wobby | King's Cross",
+        "url": "https://www.kingscross.co.uk/shop/product/mens-trousers-wobby-americanvintage-0bfa88",
+        "review_image_url": "https://www.americanvintage-store.com/dw/image/v2/BGNV_PRD/on/demandware.static/-/Sites-master-catalog/default/dw62df76c1/images/productPictures/E26/MWOB10AE26/MWOB10AE26-ANTHCH-3-large.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "灰色松紧腰接近，裤口开衩和洗旧效果未对上。",
     "detail_image": null
   },
   "batch2-312": {
@@ -4919,6 +5833,26 @@
       ]
     },
     "notes": "灰紫色宽松西装、三粒深色纽扣、缺口领与翻盖袋位置一致。仅记录品牌，不取转售尺码。",
+    "detail_image": null
+  },
+  "batch2-315": {
+    "id": "batch2-315",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "title": "Acne Studios Purple Wool Shorts Acne Studios",
+        "url": "https://clothbase.com/items/97205c0b_acne-studios-purple-wool-shorts_acne-studios",
+        "review_image_url": "https://cdn.clothbase.com/uploads/4036a1b1-d100-4acb-88a2-76c97f485238/purple-wool-shorts.jpg",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "紫色西装短裤褶线及斜袋近似，色深、裤宽有差异。",
     "detail_image": null
   },
   "batch2-318": {

@@ -206,8 +206,8 @@ def atlas(ctx):
 
             # Force lazy images through the decoder, including offscreen sections.
             photos = page.locator(".atlas-grid img").evaluate_all("""async imgs => {
-                for (let i = 0; i < imgs.length; i += 24) {
-                    await Promise.allSettled(imgs.slice(i, i + 24).map(img => {
+                for (let i = 0; i < imgs.length; i += 2) {
+                    await Promise.allSettled(imgs.slice(i, i + 2).map(img => {
                         img.loading = 'eager';
                         return img.decode();
                     }));
