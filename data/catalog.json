@@ -109613,7 +109613,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/cr-005-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/cr-005-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-016",
@@ -225762,7 +225774,19 @@
         "zIndex": 10
       },
       "series": "US Open 2026 Collection",
-      "year": 2026
+      "year": 2026,
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-019-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-019-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-021",
@@ -226098,7 +226122,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 7
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-022-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-022-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-023",
@@ -227678,7 +227714,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-048-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-048-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-050",
@@ -227980,7 +228028,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 11
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-053-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-053-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-067",
@@ -228987,7 +229047,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 18
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-192-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-192-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-193",
@@ -229097,7 +229169,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 2
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-193-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-193-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-213",
@@ -229825,7 +229909,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 16
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-219-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-219-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-220",
@@ -230138,7 +230234,19 @@
       },
       "officialName": "Dustin Cap (Beige)",
       "series": "Stranger Things × Jun Oson × Filter017",
-      "year": 2025
+      "year": 2025,
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-222-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-222-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-313",
@@ -230395,7 +230503,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 16
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-327-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-327-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-356",
@@ -230730,7 +230850,19 @@
         "fallback": false,
         "zIndex": 4
       },
-      "officialName": "Peace & Quiet Wordmark Cap (Natural)"
+      "officialName": "Peace & Quiet Wordmark Cap (Natural)",
+      "detail_images": [
+        {
+          "src": "assets/items/detail/cr-001-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/cr-001-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "cr-002",
@@ -230938,7 +231070,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 1
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/cr-003-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/cr-003-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "cr-004",
@@ -231434,7 +231578,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 5
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-059-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-059-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-061",
@@ -233590,7 +233746,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-190-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-190-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-239",
@@ -234704,7 +234872,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 4
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-147-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-147-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-049",
@@ -236193,7 +236373,19 @@
         "motion": "hang",
         "fallback": false,
         "zIndex": 12
-      }
+      },
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-212-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-212-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "batch2-226",
@@ -236805,7 +236997,19 @@
         "fallback": false,
         "zIndex": 10
       },
-      "officialName": "Premium Leather Hat with Faux Shearling Fold-Over Lining (Black/Cream)"
+      "officialName": "Premium Leather Hat with Faux Shearling Fold-Over Lining (Black/Cream)",
+      "detail_images": [
+        {
+          "src": "assets/items/detail/batch2-144-800.webp",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "src": "assets/items/detail/batch2-144-400.webp",
+          "width": 400,
+          "height": 400
+        }
+      ]
     },
     {
       "id": "today-073",
