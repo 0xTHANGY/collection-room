@@ -137,6 +137,64 @@
     "notes": "白粉色块面积和走线不同，候选有帽。",
     "detail_image": null
   },
+  "batch2-011": {
+    "id": "batch2-011",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/73327814-rhude-rhude-quarter-zip-script-logo",
+        "title": "Rhude RHUDE QUARTER ZIP SCRIPT LOGO | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/temp/388d68417ce3429cbac998c1fdf98914?auto=format"
+      },
+      {
+        "url": "https://whatsonthestar.com/item/rhude-218051",
+        "title": "Rhude Logo Embroidered Half Zip Sweatshirt | WHAT’S ON THE STAR?",
+        "accessed": "2026-12-25"
+      }
+    ],
+    "evidence": {},
+    "notes": "浅色标志及拉链相近，但照片呈浅灰色，未确认同样的深灰水洗效果和胸前拼接。",
+    "detail_image": null
+  },
+  "batch2-012": {
+    "id": "batch2-012",
+    "status": "verified",
+    "brand": "Bode",
+    "officialName": "Geneva Waffle Polo",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.fwrd.com/product-bode-geneva-waffle-polo-in-dark-brown/BOFE-MK20/?d=Mens",
+        "title": "BODE 毛衣 於 Dark Brown | FWRD",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://is4.fwrdassets.com/images/p/fw/z/BOFE-MK20_V1.jpg"
+      },
+      {
+        "url": "https://www.lyst.com/clothing/bode-geneva-waffle-cotton-knit-polo/",
+        "title": "Bode Polo shirts for Men | Online Sale up to 50% off | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/1200/630/tr/photos/selfridges/9b87d1b0/800x800/bode-designer-Dark-Brown-Geneva-Waffle-Cotton-Knit-Polo.jpeg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.fwrd.com/product-bode-geneva-waffle-polo-in-dark-brown/BOFE-MK20/?d=Mens"
+      ],
+      "officialName": [
+        "https://www.fwrd.com/product-bode-geneva-waffle-polo-in-dark-brown/BOFE-MK20/?d=Mens"
+      ]
+    },
+    "notes": "深棕长袖、翻领两道浅色细条和左胸弧形小字对应。两处零售链接均指向 Geneva Waffle Polo。",
+    "detail_image": null
+  },
   "batch2-017": {
     "id": "batch2-017",
     "status": "unresolved",
@@ -1409,6 +1467,33 @@
     "notes": "品牌图中的肩部绒球、前中一排六颗黑绒球、米白衣身及低腰黑裙摆一致。",
     "detail_image": null
   },
+  "batch2-093": {
+    "id": "batch2-093",
+    "status": "verified",
+    "brand": "",
+    "officialName": "",
+    "series": "Coachella",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/Coachella-bomber-sukajan-jacket-small-embroidered-660db584eb7e7ac6403115cf",
+        "title": "Jackets & Coats | Coachella Bomber Sukajan Jacket Small Embroidered | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2024/04/03/660db584eb7e7ac6403115cf/l_660db584eb7e7ac6403115e2.jpg",
+        "additional_image_urls": [
+          "https://di2ponv0v5otw.cloudfront.net/posts/2024/04/03/660db584eb7e7ac6403115cf/l_660db584eb7e7ac6403115d0.jpg"
+        ]
+      }
+    ],
+    "evidence": {
+      "series": [
+        "https://poshmark.com/listing/Coachella-bomber-sukajan-jacket-small-embroidered-660db584eb7e7ac6403115cf"
+      ]
+    },
+    "notes": "胸前手握花朵的刺绣、另一侧 Coachella 草写字、奶油色袖子和蓝绿缎面相符。背面确认活动名称，未见可信发行年份。",
+    "detail_image": null
+  },
   "batch2-095": {
     "id": "batch2-095",
     "status": "verified",
@@ -1664,6 +1749,26 @@
     ],
     "evidence": {},
     "notes": "同系列手套参考图为浅棕带拉链，馆藏深色手套没有这一结构。",
+    "detail_image": null
+  },
+  "batch2-115": {
+    "id": "batch2-115",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://item.rakuten.co.jp/stitch-shop/19821111/",
+        "title": "楽天市場 KAVU 19821111 ボアグローブ 手袋 男女兼用 アウトドア キャンプ 登山 おしゃれ 人気 ロゴ マウンテン 新品 メンズ レディース 大人 カジュアル シンプル 23FW 手袋 ボアフリース 厚手 指先オープンスタイル レジャー キャップ もこもこ ユニセックス カブー KAVU正規取扱店：STiTCH2004",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.r10s.jp/stitch-shop/cabinet/shohin/07134193/19821111a.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "有相似的织带与露指手套，但候选为棕色或深灰色，未看到奶白色同款。",
     "detail_image": null
   },
   "batch2-116": {
@@ -2447,6 +2552,40 @@
     "notes": "同有 Kalshi 标志，但号码和袖口等均不符。",
     "detail_image": null
   },
+  "batch2-157": {
+    "id": "batch2-157",
+    "status": "verified",
+    "brand": "Bored Ape Yacht Club",
+    "officialName": "",
+    "series": "ApeFest 2022",
+    "year": 2022,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://poshmark.com/listing/Apefest-2022-BAYC-MAYC-Good-Ape-TShirt-Size-XL-67640ae5d6c0dcd4a4df427f",
+        "title": "Bored Ape Yacht Club | Shirts | Apefest 222 Bayc Mayc Good Ape Tshirt Size Xl | Poshmark",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2024/12/19/67640ae5d6c0dcd4a4df427f/m_67640ae5d6c0dcd4a4df4280.jpeg",
+        "additional_image_urls": [
+          "https://di2ponv0v5otw.cloudfront.net/posts/2024/12/19/67640ae5d6c0dcd4a4df427f/l_67640ae6d6c0dcd4a4df4300.jpeg",
+          "https://di2ponv0v5otw.cloudfront.net/posts/2024/12/19/67640ae5d6c0dcd4a4df427f/l_67640ae6d6c0dcd4a4df432c.jpeg"
+        ]
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://poshmark.com/listing/Apefest-2022-BAYC-MAYC-Good-Ape-TShirt-Size-XL-67640ae5d6c0dcd4a4df427f"
+      ],
+      "series": [
+        "https://poshmark.com/listing/Apefest-2022-BAYC-MAYC-Good-Ape-TShirt-Size-XL-67640ae5d6c0dcd4a4df427f"
+      ],
+      "year": [
+        "https://poshmark.com/listing/Apefest-2022-BAYC-MAYC-Good-Ape-TShirt-Size-XL-67640ae5d6c0dcd4a4df427f"
+      ]
+    },
+    "notes": "白底左胸黄色字样与带光环的黑色猿头相符。近照可读 Good Ape，领标为 ApeFest。目录中的 GoodBee 可能为误读，未改原名。",
+    "detail_image": null
+  },
   "batch2-158": {
     "id": "batch2-158",
     "status": "unresolved",
@@ -2567,6 +2706,26 @@
     "notes": "候选为单个黑色手绘心形，馆藏为六枚红色解剖心图。",
     "detail_image": null
   },
+  "batch2-176": {
+    "id": "batch2-176",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shop.eminem.com/products/stan-embroidered-white-t-shirt-reissue",
+        "title": "Stan Embroidered White T-Shirt (Reissue) - Official Eminem Online Store",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.eminem.com/cdn/shop/files/Stan5476_034b54a8-a8d0-4d47-a235-5069d1efd0fe.png?v=1756230914"
+      }
+    ],
+    "evidence": {},
+    "notes": "官方白色款可见黑色 Stan 字样，不能确认照片为同一短款剪裁，未沿用复刻款信息。",
+    "detail_image": null
+  },
   "batch2-181": {
     "id": "batch2-181",
     "status": "verified",
@@ -2615,6 +2774,39 @@
     ],
     "evidence": {},
     "notes": "所见 adidas 联名白球衣带粉黄色印花，未见正面的黑色猿头骨与 BORED APE SPORTS CLUB 字样。",
+    "detail_image": null
+  },
+  "batch2-186": {
+    "id": "batch2-186",
+    "status": "verified",
+    "brand": "Supreme",
+    "officialName": "Venus Tee",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/supreme-venus-tee-light-pink-fw17t14-light-pink",
+        "title": "Buy Supreme Venus Tee 'Light Pink' - FW17T14 LIGHT PINK | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/111/062/651/original/638387_01.jpg.jpeg?width=750"
+      },
+      {
+        "url": "https://www.outcastbkk.com/product-page/supreme-venus-tee",
+        "title": "Supreme Venus Tee | outcaststorebkk.com",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://static.wixstatic.com/media/eb4c75_b76e785daf2e4d4892112e7d69d0562d~mv2.png/v1/fit/w_500%2Ch_500%2Cq_90/file.png"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/apparel/supreme-venus-tee-light-pink-fw17t14-light-pink"
+      ],
+      "officialName": [
+        "https://www.goat.com/apparel/supreme-venus-tee-light-pink-fw17t14-light-pink"
+      ]
+    },
+    "notes": "淡粉底、胸前绿色方形人像印花、散开的黑色字母完全对应。",
     "detail_image": null
   },
   "batch2-187": {
@@ -2771,6 +2963,26 @@
         "assets/items/detail/batch2-193-400.webp": "5301d7873658c7c9a7763b7852a9f003f275052d83b79eea36937953cc6896ac"
       }
     }
+  },
+  "batch2-195": {
+    "id": "batch2-195",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/45866114-kith-kith-treats-melting-capsule-long-sleeve-tee-plum-med-2018",
+        "title": "Kith Kith Treats Melting Capsule long sleeve tee plum Med 2018 | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/45866114/8b1b77ee62ea4d68bdfb717516971b79?auto=format"
+      }
+    ],
+    "evidence": {},
+    "notes": "同为紫色系，候选是粉色大号文字与长袖，馆藏为小橙色冰棍图案和短袖。",
+    "detail_image": null
   },
   "batch2-196": {
     "id": "batch2-196",
@@ -3501,6 +3713,33 @@
     "notes": "候选为白色挂锁标圆领衫，没有同款红色玫瑰与拉链领。",
     "detail_image": null
   },
+  "batch2-247": {
+    "id": "batch2-247",
+    "status": "verified",
+    "brand": "Rhude",
+    "officialName": "Quarter Zip",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/sneakers/rhude-quarter-zip-heather-grey-fw22sw060121420142",
+        "title": "Buy Rhude Quarter Zip 'Heather Grey' - FW22SW060121420142 | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/077/453/898/original/1007766_01.jpg.jpeg?action=crop&width=750"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/sneakers/rhude-quarter-zip-heather-grey-fw22sw060121420142"
+      ],
+      "officialName": [
+        "https://www.goat.com/sneakers/rhude-quarter-zip-heather-grey-fw22sw060121420142"
+      ]
+    },
+    "notes": "浅灰色立领半拉链、胸部人字形拼接线、黑色草写标与两侧插袋一致，排除了浅色刺绣款。",
+    "detail_image": null
+  },
   "batch2-249": {
     "id": "batch2-249",
     "status": "verified",
@@ -3677,6 +3916,57 @@
     "notes": "候选为 I Love PA 字样，没有馆藏的红色圆章及 Hideaway 字样。",
     "detail_image": null
   },
+  "batch2-271": {
+    "id": "batch2-271",
+    "status": "verified",
+    "brand": "Acne Studios",
+    "officialName": "Kalm Intarsia Wool-Blend Sweater",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/ad091462_acne-studios-kalm-intarsia-wool-blend-sweater-men-purple_acne-studios",
+        "title": "Acne Studios - Kalm Intarsia Wool-Blend Sweater - Men - Purple Acne Studios",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/d2fd0d99-a2eb-44ae-bcb9-c42018d70c83/image.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/ad091462_acne-studios-kalm-intarsia-wool-blend-sweater-men-purple_acne-studios"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/ad091462_acne-studios-kalm-intarsia-wool-blend-sweater-men-purple_acne-studios"
+      ]
+    },
+    "notes": "浅紫色底、中心三一三排列的七颗紫色图案、方框、小字与深色下摆均对应。",
+    "detail_image": null
+  },
+  "batch2-272": {
+    "id": "batch2-272",
+    "status": "verified",
+    "brand": "Acne Studios",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.grailed.com/listings/92494769-acne-studios-acne-studios-deconstructed-split-cut-knit-sweater",
+        "title": "Acne Studios Acne Studios deconstructed split cut knit sweater | Grailed",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media-assets.grailed.com/prd/listing/temp/042ef6c85cdf4141bd2198b4622901c3?auto=format"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.grailed.com/listings/92494769-acne-studios-acne-studios-deconstructed-split-cut-knit-sweater"
+      ]
+    },
+    "notes": "前片左侧为深绿色，中间窄幅橄榄绿竖纹，右侧为灰色绞花，肩线、袖子拼接和不对称下摆相符。只核实品牌。",
+    "detail_image": null
+  },
   "batch2-273": {
     "id": "batch2-273",
     "status": "unresolved",
@@ -3715,6 +4005,26 @@
     ],
     "evidence": {},
     "notes": "红黑双色抽绳和串珠接近，参考款缺少末端大号红色流苏，胸前标志也不同。",
+    "detail_image": null
+  },
+  "batch2-296": {
+    "id": "batch2-296",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://lockerroomclt.com/products/90-s-michigan-state-spartans-vintage-green-old-english-spellout-college-crewneck-large",
+        "title": "90’s Michigan State Spartans Vintage Green Old English Spellout Colleg – Locker Room CLT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://lockerroomclt.com/cdn/shop/files/IMG-4106_2d5f3582-aa6e-4150-b3e3-75f9d1d825dc.heic?v=1761882400&width=1946"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选卫衣为校名和盾形章，缺少正中白色大号斯巴达头像。",
     "detail_image": null
   },
   "batch2-299": {
@@ -4129,6 +4439,26 @@
       ]
     },
     "notes": "橄榄绿卷边领、异色立体绣字及最后一行 ME 相符。零售页使用 Bugging 款名，请所有者核对旧名中的 Snoozing。",
+    "detail_image": null
+  },
+  "batch2-341": {
+    "id": "batch2-341",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://hbx.com/men/brands/andersson-bell/colbine-crewneck-sweater-red",
+        "title": "Andersson Bell - COLBINE CREWNECK SWEATER | HBX",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image-cdn.hypb.st/https%3A/s3.store.hypebeast.com/media/image/c6/8d/sweater-1-4-0af61.jpg?fit=max&q=90&w=720"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选为另一品牌的玫红色破洞毛衣，不符藏品高领边和右下长方形织片。",
     "detail_image": null
   },
   "batch2-342": {
@@ -7205,6 +7535,212 @@
     "notes": "黑色多层曲线鞋面、亮面黑饰片、鞋侧 1000 与联名款 M1000AD1 对应。",
     "detail_image": null
   },
+  "today-074": {
+    "id": "today-074",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://gem.app/product/lilia-smith-western-wear-vintage-button",
+        "title": "Lilia Smith Western Wear Vintage Button Down Shirt - Gem",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2022/10/06/633f0b8804f24d2950790039/l_633f0b8804f24d295079003a.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "深色约克线条和白色底相近，马头朝向、红色饰边与袖口不符。",
+    "detail_image": null
+  },
+  "today-077": {
+    "id": "today-077",
+    "status": "verified",
+    "brand": "Aimé Leon Dore × New York Mets",
+    "officialName": "Nylon V-Neck Pullover",
+    "series": "",
+    "year": 2024,
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/aime-leon-dore-x-new-york-mets-nylon-v-neck-pullover-bright-green-ss24wj035-brig",
+        "title": "Buy Aimé Leon Dore x New York Mets Nylon V-Neck Pullover 'Bright Green' - SS24WJ035 BRIG | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/101/494/444/original/1437516_01.jpg.jpeg?action=crop&width=750"
+      },
+      {
+        "url": "https://stockx.com/aime-leon-dore-x-new-york-mets-nylon-v-neck-pullover-green",
+        "title": "Aime Leon Dore x New York Mets Nylon V-Neck Pullover Green Men's - FW24 - US",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://images.stockx.com/images/Aime-Leon-Dore-x-New-York-Mets-Nylon-V-Neck-Pullover-Green.jpg?auto=compress&bg=FFFFFF&dpr=2&fit=fill&fm=webp&h=500&q=90&trim=color&updated_at=1728323554&w=700"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.goat.com/apparel/aime-leon-dore-x-new-york-mets-nylon-v-neck-pullover-bright-green-ss24wj035-brig"
+      ],
+      "officialName": [
+        "https://www.goat.com/apparel/aime-leon-dore-x-new-york-mets-nylon-v-neck-pullover-bright-green-ss24wj035-brig"
+      ],
+      "year": [
+        "https://www.goat.com/apparel/aime-leon-dore-x-new-york-mets-nylon-v-neck-pullover-bright-green-ss24wj035-brig"
+      ]
+    },
+    "notes": "荧光黄绿色、两色 V 领和袖口、斜写 New York 与白色队徽均相符。来源对春秋季标注不一，仅记共同年份。",
+    "detail_image": null
+  },
+  "today-083": {
+    "id": "today-083",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/38b99549_acne-studios-sowen-camp-collar-printed-satin-shirt-pink_acne-studios",
+        "title": "Acne Studios - Sowen Camp-Collar Printed Satin Shirt - Pink Acne Studios",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/00723230-f136-4cee-b2fa-f9eca8fde4c7/image.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "参考款为大面积深色印花及短直下摆，和浅粉暗纹、左胸袋、弧形下摆不符。",
+    "detail_image": null
+  },
+  "today-090": {
+    "id": "today-090",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.solarmtp.com/products/bode-crochet-ladderwork-ss-shirt",
+        "title": "BODE - CROCHET LADDERWORK SS SHIRT – SOLAR MTP",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.solarmtp.com/cdn/shop/files/IMG-3133.jpg?v=1698767785"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选是短袖开领，蓝色线条走向不同，未找到下摆四朵粉色花与长袖花边组合。",
+    "detail_image": null
+  },
+  "today-093": {
+    "id": "today-093",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [],
+    "evidence": {},
+    "notes": "卡片和图层是黑色花饰圆领上衣，原有详情图为白字藏蓝翻领上衣。两个实物外观不一致，需先确认条目对应哪一件，未改图或填字段。",
+    "detail_image": null
+  },
+  "today-094": {
+    "id": "today-094",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://bode.com/products/lyric-long-sleeve-tee-blue-multi",
+        "title": "Lyric Long Sleeve – BODE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://bode.com/cdn/shop/files/LYRICLSTEE-011.jpg?v=1772228368"
+      }
+    ],
+    "evidence": {},
+    "notes": "品牌页引用相同文字，但为蓝白横条长袖，未核实海军蓝短袖方框刺绣款。",
+    "detail_image": null
+  },
+  "today-095": {
+    "id": "today-095",
+    "status": "verified",
+    "brand": "Bode",
+    "officialName": "Calder Carte d'Identite Tee",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://shop.whitney.org/products/calder-carte-didentite-tee",
+        "title": "Calder Carte d'Identite Tee",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.whitney.org/cdn/shop/files/1016935.png?v=1760983758&width=2048",
+        "additional_image_urls": [
+          "https://shop.whitney.org/cdn/shop/files/CALDER_IDENTITY_CARD_TEE-2.jpg?v=1761059849&width=2400"
+        ]
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://shop.whitney.org/products/calder-carte-didentite-tee"
+      ],
+      "officialName": [
+        "https://shop.whitney.org/products/calder-carte-didentite-tee"
+      ]
+    },
+    "notes": "橙色、正面黑白人物肖像裁切和位置吻合。惠特尼美术馆商店列明 Bode 及款名。肖像照片上的年份不是服装发行时间。",
+    "detail_image": null
+  },
+  "today-096": {
+    "id": "today-096",
+    "status": "verified",
+    "brand": "Brain Dead",
+    "officialName": "Mini Waffle T-Shirt",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://clothbase.com/items/0f8f7594_brain-dead-brown-mini-waffle-t-shirt_brain-dead",
+        "title": "Brain Dead Brown Mini Waffle T-Shirt Brain Dead",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.clothbase.com/uploads/b1fb876d-d80d-4915-85fc-85e86f2a2801/brown-mini-waffle-t-shirt.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://clothbase.com/items/0f8f7594_brain-dead-brown-mini-waffle-t-shirt_brain-dead"
+      ],
+      "officialName": [
+        "https://clothbase.com/items/0f8f7594_brain-dead-brown-mini-waffle-t-shirt_brain-dead"
+      ]
+    },
+    "notes": "棕色短袖、左胸方形贴袋与正中黑色小方章的白色头像相符。",
+    "detail_image": null
+  },
+  "today-107": {
+    "id": "today-107",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://store.shopping.yahoo.co.jp/s-musee/360306651.html",
+        "title": "GANNI（ガニー） ブラウス Pleated Georgette V-neck Flounce Blouse F8833 6491 レディース Vネック フリル プリーツ 五分袖 099/Black : インポートセレクトmusee - 通販 - Yahoo!ショッピング",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://item-shopping.c.yimg.jp/i/n/s-musee_360306651_2_d_20240318140330"
+      }
+    ],
+    "evidence": {},
+    "notes": "同品牌候选是小花图案与 V 领，未确认高领、双层荷叶边及白色锁边。",
+    "detail_image": null
+  },
   "today-109": {
     "id": "today-109",
     "status": "probable",
@@ -7223,6 +7759,66 @@
     ],
     "evidence": {},
     "notes": "同为夺冠主题，候选领口与底部年份排字有别，无法确认同一版型。",
+    "detail_image": null
+  },
+  "today-110": {
+    "id": "today-110",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://khaite.com/collections/t-shirts-tanks",
+        "title": "Women's Designer T-Shirts and Tanks | KHAITE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://khaite.com/cdn/shop/files/MAEVE_WASHED-BLACK_0001_f5275fed-3574-4c1e-b029-854cd2430a33.jpg?v=1737150401&width=600"
+      }
+    ],
+    "evidence": {},
+    "notes": "只有黑色圆领和短袖能对上，系列页无法确认这件短版的肩线及款名。",
+    "detail_image": null
+  },
+  "today-112": {
+    "id": "today-112",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.sivasdescalzo.com/en/brands/kapital",
+        "title": "KAPITAL | Shop Clothing and Accessories | SVD",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://media.sivasdescalzo.com/media/catalog/product/K/2/K2304SC149-BEE_sivasdescalzo-KAPITAL-MULTI_STRIPE_PIQUET_BOX_POLO-1689261549-500.jpg?auto=webp&optimize=high&width=2048"
+      }
+    ],
+    "evidence": {},
+    "notes": "藏品为中部浅色、两侧暗红的竖向拼色，与横条纹款不同。",
+    "detail_image": null
+  },
+  "today-113": {
+    "id": "today-113",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/kith-long-sleeve-boxy-collared-overshirt-opulence-khm031376-723",
+        "title": "Buy Kith Long-Sleeve Boxy Collared Overshirt 'Opulence' - KHM031376 723 | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/088/799/283/original/1212779_01.jpg.jpeg?action=crop&width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "零售款为深黄色双口袋直摆，藏品为亮黄色细条纹弧形下摆，没有相同的袋型。",
     "detail_image": null
   },
   "today-117": {
@@ -7295,6 +7891,26 @@
     ],
     "evidence": {},
     "notes": "同为蓝色提花，候选没有馆藏的大幅人像图案。",
+    "detail_image": null
+  },
+  "today-124": {
+    "id": "today-124",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.goat.com/apparel/our-legacy-above-shirt-nocturnal-flower-print-m4232abw",
+        "title": "Buy Our Legacy Above Shirt 'Nocturnal Flower Print' - M4232ABW | GOAT",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/093/630/684/original/1292407_01.jpg.jpeg?width=750"
+      }
+    ],
+    "evidence": {},
+    "notes": "参考款为尖领，花朵位置、图案和口袋与藏品开领不同，不能确认款式。",
     "detail_image": null
   },
   "today-126": {
@@ -7394,6 +8010,50 @@
     "notes": "品牌原图的自由女神、星条曲线与双袖图案对应。2026 属于系列名。",
     "detail_image": null
   },
+  "today-140": {
+    "id": "today-140",
+    "status": "verified",
+    "brand": "Ana Leovy × Tombolo",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.whowhatwear.com/tombolo-shirts",
+        "title": "It Girls Are Wearing This Cool New Hawaiian-Shirt Brand | Who What Wear",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn.mos.cms.futurecdn.net/whowhatwear/posts/282191/tombolo-shirts-282191-1567125864822-product-1600-80.jpg"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.whowhatwear.com/tombolo-shirts"
+      ]
+    },
+    "notes": "黄色底的海岛、人像、棕榈和蓝色图案分布一致。文章中此商品图的标题明确列出合作方。",
+    "detail_image": null
+  },
+  "today-141": {
+    "id": "today-141",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://tombolocompany.com/products/tombarolo-cabana",
+        "title": "'Tombarolo' Cabana – Tombolo Company",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://tombolocompany.com/cdn/shop/products/MG_0155copy_ccfac60e-60a8-4624-9244-5f4e449f0250.jpg?v=1681419311"
+      }
+    ],
+    "evidence": {},
+    "notes": "官方款有紫色领子和葡萄贴花，未确认米白领口下方的环形花串。",
+    "detail_image": null
+  },
   "today-142": {
     "id": "today-142",
     "status": "unresolved",
@@ -7412,6 +8072,26 @@
     ],
     "evidence": {},
     "notes": "藏品是米色短门襟、低位明袋，候选是棕色、长拉链和不同的口袋。",
+    "detail_image": null
+  },
+  "today-189": {
+    "id": "today-189",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://fashionsaka.thebase.in/items/95127083",
+        "title": "stussy ステューシー カーディガン L ストライプ 刺繍タグ | 古着屋SAKASHITA",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://baseec-img-mng.akamaized.net/images/item/origin/90c03c0f51072764656a49b0387e98eb.jpg?im=Resize%2Cwidth%3D1200%2Ctype%3Dnormal&imformat=generic&q=90"
+      }
+    ],
+    "evidence": {},
+    "notes": "同品牌候选为黑白条纹。目录细节图有裁切，不能据外形将玫红毛绒开衫与另一条藏品认定为同款。",
     "detail_image": null
   },
   "today-230": {
@@ -7589,6 +8269,26 @@
     "notes": "粉色条纹近似，但门襟、袖口和衣袋排布无法对应。",
     "detail_image": null
   },
+  "today-252": {
+    "id": "today-252",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.harrods.com/en-au/p/comme-des-garcons-homme-plus-wool-patchwork-blazer-000000000007843144",
+        "title": "Comme Des Garçons Homme Plus Black Wool Patchwork Blazer | Harrods AU",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://hrd-live.cdn.scayle.cloud/images/c9fcf4af22fc172690743a9085a4e8bc.jpg?bg=ffffff&brightness=1&height=1230&quality=75&width=922"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选是大面积卡其拼块，未找到右侧单个矩形口袋拼片和条纹驳领一致的黑西装。",
+    "detail_image": null
+  },
   "today-257": {
     "id": "today-257",
     "status": "verified",
@@ -7619,6 +8319,33 @@
       ]
     },
     "notes": "黑色棒球领、双肩弧形白条、白色斜袋口和下摆条纹相符。",
+    "detail_image": null
+  },
+  "today-259": {
+    "id": "today-259",
+    "status": "verified",
+    "brand": "Stüssy",
+    "officialName": "Jacquard Dye Reversible Sherpa Vest",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.rif.la/products/stussy-jacquard-dye-reversible-sherpa-vest",
+        "title": "Stussy Jacquard Dye Reversible Sherpa Vest – RIF LA",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.rif.la/cdn/shop/products/Screenshot2023-03-06165737_900x.jpg?v=1678150758"
+      }
+    ],
+    "evidence": {
+      "brand": [
+        "https://www.rif.la/products/stussy-jacquard-dye-reversible-sherpa-vest"
+      ],
+      "officialName": [
+        "https://www.rif.la/products/stussy-jacquard-dye-reversible-sherpa-vest"
+      ]
+    },
+    "notes": "黑色胸袋与白色小字标、橘粉和蓝绿色大块渐变、黑色滚边及口袋位置均相符。",
     "detail_image": null
   },
   "today-260": {
@@ -7678,6 +8405,26 @@
       ]
     },
     "notes": "黑色立领、通身拉链、左袖口白色联名标和落肩位置相同。与缺图的藏蓝色 batch2-198 分开处理。",
+    "detail_image": null
+  },
+  "today-268": {
+    "id": "today-268",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.mrporter.com/en-us/mens/product/slowear/clothing/double-breasted-blazers/incotex-double-breasted-prince-of-wales-checked-wool-blazer/46376663163020553",
+        "title": "SLOWEAR Incotex Double-Breasted Prince of Wales Checked Wool Blazer for Men | MR PORTER",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://www.mrporter.com/variants/images/46376663163020553/in/w2000_q60.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "格纹双排扣近似，但金色扣子及袖口细节有差异，亦未核实目录品牌。",
     "detail_image": null
   },
   "today-269": {
@@ -7852,6 +8599,129 @@
     ],
     "evidence": {},
     "notes": "候选裤装脚长、裤褶分布及腰侧扣合不同，不能从相似色名确认款式。",
+    "detail_image": null
+  },
+  "today-325": {
+    "id": "today-325",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.revolve.com/rails-zuma-shorts-in-flower-field/dp/RAIL-WF45/",
+        "title": "Rails SHORTS ZUMA in Flower Field | REVOLVE",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://is4.revolveassets.com/images/p4/n/z/RAIL-WF45_V1_C.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "同类刺绣短裤上没有藏品两侧花簇与燕子图案，裤脚不是同样的毛边。",
+    "detail_image": null
+  },
+  "today-327": {
+    "id": "today-327",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.musinsa.com/products/6173664",
+        "title": "아틀리에 나인(ATELIER NAIN) STRIPE COTTON BANDING TWO-WAY PANTS (PT-5773) - 사이즈 & 후기 | 무신사",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://byyjweb.jpg3.kr/page/2026/03/0302/08_7/pt5773dn_02.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选深色条纹长裤，未核实米色条纹、圆形章和膝上小印字的版本。",
+    "detail_image": null
+  },
+  "today-334": {
+    "id": "today-334",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.lyst.com/clothing/lee-mathews-spencer-gathered-skirt/",
+        "title": "Lee Mathews Spencer Gathered Skirt in Brown | Lyst",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdna.lystit.com/1040/1300/n/photos/farfetch/2cbd386a/lee-mathews-brown-Spencer-Gathered-Skirt.jpeg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选腰间为同色宽布带，藏品是棕色细绳和深蓝裙身，不能据轮廓推断。",
+    "detail_image": null
+  },
+  "today-335": {
+    "id": "today-335",
+    "status": "unresolved",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://item.rakuten.co.jp/seoulcollection/116549026/",
+        "title": "楽天市場 正規品 ノースフェイス スカート W'S DALE SKIRT ☆ ボトムス レディース ウーブン ロングスカート マキシ カーゴポケット ストリート カジュアル 韓国 THE NORTH FACE 関税込/送料無料 ：DOOR SEOUL",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://shop.r10s.jp/seoulcollection/cabinet/thenorthface/tnf_cloth/25ss_2/imgrc0192365488.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "候选有类似腰带，但为窄身直筒，未呈现藏品侧边装饰及宽摆拼接。",
+    "detail_image": null
+  },
+  "today-371": {
+    "id": "today-371",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.harrods.com/en-gb/p/thom-browne-cotton-name-tag-t-shirt-000000000007359768",
+        "title": "Thom Browne Navy Cotton Name Tag T-Shirt | Harrods UK",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://hrd-live.cdn.scayle.cloud/images/7cbd5972d1c36fdff32a03b7a37976bd.jpg?bg=ffffff&brightness=1&height=1230&quality=75&width=922",
+        "additional_image_urls": [
+          "https://hrd-live.cdn.scayle.cloud/images/ae8e6780c73ddead230667737adf7164.jpg?bg=ffffff&brightness=1&height=1230&quality=75&width=922"
+        ]
+      }
+    ],
+    "evidence": {},
+    "notes": "领口、藏蓝色及白色标贴相近，但参考款为常规短袖，藏品为明显加长版，未确认是连衣裙还是长款上衣。",
+    "detail_image": null
+  },
+  "today-372": {
+    "id": "today-372",
+    "status": "probable",
+    "brand": "",
+    "officialName": "",
+    "series": "",
+    "year": "",
+    "size": "",
+    "sources": [
+      {
+        "url": "https://www.2ndstreet.jp/goods/detail/goodsId/2337321802654/shopsId/32182",
+        "title": "ｵｵｶﾐとﾌｸﾛｳ(オオカミトフクロウ) / 長袖ワンピース/--/コットン/BLK/portom24025 | 古着の販売・通販ならセカンドストリート",
+        "accessed": "2026-12-25",
+        "review_image_url": "https://cdn2.2ndstreet.jp/img/sp/goods/233732/18/02654/1.jpg"
+      }
+    ],
+    "evidence": {},
+    "notes": "黑色立领及袖口相似，转售图有后颈开衩，未能从同角度确认胸前褶皱和领型。",
     "detail_image": null
   },
   "today-389": {
