@@ -5,6 +5,7 @@ import re
 from urllib.parse import urlsplit
 from urllib.request import HTTPError, Request, urlopen
 
+from .verified import PRE_WRITE, STANDALONE, apply_changes, approved_changes, photo_changes
 from .standalone import LEGACY, RETIRED
 from .common import (
     ASSET_SUFFIXES, CACHE_FILES, DETAIL_DIR, ROOT, changed_paths, git, json_from_git, json_file,
@@ -113,6 +114,11 @@ def private_source(ctx):
     return result(f"GET and HEAD /{OWNER_SOURCE} checked for HTTP 404", problems)
 
 
+def only_cache_tokens(text):
+    text = ASSET_V.sub(r"\1<VERSION>\3", text)
+    return URL_VERSION.sub(r"\1<VERSION>", text)
+
+
 IMPORT_BASE = "05f1e4b11203ff37315a70dbd1435880c8499955"
 
 
@@ -137,6 +143,9 @@ def detail_diff(ctx):
             zone["items"] = [i for i in zone["items"] if i not in RETIRED]
             if zone["id"] in {"toys-b", "objects-d"}:
                 allowed.add(zone["cover"]["src"])
+    pairs = photo_changes()
+    old = apply_changes(apply_changes(old, pairs), approved_changes())
+    allowed.update(v["src"] for pair in pairs.values() for v in pair["detail_images"])
     counts = Counter(i["category"] for i in current["items"])
     for category in old["categories"]:
         category["count"] = counts[category["id"]]
@@ -155,6 +164,19 @@ def detail_diff(ctx):
         allowed.update(v["src"] for v in item["card_images"] + item["detail_images"])
     for zone in current["zones"][len(old["zones"]):]:
         allowed.add(zone["cover"]["src"])
+    # Pin the earlier December imports (including poster wall, tags and CSS)
+    # to the reviewed standalone tree. Only cache tokens may change in the UI.
+    photo_paths = {v["src"] for pair in pairs.values() for v in pair["detail_images"]}
+    for path in changed_paths(STANDALONE):
+        if path in photo_paths and (ROOT / path).read_bytes() == git("show", f"{PRE_WRITE}:{path}"):
+            continue
+        if path in CACHE_FILES:
+            before = git("show", f"{STANDALONE}:{path}").decode()
+            if only_cache_tokens(before) == only_cache_tokens((ROOT / path).read_text()):
+                continue
+        if path.startswith("tools/checks/") or path in {"tools/check_all.py", "data/catalog.json"}:
+            continue
+        problems.append(f"unexpected change vs standalone: {path}")
     for path in changed_paths(base):
         if path in allowed or path.startswith("tools/checks/"):
             continue
