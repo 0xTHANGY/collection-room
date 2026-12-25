@@ -1,20 +1,16 @@
 # 保留原值的字段差异
 
-按原始值逐字比较，包含大小写、语种、单位、联名写法和实质分歧。全部保留原值。来源见 [研究附表](research.json) 对应 ID 的 evidence。
+按原始值逐字比较，包含大小写、语种、单位、联名写法和实质分歧。原有 166 处差异，其中 19 个字段经藏品所有者批准已采用核实值。下表仅列仍保留原值的 147 处差异。来源见 [研究附表](research.json) 对应 ID 的 evidence。
 
 | ID | 字段 | 原值（保留） | 核实值（未覆盖） |
 |---|---|---|---|
 | batch2-019 | series | US Open 2026 Collection | US Open |
-| batch2-023 | brand | Kith | Kith × TaylorMade |
-| batch2-063 | brand | Supreme | Supreme × White Castle |
 | batch2-066 | brand | BAYC | Bored Ape Yacht Club |
 | batch2-077 | brand | The North Face × Skims | SKIMS × The North Face |
 | batch2-077 | series | The North Face × SKIMS | Retro Nuptse |
-| batch2-110 | brand | MSU | Nike |
 | batch2-131 | brand | Amundsen | Amundsen Sports |
 | batch2-139 | officialName | Alpaca Knit Polka Dot Ear Flap Beanie – Olive | Alpaca Knit Polka Dot Ear Flap Beanie - Olive |
 | batch2-144 | brand | Arket | ARKET |
-| batch2-144 | officialName | Premium Leather Hat with Faux Shearling Fold-Over Lining (Black/Cream) | Warming Leather Hat |
 | batch2-157 | brand | BAYC | Bored Ape Yacht Club |
 | batch2-190 | brand | BAYC | Bored Ape Yacht Club |
 | batch2-193 | brand | Parsons The New School | The New School |
@@ -26,8 +22,6 @@
 | batch2-222 | officialName | Dustin Cap (Beige) | Dustin(ダスティン)キャップ ベージュ |
 | batch2-222 | series | Stranger Things × Jun Oson × Filter017 | Stranger Things × Jun Oson × FILTER017 |
 | batch2-249 | brand | BAYC | Bored Ape Yacht Club |
-| batch2-257 | brand | Beams | Beams Plus |
-| batch2-292 | brand | MSU | Gameday Couture |
 | batch2-313 | officialName | Wordmark Cap (Black) | Wordmark Cap |
 | batch2-322 | brand | BAYC | Bored Ape Yacht Club |
 | batch2-327 | brand | Lululemon | lululemon |
@@ -54,7 +48,6 @@
 | shoes-n001 | brand | Nike x Sacai | Nike × sacai |
 | shoes-n001 | series | Nike × sacai | VaporWaffle |
 | shoes-n006 | officialName | Boston Soft Footbed Suede Leather – Light Rose | Boston Weichbettung Veloursleder in Light Rose |
-| shoes-n015 | brand | Nike | Jordan |
 | shoes-n021 | brand | The North Face x Skims | The North Face × SKIMS |
 | shoes-n021 | officialName | SKIMS × The North Face ThermoBall Traction Mule V (Onyx) | ThermoBall Traction Mule V \| Onyx |
 | shoes-n026 | brand | New Balance x Aimé Leon Dore | Aimé Leon Dore × New Balance |
@@ -80,8 +73,6 @@
 | today-117 | brand | Loewe x Disney | Loewe |
 | today-117 | series | Loewe × Disney Dumbo Capsule Collection | Loewe × Disney Dumbo |
 | today-119 | brand | MIU MIU | Miu Miu |
-| today-133 | brand | Sea Sea NY | Sea NY |
-| today-136 | brand | The North Face | The North Face Purple Label |
 | today-139 | series | Tombolo × FIFA World Cup 2026 | FIFA World Cup 2026™ |
 | today-146 | brand | adidasEQUIPMENT | adidas |
 | today-148 | brand | baziszt | Baziszt |
@@ -92,7 +83,6 @@
 | today-250 | brand | LEMAIRE | Lemaire |
 | today-258 | brand | SOEUR | Soeur |
 | today-260 | brand | Sea NY | Sea, New York |
-| today-266 | brand | The North Face | The North Face × CDG |
 | today-272 | brand | soeur | Soeur |
 | today-391 | series | Cassette | Padded Cassette Nylon Stitch |
 | today-394 | brand | CELINE | Celine |
@@ -106,10 +96,6 @@
 | today-497 | brand | LOUIS VUITTON | Louis Vuitton |
 | today-497 | officialName | Passport Cover x The Darjeeling Limited | 护照套 |
 | today-497 | series | The Darjeeling Limited | LV × The Darjeeling Limited |
-| toys-001 | series | Companion Open Edition | Companion (Flayed) |
-| toys-002 | series | Companion Open Edition | Companion (Flayed) |
-| toys-003 | series | Companion Open Edition | Companion (Flayed) |
-| toys-004 | series | Companion Open Edition | Companion (Flayed) |
 | toys-005 | brand | Supreme x SIGG | Supreme × SIGG |
 | toys-005 | officialName | Supreme SIGG Traveller 0.6L Water Bottle | Traveller Water Bottle |
 | toys-006 | brand | Supreme x Thermos | Supreme × Thermos |
@@ -124,7 +110,6 @@
 | toys-015 | series | Santa Cruz × The Simpsons | The Simpsons |
 | toys-019 | brand | Round21 x BAYC | round21 × Bored Ape Yacht Club |
 | toys-021 | brand | Supreme x Bialetti | Supreme × Bialetti |
-| toys-022 | brand | Supreme | Supreme × Lucano |
 | toys-023 | brand | MAYC | Mutant Ape Yacht Club |
 | toys-029 | series | 2026 Champions Collection | 2026 Champions Edition |
 | toys-030 | series | 2026 Champions Collection | 2026 Champions Edition |
@@ -160,12 +145,8 @@
 | toys-078 | brand | Supreme × Yawataya Isogoro | Supreme × 八幡屋礒五郎 |
 | toys-080 | brand | Yawataya Isogoro | 八幡屋礒五郎 |
 | toys-080 | officialName | Suicaのペンギン七味缶 (Suica Penguin Shichimi Tin) | Suicaのペンギン七味缶 |
-| toys-081 | officialName | Shōten Lamp | Supreme®/Kojima Shōten Lamp |
-| toys-087 | officialName | Duck Mug | Milk Glass Pedestal Mug |
 | toys-091 | officialName | Supreme®/Steiff® ET | Supreme x Steiff “ET” Plush |
-| toys-092 | brand | Byredo | Byredo × Travis Scott |
 | toys-101 | size | 13 cm H × 15 cm W | 800 ml, H 13 cm × W 15 cm |
-| toys-103 | brand | Astier de Villatte | Astier de Villatte × John Derian |
 | toys-103 | size | 160 × 160 × 45 mm | approx. 7.25 × 6.5 × 1 in |
 | toys-111 | officialName | Supreme®/Magis 5 Drawer 360 Container | Supreme Magis 5 Drawer 360 Container Red |
 | toys-113 | officialName | Supreme®/Vitra® Panton Chair | Supreme Vitra Panton Red Chair |

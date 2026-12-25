@@ -17,7 +17,8 @@
   "batch2-023": {
     "officialName": "Silk Leggero Cap Fairway",
     "series": "Kith × TaylorMade",
-    "year": 2024
+    "year": 2024,
+    "brand": "Kith × TaylorMade"
   },
   "batch2-045": {
     "officialName": "Embossed Logo Velvet Bucket Hat"
@@ -42,7 +43,8 @@
     "officialName": "Script Knit Bucket Hat"
   },
   "batch2-063": {
-    "officialName": "Supreme/White Castle® Beanie"
+    "officialName": "Supreme/White Castle® Beanie",
+    "brand": "Supreme × White Castle"
   },
   "batch2-066": {
     "series": "ApeFest 2022",
@@ -65,7 +67,8 @@
     "size": "One size"
   },
   "batch2-110": {
-    "officialName": "2014 Michigan State Rose Bowl Champions Snapback Hat"
+    "officialName": "2014 Michigan State Rose Bowl Champions Snapback Hat",
+    "brand": "Nike"
   },
   "batch2-112": {
     "officialName": "Nappa Leather Belt"
@@ -82,6 +85,9 @@
   },
   "batch2-141": {
     "officialName": "Black Ribbed Logo Beanie"
+  },
+  "batch2-144": {
+    "officialName": "Warming Leather Hat"
   },
   "batch2-147": {
     "officialName": "Washed Knit Bucket"
@@ -149,7 +155,8 @@
     "officialName": "Quarter Zip"
   },
   "batch2-257": {
-    "officialName": "Stripe Knitted Polo Shirt"
+    "officialName": "Stripe Knitted Polo Shirt",
+    "brand": "Beams Plus"
   },
   "batch2-271": {
     "officialName": "Kalm Intarsia Wool-Blend Sweater"
@@ -164,7 +171,8 @@
     "series": "East"
   },
   "batch2-292": {
-    "officialName": "Michigan State Spartans Happy Hour Long Sleeve Polo Shirt"
+    "officialName": "Michigan State Spartans Happy Hour Long Sleeve Polo Shirt",
+    "brand": "Gameday Couture"
   },
   "batch2-299": {
     "series": "Kith × Cherry Coke"
@@ -247,7 +255,8 @@
     "officialName": "Plume Suede Sneakers"
   },
   "shoes-n015": {
-    "officialName": "Air Jordan 1 “Crimson Tint”"
+    "officialName": "Air Jordan 1 “Crimson Tint”",
+    "brand": "Jordan"
   },
   "shoes-n019": {
     "officialName": "Pesca"
@@ -304,13 +313,15 @@
     "officialName": "Peter Pan-Collar Striped Shirt"
   },
   "today-133": {
-    "officialName": "Odessa Top"
+    "officialName": "Odessa Top",
+    "brand": "Sea NY"
   },
   "today-135": {
     "series": "Classics Collection"
   },
   "today-136": {
-    "officialName": "7oz H/S Pocket Tee"
+    "officialName": "7oz H/S Pocket Tee",
+    "brand": "The North Face Purple Label"
   },
   "today-140": {
     "brand": "Ana Leovy × Tombolo"
@@ -370,7 +381,8 @@
     "officialName": "Colorblock Reversible Mixed Sherpa Vest Khaki"
   },
   "today-266": {
-    "officialName": "North Dome Wind Jacket"
+    "officialName": "North Dome Wind Jacket",
+    "brand": "The North Face × CDG"
   },
   "today-272": {
     "officialName": "Agatha Jacket"
@@ -432,6 +444,18 @@
     "series": "Louis Vuitton x The Darjeeling Limited",
     "year": 2026
   },
+  "toys-001": {
+    "series": "Companion (Flayed)"
+  },
+  "toys-002": {
+    "series": "Companion (Flayed)"
+  },
+  "toys-003": {
+    "series": "Companion (Flayed)"
+  },
+  "toys-004": {
+    "series": "Companion (Flayed)"
+  },
   "toys-009": {
     "series": "ApeFest Hong Kong",
     "year": 2023
@@ -449,6 +473,9 @@
   },
   "toys-021": {
     "officialName": "Supreme Bialetti Moka Express Red"
+  },
+  "toys-022": {
+    "brand": "Supreme × Lucano"
   },
   "toys-023": {
     "officialName": "Mutant Ape Yacht Club Skate Deck"
@@ -504,6 +531,9 @@
   "toys-072": {
     "officialName": "Pasta Water Candle"
   },
+  "toys-081": {
+    "officialName": "Supreme®/Kojima Shōten Lamp"
+  },
   "toys-082": {
     "officialName": "Robot K Hello Kitty"
   },
@@ -519,8 +549,12 @@
     "year": 2018,
     "size": "21 × 15 cm (H × W)"
   },
+  "toys-087": {
+    "officialName": "Milk Glass Pedestal Mug"
+  },
   "toys-092": {
-    "officialName": "Space Rage"
+    "officialName": "Space Rage",
+    "brand": "Byredo × Travis Scott"
   },
   "toys-093": {
     "officialName": "Reptile Eau de Parfum"
@@ -532,6 +566,7 @@
     "officialName": "The Tea Is Alive"
   },
   "toys-103": {
-    "officialName": "Gold Cup Plate"
+    "officialName": "Gold Cup Plate",
+    "brand": "Astier de Villatte × John Derian"
   }
 }

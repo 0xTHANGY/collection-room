@@ -42307,7 +42307,7 @@
       "number": "292",
       "name": "MSU Michigan State green long-sleeve polo",
       "display_name": "MSU Michigan State green long-sleeve polo",
-      "brand": "MSU",
+      "brand": "Gameday Couture",
       "type": "polo",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-292-600.webp",
@@ -153471,7 +153471,7 @@
       "number": "257",
       "name": "Beams black striped knit polo",
       "display_name": "Beams black striped knit polo",
-      "brand": "Beams",
+      "brand": "Beams Plus",
       "type": "knit-polo",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-257-600.webp",
@@ -222474,7 +222474,7 @@
       "number": "402",
       "name": "Nike Air Jordan 1 Retro High OG Crimson Tint",
       "display_name": "Nike Air Jordan 1 Retro High OG Crimson Tint",
-      "brand": "Nike",
+      "brand": "Jordan",
       "type": "sneakers",
       "story": "故事待补充",
       "image": "assets/items/v2/shoes-n015-600.webp",
@@ -226214,7 +226214,7 @@
       "number": "023",
       "name": "Kith green checkered Taylor Made cap",
       "display_name": "Kith green checkered Taylor Made cap",
-      "brand": "Kith",
+      "brand": "Kith × TaylorMade",
       "type": "cap",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-023-600.webp",
@@ -228703,7 +228703,7 @@
       "number": "110",
       "name": "MSU 2014 Rose Bowl Champions black cap",
       "display_name": "MSU 2014 Rose Bowl Champions black cap",
-      "brand": "MSU",
+      "brand": "Nike",
       "type": "cap",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-110-600.webp",
@@ -231873,7 +231873,7 @@
       "number": "063",
       "name": "Supreme White Castle blue and white beanie",
       "display_name": "Supreme White Castle blue and white beanie",
-      "brand": "Supreme",
+      "brand": "Supreme × White Castle",
       "type": "beanie",
       "story": "故事待补充",
       "image": "assets/items/v2/batch2-063-600.webp",
@@ -237143,7 +237143,7 @@
         "fallback": false,
         "zIndex": 10
       },
-      "officialName": "Premium Leather Hat with Faux Shearling Fold-Over Lining (Black/Cream)",
+      "officialName": "Warming Leather Hat",
       "detail_images": [
         {
           "src": "assets/items/detail/batch2-144-800.webp",
@@ -300873,7 +300873,7 @@
       "zone": "shirts-d",
       "number": "506",
       "name": "Sea | Sea NY | Spring/Summer | Blouse",
-      "brand": "Sea Sea NY",
+      "brand": "Sea NY",
       "type": "blouse",
       "display_name": "Sea | Sea NY | Spring/Summer | Blouse",
       "story": "故事待补充",
@@ -303881,7 +303881,7 @@
       "zone": "tshirts-c",
       "number": "509",
       "name": "The North Face Purple Label | Spring/Summer | 7oz H/S Pocket Tee",
-      "brand": "The North Face",
+      "brand": "The North Face Purple Label",
       "type": "tee",
       "display_name": "The North Face Purple Label | Spring/Summer | 7oz H/S Pocket Tee",
       "story": "故事待补充",
@@ -363070,7 +363070,7 @@
       "zone": "jackets-d",
       "number": "567",
       "name": "The North Face X CDG | All Season | Top (Jacket)",
-      "brand": "The North Face",
+      "brand": "The North Face × CDG",
       "type": "jacket",
       "display_name": "The North Face X CDG | All Season | Top (Jacket)",
       "story": "故事待补充",
@@ -431898,7 +431898,7 @@
         }
       ],
       "officialName": "Companion Blush (Flayed)",
-      "series": "Companion Open Edition",
+      "series": "Companion (Flayed)",
       "year": 2016
     },
     {
@@ -431965,7 +431965,7 @@
         }
       ],
       "officialName": "Companion (Brown/Flayed)",
-      "series": "Companion Open Edition",
+      "series": "Companion (Flayed)",
       "year": 2016
     },
     {
@@ -432032,7 +432032,7 @@
         }
       ],
       "officialName": "KAWS Companion Flayed Open Edition Vinyl Figure (Black)",
-      "series": "Companion Open Edition",
+      "series": "Companion (Flayed)",
       "year": 2016
     },
     {
@@ -432099,7 +432099,7 @@
         }
       ],
       "officialName": "COMPANION (FLAYED) Open Edition (Gray)",
-      "series": "Companion Open Edition",
+      "series": "Companion (Flayed)",
       "year": 2016
     },
     {
@@ -433237,7 +433237,7 @@
       "number": "022",
       "name": "Supreme Lucano 2-step ladder (red)",
       "display_name": "Supreme Lucano 2-step ladder (red)",
-      "brand": "Supreme",
+      "brand": "Supreme × Lucano",
       "type": "step ladder",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-022-600.webp",
@@ -439072,7 +439072,7 @@
           "height": 400
         }
       ],
-      "officialName": "Shōten Lamp",
+      "officialName": "Supreme®/Kojima Shōten Lamp",
       "year": 2022,
       "size": "37.5 × 26.7 × 26.7 cm"
     },
@@ -439465,7 +439465,7 @@
           "height": 400
         }
       ],
-      "officialName": "Duck Mug"
+      "officialName": "Milk Glass Pedestal Mug"
     },
     {
       "id": "toys-088",
@@ -439733,7 +439733,7 @@
       "number": "092",
       "name": "Space Rage Travx fragrance",
       "display_name": "Space Rage Travx fragrance",
-      "brand": "Byredo",
+      "brand": "Byredo × Travis Scott",
       "type": "fragrance",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-092-600.webp",
@@ -440579,7 +440579,7 @@
       "number": "103",
       "name": "Marguerite Dish with yellow goblet motif",
       "display_name": "Marguerite Dish with yellow goblet motif",
-      "brand": "Astier de Villatte",
+      "brand": "Astier de Villatte × John Derian",
       "type": "ceramic dish",
       "story": "故事待补充",
       "image": "assets/items/v2/toys-103-600.webp",

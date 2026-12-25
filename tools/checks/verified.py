@@ -7,7 +7,7 @@ from .common import ROOT, json_from_git, result
 
 PRE_WRITE = "764af902e336dd35712cb4d66b7ca7926dab7e81"
 BASELINE = ROOT / "tools/checks/baseline/verified_metadata.json"
-DIGEST = "d2e1f060fc52e441c482a741e5af3b4f129c873413c81e65d0aabcc7b39e1f9d"
+DIGEST = "e4c3038e81d193f13c377991e710a2838f3962f90d4985a23b37a92eb010dff2"
 
 
 def approved_changes():
@@ -52,7 +52,8 @@ def verify(catalog, entries):
             evidence = entry["evidence"].get(field)
             if not evidence or not set(evidence) <= refs:
                 problems.append(f"{iid}.{field}: missing field evidence")
-            elif not present(row.get(field)):
+            # Existing values require explicit approval in the digest-pinned delta.
+            elif not present(row.get(field)) or field in changes.get(iid, {}):
                 supported.setdefault(iid, {})[field] = entry[field]
     problems.extend(f"{iid}: verified fills differ from approved baseline"
                     for iid in sorted(set(changes) | set(supported))
